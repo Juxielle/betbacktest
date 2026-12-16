@@ -1,0 +1,21 @@
+team_id,team_name,country,external_id,source
+ENG_AFC_BOURNEMOUTH,AFC Bournemouth,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_ARSENAL_FC,Arsenal FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_ASTON_VILLA,Aston Villa,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_BRENTFORD_FC,Brentford FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_BRIGHTON_AND_HOVE_ALBION,Brighton & Hove Albion,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_BURNLEY_FC,Burnley FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_CHELSEA_FC,Chelsea FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_CRYSTAL_PALACE,Crystal Palace,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_EVERTON_FC,Everton FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_FULHAM_FC,Fulham FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_LEEDS_UNITED_FC,Leeds United FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_LIVERPOOL_FC,Liverpool FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_MANCHESTER_CITY,Manchester City,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_MANCHESTER_UNITED,Manchester United,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_NEWCASTLE_UNITED,Newcastle United,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_NOTTINGHAM_FOREST_FC,Nottingham Forest FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_SUNDERLAND_AFC,Sunderland AFC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_TOTTENHAM_HOTSPUR,Tottenham Hotspur,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_WEST_HAM_UNITED,West Ham United,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json
+ENG_WOLVERHAMPTON_WANDERERS,Wolverhampton Wanderers,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json

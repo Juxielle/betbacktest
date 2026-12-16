@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ENG_PL_2022_CRYSTAL_PALACE__ARSENAL_FC,2,Crystal Palace,Arsenal,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__LIVERPOOL_FC,3,Fulham,Liverpool,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__SOUTHAMPTON_FC,7,Tottenham,Southampton,A Marriner,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__NOTTINGHAM_FOREST_FC,6,Newcastle,Nott'm Forest,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__WOLVERHAMPTON_WANDERERS,5,Leeds,Wolves,R Jones,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__ASTON_VILLA,4,Bournemouth,Aston Villa,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__CHELSEA_FC,8,Everton,Chelsea,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__BRIGHTON_AND_HOVE_ALBION,10,Man United,Brighton,P Tierney,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__BRENTFORD_FC,9,Leicester,Brentford,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__MANCHESTER_CITY,11,West Ham,Man City,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__EVERTON_FC,12,Aston Villa,Everton,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__FULHAM_FC,17,Wolves,Fulham,J Brooks,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__LEEDS_UNITED_FC,16,Southampton,Leeds,T Harrington,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__AFC_BOURNEMOUTH,15,Man City,Bournemouth,D Coote,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__NEWCASTLE_UNITED,14,Brighton,Newcastle,G Scott,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__LEICESTER_CITY,13,Arsenal,Leicester,D England,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__MANCHESTER_UNITED,18,Brentford,Man United,S Attwell,4,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__WEST_HAM_UNITED,19,Nott'm Forest,West Ham,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__TOTTENHAM_HOTSPUR,20,Chelsea,Tottenham,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__CRYSTAL_PALACE,21,Liverpool,Crystal Palace,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__WOLVERHAMPTON_WANDERERS,22,Tottenham,Wolves,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__SOUTHAMPTON_FC,26,Leicester,Southampton,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__BRENTFORD_FC,25,Fulham,Brentford,P Bankes,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__NOTTINGHAM_FOREST_FC,24,Everton,Nott'm Forest,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__ASTON_VILLA,23,Crystal Palace,Aston Villa,A Madley,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__ARSENAL_FC,27,Bournemouth,Arsenal,C Pawson,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__BRIGHTON_AND_HOVE_ALBION,29,West Ham,Brighton,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__CHELSEA_FC,28,Leeds,Chelsea,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__MANCHESTER_CITY,30,Newcastle,Man City,J Gillett,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__LIVERPOOL_FC,31,Man United,Liverpool,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__MANCHESTER_UNITED,32,Southampton,Man United,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__CRYSTAL_PALACE,37,Man City,Crystal Palace,D England,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__AFC_BOURNEMOUTH,36,Liverpool,Bournemouth,S Attwell,5,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__LEICESTER_CITY,35,Chelsea,Leicester,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__LEEDS_UNITED_FC,34,Brighton,Leeds,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__EVERTON_FC,33,Brentford,Everton,J Brooks,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__FULHAM_FC,38,Arsenal,Fulham,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__NEWCASTLE_UNITED,40,Wolves,Newcastle,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__WEST_HAM_UNITED,39,Aston Villa,West Ham,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__TOTTENHAM_HOTSPUR,41,Nott'm Forest,Tottenham,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__BRENTFORD_FC,42,Crystal Palace,Brentford,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__BRIGHTON_AND_HOVE_ALBION,43,Fulham,Brighton,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__CHELSEA_FC,44,Southampton,Chelsea,M Oliver,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__EVERTON_FC,45,Leeds,Everton,D England,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__NOTTINGHAM_FOREST_FC,48,Man City,Nott'm Forest,P Tierney,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__WOLVERHAMPTON_WANDERERS,47,Bournemouth,Wolves,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__ASTON_VILLA,46,Arsenal,Aston Villa,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__TOTTENHAM_HOTSPUR,49,West Ham,Tottenham,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__NEWCASTLE_UNITED,50,Liverpool,Newcastle,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__MANCHESTER_UNITED,51,Leicester,Man United,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__LIVERPOOL_FC,52,Everton,Liverpool,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__SOUTHAMPTON_FC,58,Wolves,Southampton,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__FULHAM_FC,57,Tottenham,Fulham,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__AFC_BOURNEMOUTH,56,Nott'm Forest,Bournemouth,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__CRYSTAL_PALACE,55,Newcastle,Crystal Palace,M Salisbury,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__WEST_HAM_UNITED,54,Chelsea,West Ham,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__LEEDS_UNITED_FC,53,Brentford,Leeds,R Jones,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__MANCHESTER_CITY,59,Aston Villa,Man City,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__LEICESTER_CITY,60,Brighton,Leicester,T Harrington,2,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__ARSENAL_FC,61,Man United,Arsenal,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__FULHAM_FC,63,Nott'm Forest,Fulham,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__SOUTHAMPTON_FC,62,Aston Villa,Southampton,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__MANCHESTER_CITY,64,Wolves,Man City,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__AFC_BOURNEMOUTH,65,Newcastle,Bournemouth,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__LEICESTER_CITY,66,Tottenham,Leicester,S Hooper,2,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__ARSENAL_FC,67,Brentford,Arsenal,D Coote,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__WEST_HAM_UNITED,68,Everton,West Ham,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__TOTTENHAM_HOTSPUR,69,Arsenal,Tottenham,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__EVERTON_FC,74,Southampton,Everton,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__BRIGHTON_AND_HOVE_ALBION,73,Liverpool,Brighton,A Madley,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__NEWCASTLE_UNITED,72,Fulham,Newcastle,D England,0,3,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__CHELSEA_FC,71,Crystal Palace,Chelsea,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__BRENTFORD_FC,70,Bournemouth,Brentford,T Bramall,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__WOLVERHAMPTON_WANDERERS,75,West Ham,Wolves,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__MANCHESTER_UNITED,76,Man City,Man United,M Oliver,4,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__ASTON_VILLA,77,Leeds,Aston Villa,S Attwell,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__NOTTINGHAM_FOREST_FC,78,Leicester,Nott'm Forest,R Jones,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__BRENTFORD_FC,82,Newcastle,Brentford,J Brooks,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__SOUTHAMPTON_FC,81,Man City,Southampton,A Madley,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__WOLVERHAMPTON_WANDERERS,80,Chelsea,Wolves,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__LEICESTER_CITY,79,Bournemouth,Leicester,M Salisbury,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__TOTTENHAM_HOTSPUR,83,Brighton,Tottenham,T Harrington,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__FULHAM_FC,85,West Ham,Fulham,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__LEEDS_UNITED_FC,84,Crystal Palace,Leeds,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__LIVERPOOL_FC,86,Arsenal,Liverpool,M Oliver,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__MANCHESTER_UNITED,87,Everton,Man United,D Coote,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__ASTON_VILLA,88,Nott'm Forest,Aston Villa,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__BRIGHTON_AND_HOVE_ALBION,89,Brentford,Brighton,M Salisbury,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__CRYSTAL_PALACE,90,Leicester,Crystal Palace,A Madley,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__NOTTINGHAM_FOREST_FC,92,Wolves,Nott'm Forest,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__AFC_BOURNEMOUTH,91,Fulham,Bournemouth,G Scott,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__EVERTON_FC,93,Tottenham,Everton,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__WEST_HAM_UNITED,97,Southampton,West Ham,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__NEWCASTLE_UNITED,96,Man United,Newcastle,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__ARSENAL_FC,95,Leeds,Arsenal,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__CHELSEA_FC,94,Aston Villa,Chelsea,R Jones,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__MANCHESTER_CITY,98,Liverpool,Man City,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__NOTTINGHAM_FOREST_FC,99,Brighton,Nott'm Forest,D England,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__WOLVERHAMPTON_WANDERERS,100,Crystal Palace,Wolves,D Coote,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__WEST_HAM_UNITED,103,Liverpool,West Ham,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__EVERTON_FC,104,Newcastle,Everton,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__CHELSEA_FC,102,Brentford,Chelsea,J Gillett,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__SOUTHAMPTON_FC,101,Bournemouth,Southampton,J Brooks,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__TOTTENHAM_HOTSPUR,105,Man United,Tottenham,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__ASTON_VILLA,106,Fulham,Aston Villa,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__LEEDS_UNITED_FC,107,Leicester,Leeds,P Bankes,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__LIVERPOOL_FC,108,Nott'm Forest,Liverpool,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__BRIGHTON_AND_HOVE_ALBION,110,Man City,Brighton,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__CRYSTAL_PALACE,109,Everton,Crystal Palace,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__MANCHESTER_UNITED,111,Chelsea,Man United,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__ARSENAL_FC,114,Southampton,Arsenal,R Jones,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__FULHAM_FC,113,Leeds,Fulham,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__BRENTFORD_FC,112,Aston Villa,Brentford,D England,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__LEICESTER_CITY,115,Wolves,Leicester,M Oliver,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__NEWCASTLE_UNITED,116,Tottenham,Newcastle,J Gillett,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__AFC_BOURNEMOUTH,117,West Ham,Bournemouth,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__MANCHESTER_CITY,118,Leicester,Man City,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__ASTON_VILLA,123,Newcastle,Aston Villa,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__SOUTHAMPTON_FC,122,Crystal Palace,Southampton,M Salisbury,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__CHELSEA_FC,121,Brighton,Chelsea,A Madley,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__WOLVERHAMPTON_WANDERERS,120,Brentford,Wolves,R Madley,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__TOTTENHAM_HOTSPUR,119,Bournemouth,Tottenham,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__EVERTON_FC,124,Fulham,Everton,J Brooks,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__LEEDS_UNITED_FC,125,Liverpool,Leeds,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__NOTTINGHAM_FOREST_FC,126,Arsenal,Nott'm Forest,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__WEST_HAM_UNITED,127,Man United,West Ham,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__BRIGHTON_AND_HOVE_ALBION,131,Wolves,Brighton,G Scott,2,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__BRENTFORD_FC,130,Nott'm Forest,Brentford,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__FULHAM_FC,129,Man City,Fulham,D England,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__AFC_BOURNEMOUTH,128,Leeds,Bournemouth,T Harrington,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__LEICESTER_CITY,132,Everton,Leicester,D Coote,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__ARSENAL_FC,133,Chelsea,Arsenal,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__CRYSTAL_PALACE,136,West Ham,Crystal Palace,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__NEWCASTLE_UNITED,135,Southampton,Newcastle,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__MANCHESTER_UNITED,134,Aston Villa,Man United,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__LIVERPOOL_FC,137,Tottenham,Liverpool,A Madley,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__BRENTFORD_FC,138,Man City,Brentford,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__LEICESTER_CITY,143,West Ham,Leicester,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__LEEDS_UNITED_FC,142,Tottenham,Leeds,M Salisbury,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__CRYSTAL_PALACE,141,Nott'm Forest,Crystal Palace,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__SOUTHAMPTON_FC,140,Liverpool,Southampton,S Hooper,3,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__EVERTON_FC,139,Bournemouth,Everton,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__CHELSEA_FC,144,Newcastle,Chelsea,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__ARSENAL_FC,145,Wolves,Arsenal,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__ASTON_VILLA,146,Brighton,Aston Villa,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__MANCHESTER_UNITED,147,Fulham,Man United,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__TOTTENHAM_HOTSPUR,148,Brentford,Tottenham,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__BRIGHTON_AND_HOVE_ALBION,152,Southampton,Brighton,R Jones,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__NEWCASTLE_UNITED,151,Leicester,Newcastle,J Gillett,0,3,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__WOLVERHAMPTON_WANDERERS,150,Everton,Wolves,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__FULHAM_FC,149,Crystal Palace,Fulham,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__LIVERPOOL_FC,153,Aston Villa,Liverpool,P Tierney,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__WEST_HAM_UNITED,154,Arsenal,West Ham,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__AFC_BOURNEMOUTH,155,Chelsea,Bournemouth,S Hooper,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__NOTTINGHAM_FOREST_FC,156,Man United,Nott'm Forest,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__MANCHESTER_CITY,157,Leeds,Man City,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__BRENTFORD_FC,158,West Ham,Brentford,D England,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__LEICESTER_CITY,159,Liverpool,Leicester,C Pawson,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__MANCHESTER_UNITED,160,Wolves,Man United,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__LEEDS_UNITED_FC,164,Newcastle,Leeds,S Hooper,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__EVERTON_FC,163,Man City,Everton,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__SOUTHAMPTON_FC,162,Fulham,Southampton,G Scott,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__CRYSTAL_PALACE,161,Bournemouth,Crystal Palace,A Marriner,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__ARSENAL_FC,165,Brighton,Arsenal,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__ASTON_VILLA,166,Tottenham,Aston Villa,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__CHELSEA_FC,167,Nott'm Forest,Chelsea,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__LIVERPOOL_FC,168,Brentford,Liverpool,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__FULHAM_FC,171,Leicester,Fulham,D Bond,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__BRIGHTON_AND_HOVE_ALBION,170,Everton,Brighton,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__NEWCASTLE_UNITED,169,Arsenal,Newcastle,A Madley,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__AFC_BOURNEMOUTH,172,Man United,Bournemouth,M Salisbury,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__NOTTINGHAM_FOREST_FC,173,Southampton,Nott'm Forest,T Bramall,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__WEST_HAM_UNITED,174,Leeds,West Ham,D Coote,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__TOTTENHAM_HOTSPUR,176,Crystal Palace,Tottenham,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__WOLVERHAMPTON_WANDERERS,175,Aston Villa,Wolves,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__MANCHESTER_CITY,177,Chelsea,Man City,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__CHELSEA_FC,178,Fulham,Chelsea,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__LEEDS_UNITED_FC,179,Aston Villa,Leeds,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__MANCHESTER_CITY,180,Man United,Man City,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__WEST_HAM_UNITED,184,Wolves,West Ham,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__LEICESTER_CITY,183,Nott'm Forest,Leicester,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__SOUTHAMPTON_FC,182,Everton,Southampton,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__LIVERPOOL_FC,181,Brighton,Liverpool,D England,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__AFC_BOURNEMOUTH,185,Brentford,Bournemouth,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__FULHAM_FC,187,Newcastle,Fulham,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__CRYSTAL_PALACE,186,Chelsea,Crystal Palace,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__ARSENAL_FC,188,Tottenham,Arsenal,C Pawson,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__MANCHESTER_UNITED,189,Crystal Palace,Man United,R Jones,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__TOTTENHAM_HOTSPUR,190,Man City,Tottenham,S Hooper,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__CHELSEA_FC,191,Liverpool,Chelsea,M Oliver,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__EVERTON_FC,195,West Ham,Everton,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__ASTON_VILLA,194,Southampton,Aston Villa,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__BRIGHTON_AND_HOVE_ALBION,193,Leicester,Brighton,T Bramall,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__NOTTINGHAM_FOREST_FC,192,Bournemouth,Nott'm Forest,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__NEWCASTLE_UNITED,196,Crystal Palace,Newcastle,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__WOLVERHAMPTON_WANDERERS,198,Man City,Wolves,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__BRENTFORD_FC,197,Leeds,Brentford,P Bankes,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__MANCHESTER_UNITED,199,Arsenal,Man United,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__TOTTENHAM_HOTSPUR,200,Fulham,Tottenham,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__FULHAM_FC,201,Chelsea,Fulham,S Attwell,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__ARSENAL_FC,202,Everton,Arsenal,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__LIVERPOOL_FC,207,Wolves,Liverpool,P Tierney,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__CRYSTAL_PALACE,206,Man United,Crystal Palace,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__AFC_BOURNEMOUTH,205,Brighton,Bournemouth,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__SOUTHAMPTON_FC,204,Brentford,Southampton,D Bond,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__LEICESTER_CITY,203,Aston Villa,Leicester,D England,2,3,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__WEST_HAM_UNITED,208,Newcastle,West Ham,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__LEEDS_UNITED_FC,209,Nott'm Forest,Leeds,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__MANCHESTER_CITY,210,Tottenham,Man City,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__LEEDS_UNITED_FC,211,Man United,Leeds,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__CHELSEA_FC,212,West Ham,Chelsea,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__WOLVERHAMPTON_WANDERERS,217,Southampton,Wolves,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__TOTTENHAM_HOTSPUR,216,Leicester,Tottenham,M Salisbury,3,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__NOTTINGHAM_FOREST_FC,215,Fulham,Nott'm Forest,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__BRIGHTON_AND_HOVE_ALBION,214,Crystal Palace,Brighton,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__BRENTFORD_FC,213,Arsenal,Brentford,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__NEWCASTLE_UNITED,218,Bournemouth,Newcastle,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__MANCHESTER_UNITED,219,Leeds,Man United,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__ASTON_VILLA,220,Man City,Aston Villa,R Jones,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__EVERTON_FC,221,Liverpool,Everton,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__MANCHESTER_CITY,222,Arsenal,Man City,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__ARSENAL_FC,223,Aston Villa,Arsenal,S Hooper,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__AFC_BOURNEMOUTH,229,Wolves,Bournemouth,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__MANCHESTER_CITY,228,Nott'm Forest,Man City,G Scott,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__LEEDS_UNITED_FC,227,Everton,Leeds,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__SOUTHAMPTON_FC,226,Chelsea,Southampton,D Coote,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__FULHAM_FC,225,Brighton,Fulham,D England,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__CRYSTAL_PALACE,224,Brentford,Crystal Palace,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__LIVERPOOL_FC,230,Newcastle,Liverpool,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__LEICESTER_CITY,231,Man United,Leicester,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__WEST_HAM_UNITED,232,Tottenham,West Ham,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__WOLVERHAMPTON_WANDERERS,233,Fulham,Wolves,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__NOTTINGHAM_FOREST_FC,237,West Ham,Nott'm Forest,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__ARSENAL_FC,236,Leicester,Arsenal,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__SOUTHAMPTON_FC,235,Leeds,Southampton,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__ASTON_VILLA,234,Everton,Aston Villa,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__MANCHESTER_CITY,238,Bournemouth,Man City,P Tierney,0,3,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__LIVERPOOL_FC,239,Crystal Palace,Liverpool,D England,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__CHELSEA_FC,240,Tottenham,Chelsea,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__EVERTON_FC,241,Arsenal,Everton,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__WOLVERHAMPTON_WANDERERS,242,Liverpool,Wolves,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__NEWCASTLE_UNITED,243,Man City,Newcastle,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__TOTTENHAM_HOTSPUR,248,Wolves,Tottenham,T Robinson,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__LEEDS_UNITED_FC,247,Chelsea,Leeds,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__WEST_HAM_UNITED,246,Brighton,West Ham,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__CRYSTAL_PALACE,245,Aston Villa,Crystal Palace,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__AFC_BOURNEMOUTH,244,Arsenal,Bournemouth,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__LEICESTER_CITY,249,Southampton,Leicester,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__EVERTON_FC,250,Nott'm Forest,Everton,J Brooks,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__MANCHESTER_UNITED,251,Liverpool,Man United,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__FULHAM_FC,252,Brentford,Fulham,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__LIVERPOOL_FC,253,Bournemouth,Liverpool,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__NOTTINGHAM_FOREST_FC,257,Tottenham,Nott'm Forest,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__CHELSEA_FC,256,Leicester,Chelsea,A Marriner,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__BRIGHTON_AND_HOVE_ALBION,255,Leeds,Brighton,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__BRENTFORD_FC,254,Everton,Brentford,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__MANCHESTER_CITY,258,Crystal Palace,Man City,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__ASTON_VILLA,261,West Ham,Aston Villa,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__SOUTHAMPTON_FC,260,Man United,Southampton,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__ARSENAL_FC,259,Fulham,Arsenal,D Coote,0,3,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__WOLVERHAMPTON_WANDERERS,262,Newcastle,Wolves,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__CRYSTAL_PALACE,263,Brighton,Crystal Palace,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__BRENTFORD_FC,264,Southampton,Brentford,M Salisbury,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__NEWCASTLE_UNITED,265,Nott'm Forest,Newcastle,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__LEEDS_UNITED_FC,269,Wolves,Leeds,M Salisbury,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__TOTTENHAM_HOTSPUR,268,Southampton,Tottenham,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__LEICESTER_CITY,267,Brentford,Leicester,D Bond,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__AFC_BOURNEMOUTH,266,Aston Villa,Bournemouth,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__EVERTON_FC,270,Chelsea,Everton,D England,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__CRYSTAL_PALACE,271,Arsenal,Crystal Palace,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__LIVERPOOL_FC,272,Man City,Liverpool,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__WOLVERHAMPTON_WANDERERS,277,Nott'm Forest,Wolves,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__LEICESTER_CITY,276,Crystal Palace,Leicester,T Robinson,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__BRENTFORD_FC,275,Brighton,Brentford,M Oliver,2,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__FULHAM_FC,274,Bournemouth,Fulham,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__LEEDS_UNITED_FC,273,Arsenal,Leeds,D England,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__ASTON_VILLA,278,Chelsea,Aston Villa,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__SOUTHAMPTON_FC,279,West Ham,Southampton,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__MANCHESTER_UNITED,280,Newcastle,Man United,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__TOTTENHAM_HOTSPUR,281,Everton,Tottenham,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__ASTON_VILLA,284,Leicester,Aston Villa,G Scott,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__NOTTINGHAM_FOREST_FC,283,Leeds,Nott'm Forest,R Jones,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__BRIGHTON_AND_HOVE_ALBION,282,Bournemouth,Brighton,D Bond,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__LIVERPOOL_FC,285,Chelsea,Liverpool,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__NEWCASTLE_UNITED,287,West Ham,Newcastle,C Pawson,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__BRENTFORD_FC,286,Man United,Brentford,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__EVERTON_FC,288,Man United,Everton,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__CHELSEA_FC,294,Wolves,Chelsea,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__BRIGHTON_AND_HOVE_ALBION,293,Tottenham,Brighton,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__AFC_BOURNEMOUTH,292,Leicester,Bournemouth,D Coote,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__WEST_HAM_UNITED,291,Fulham,West Ham,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__NEWCASTLE_UNITED,290,Brentford,Newcastle,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__NOTTINGHAM_FOREST_FC,289,Aston Villa,Nott'm Forest,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__MANCHESTER_CITY,295,Southampton,Man City,R Jones,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__CRYSTAL_PALACE,296,Leeds,Crystal Palace,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__ARSENAL_FC,297,Liverpool,Arsenal,P Tierney,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__NEWCASTLE_UNITED,298,Aston Villa,Newcastle,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__BRENTFORD_FC,303,Wolves,Brentford,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__CRYSTAL_PALACE,301,Southampton,Crystal Palace,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__FULHAM_FC,300,Everton,Fulham,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__BRIGHTON_AND_HOVE_ALBION,299,Chelsea,Brighton,R Jones,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__AFC_BOURNEMOUTH,302,Tottenham,Bournemouth,A Madley,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__LEICESTER_CITY,304,Man City,Leicester,D England,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__ARSENAL_FC,305,West Ham,Arsenal,D Coote,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__MANCHESTER_UNITED,306,Nott'm Forest,Man United,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__LIVERPOOL_FC,307,Leeds,Liverpool,C Pawson,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__SOUTHAMPTON_FC,308,Arsenal,Southampton,S Hooper,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__LEEDS_UNITED_FC,309,Fulham,Leeds,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__NOTTINGHAM_FOREST_FC,313,Liverpool,Nott'm Forest,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__WOLVERHAMPTON_WANDERERS,312,Leicester,Wolves,A Madley,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__EVERTON_FC,311,Crystal Palace,Everton,J Brooks,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__ASTON_VILLA,310,Brentford,Aston Villa,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__TOTTENHAM_HOTSPUR,315,Newcastle,Tottenham,D Coote,5,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__WEST_HAM_UNITED,314,Bournemouth,West Ham,A Taylor,0,3,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__CRYSTAL_PALACE,316,Wolves,Crystal Palace,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__FULHAM_FC,317,Aston Villa,Fulham,T Bramall,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__LEICESTER_CITY,318,Leeds,Leicester,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__BRIGHTON_AND_HOVE_ALBION,319,Nott'm Forest,Brighton,J Gillett,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__BRENTFORD_FC,320,Chelsea,Brentford,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__LIVERPOOL_FC,321,West Ham,Liverpool,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__ARSENAL_FC,322,Man City,Arsenal,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__AFC_BOURNEMOUTH,324,Southampton,Bournemouth,D England,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__NEWCASTLE_UNITED,323,Everton,Newcastle,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__MANCHESTER_UNITED,325,Tottenham,Man United,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__WEST_HAM_UNITED,326,Crystal Palace,West Ham,C Pawson,3,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__WOLVERHAMPTON_WANDERERS,328,Brighton,Wolves,D Coote,4,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__NOTTINGHAM_FOREST_FC,327,Brentford,Nott'm Forest,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__SOUTHAMPTON_FC,332,Newcastle,Southampton,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__ASTON_VILLA,331,Man United,Aston Villa,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__MANCHESTER_CITY,330,Fulham,Man City,S Hooper,1,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__LEEDS_UNITED_FC,329,Bournemouth,Leeds,C Kavanagh,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__TOTTENHAM_HOTSPUR,333,Liverpool,Tottenham,P Tierney,3,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__EVERTON_FC,334,Leicester,Everton,M Oliver,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__CHELSEA_FC,335,Arsenal,Chelsea,R Jones,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__WEST_HAM_UNITED,337,Man City,West Ham,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__FULHAM_FC,336,Liverpool,Fulham,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_UNITED,338,Brighton,Man United,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__ASTON_VILLA,342,Wolves,Aston Villa,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__CRYSTAL_PALACE,341,Tottenham,Crystal Palace,D England,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__LEEDS_UNITED_FC,340,Man City,Leeds,A Madley,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__CHELSEA_FC,339,Bournemouth,Chelsea,J Brooks,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__BRENTFORD_FC,343,Liverpool,Brentford,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__ARSENAL_FC,344,Newcastle,Arsenal,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__MANCHESTER_UNITED,345,West Ham,Man United,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__LEICESTER_CITY,346,Fulham,Leicester,R Jones,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__EVERTON_FC,347,Brighton,Everton,S Hooper,0,3,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__SOUTHAMPTON_FC,348,Nott'm Forest,Southampton,M Oliver,3,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__NEWCASTLE_UNITED,349,Leeds,Newcastle,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__FULHAM_FC,354,Southampton,Fulham,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__WOLVERHAMPTON_WANDERERS,353,Man United,Wolves,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__AFC_BOURNEMOUTH,352,Crystal Palace,Bournemouth,M Salisbury,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__NOTTINGHAM_FOREST_FC,351,Chelsea,Nott'm Forest,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__TOTTENHAM_HOTSPUR,350,Aston Villa,Tottenham,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__MANCHESTER_CITY,356,Everton,Man City,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__WEST_HAM_UNITED,355,Brentford,West Ham,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__BRIGHTON_AND_HOVE_ALBION,357,Arsenal,Brighton,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__LIVERPOOL_FC,358,Leicester,Liverpool,C Pawson,0,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__BRIGHTON_AND_HOVE_ALBION,359,Newcastle,Brighton,R Jones,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__BRENTFORD_FC,360,Tottenham,Brentford,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WOLVERHAMPTON_WANDERERS__EVERTON_FC,364,Wolves,Everton,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LIVERPOOL_FC__ASTON_VILLA,363,Liverpool,Aston Villa,J Brooks,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_FULHAM_FC__CRYSTAL_PALACE,362,Fulham,Crystal Palace,J Smith,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_AFC_BOURNEMOUTH__MANCHESTER_UNITED,361,Bournemouth,Man United,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NOTTINGHAM_FOREST_FC__ARSENAL_FC,365,Nott'm Forest,Arsenal,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_WEST_HAM_UNITED__LEEDS_UNITED_FC,366,West Ham,Leeds,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__SOUTHAMPTON_FC,367,Brighton,Southampton,P Tierney,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_CITY__CHELSEA_FC,368,Man City,Chelsea,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_NEWCASTLE_UNITED__LEICESTER_CITY,369,Newcastle,Leicester,A Marriner,0,0,1,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_CITY,370,Brighton,Man City,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__CHELSEA_FC,371,Man United,Chelsea,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_SOUTHAMPTON_FC__LIVERPOOL_FC,381,Southampton,Liverpool,D England,2,2,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_MANCHESTER_UNITED__FULHAM_FC,380,Man United,Fulham,R Jones,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEICESTER_CITY__WEST_HAM_UNITED,379,Leicester,West Ham,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_LEEDS_UNITED_FC__TOTTENHAM_HOTSPUR,378,Leeds,Tottenham,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_EVERTON_FC__AFC_BOURNEMOUTH,377,Everton,Bournemouth,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__NOTTINGHAM_FOREST_FC,376,Crystal Palace,Nott'm Forest,T Bramall,0,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CHELSEA_FC__NEWCASTLE_UNITED,375,Chelsea,Newcastle,J Gillett,1,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_BRENTFORD_FC__MANCHESTER_CITY,374,Brentford,Man City,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ASTON_VILLA__BRIGHTON_AND_HOVE_ALBION,373,Aston Villa,Brighton,D Coote,2,1,0,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_ARSENAL_FC__WOLVERHAMPTON_WANDERERS,372,Arsenal,Wolves,A Marriner,3,0,0,https://football-data.co.uk/mmz4281/2223/E0.csv

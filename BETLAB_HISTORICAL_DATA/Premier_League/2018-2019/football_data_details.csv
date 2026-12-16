@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ENG_PL_2018_MANCHESTER_UNITED__LEICESTER_CITY,2,Man United,Leicester,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__TOTTENHAM_HOTSPUR,6,Newcastle,Tottenham,M Atkinson,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__CARDIFF_CITY,3,Bournemouth,Cardiff,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__CRYSTAL_PALACE,4,Fulham,Crystal Palace,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__CHELSEA_FC,5,Huddersfield,Chelsea,C Kavanagh,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__BRIGHTON_AND_HOVE_ALBION,7,Watford,Brighton,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__EVERTON_FC,8,Wolves,Everton,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__WEST_HAM_UNITED,10,Liverpool,West Ham,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__MANCHESTER_CITY,9,Arsenal,Man City,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__BURNLEY_FC,11,Southampton,Burnley,G Scott,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__NEWCASTLE_UNITED,12,Cardiff,Newcastle,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__SOUTHAMPTON_FC,14,Everton,Southampton,L Mason,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__WOLVERHAMPTON_WANDERERS,15,Leicester,Wolves,M Dean,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__FULHAM_FC,16,Tottenham,Fulham,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__AFC_BOURNEMOUTH,17,West Ham,Bournemouth,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__ARSENAL_FC,13,Chelsea,Arsenal,M Atkinson,2,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__HUDDERSFIELD_TOWN,20,Man City,Huddersfield,A Marriner,3,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_UNITED,18,Brighton,Man United,K Friend,3,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__WATFORD_FC,19,Burnley,Watford,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__LIVERPOOL_FC,21,Crystal Palace,Liverpool,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__MANCHESTER_CITY,27,Wolves,Man City,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__WEST_HAM_UNITED,22,Arsenal,West Ham,G Scott,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__EVERTON_FC,23,Bournemouth,Everton,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__CARDIFF_CITY,24,Huddersfield,Cardiff,M Oliver,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__LEICESTER_CITY,26,Southampton,Leicester,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__BRIGHTON_AND_HOVE_ALBION,25,Liverpool,Brighton,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__BURNLEY_FC,28,Fulham,Burnley,D Coote,3,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__CHELSEA_FC,29,Newcastle,Chelsea,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__CRYSTAL_PALACE,30,Watford,Crystal Palace,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__TOTTENHAM_HOTSPUR,31,Man United,Tottenham,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__LIVERPOOL_FC,36,Leicester,Liverpool,P Tierney,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__FULHAM_FC,32,Brighton,Fulham,L Probert,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__AFC_BOURNEMOUTH,33,Chelsea,Bournemouth,L Mason,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__SOUTHAMPTON_FC,34,Crystal Palace,Southampton,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__HUDDERSFIELD_TOWN,35,Everton,Huddersfield,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__WOLVERHAMPTON_WANDERERS,38,West Ham,Wolves,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__NEWCASTLE_UNITED,37,Man City,Newcastle,K Friend,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__MANCHESTER_UNITED,39,Burnley,Man United,J Moss,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__TOTTENHAM_HOTSPUR,41,Watford,Tottenham,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__ARSENAL_FC,40,Cardiff,Arsenal,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__LIVERPOOL_FC,47,Tottenham,Liverpool,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__LEICESTER_CITY,42,Bournemouth,Leicester,C Pawson,3,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__CARDIFF_CITY,43,Chelsea,Cardiff,J Moss,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__CRYSTAL_PALACE,44,Huddersfield,Crystal Palace,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__FULHAM_FC,45,Man City,Fulham,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__ARSENAL_FC,46,Newcastle,Arsenal,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__MANCHESTER_UNITED,48,Watford,Man United,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__WEST_HAM_UNITED,49,Everton,West Ham,M Atkinson,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__BURNLEY_FC,50,Wolves,Burnley,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__BRIGHTON_AND_HOVE_ALBION,51,Southampton,Brighton,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__WATFORD_FC,56,Fulham,Watford,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__AFC_BOURNEMOUTH,53,Burnley,Bournemouth,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__MANCHESTER_CITY,54,Cardiff,Man City,M Oliver,0,3,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__NEWCASTLE_UNITED,55,Crystal Palace,Newcastle,A Marriner,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__HUDDERSFIELD_TOWN,57,Leicester,Huddersfield,D Coote,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__WOLVERHAMPTON_WANDERERS,59,Man United,Wolves,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__SOUTHAMPTON_FC,58,Liverpool,Southampton,P Tierney,3,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__TOTTENHAM_HOTSPUR,52,Brighton,Tottenham,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__EVERTON_FC,60,Arsenal,Everton,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__CHELSEA_FC,61,West Ham,Chelsea,M Dean,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__MANCHESTER_UNITED,68,West Ham,Man United,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__WATFORD_FC,62,Arsenal,Watford,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__FULHAM_FC,64,Everton,Fulham,R East,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__TOTTENHAM_HOTSPUR,65,Huddersfield,Tottenham,C Pawson,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__BRIGHTON_AND_HOVE_ALBION,66,Man City,Brighton,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__LEICESTER_CITY,67,Newcastle,Leicester,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__SOUTHAMPTON_FC,69,Wolves,Southampton,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__LIVERPOOL_FC,63,Chelsea,Liverpool,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__BURNLEY_FC,70,Cardiff,Burnley,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__CRYSTAL_PALACE,71,Bournemouth,Crystal Palace,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__WEST_HAM_UNITED,72,Brighton,West Ham,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__WOLVERHAMPTON_WANDERERS,74,Crystal Palace,Wolves,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__EVERTON_FC,75,Leicester,Everton,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__CARDIFF_CITY,77,Tottenham,Cardiff,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__AFC_BOURNEMOUTH,78,Watford,Bournemouth,J Moss,0,3,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__NEWCASTLE_UNITED,76,Man United,Newcastle,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__HUDDERSFIELD_TOWN,73,Burnley,Huddersfield,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__ARSENAL_FC,79,Fulham,Arsenal,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__CHELSEA_FC,81,Southampton,Chelsea,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__MANCHESTER_CITY,80,Liverpool,Man City,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__MANCHESTER_UNITED,84,Chelsea,Man United,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__SOUTHAMPTON_FC,82,Bournemouth,Southampton,L Probert,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__FULHAM_FC,83,Cardiff,Fulham,K Friend,2,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__BURNLEY_FC,86,Man City,Burnley,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__BRIGHTON_AND_HOVE_ALBION,87,Newcastle,Brighton,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__TOTTENHAM_HOTSPUR,88,West Ham,Tottenham,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__WATFORD_FC,89,Wolves,Watford,L Mason,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__LIVERPOOL_FC,85,Huddersfield,Liverpool,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__CRYSTAL_PALACE,90,Everton,Crystal Palace,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__LEICESTER_CITY,91,Arsenal,Leicester,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__WOLVERHAMPTON_WANDERERS,92,Brighton,Wolves,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__AFC_BOURNEMOUTH,93,Fulham,Bournemouth,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__CARDIFF_CITY,95,Liverpool,Cardiff,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__NEWCASTLE_UNITED,96,Southampton,Newcastle,C Kavanagh,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__HUDDERSFIELD_TOWN,97,Watford,Huddersfield,M Dean,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__WEST_HAM_UNITED,94,Leicester,West Ham,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__ARSENAL_FC,99,Crystal Palace,Arsenal,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__EVERTON_FC,100,Man United,Everton,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__CHELSEA_FC,98,Burnley,Chelsea,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__MANCHESTER_CITY,101,Tottenham,Man City,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__MANCHESTER_UNITED,103,Bournemouth,Man United,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__LEICESTER_CITY,104,Cardiff,Leicester,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__BRIGHTON_AND_HOVE_ALBION,105,Everton,Brighton,D Coote,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__WATFORD_FC,106,Newcastle,Watford,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__BURNLEY_FC,107,West Ham,Burnley,R East,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__LIVERPOOL_FC,102,Arsenal,Liverpool,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__TOTTENHAM_HOTSPUR,108,Wolves,Tottenham,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__CRYSTAL_PALACE,109,Chelsea,Crystal Palace,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__SOUTHAMPTON_FC,110,Man City,Southampton,L Mason,4,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__FULHAM_FC,111,Huddersfield,Fulham,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__BRIGHTON_AND_HOVE_ALBION,112,Cardiff,Brighton,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__WEST_HAM_UNITED,114,Huddersfield,West Ham,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__BURNLEY_FC,115,Leicester,Burnley,M Dean,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__AFC_BOURNEMOUTH,116,Newcastle,Bournemouth,L Probert,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__WATFORD_FC,117,Southampton,Watford,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__TOTTENHAM_HOTSPUR,113,Crystal Palace,Tottenham,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__FULHAM_FC,120,Liverpool,Fulham,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__EVERTON_FC,119,Chelsea,Everton,K Friend,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__WOLVERHAMPTON_WANDERERS,118,Arsenal,Wolves,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__MANCHESTER_UNITED,121,Man City,Man United,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__LEICESTER_CITY,122,Brighton,Leicester,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__CARDIFF_CITY,123,Everton,Cardiff,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__SOUTHAMPTON_FC,124,Fulham,Southampton,M Oliver,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__CRYSTAL_PALACE,125,Man United,Crystal Palace,L Mason,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__LIVERPOOL_FC,127,Watford,Liverpool,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__MANCHESTER_CITY,128,West Ham,Man City,A Marriner,0,3,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__CHELSEA_FC,126,Tottenham,Chelsea,M Atkinson,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__HUDDERSFIELD_TOWN,130,Wolves,Huddersfield,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__ARSENAL_FC,129,Bournemouth,Arsenal,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__NEWCASTLE_UNITED,131,Burnley,Newcastle,A Taylor,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__WOLVERHAMPTON_WANDERERS,132,Cardiff,Wolves,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__BURNLEY_FC,133,Crystal Palace,Burnley,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__BRIGHTON_AND_HOVE_ALBION,134,Huddersfield,Brighton,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__WATFORD_FC,135,Leicester,Watford,G Scott,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__AFC_BOURNEMOUTH,136,Man City,Bournemouth,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__WEST_HAM_UNITED,137,Newcastle,West Ham,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__MANCHESTER_UNITED,138,Southampton,Man United,K Friend,2,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__TOTTENHAM_HOTSPUR,139,Arsenal,Tottenham,M Dean,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__EVERTON_FC,141,Liverpool,Everton,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__FULHAM_FC,140,Chelsea,Fulham,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__HUDDERSFIELD_TOWN,142,Bournemouth,Huddersfield,R East,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__CRYSTAL_PALACE,143,Brighton,Crystal Palace,K Friend,3,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__CARDIFF_CITY,145,West Ham,Cardiff,G Scott,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__MANCHESTER_CITY,144,Watford,Man City,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__LEICESTER_CITY,148,Fulham,Leicester,D Coote,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__CHELSEA_FC,151,Wolves,Chelsea,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__NEWCASTLE_UNITED,147,Everton,Newcastle,L Mason,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__ARSENAL_FC,149,Man United,Arsenal,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__SOUTHAMPTON_FC,150,Tottenham,Southampton,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__LIVERPOOL_FC,146,Burnley,Liverpool,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__LIVERPOOL_FC,153,Bournemouth,Liverpool,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__HUDDERSFIELD_TOWN,152,Arsenal,Huddersfield,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__BRIGHTON_AND_HOVE_ALBION,154,Burnley,Brighton,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__SOUTHAMPTON_FC,155,Cardiff,Southampton,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__FULHAM_FC,158,Man United,Fulham,L Probert,3,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__CRYSTAL_PALACE,159,West Ham,Crystal Palace,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__MANCHESTER_CITY,156,Chelsea,Man City,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__TOTTENHAM_HOTSPUR,157,Leicester,Tottenham,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__WOLVERHAMPTON_WANDERERS,160,Newcastle,Wolves,M Dean,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__WATFORD_FC,161,Everton,Watford,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__EVERTON_FC,165,Man City,Everton,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__LEICESTER_CITY,162,Crystal Palace,Leicester,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__NEWCASTLE_UNITED,164,Huddersfield,Newcastle,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__BURNLEY_FC,166,Tottenham,Burnley,G Scott,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__CARDIFF_CITY,167,Watford,Cardiff,A Madley,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__AFC_BOURNEMOUTH,168,Wolves,Bournemouth,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__WEST_HAM_UNITED,163,Fulham,West Ham,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__CHELSEA_FC,169,Brighton,Chelsea,S Attwell,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__ARSENAL_FC,171,Southampton,Arsenal,C Kavanagh,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__MANCHESTER_UNITED,170,Liverpool,Man United,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__LIVERPOOL_FC,172,Wolves,Liverpool,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__BURNLEY_FC,173,Arsenal,Burnley,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__BRIGHTON_AND_HOVE_ALBION,174,Bournemouth,Brighton,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__LEICESTER_CITY,176,Chelsea,Leicester,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__SOUTHAMPTON_FC,177,Huddersfield,Southampton,S Attwell,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__CRYSTAL_PALACE,178,Man City,Crystal Palace,A Marriner,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__FULHAM_FC,179,Newcastle,Fulham,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__WATFORD_FC,180,West Ham,Watford,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__MANCHESTER_UNITED,175,Cardiff,Man United,M Oliver,1,3,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__TOTTENHAM_HOTSPUR,181,Everton,Tottenham,P Tierney,1,3,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__WOLVERHAMPTON_WANDERERS,185,Fulham,Wolves,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__EVERTON_FC,183,Burnley,Everton,M Oliver,1,3,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__CARDIFF_CITY,184,Crystal Palace,Cardiff,L Probert,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__MANCHESTER_CITY,186,Leicester,Man City,M Dean,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__NEWCASTLE_UNITED,187,Liverpool,Newcastle,G Scott,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__HUDDERSFIELD_TOWN,188,Man United,Huddersfield,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__AFC_BOURNEMOUTH,189,Tottenham,Bournemouth,C Kavanagh,3,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__ARSENAL_FC,182,Brighton,Arsenal,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__CHELSEA_FC,190,Watford,Chelsea,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__WEST_HAM_UNITED,191,Southampton,West Ham,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__EVERTON_FC,192,Brighton,Everton,A Madley,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__HUDDERSFIELD_TOWN,193,Fulham,Huddersfield,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__CARDIFF_CITY,194,Leicester,Cardiff,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__WOLVERHAMPTON_WANDERERS,196,Tottenham,Wolves,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__NEWCASTLE_UNITED,197,Watford,Newcastle,R East,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__ARSENAL_FC,195,Liverpool,Arsenal,M Oliver,4,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__WEST_HAM_UNITED,198,Burnley,West Ham,D Coote,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__MANCHESTER_CITY,201,Southampton,Man City,P Tierney,1,3,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__AFC_BOURNEMOUTH,200,Man United,Bournemouth,L Mason,3,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__CHELSEA_FC,199,Crystal Palace,Chelsea,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__FULHAM_FC,202,Arsenal,Fulham,G Scott,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__TOTTENHAM_HOTSPUR,203,Cardiff,Tottenham,K Friend,0,3,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__LEICESTER_CITY,204,Everton,Leicester,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__WATFORD_FC,205,Bournemouth,Watford,D Coote,3,3,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__SOUTHAMPTON_FC,206,Chelsea,Southampton,J Moss,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__BURNLEY_FC,207,Huddersfield,Burnley,M Dean,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__BRIGHTON_AND_HOVE_ALBION,209,West Ham,Brighton,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__CRYSTAL_PALACE,210,Wolves,Crystal Palace,R East,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__MANCHESTER_UNITED,208,Newcastle,Man United,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__LIVERPOOL_FC,211,Man City,Liverpool,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__LIVERPOOL_FC,212,Brighton,Liverpool,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__FULHAM_FC,213,Burnley,Fulham,M Atkinson,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__HUDDERSFIELD_TOWN,214,Cardiff,Huddersfield,L Mason,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__WATFORD_FC,216,Crystal Palace,Watford,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__SOUTHAMPTON_FC,217,Leicester,Southampton,M Oliver,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__NEWCASTLE_UNITED,215,Chelsea,Newcastle,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__ARSENAL_FC,218,West Ham,Arsenal,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__AFC_BOURNEMOUTH,219,Everton,Bournemouth,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__MANCHESTER_UNITED,220,Tottenham,Man United,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__WOLVERHAMPTON_WANDERERS,221,Man City,Wolves,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__LEICESTER_CITY,229,Wolves,Leicester,C Kavanagh,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__WEST_HAM_UNITED,223,Bournemouth,West Ham,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__CRYSTAL_PALACE,224,Liverpool,Crystal Palace,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__BRIGHTON_AND_HOVE_ALBION,225,Man United,Brighton,P Tierney,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__CARDIFF_CITY,226,Newcastle,Cardiff,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__EVERTON_FC,227,Southampton,Everton,G Scott,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__BURNLEY_FC,228,Watford,Burnley,M Oliver,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__CHELSEA_FC,222,Arsenal,Chelsea,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__MANCHESTER_CITY,231,Huddersfield,Man City,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__TOTTENHAM_HOTSPUR,230,Fulham,Tottenham,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__BRIGHTON_AND_HOVE_ALBION,233,Fulham,Brighton,L Probert,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__CARDIFF_CITY,232,Arsenal,Cardiff,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__EVERTON_FC,234,Huddersfield,Everton,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__WEST_HAM_UNITED,237,Wolves,West Ham,D Coote,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__BURNLEY_FC,235,Man United,Burnley,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__MANCHESTER_CITY,236,Newcastle,Man City,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__CRYSTAL_PALACE,240,Southampton,Crystal Palace,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__LEICESTER_CITY,239,Liverpool,Leicester,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__WATFORD_FC,241,Tottenham,Watford,G Scott,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__CHELSEA_FC,238,Bournemouth,Chelsea,R East,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__NEWCASTLE_UNITED,248,Tottenham,Newcastle,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__FULHAM_FC,246,Crystal Palace,Fulham,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__SOUTHAMPTON_FC,243,Burnley,Southampton,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__HUDDERSFIELD_TOWN,245,Chelsea,Huddersfield,P Tierney,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__WATFORD_FC,242,Brighton,Watford,S Hooper,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__WOLVERHAMPTON_WANDERERS,247,Everton,Wolves,L Mason,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__AFC_BOURNEMOUTH,244,Cardiff,Bournemouth,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__ARSENAL_FC,250,Man City,Arsenal,M Atkinson,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__MANCHESTER_UNITED,249,Leicester,Man United,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__LIVERPOOL_FC,251,West Ham,Liverpool,K Friend,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__MANCHESTER_CITY,252,Everton,Man City,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__ARSENAL_FC,256,Huddersfield,Arsenal,J Moss,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__AFC_BOURNEMOUTH,257,Liverpool,Bournemouth,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__MANCHESTER_UNITED,255,Fulham,Man United,P Tierney,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__EVERTON_FC,259,Watford,Everton,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__WEST_HAM_UNITED,254,Crystal Palace,West Ham,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__BURNLEY_FC,253,Brighton,Burnley,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__CARDIFF_CITY,258,Southampton,Cardiff,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__CHELSEA_FC,260,Man City,Chelsea,M Dean,4,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__LEICESTER_CITY,261,Tottenham,Leicester,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__NEWCASTLE_UNITED,262,Wolves,Newcastle,G Scott,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__WATFORD_FC,263,Cardiff,Watford,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__FULHAM_FC,264,West Ham,Fulham,L Mason,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__HUDDERSFIELD_TOWN,268,Newcastle,Huddersfield,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__WOLVERHAMPTON_WANDERERS,265,Bournemouth,Wolves,R East,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__CRYSTAL_PALACE,267,Leicester,Crystal Palace,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__TOTTENHAM_HOTSPUR,266,Burnley,Tottenham,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__LIVERPOOL_FC,270,Man United,Liverpool,M Oliver,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__SOUTHAMPTON_FC,269,Arsenal,Southampton,G Scott,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__BRIGHTON_AND_HOVE_ALBION,273,Leicester,Brighton,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__EVERTON_FC,271,Cardiff,Everton,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__WOLVERHAMPTON_WANDERERS,272,Huddersfield,Wolves,D Coote,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__BURNLEY_FC,274,Newcastle,Burnley,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__WATFORD_FC,278,Liverpool,Watford,G Scott,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__AFC_BOURNEMOUTH,275,Arsenal,Bournemouth,C Kavanagh,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__FULHAM_FC,280,Southampton,Fulham,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__MANCHESTER_UNITED,277,Crystal Palace,Man United,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__TOTTENHAM_HOTSPUR,276,Chelsea,Tottenham,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__WEST_HAM_UNITED,279,Man City,West Ham,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__NEWCASTLE_UNITED,286,West Ham,Newcastle,C Kavanagh,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__ARSENAL_FC,285,Tottenham,Arsenal,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__CARDIFF_CITY,287,Wolves,Cardiff,A Marriner,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__CRYSTAL_PALACE,283,Burnley,Crystal Palace,L Probert,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__HUDDERSFIELD_TOWN,282,Brighton,Huddersfield,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__MANCHESTER_CITY,281,Bournemouth,Man City,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__SOUTHAMPTON_FC,284,Man United,Southampton,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__LIVERPOOL_FC,288,Everton,Liverpool,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__LEICESTER_CITY,290,Watford,Leicester,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__CHELSEA_FC,289,Fulham,Chelsea,G Scott,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__WATFORD_FC,295,Man City,Watford,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__BRIGHTON_AND_HOVE_ALBION,292,Crystal Palace,Brighton,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__AFC_BOURNEMOUTH,293,Huddersfield,Bournemouth,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__FULHAM_FC,294,Leicester,Fulham,D Coote,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__WEST_HAM_UNITED,291,Cardiff,West Ham,G Scott,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__EVERTON_FC,296,Newcastle,Everton,L Mason,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__TOTTENHAM_HOTSPUR,297,Southampton,Tottenham,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__BURNLEY_FC,300,Liverpool,Burnley,A Marriner,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__WOLVERHAMPTON_WANDERERS,299,Chelsea,Wolves,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__MANCHESTER_UNITED,298,Arsenal,Man United,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__NEWCASTLE_UNITED,301,Bournemouth,Newcastle,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__HUDDERSFIELD_TOWN,303,West Ham,Huddersfield,J Moss,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__LEICESTER_CITY,302,Burnley,Leicester,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__CHELSEA_FC,304,Everton,Chelsea,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__LIVERPOOL_FC,305,Fulham,Liverpool,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__MANCHESTER_CITY,309,Fulham,Man City,K Friend,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__EVERTON_FC,312,West Ham,Everton,P Tierney,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__WOLVERHAMPTON_WANDERERS,307,Burnley,Wolves,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__WATFORD_FC,311,Man United,Watford,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__SOUTHAMPTON_FC,306,Brighton,Southampton,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__HUDDERSFIELD_TOWN,308,Crystal Palace,Huddersfield,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__AFC_BOURNEMOUTH,310,Leicester,Bournemouth,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__CHELSEA_FC,313,Cardiff,Chelsea,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__TOTTENHAM_HOTSPUR,314,Liverpool,Tottenham,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__NEWCASTLE_UNITED,315,Arsenal,Newcastle,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__MANCHESTER_UNITED,317,Wolves,Man United,M Dean,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__FULHAM_FC,316,Watford,Fulham,R East,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__CRYSTAL_PALACE,320,Tottenham,Crystal Palace,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__CARDIFF_CITY,319,Man City,Cardiff,J Moss,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__BRIGHTON_AND_HOVE_ALBION,318,Chelsea,Brighton,G Scott,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__LIVERPOOL_FC,321,Southampton,Liverpool,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__BURNLEY_FC,322,Bournemouth,Burnley,M Atkinson,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__LEICESTER_CITY,323,Huddersfield,Leicester,D Coote,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__CRYSTAL_PALACE,324,Newcastle,Crystal Palace,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__ARSENAL_FC,325,Everton,Arsenal,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__WEST_HAM_UNITED,326,Chelsea,West Ham,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__NEWCASTLE_UNITED,327,Leicester,Newcastle,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__WOLVERHAMPTON_WANDERERS,332,Southampton,Wolves,J Moss,2,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__EVERTON_FC,330,Fulham,Everton,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__AFC_BOURNEMOUTH,328,Brighton,Bournemouth,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__CARDIFF_CITY,329,Burnley,Cardiff,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__WEST_HAM_UNITED,331,Man United,West Ham,G Scott,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__HUDDERSFIELD_TOWN,333,Tottenham,Huddersfield,L Mason,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__CHELSEA_FC,335,Liverpool,Chelsea,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__MANCHESTER_CITY,334,Crystal Palace,Man City,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__ARSENAL_FC,336,Watford,Arsenal,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__CARDIFF_CITY,337,Brighton,Cardiff,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__LEICESTER_CITY,342,West Ham,Leicester,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__BRIGHTON_AND_HOVE_ALBION,343,Wolves,Brighton,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__SOUTHAMPTON_FC,341,Newcastle,Southampton,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__FULHAM_FC,338,Bournemouth,Fulham,D Coote,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__TOTTENHAM_HOTSPUR,340,Man City,Tottenham,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__WATFORD_FC,339,Huddersfield,Watford,R East,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__MANCHESTER_UNITED,346,Everton,Man United,P Tierney,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__LIVERPOOL_FC,345,Cardiff,Liverpool,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__CRYSTAL_PALACE,344,Arsenal,Crystal Palace,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__BURNLEY_FC,347,Chelsea,Burnley,K Friend,2,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__SOUTHAMPTON_FC,349,Watford,Southampton,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__BRIGHTON_AND_HOVE_ALBION,348,Tottenham,Brighton,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__MANCHESTER_CITY,350,Man United,Man City,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__ARSENAL_FC,351,Wolves,Arsenal,S Attwell,3,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__HUDDERSFIELD_TOWN,352,Liverpool,Huddersfield,K Friend,3,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__WEST_HAM_UNITED,357,Tottenham,West Ham,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__EVERTON_FC,354,Crystal Palace,Everton,L Mason,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__CARDIFF_CITY,355,Fulham,Cardiff,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__AFC_BOURNEMOUTH,356,Southampton,Bournemouth,G Scott,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__WOLVERHAMPTON_WANDERERS,358,Watford,Wolves,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__NEWCASTLE_UNITED,353,Brighton,Newcastle,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__MANCHESTER_CITY,359,Burnley,Man City,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__CHELSEA_FC,361,Man United,Chelsea,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__ARSENAL_FC,360,Leicester,Arsenal,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_EVERTON_FC__BURNLEY_FC,362,Everton,Burnley,C Kavanagh,2,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_AFC_BOURNEMOUTH__TOTTENHAM_HOTSPUR,363,Bournemouth,Tottenham,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WEST_HAM_UNITED__SOUTHAMPTON_FC,366,West Ham,Southampton,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WOLVERHAMPTON_WANDERERS__FULHAM_FC,367,Wolves,Fulham,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CARDIFF_CITY__CRYSTAL_PALACE,364,Cardiff,Crystal Palace,M Oliver,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_NEWCASTLE_UNITED__LIVERPOOL_FC,365,Newcastle,Liverpool,A Marriner,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CHELSEA_FC__WATFORD_FC,369,Chelsea,Watford,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_HUDDERSFIELD_TOWN__MANCHESTER_UNITED,370,Huddersfield,Man United,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_ARSENAL_FC__BRIGHTON_AND_HOVE_ALBION,368,Arsenal,Brighton,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_CITY__LEICESTER_CITY,371,Man City,Leicester,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_CITY,372,Brighton,Man City,M Oliver,1,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_BURNLEY_FC__ARSENAL_FC,373,Burnley,Arsenal,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_CRYSTAL_PALACE__AFC_BOURNEMOUTH,374,Crystal Palace,Bournemouth,R East,3,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_FULHAM_FC__NEWCASTLE_UNITED,375,Fulham,Newcastle,K Friend,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LEICESTER_CITY__CHELSEA_FC,376,Leicester,Chelsea,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_LIVERPOOL_FC__WOLVERHAMPTON_WANDERERS,377,Liverpool,Wolves,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_MANCHESTER_UNITED__CARDIFF_CITY,378,Man United,Cardiff,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_SOUTHAMPTON_FC__HUDDERSFIELD_TOWN,379,Southampton,Huddersfield,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_TOTTENHAM_HOTSPUR__EVERTON_FC,380,Tottenham,Everton,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1819/E0.csv
+ENG_PL_2018_WATFORD_FC__WEST_HAM_UNITED,381,Watford,West Ham,C Kavanagh,0,2,0,https://football-data.co.uk/mmz4281/1819/E0.csv

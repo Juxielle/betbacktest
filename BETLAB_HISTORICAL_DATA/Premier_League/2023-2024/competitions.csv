@@ -1,0 +1,2 @@
+competition_id,country,competition_name,competition_type,source,external_id
+ENG_PL,England,Premier League,league,https://raw.githubusercontent.com/openfootball/football.json/master/2023-24/en.1.json,

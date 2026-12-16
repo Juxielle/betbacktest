@@ -1,0 +1,25 @@
+{
+  "brand": {
+    "virtualBadge": "VIRTUAL SIMULATION — ZERO REAL MONEY",
+    "disclaimer": "Entirely fictional virtual capital with no monetary value. Past backtest performance does not guarantee future results."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "history": "History",
+    "matches": "Matches",
+    "simulator": "Simulator",
+    "tickets": "My Tickets",
+    "bankroll": "Bankroll",
+    "strategies": "Strategies",
+    "backtesting": "Backtesting",
+    "comparator": "Comparator",
+    "statistics": "Statistics",
+    "challenges": "Challenges",
+    "subscription": "Subscription",
+    "settings": "Settings"
+  },
+  "bootstrap": {
+    "title": "Quantitative Sports Backtesting & Virtual Simulation Platform",
+    "subtitle": "React + TypeScript Web foundation ready for Laravel /api/v1/ integration."
+  }
+}

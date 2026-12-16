@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+ENG_PL_2011,ENG_PL,2011-2012,2011-08-13,2012-05-13,https://raw.githubusercontent.com/openfootball/football.json/master/2011-12/en.1.json

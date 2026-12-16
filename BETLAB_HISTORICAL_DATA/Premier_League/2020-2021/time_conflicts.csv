@@ -1,0 +1,2 @@
+match_id,match_date,openfootball_local,football_data_local,openfootball_url,football_data_url
+ENG_PL_2020_CHELSEA_FC__BRIGHTON_AND_HOVE_ALBION,2021-04-20,20:15,20:00,https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/en.1.json,https://football-data.co.uk/mmz4281/2021/E0.csv

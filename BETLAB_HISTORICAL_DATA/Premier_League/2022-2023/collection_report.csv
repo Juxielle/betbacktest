@@ -1,0 +1,2 @@
+competition,season,expected_matches,collected_matches,missing_matches,matches_with_odds,odds_coverage_percentage,source,collection_status,comments
+Premier League,2022-2023,380,380,0,380,100.00,https://raw.githubusercontent.com/openfootball/football.json/master/2022-23/en.1.json | https://football-data.co.uk/mmz4281/2223/E0.csv,complete_results_partial_enrichment,Horodatage individuel inconnu. Football-Data sous restrictions.

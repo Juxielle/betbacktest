@@ -1,0 +1,233 @@
+competition,season_or_year,status,note
+Premier_League,2010-2011,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2011-2012,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2012-2013,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2013-2014,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2014-2015,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2015-2016,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2016-2017,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2017-2018,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2018-2019,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2019-2020,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2020-2021,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2021-2022,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2022-2023,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2023-2024,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2024-2025,results_verified,"J1–38, enrichissement partiel"
+Premier_League,2025-2026,results_verified,"J1–38, enrichissement partiel"
+Ligue_1,2010-2011,pending,
+Ligue_1,2011-2012,results_verified,"J1–38, enrichissement partiel"
+Ligue_1,2012-2013,results_verified,"J1–38, enrichissement partiel"
+Ligue_1,2013-2014,pending,
+Ligue_1,2014-2015,pending,
+Ligue_1,2015-2016,pending,
+Ligue_1,2016-2017,pending,
+Ligue_1,2017-2018,pending,
+Ligue_1,2018-2019,pending,
+Ligue_1,2019-2020,pending,
+Ligue_1,2020-2021,pending,
+Ligue_1,2021-2022,pending,
+Ligue_1,2022-2023,pending,
+Ligue_1,2023-2024,pending,
+Ligue_1,2024-2025,pending,
+Ligue_1,2025-2026,pending,
+Bundesliga,2010-2011,pending,
+Bundesliga,2011-2012,results_verified,"J1–38, enrichissement partiel"
+Bundesliga,2012-2013,results_verified,"J1–38, enrichissement partiel"
+Bundesliga,2013-2014,pending,
+Bundesliga,2014-2015,pending,
+Bundesliga,2015-2016,pending,
+Bundesliga,2016-2017,pending,
+Bundesliga,2017-2018,pending,
+Bundesliga,2018-2019,pending,
+Bundesliga,2019-2020,pending,
+Bundesliga,2020-2021,pending,
+Bundesliga,2021-2022,pending,
+Bundesliga,2022-2023,pending,
+Bundesliga,2023-2024,pending,
+Bundesliga,2024-2025,pending,
+Bundesliga,2025-2026,pending,
+Serie_A,2010-2011,pending,
+Serie_A,2011-2012,results_verified,"J1–38, enrichissement partiel"
+Serie_A,2012-2013,results_verified,"J1–38, enrichissement partiel"
+Serie_A,2013-2014,pending,
+Serie_A,2014-2015,pending,
+Serie_A,2015-2016,pending,
+Serie_A,2016-2017,pending,
+Serie_A,2017-2018,pending,
+Serie_A,2018-2019,pending,
+Serie_A,2019-2020,pending,
+Serie_A,2020-2021,pending,
+Serie_A,2021-2022,pending,
+Serie_A,2022-2023,pending,
+Serie_A,2023-2024,pending,
+Serie_A,2024-2025,pending,
+Serie_A,2025-2026,pending,
+La_Liga,2010-2011,pending,
+La_Liga,2011-2012,results_verified,"J1–38, enrichissement partiel"
+La_Liga,2012-2013,results_verified,"J1–38, enrichissement partiel"
+La_Liga,2013-2014,pending,
+La_Liga,2014-2015,pending,
+La_Liga,2015-2016,pending,
+La_Liga,2016-2017,pending,
+La_Liga,2017-2018,pending,
+La_Liga,2018-2019,pending,
+La_Liga,2019-2020,pending,
+La_Liga,2020-2021,pending,
+La_Liga,2021-2022,pending,
+La_Liga,2022-2023,pending,
+La_Liga,2023-2024,pending,
+La_Liga,2024-2025,pending,
+La_Liga,2025-2026,pending,
+Champions_League,2010-2011,pending,
+Champions_League,2011-2012,results_verified,"J1–38, enrichissement partiel"
+Champions_League,2012-2013,results_verified,"J1–38, enrichissement partiel"
+Champions_League,2013-2014,pending,
+Champions_League,2014-2015,pending,
+Champions_League,2015-2016,pending,
+Champions_League,2016-2017,pending,
+Champions_League,2017-2018,pending,
+Champions_League,2018-2019,pending,
+Champions_League,2019-2020,pending,
+Champions_League,2020-2021,pending,
+Champions_League,2021-2022,pending,
+Champions_League,2022-2023,pending,
+Champions_League,2023-2024,pending,
+Champions_League,2024-2025,pending,
+Champions_League,2025-2026,pending,
+Europa_League,2010-2011,pending,
+Europa_League,2011-2012,results_verified,"J1–38, enrichissement partiel"
+Europa_League,2012-2013,results_verified,"J1–38, enrichissement partiel"
+Europa_League,2013-2014,pending,
+Europa_League,2014-2015,pending,
+Europa_League,2015-2016,pending,
+Europa_League,2016-2017,pending,
+Europa_League,2017-2018,pending,
+Europa_League,2018-2019,pending,
+Europa_League,2019-2020,pending,
+Europa_League,2020-2021,pending,
+Europa_League,2021-2022,pending,
+Europa_League,2022-2023,pending,
+Europa_League,2023-2024,pending,
+Europa_League,2024-2025,pending,
+Europa_League,2025-2026,pending,
+CAN,2010,pending,
+CAN,2012,pending,
+CAN,2013,pending,
+CAN,2015,pending,
+CAN,2017,pending,
+CAN,2019,pending,
+CAN,2021,pending,
+CAN,2023,pending,
+CAN,2025,pending,
+Copa_Libertadores,2010,pending,
+Copa_Libertadores,2011,pending,
+Copa_Libertadores,2012,pending,
+Copa_Libertadores,2013,pending,
+Copa_Libertadores,2014,pending,
+Copa_Libertadores,2015,pending,
+Copa_Libertadores,2016,pending,
+Copa_Libertadores,2017,pending,
+Copa_Libertadores,2018,pending,
+Copa_Libertadores,2019,pending,
+Copa_Libertadores,2020,pending,
+Copa_Libertadores,2021,pending,
+Copa_Libertadores,2022,pending,
+Copa_Libertadores,2023,pending,
+Copa_Libertadores,2024,pending,
+Copa_Libertadores,2025,pending,
+Copa_Libertadores,2026,pending,
+World_Cup,2010,pending,
+World_Cup,2014,pending,
+World_Cup,2018,pending,
+World_Cup,2022,pending,
+World_Cup,2026,pending,
+Euro,2012,pending,
+Euro,2016,pending,
+Euro,2020,pending,
+Euro,2024,pending,
+Gabon,2010,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2011,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2012,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2013,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2014,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2015,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2016,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2017,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2018,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2019,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2020,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2021,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2022,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2023,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2024,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2025,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Gabon,2026,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2010,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2011,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2012,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2013,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2014,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2015,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2016,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2017,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2018,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2019,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2020,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2021,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2022,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2023,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2024,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2025,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Egypte,2026,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2010,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2011,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2012,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2013,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2014,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2015,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2016,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2017,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2018,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2019,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2020,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2021,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2022,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2023,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2024,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2025,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Maroc,2026,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2010,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2011,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2012,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2013,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2014,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2015,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2016,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2017,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2018,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2019,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2020,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2021,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2022,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2023,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2024,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2025,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Tunisie,2026,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2010,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2011,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2012,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2013,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2014,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2015,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2016,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2017,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2018,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2019,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2020,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2021,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2022,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2023,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2024,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2025,calendar_pending,"Année à examiner, saison sportive non attribuée"
+Afrique_du_Sud,2026,calendar_pending,"Année à examiner, saison sportive non attribuée"

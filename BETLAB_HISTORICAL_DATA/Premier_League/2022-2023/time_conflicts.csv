@@ -1,0 +1,4 @@
+match_id,match_date,openfootball_local,football_data_local,openfootball_url,football_data_url
+ENG_PL_2022_FULHAM_FC__TOTTENHAM_HOTSPUR,2023-01-23,20:15,20:00,https://raw.githubusercontent.com/openfootball/football.json/master/2022-23/en.1.json,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_TOTTENHAM_HOTSPUR__AFC_BOURNEMOUTH,2023-04-15,15:15,15:00,https://raw.githubusercontent.com/openfootball/football.json/master/2022-23/en.1.json,https://football-data.co.uk/mmz4281/2223/E0.csv
+ENG_PL_2022_CRYSTAL_PALACE__WEST_HAM_UNITED,2023-04-29,12:45,12:30,https://raw.githubusercontent.com/openfootball/football.json/master/2022-23/en.1.json,https://football-data.co.uk/mmz4281/2223/E0.csv

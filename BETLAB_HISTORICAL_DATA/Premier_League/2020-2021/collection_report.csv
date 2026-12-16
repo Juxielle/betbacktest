@@ -1,0 +1,2 @@
+competition,season,expected_matches,collected_matches,missing_matches,matches_with_odds,odds_coverage_percentage,source,collection_status,comments
+Premier League,2020-2021,380,380,0,380,100.00,https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/en.1.json | https://football-data.co.uk/mmz4281/2021/E0.csv | https://raw.githubusercontent.com/footballcsv/england/master/2020s/2020-21/eng.1.csv,complete_results_partial_enrichment,Horodatage individuel inconnu. Football-Data sous restrictions.

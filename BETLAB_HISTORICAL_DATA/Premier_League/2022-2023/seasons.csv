@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+ENG_PL_2022,ENG_PL,2022-2023,2022-08-05,2023-05-28,https://raw.githubusercontent.com/openfootball/football.json/master/2022-23/en.1.json

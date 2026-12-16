@@ -1,0 +1,5 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ENG_PL_2022_MANCHESTER_CITY__SOUTHAMPTON_FC,P>2.5,Pinnacle,total_goals,over,pre_closing,
+ENG_PL_2022_MANCHESTER_CITY__SOUTHAMPTON_FC,P<2.5,Pinnacle,total_goals,under,pre_closing,
+ENG_PL_2022_MANCHESTER_CITY__SOUTHAMPTON_FC,PC>2.5,Pinnacle,total_goals,over,closing,
+ENG_PL_2022_MANCHESTER_CITY__SOUTHAMPTON_FC,PC<2.5,Pinnacle,total_goals,under,closing,

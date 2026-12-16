@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "BETLAB",
+  "virtualDisclaimer": "Virtual simulation only — No real money.",
+  "navHome": "Home",
+  "navMatches": "Matches",
+  "navSimulate": "Simulate",
+  "navStrategies": "Strategies",
+  "navProfile": "Profile",
+  "offlineBanner": "Offline mode active — your drafts will sync once connectivity returns."
+}

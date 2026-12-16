@@ -1,0 +1,21 @@
+team_id,team_name,country,external_id,source
+ENG_ARSENAL_FC,Arsenal FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_ASTON_VILLA,Aston Villa,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_BURNLEY_FC,Burnley FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_CHELSEA_FC,Chelsea FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_CRYSTAL_PALACE,Crystal Palace,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_EVERTON_FC,Everton FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_HULL_CITY,Hull City,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_LEICESTER_CITY,Leicester City,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_LIVERPOOL_FC,Liverpool FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_MANCHESTER_CITY,Manchester City,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_MANCHESTER_UNITED,Manchester United,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_NEWCASTLE_UNITED,Newcastle United,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_QUEENS_PARK_RANGERS,Queens Park Rangers,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_SOUTHAMPTON_FC,Southampton FC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_STOKE_CITY,Stoke City,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_SUNDERLAND_AFC,Sunderland AFC,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+WAL_SWANSEA_CITY,Swansea City,Wales,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_TOTTENHAM_HOTSPUR,Tottenham Hotspur,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_WEST_BROMWICH_ALBION,West Bromwich Albion,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json
+ENG_WEST_HAM_UNITED,West Ham United,England,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json

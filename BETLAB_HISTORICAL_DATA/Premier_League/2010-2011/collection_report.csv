@@ -1,0 +1,2 @@
+competition,season,expected_matches,collected_matches,missing_matches,matches_with_odds,odds_coverage_percentage,source,collection_status,comments
+Premier League,2010-2011,380,380,0,380,100.00,https://raw.githubusercontent.com/openfootball/football.json/master/2010-11/en.1.json | https://raw.githubusercontent.com/footballcsv/england/master/2010s/2010-11/eng.1.csv | https://football-data.co.uk/mmz4281/1011/E0.csv,complete_results_partial_enrichment,1X2 sans preuve horaire individuelle. Usage Football-Data restreint.

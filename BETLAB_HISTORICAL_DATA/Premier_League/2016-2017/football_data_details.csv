@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ENG_PL_2016_HULL_CITY__LEICESTER_CITY,5,Hull,Leicester,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__SWANSEA_CITY,2,Burnley,Swansea,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__WEST_BROMWICH_ALBION,3,Crystal Palace,West Brom,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__TOTTENHAM_HOTSPUR,4,Everton,Tottenham,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__STOKE_CITY,7,Middlesbrough,Stoke,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__WATFORD_FC,8,Southampton,Watford,R East,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__SUNDERLAND_AFC,6,Man City,Sunderland,R Madley,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__LIVERPOOL_FC,9,Arsenal,Liverpool,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__MANCHESTER_UNITED,10,Bournemouth,Man United,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__WEST_HAM_UNITED,11,Chelsea,West Ham,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__SOUTHAMPTON_FC,12,Man United,Southampton,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__MANCHESTER_CITY,15,Stoke,Man City,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__LIVERPOOL_FC,13,Burnley,Liverpool,L Mason,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__HULL_CITY,16,Swansea,Hull,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__CRYSTAL_PALACE,17,Tottenham,Crystal Palace,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__CHELSEA_FC,18,Watford,Chelsea,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__EVERTON_FC,19,West Brom,Everton,N Swarbrick,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__ARSENAL_FC,14,Leicester,Arsenal,M Clattenburg,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__AFC_BOURNEMOUTH,21,West Ham,Bournemouth,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__MIDDLESBROUGH_FC,20,Sunderland,Middlesbrough,M Atkinson,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__LIVERPOOL_FC,28,Tottenham,Liverpool,R Madley,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__BURNLEY_FC,22,Chelsea,Burnley,M Clattenburg,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__AFC_BOURNEMOUTH,23,Crystal Palace,Bournemouth,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__STOKE_CITY,24,Everton,Stoke,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__SWANSEA_CITY,26,Leicester,Swansea,R East,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__SUNDERLAND_AFC,27,Southampton,Sunderland,L Mason,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__ARSENAL_FC,29,Watford,Arsenal,K Friend,0,3,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__MANCHESTER_UNITED,25,Hull,Man United,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__WEST_HAM_UNITED,30,Man City,West Ham,A Marriner,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__MIDDLESBROUGH_FC,31,West Brom,Middlesbrough,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__MANCHESTER_CITY,36,Man United,Man City,M Clattenburg,1,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__WEST_BROMWICH_ALBION,33,Bournemouth,West Brom,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__SOUTHAMPTON_FC,32,Arsenal,Southampton,R Madley,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__HULL_CITY,34,Burnley,Hull,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__CRYSTAL_PALACE,37,Middlesbrough,Crystal Palace,N Swarbrick,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__TOTTENHAM_HOTSPUR,38,Stoke,Tottenham,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__WATFORD_FC,39,West Ham,Watford,M Atkinson,2,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__LEICESTER_CITY,35,Liverpool,Leicester,C Pawson,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__CHELSEA_FC,40,Swansea,Chelsea,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__EVERTON_FC,41,Sunderland,Everton,M Jones,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__LIVERPOOL_FC,42,Chelsea,Liverpool,M Atkinson,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__ARSENAL_FC,44,Hull,Arsenal,R East,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__BURNLEY_FC,45,Leicester,Burnley,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__AFC_BOURNEMOUTH,46,Man City,Bournemouth,J Moss,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__WEST_HAM_UNITED,47,West Brom,West Ham,M Clattenburg,3,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__MIDDLESBROUGH_FC,43,Everton,Middlesbrough,L Mason,3,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__STOKE_CITY,48,Crystal Palace,Stoke,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__SWANSEA_CITY,49,Southampton,Swansea,M Jones,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__SUNDERLAND_AFC,50,Tottenham,Sunderland,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__MANCHESTER_UNITED,51,Watford,Man United,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__LEICESTER_CITY,55,Man United,Leicester,M Dean,4,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__EVERTON_FC,53,Bournemouth,Everton,R Madley,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__HULL_CITY,54,Liverpool,Hull,A Marriner,3,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__TOTTENHAM_HOTSPUR,56,Middlesbrough,Tottenham,G Scott,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__WEST_BROMWICH_ALBION,57,Stoke,West Brom,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__CRYSTAL_PALACE,58,Sunderland,Crystal Palace,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__MANCHESTER_CITY,59,Swansea,Man City,N Swarbrick,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__CHELSEA_FC,52,Arsenal,Chelsea,M Oliver,3,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__SOUTHAMPTON_FC,60,West Ham,Southampton,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__WATFORD_FC,61,Burnley,Watford,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__CRYSTAL_PALACE,62,Everton,Crystal Palace,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__CHELSEA_FC,63,Hull,Chelsea,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__WEST_BROMWICH_ALBION,64,Sunderland,West Brom,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__AFC_BOURNEMOUTH,66,Watford,Bournemouth,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__MIDDLESBROUGH_FC,67,West Ham,Middlesbrough,N Swarbrick,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__LIVERPOOL_FC,65,Swansea,Liverpool,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__STOKE_CITY,70,Man United,Stoke,R Madley,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__SOUTHAMPTON_FC,69,Leicester,Southampton,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__MANCHESTER_CITY,71,Tottenham,Man City,A Marriner,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__ARSENAL_FC,68,Burnley,Arsenal,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__LEICESTER_CITY,74,Chelsea,Leicester,A Marriner,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__HULL_CITY,73,Bournemouth,Hull,L Mason,3,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__SWANSEA_CITY,72,Arsenal,Swansea,J Moss,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__EVERTON_FC,76,Man City,Everton,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__SUNDERLAND_AFC,77,Stoke,Sunderland,M Jones,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__TOTTENHAM_HOTSPUR,78,West Brom,Tottenham,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__WEST_HAM_UNITED,75,Crystal Palace,West Ham,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__BURNLEY_FC,80,Southampton,Burnley,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__WATFORD_FC,79,Middlesbrough,Watford,R East,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__MANCHESTER_UNITED,81,Liverpool,Man United,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__TOTTENHAM_HOTSPUR,83,Bournemouth,Tottenham,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__MIDDLESBROUGH_FC,82,Arsenal,Middlesbrough,M Dean,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__EVERTON_FC,84,Burnley,Everton,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__STOKE_CITY,85,Hull,Stoke,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__CRYSTAL_PALACE,86,Leicester,Crystal Palace,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__WATFORD_FC,88,Swansea,Watford,P Tierney,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__SUNDERLAND_AFC,89,West Ham,Sunderland,R Madley,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__WEST_BROMWICH_ALBION,87,Liverpool,West Brom,N Swarbrick,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__MANCHESTER_UNITED,90,Chelsea,Man United,M Atkinson,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__SOUTHAMPTON_FC,91,Man City,Southampton,M Clattenburg,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__ARSENAL_FC,95,Sunderland,Arsenal,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__BURNLEY_FC,93,Man United,Burnley,M Clattenburg,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__AFC_BOURNEMOUTH,94,Middlesbrough,Bournemouth,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__LEICESTER_CITY,96,Tottenham,Leicester,R Madley,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__HULL_CITY,97,Watford,Hull,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__MANCHESTER_CITY,98,West Brom,Man City,L Mason,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__LIVERPOOL_FC,92,Crystal Palace,Liverpool,A Marriner,2,3,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__CHELSEA_FC,100,Southampton,Chelsea,M Jones,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__WEST_HAM_UNITED,99,Everton,West Ham,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__SWANSEA_CITY,101,Stoke,Swansea,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__CRYSTAL_PALACE,103,Burnley,Crystal Palace,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__MIDDLESBROUGH_FC,105,Man City,Middlesbrough,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__STOKE_CITY,106,West Ham,Stoke,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__EVERTON_FC,104,Chelsea,Everton,R Madley,3,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__SUNDERLAND_AFC,102,Bournemouth,Sunderland,M Dean,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__TOTTENHAM_HOTSPUR,107,Arsenal,Tottenham,M Clattenburg,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__SOUTHAMPTON_FC,108,Hull,Southampton,G Scott,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__WATFORD_FC,110,Liverpool,Watford,M Oliver,3,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__MANCHESTER_UNITED,111,Swansea,Man United,N Swarbrick,0,3,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__WEST_BROMWICH_ALBION,109,Leicester,West Brom,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__MANCHESTER_CITY,112,Crystal Palace,Man City,R Madley,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__SWANSEA_CITY,113,Everton,Swansea,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__LIVERPOOL_FC,115,Southampton,Liverpool,M Clattenburg,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__AFC_BOURNEMOUTH,116,Stoke,Bournemouth,R East,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__HULL_CITY,117,Sunderland,Hull,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__LEICESTER_CITY,119,Watford,Leicester,N Swarbrick,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__WEST_HAM_UNITED,118,Tottenham,West Ham,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__ARSENAL_FC,114,Man United,Arsenal,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__CHELSEA_FC,120,Middlesbrough,Chelsea,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__BURNLEY_FC,121,West Brom,Burnley,M Jones,3,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__WEST_BROMWICH_ALBION,124,Hull,West Brom,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__MIDDLESBROUGH_FC,125,Leicester,Middlesbrough,L Mason,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__SUNDERLAND_AFC,126,Liverpool,Sunderland,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__CRYSTAL_PALACE,127,Swansea,Crystal Palace,K Friend,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__TOTTENHAM_HOTSPUR,123,Chelsea,Tottenham,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__MANCHESTER_CITY,122,Burnley,Man City,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__STOKE_CITY,131,Watford,Stoke,R Madley,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__AFC_BOURNEMOUTH,128,Arsenal,Bournemouth,M Jones,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__WEST_HAM_UNITED,129,Man United,West Ham,J Moss,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__EVERTON_FC,130,Southampton,Everton,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__CHELSEA_FC,133,Man City,Chelsea,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__SOUTHAMPTON_FC,132,Crystal Palace,Southampton,N Swarbrick,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__BURNLEY_FC,134,Stoke,Burnley,M Clattenburg,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__LEICESTER_CITY,135,Sunderland,Leicester,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__SWANSEA_CITY,136,Tottenham,Swansea,J Moss,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__WATFORD_FC,137,West Brom,Watford,G Scott,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__ARSENAL_FC,138,West Ham,Arsenal,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__MANCHESTER_UNITED,140,Everton,Man United,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__LIVERPOOL_FC,139,Bournemouth,Liverpool,R Madley,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__HULL_CITY,141,Middlesbrough,Hull,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__EVERTON_FC,147,Watford,Everton,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__STOKE_CITY,142,Arsenal,Stoke,L Mason,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__AFC_BOURNEMOUTH,143,Burnley,Bournemouth,M Atkinson,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__CRYSTAL_PALACE,144,Hull,Crystal Palace,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__SUNDERLAND_AFC,146,Swansea,Sunderland,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__MANCHESTER_CITY,145,Leicester,Man City,M Oliver,3,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__TOTTENHAM_HOTSPUR,150,Man United,Tottenham,R Madley,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__MIDDLESBROUGH_FC,151,Southampton,Middlesbrough,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__WEST_HAM_UNITED,149,Liverpool,West Ham,M Clattenburg,1,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__WEST_BROMWICH_ALBION,148,Chelsea,West Brom,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__ARSENAL_FC,153,Everton,Arsenal,M Clattenburg,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__LEICESTER_CITY,152,Bournemouth,Leicester,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__LIVERPOOL_FC,156,Middlesbrough,Liverpool,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__CHELSEA_FC,158,Sunderland,Chelsea,N Swarbrick,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__BURNLEY_FC,161,West Ham,Burnley,R Madley,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__MANCHESTER_UNITED,154,Crystal Palace,Man United,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__SWANSEA_CITY,160,West Brom,Swansea,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__WATFORD_FC,155,Man City,Watford,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__SOUTHAMPTON_FC,157,Stoke,Southampton,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__HULL_CITY,159,Tottenham,Hull,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__SWANSEA_CITY,163,Middlesbrough,Swansea,N Swarbrick,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__LEICESTER_CITY,164,Stoke,Leicester,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__WATFORD_FC,165,Sunderland,Watford,R Madley,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__HULL_CITY,167,West Ham,Hull,L Mason,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__MANCHESTER_UNITED,166,West Brom,Man United,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__CHELSEA_FC,162,Crystal Palace,Chelsea,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__SOUTHAMPTON_FC,168,Bournemouth,Southampton,M Clattenburg,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__ARSENAL_FC,169,Man City,Arsenal,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__BURNLEY_FC,170,Tottenham,Burnley,K Friend,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__LIVERPOOL_FC,171,Everton,Liverpool,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__CRYSTAL_PALACE,179,Watford,Crystal Palace,M Clattenburg,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__WEST_BROMWICH_ALBION,172,Arsenal,West Brom,N Swarbrick,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__MIDDLESBROUGH_FC,173,Burnley,Middlesbrough,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__AFC_BOURNEMOUTH,174,Chelsea,Bournemouth,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__EVERTON_FC,176,Leicester,Everton,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__SUNDERLAND_AFC,177,Man United,Sunderland,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__WEST_HAM_UNITED,178,Swansea,West Ham,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__MANCHESTER_CITY,175,Hull,Man City,R Madley,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__STOKE_CITY,180,Liverpool,Stoke,M Oliver,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__TOTTENHAM_HOTSPUR,181,Southampton,Tottenham,M Dean,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__EVERTON_FC,182,Hull,Everton,J Moss,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__SUNDERLAND_AFC,183,Burnley,Sunderland,G Scott,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__STOKE_CITY,184,Chelsea,Stoke,R Madley,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__WEST_HAM_UNITED,185,Leicester,West Ham,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__MIDDLESBROUGH_FC,187,Man United,Middlesbrough,L Mason,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__WEST_BROMWICH_ALBION,188,Southampton,West Brom,M Jones,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__AFC_BOURNEMOUTH,189,Swansea,Bournemouth,K Friend,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__MANCHESTER_CITY,186,Liverpool,Man City,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__CRYSTAL_PALACE,190,Arsenal,Crystal Palace,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__TOTTENHAM_HOTSPUR,191,Watford,Tottenham,M Oliver,0,3,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__LEICESTER_CITY,194,Middlesbrough,Leicester,R Madley,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__SOUTHAMPTON_FC,192,Everton,Southampton,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__BURNLEY_FC,193,Man City,Burnley,L Mason,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__LIVERPOOL_FC,195,Sunderland,Liverpool,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__HULL_CITY,196,West Brom,Hull,M Clattenburg,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__MANCHESTER_UNITED,197,West Ham,Man United,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__SWANSEA_CITY,199,Crystal Palace,Swansea,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__WATFORD_FC,200,Stoke,Watford,N Swarbrick,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__ARSENAL_FC,198,Bournemouth,Arsenal,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__CHELSEA_FC,201,Tottenham,Chelsea,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__WEST_BROMWICH_ALBION,207,Tottenham,West Brom,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__SOUTHAMPTON_FC,202,Burnley,Southampton,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__AFC_BOURNEMOUTH,203,Hull,Bournemouth,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__STOKE_CITY,205,Sunderland,Stoke,M Dean,1,3,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__ARSENAL_FC,206,Swansea,Arsenal,M Jones,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__MIDDLESBROUGH_FC,208,Watford,Middlesbrough,J Moss,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__CRYSTAL_PALACE,209,West Ham,Crystal Palace,N Swarbrick,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__CHELSEA_FC,204,Leicester,Chelsea,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__LIVERPOOL_FC,211,Man United,Liverpool,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__MANCHESTER_CITY,210,Everton,Man City,M Clattenburg,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__SWANSEA_CITY,214,Liverpool,Swansea,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__WATFORD_FC,212,Bournemouth,Watford,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__EVERTON_FC,213,Crystal Palace,Everton,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__WEST_HAM_UNITED,216,Middlesbrough,West Ham,M Atkinson,1,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__MANCHESTER_UNITED,217,Stoke,Man United,M Clattenburg,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__SUNDERLAND_AFC,218,West Brom,Sunderland,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__TOTTENHAM_HOTSPUR,215,Man City,Tottenham,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__LEICESTER_CITY,221,Southampton,Leicester,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__BURNLEY_FC,219,Arsenal,Burnley,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__HULL_CITY,220,Chelsea,Hull,N Swarbrick,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__WATFORD_FC,222,Arsenal,Watford,A Marriner,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__LEICESTER_CITY,224,Burnley,Leicester,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__WEST_BROMWICH_ALBION,226,Middlesbrough,West Brom,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__TOTTENHAM_HOTSPUR,227,Sunderland,Tottenham,L Mason,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__SOUTHAMPTON_FC,228,Swansea,Southampton,R East,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__CHELSEA_FC,225,Liverpool,Chelsea,M Clattenburg,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__CRYSTAL_PALACE,223,Bournemouth,Crystal Palace,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__MANCHESTER_CITY,231,West Ham,Man City,K Friend,0,3,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__HULL_CITY,229,Man United,Hull,M Jones,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__EVERTON_FC,230,Stoke,Everton,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__SUNDERLAND_AFC,233,Crystal Palace,Sunderland,A Marriner,0,4,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__AFC_BOURNEMOUTH,234,Everton,Bournemouth,M Jones,3,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__LIVERPOOL_FC,235,Hull,Liverpool,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__WEST_HAM_UNITED,236,Southampton,West Ham,G Scott,1,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__BURNLEY_FC,238,Watford,Burnley,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__STOKE_CITY,239,West Brom,Stoke,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__MIDDLESBROUGH_FC,237,Tottenham,Middlesbrough,M Clattenburg,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__ARSENAL_FC,232,Chelsea,Arsenal,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__SWANSEA_CITY,241,Man City,Swansea,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__MANCHESTER_UNITED,240,Leicester,Man United,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__HULL_CITY,242,Arsenal,Hull,M Clattenburg,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__WATFORD_FC,244,Man United,Watford,R Madley,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__EVERTON_FC,245,Middlesbrough,Everton,M Dean,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__CRYSTAL_PALACE,246,Stoke,Crystal Palace,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__SOUTHAMPTON_FC,247,Sunderland,Southampton,P Tierney,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__WEST_BROMWICH_ALBION,248,West Ham,West Brom,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__TOTTENHAM_HOTSPUR,243,Liverpool,Tottenham,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__LEICESTER_CITY,250,Swansea,Leicester,J Moss,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__CHELSEA_FC,249,Burnley,Chelsea,K Friend,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__MANCHESTER_CITY,251,Bournemouth,Man City,N Swarbrick,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__MIDDLESBROUGH_FC,253,Crystal Palace,Middlesbrough,R Madley,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__SUNDERLAND_AFC,254,Everton,Sunderland,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__BURNLEY_FC,255,Hull,Burnley,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__AFC_BOURNEMOUTH,257,West Brom,Bournemouth,M Clattenburg,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__WEST_HAM_UNITED,256,Watford,West Ham,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__SWANSEA_CITY,252,Chelsea,Swansea,N Swarbrick,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__STOKE_CITY,258,Tottenham,Stoke,J Moss,4,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__LIVERPOOL_FC,259,Leicester,Liverpool,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__ARSENAL_FC,261,Liverpool,Arsenal,R Madley,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__CRYSTAL_PALACE,266,West Brom,Crystal Palace,M Jones,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__AFC_BOURNEMOUTH,262,Man United,Bournemouth,K Friend,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__HULL_CITY,260,Leicester,Hull,M Dean,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__MIDDLESBROUGH_FC,263,Stoke,Middlesbrough,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__BURNLEY_FC,264,Swansea,Burnley,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__SOUTHAMPTON_FC,265,Watford,Southampton,J Moss,1,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__MANCHESTER_CITY,267,Sunderland,Man City,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__EVERTON_FC,268,Tottenham,Everton,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__CHELSEA_FC,269,West Ham,Chelsea,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__STOKE_CITY,270,Man City,Stoke,N Swarbrick,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__SWANSEA_CITY,273,Hull,Swansea,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__WEST_BROMWICH_ALBION,272,Everton,West Brom,G Scott,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__WEST_HAM_UNITED,271,Bournemouth,West Ham,R Madley,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__BURNLEY_FC,274,Liverpool,Burnley,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__WATFORD_FC,276,Crystal Palace,Watford,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__HULL_CITY,277,Everton,Hull,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__ARSENAL_FC,280,West Brom,Arsenal,N Swarbrick,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__SWANSEA_CITY,275,Bournemouth,Swansea,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__LEICESTER_CITY,281,West Ham,Leicester,R East,1,3,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__BURNLEY_FC,279,Sunderland,Burnley,R Madley,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__CHELSEA_FC,278,Stoke,Chelsea,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__LIVERPOOL_FC,282,Man City,Liverpool,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__SOUTHAMPTON_FC,284,Tottenham,Southampton,A Marriner,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__MANCHESTER_UNITED,283,Middlesbrough,Man United,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__WEST_HAM_UNITED,287,Hull,West Ham,M Jones,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__STOKE_CITY,288,Leicester,Stoke,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__CRYSTAL_PALACE,286,Chelsea,Crystal Palace,C Pawson,1,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__TOTTENHAM_HOTSPUR,285,Burnley,Tottenham,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__AFC_BOURNEMOUTH,291,Southampton,Bournemouth,J Moss,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__SUNDERLAND_AFC,292,Watford,Sunderland,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__WEST_BROMWICH_ALBION,290,Man United,West Brom,M Dean,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__EVERTON_FC,289,Liverpool,Everton,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__MANCHESTER_CITY,293,Arsenal,Man City,A Marriner,1,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__MIDDLESBROUGH_FC,294,Swansea,Middlesbrough,R Madley,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__STOKE_CITY,295,Burnley,Stoke,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__EVERTON_FC,297,Man United,Everton,N Swarbrick,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__SUNDERLAND_AFC,296,Leicester,Sunderland,G Scott,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__WEST_BROMWICH_ALBION,298,Watford,West Brom,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__CRYSTAL_PALACE,303,Southampton,Crystal Palace,R East,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__MANCHESTER_CITY,300,Chelsea,Man City,M Dean,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__AFC_BOURNEMOUTH,302,Liverpool,Bournemouth,L Mason,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__WEST_HAM_UNITED,299,Arsenal,West Ham,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__TOTTENHAM_HOTSPUR,304,Swansea,Tottenham,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__MIDDLESBROUGH_FC,301,Hull,Middlesbrough,M Oliver,3,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__WATFORD_FC,309,Tottenham,Watford,A Taylor,3,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__CHELSEA_FC,305,Bournemouth,Chelsea,A Marriner,1,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__SWANSEA_CITY,311,West Ham,Swansea,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__SOUTHAMPTON_FC,310,West Brom,Southampton,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__LIVERPOOL_FC,308,Stoke,Liverpool,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__BURNLEY_FC,307,Middlesbrough,Burnley,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__HULL_CITY,306,Man City,Hull,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__MANCHESTER_UNITED,313,Sunderland,Man United,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__LEICESTER_CITY,312,Everton,Leicester,R Madley,3,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__ARSENAL_FC,314,Crystal Palace,Arsenal,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__BURNLEY_FC,316,Everton,Burnley,M Clattenburg,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__LEICESTER_CITY,315,Crystal Palace,Leicester,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__AFC_BOURNEMOUTH,320,Tottenham,Bournemouth,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__MANCHESTER_CITY,317,Southampton,Man City,N Swarbrick,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__HULL_CITY,318,Stoke,Hull,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__WEST_HAM_UNITED,319,Sunderland,West Ham,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__SWANSEA_CITY,321,Watford,Swansea,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__CHELSEA_FC,322,Man United,Chelsea,R Madley,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__LIVERPOOL_FC,323,West Brom,Liverpool,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__ARSENAL_FC,324,Middlesbrough,Arsenal,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__EVERTON_FC,328,West Ham,Everton,R East,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__STOKE_CITY,327,Swansea,Stoke,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__MIDDLESBROUGH_FC,325,Bournemouth,Middlesbrough,G Scott,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__WATFORD_FC,326,Hull,Watford,R Madley,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__MANCHESTER_UNITED,329,Burnley,Man United,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__CRYSTAL_PALACE,330,Liverpool,Crystal Palace,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__SOUTHAMPTON_FC,331,Chelsea,Southampton,L Mason,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__SUNDERLAND_AFC,334,Middlesbrough,Sunderland,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__TOTTENHAM_HOTSPUR,333,Crystal Palace,Tottenham,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__LEICESTER_CITY,332,Arsenal,Leicester,M Jones,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__MANCHESTER_UNITED,335,Man City,Man United,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__BURNLEY_FC,336,Crystal Palace,Burnley,R Madley,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__WEST_HAM_UNITED,338,Stoke,West Ham,L Probert,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__HULL_CITY,337,Southampton,Hull,M Dean,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__LEICESTER_CITY,340,West Brom,Leicester,M Clattenburg,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__AFC_BOURNEMOUTH,339,Sunderland,Bournemouth,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__ARSENAL_FC,344,Tottenham,Arsenal,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__MANCHESTER_CITY,343,Middlesbrough,Man City,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__CHELSEA_FC,341,Everton,Chelsea,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__SWANSEA_CITY,342,Man United,Swansea,N Swarbrick,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__LIVERPOOL_FC,345,Watford,Liverpool,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__TOTTENHAM_HOTSPUR,346,West Ham,Tottenham,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__WEST_BROMWICH_ALBION,348,Burnley,West Brom,M Jones,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__STOKE_CITY,347,Bournemouth,Stoke,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__CRYSTAL_PALACE,351,Man City,Crystal Palace,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__SUNDERLAND_AFC,349,Hull,Sunderland,N Swarbrick,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__WATFORD_FC,350,Leicester,Watford,R East,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__EVERTON_FC,352,Swansea,Everton,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__MANCHESTER_UNITED,353,Arsenal,Man United,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__SOUTHAMPTON_FC,354,Liverpool,Southampton,R Madley,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__MIDDLESBROUGH_FC,355,Chelsea,Middlesbrough,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__ARSENAL_FC,356,Southampton,Arsenal,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_EVERTON_FC__WATFORD_FC,357,Everton,Watford,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_BROMWICH_ALBION__CHELSEA_FC,358,West Brom,Chelsea,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SUNDERLAND_AFC__SWANSEA_CITY,363,Sunderland,Swansea,A Marriner,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_AFC_BOURNEMOUTH__BURNLEY_FC,359,Bournemouth,Burnley,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_STOKE_CITY__ARSENAL_FC,362,Stoke,Arsenal,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__LEICESTER_CITY,360,Man City,Leicester,R Madley,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MIDDLESBROUGH_FC__SOUTHAMPTON_FC,361,Middlesbrough,Southampton,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CRYSTAL_PALACE__HULL_CITY,364,Crystal Palace,Hull,M Atkinson,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_TOTTENHAM_HOTSPUR__MANCHESTER_UNITED,365,Tottenham,Man United,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WEST_HAM_UNITED__LIVERPOOL_FC,366,West Ham,Liverpool,N Swarbrick,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__WATFORD_FC,367,Chelsea,Watford,L Mason,2,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_CITY__WEST_BROMWICH_ALBION,369,Man City,West Brom,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__SUNDERLAND_AFC,368,Arsenal,Sunderland,R East,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__MANCHESTER_UNITED,370,Southampton,Man United,M Dean,0,0,1,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__TOTTENHAM_HOTSPUR,371,Leicester,Tottenham,M Oliver,0,2,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_ARSENAL_FC__EVERTON_FC,372,Arsenal,Everton,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_BURNLEY_FC__WEST_HAM_UNITED,373,Burnley,West Ham,R Madley,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_CHELSEA_FC__SUNDERLAND_AFC,374,Chelsea,Sunderland,N Swarbrick,1,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_HULL_CITY__TOTTENHAM_HOTSPUR,375,Hull,Tottenham,A Marriner,0,3,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LEICESTER_CITY__AFC_BOURNEMOUTH,376,Leicester,Bournemouth,l Mason,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_LIVERPOOL_FC__MIDDLESBROUGH_FC,377,Liverpool,Middlesbrough,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_MANCHESTER_UNITED__CRYSTAL_PALACE,378,Man United,Crystal Palace,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SOUTHAMPTON_FC__STOKE_CITY,379,Southampton,Stoke,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_SWANSEA_CITY__WEST_BROMWICH_ALBION,380,Swansea,West Brom,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1617/E0.csv
+ENG_PL_2016_WATFORD_FC__MANCHESTER_CITY,381,Watford,Man City,J Moss,0,4,0,https://football-data.co.uk/mmz4281/1617/E0.csv

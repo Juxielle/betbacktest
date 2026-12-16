@@ -1,0 +1,11 @@
+{
+  "@@locale": "fr",
+  "appTitle": "BETLAB",
+  "virtualDisclaimer": "Simulation virtuelle uniquement — Aucun argent réel.",
+  "navHome": "Accueil",
+  "navMatches": "Matchs",
+  "navSimulate": "Simuler",
+  "navStrategies": "Stratégies",
+  "navProfile": "Profil",
+  "offlineBanner": "Mode hors ligne actif — vos brouillons seront synchronisés dès le retour du réseau."
+}

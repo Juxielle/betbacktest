@@ -1,0 +1,2 @@
+match_id,match_date,openfootball_local,football_data_local,openfootball_url,football_data_url
+ENG_PL_2023_ARSENAL_FC__NOTTINGHAM_FOREST_FC,2023-08-12,13:00,12:30,https://raw.githubusercontent.com/openfootball/football.json/master/2023-24/en.1.json,https://football-data.co.uk/mmz4281/2324/E0.csv

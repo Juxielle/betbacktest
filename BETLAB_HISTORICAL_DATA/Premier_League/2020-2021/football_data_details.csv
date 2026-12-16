@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ENG_PL_2020_FULHAM_FC__ARSENAL_FC,2,Fulham,Arsenal,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__SOUTHAMPTON_FC,3,Crystal Palace,Southampton,J Moss,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__LEEDS_UNITED_FC,4,Liverpool,Leeds,M Oliver,3,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__NEWCASTLE_UNITED,5,West Ham,Newcastle,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__LEICESTER_CITY,6,West Brom,Leicester,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__EVERTON_FC,7,Tottenham,Everton,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__WOLVERHAMPTON_WANDERERS,9,Sheffield United,Wolves,M Dean,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__CHELSEA_FC,8,Brighton,Chelsea,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__WEST_BROMWICH_ALBION,10,Everton,West Brom,M Dean,2,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__FULHAM_FC,11,Leeds,Fulham,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__CRYSTAL_PALACE,12,Man United,Crystal Palace,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__WEST_HAM_UNITED,13,Arsenal,West Ham,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__TOTTENHAM_HOTSPUR,14,Southampton,Tottenham,D Coote,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__BRIGHTON_AND_HOVE_ALBION,15,Newcastle,Brighton,K Friend,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__LIVERPOOL_FC,16,Chelsea,Liverpool,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__BURNLEY_FC,17,Leicester,Burnley,L Mason,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__SHEFFIELD_UNITED,18,Aston Villa,Sheffield United,G Scott,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__MANCHESTER_CITY,19,Wolves,Man City,A Marriner,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_UNITED,20,Brighton,Man United,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__EVERTON_FC,21,Crystal Palace,Everton,K Friend,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__CHELSEA_FC,22,West Brom,Chelsea,J Moss,3,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__SOUTHAMPTON_FC,23,Burnley,Southampton,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__LEEDS_UNITED_FC,24,Sheffield United,Leeds,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__NEWCASTLE_UNITED,25,Tottenham,Newcastle,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__LEICESTER_CITY,26,Man City,Leicester,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__WOLVERHAMPTON_WANDERERS,27,West Ham,Wolves,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__ASTON_VILLA,28,Fulham,Aston Villa,S Attwell,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__ARSENAL_FC,29,Liverpool,Arsenal,C Pawson,2,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__CRYSTAL_PALACE,30,Chelsea,Crystal Palace,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__BRIGHTON_AND_HOVE_ALBION,31,Everton,Brighton,S Hooper,2,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__MANCHESTER_CITY,32,Leeds,Man City,M Dean,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__BURNLEY_FC,33,Newcastle,Burnley,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__WEST_HAM_UNITED,34,Leicester,West Ham,A Madley,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__WEST_BROMWICH_ALBION,35,Southampton,West Brom,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__FULHAM_FC,37,Wolves,Fulham,D England,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__SHEFFIELD_UNITED,36,Arsenal,Sheffield United,L Mason,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__TOTTENHAM_HOTSPUR,38,Man United,Tottenham,A Taylor,1,4,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__LIVERPOOL_FC,39,Aston Villa,Liverpool,M Atkinson,4,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__LIVERPOOL_FC,40,Everton,Liverpool,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__SOUTHAMPTON_FC,41,Chelsea,Southampton,P Bankes,2,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__ARSENAL_FC,42,Man City,Arsenal,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__MANCHESTER_UNITED,43,Newcastle,Man United,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__FULHAM_FC,44,Sheffield United,Fulham,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__BRIGHTON_AND_HOVE_ALBION,45,Crystal Palace,Brighton,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__WEST_HAM_UNITED,46,Tottenham,West Ham,P Tierney,3,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__ASTON_VILLA,47,Leicester,Aston Villa,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__BURNLEY_FC,48,West Brom,Burnley,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__WOLVERHAMPTON_WANDERERS,49,Leeds,Wolves,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__LEEDS_UNITED_FC,50,Aston Villa,Leeds,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__MANCHESTER_CITY,51,West Ham,Man City,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__CRYSTAL_PALACE,52,Fulham,Crystal Palace,G Scott,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__CHELSEA_FC,53,Man United,Chelsea,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__SHEFFIELD_UNITED,54,Liverpool,Sheffield United,M Dean,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__EVERTON_FC,55,Southampton,Everton,K Friend,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__NEWCASTLE_UNITED,56,Wolves,Newcastle,L Mason,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__LEICESTER_CITY,57,Arsenal,Leicester,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__WEST_BROMWICH_ALBION,58,Brighton,West Brom,J Moss,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__TOTTENHAM_HOTSPUR,59,Burnley,Tottenham,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__CRYSTAL_PALACE,60,Wolves,Crystal Palace,M Atkinson,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__MANCHESTER_CITY,61,Sheffield United,Man City,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__CHELSEA_FC,62,Burnley,Chelsea,D Coote,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__WEST_HAM_UNITED,63,Liverpool,West Ham,K Friend,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__SOUTHAMPTON_FC,64,Aston Villa,Southampton,D England,0,3,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__EVERTON_FC,65,Newcastle,Everton,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__ARSENAL_FC,66,Man United,Arsenal,M Dean,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__BRIGHTON_AND_HOVE_ALBION,67,Tottenham,Brighton,G Scott,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__WEST_BROMWICH_ALBION,68,Fulham,West Brom,S Hooper,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__LEICESTER_CITY,69,Leeds,Leicester,A Marriner,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__BURNLEY_FC,70,Brighton,Burnley,M Dean,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__NEWCASTLE_UNITED,71,Southampton,Newcastle,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__MANCHESTER_UNITED,72,Everton,Man United,P Tierney,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__LEEDS_UNITED_FC,73,Crystal Palace,Leeds,C Kavanagh,3,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__SHEFFIELD_UNITED,74,Chelsea,Sheffield United,J Moss,2,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__FULHAM_FC,75,West Ham,Fulham,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__TOTTENHAM_HOTSPUR,76,West Brom,Tottenham,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__WOLVERHAMPTON_WANDERERS,77,Leicester,Wolves,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__LIVERPOOL_FC,78,Man City,Liverpool,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__ASTON_VILLA,79,Arsenal,Aston Villa,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__CHELSEA_FC,80,Newcastle,Chelsea,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__BRIGHTON_AND_HOVE_ALBION,81,Aston Villa,Brighton,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__MANCHESTER_CITY,82,Tottenham,Man City,M Dean,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__WEST_BROMWICH_ALBION,83,Man United,West Brom,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__EVERTON_FC,84,Fulham,Everton,A Madley,1,3,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__WEST_HAM_UNITED,85,Sheffield United,West Ham,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__ARSENAL_FC,86,Leeds,Arsenal,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__LEICESTER_CITY,87,Liverpool,Leicester,C Kavanagh,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__CRYSTAL_PALACE,88,Burnley,Crystal Palace,K Friend,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__SOUTHAMPTON_FC,89,Wolves,Southampton,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__NEWCASTLE_UNITED,90,Crystal Palace,Newcastle,G Scott,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__LIVERPOOL_FC,91,Brighton,Liverpool,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__BURNLEY_FC,92,Man City,Burnley,L Mason,3,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__LEEDS_UNITED_FC,93,Everton,Leeds,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__SHEFFIELD_UNITED,94,West Brom,Sheffield United,M Dean,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__MANCHESTER_UNITED,95,Southampton,Man United,J Moss,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__TOTTENHAM_HOTSPUR,96,Chelsea,Tottenham,P Tierney,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__WOLVERHAMPTON_WANDERERS,97,Arsenal,Wolves,M Oliver,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__FULHAM_FC,98,Leicester,Fulham,S Hooper,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__ASTON_VILLA,99,West Ham,Aston Villa,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__EVERTON_FC,100,Burnley,Everton,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__FULHAM_FC,101,Man City,Fulham,J Moss,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__MANCHESTER_UNITED,102,West Ham,Man United,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__LEEDS_UNITED_FC,103,Chelsea,Leeds,K Friend,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__CRYSTAL_PALACE,104,West Brom,Crystal Palace,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__LEICESTER_CITY,105,Sheffield United,Leicester,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__ARSENAL_FC,106,Tottenham,Arsenal,M Atkinson,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__WOLVERHAMPTON_WANDERERS,107,Liverpool,Wolves,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__SOUTHAMPTON_FC,108,Brighton,Southampton,D Coote,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__WEST_HAM_UNITED,109,Leeds,West Ham,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__ASTON_VILLA,110,Wolves,Aston Villa,M Dean,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__WEST_BROMWICH_ALBION,111,Newcastle,West Brom,D England,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__MANCHESTER_CITY,112,Man United,Man City,C Kavanagh,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__CHELSEA_FC,113,Everton,Chelsea,J Moss,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__SHEFFIELD_UNITED,114,Southampton,Sheffield United,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__TOTTENHAM_HOTSPUR,115,Crystal Palace,Tottenham,K Friend,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__LIVERPOOL_FC,116,Fulham,Liverpool,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__BRIGHTON_AND_HOVE_ALBION,118,Leicester,Brighton,M Atkinson,3,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__BURNLEY_FC,117,Arsenal,Burnley,G Scott,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__CHELSEA_FC,119,Wolves,Chelsea,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__WEST_BROMWICH_ALBION,120,Man City,West Brom,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__SOUTHAMPTON_FC,121,Arsenal,Southampton,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__EVERTON_FC,123,Leicester,Everton,L Mason,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__NEWCASTLE_UNITED,122,Leeds,Newcastle,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__BRIGHTON_AND_HOVE_ALBION,124,Fulham,Brighton,R Jones,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__CRYSTAL_PALACE,126,West Ham,Crystal Palace,D Coote,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__TOTTENHAM_HOTSPUR,125,Liverpool,Tottenham,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__BURNLEY_FC,127,Aston Villa,Burnley,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__MANCHESTER_UNITED,128,Sheffield United,Man United,M Oliver,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__LIVERPOOL_FC,129,Crystal Palace,Liverpool,J Moss,0,3,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__MANCHESTER_CITY,130,Southampton,Man City,M Dean,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__ARSENAL_FC,131,Everton,Arsenal,A Marriner,2,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__FULHAM_FC,132,Newcastle,Fulham,G Scott,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__SHEFFIELD_UNITED,133,Brighton,Sheffield United,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__LEICESTER_CITY,134,Tottenham,Leicester,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__LEEDS_UNITED_FC,135,Man United,Leeds,A Taylor,4,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__ASTON_VILLA,136,West Brom,Aston Villa,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__WOLVERHAMPTON_WANDERERS,137,Burnley,Wolves,L Mason,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__WEST_HAM_UNITED,138,Chelsea,West Ham,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__MANCHESTER_UNITED,139,Leicester,Man United,M Dean,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__SOUTHAMPTON_FC,141,Fulham,Southampton,D England,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__CRYSTAL_PALACE,140,Aston Villa,Crystal Palace,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__CHELSEA_FC,142,Arsenal,Chelsea,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__NEWCASTLE_UNITED,143,Man City,Newcastle,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__EVERTON_FC,144,Sheffield United,Everton,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__BURNLEY_FC,145,Leeds,Burnley,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__BRIGHTON_AND_HOVE_ALBION,146,West Ham,Brighton,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__WEST_BROMWICH_ALBION,147,Liverpool,West Brom,K Friend,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__TOTTENHAM_HOTSPUR,148,Wolves,Tottenham,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__LEICESTER_CITY,149,Crystal Palace,Leicester,G Scott,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__ASTON_VILLA,150,Chelsea,Aston Villa,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__LEEDS_UNITED_FC,154,West Brom,Leeds,L Mason,0,4,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__SHEFFIELD_UNITED,152,Burnley,Sheffield United,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__WEST_HAM_UNITED,153,Southampton,West Ham,A Madley,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__ARSENAL_FC,151,Brighton,Arsenal,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__WOLVERHAMPTON_WANDERERS,155,Man United,Wolves,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__LIVERPOOL_FC,156,Newcastle,Liverpool,P Tierney,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__WEST_HAM_UNITED,157,Everton,West Ham,K Friend,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__ASTON_VILLA,158,Man United,Aston Villa,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__LEEDS_UNITED_FC,159,Tottenham,Leeds,D Coote,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__SHEFFIELD_UNITED,160,Crystal Palace,Sheffield United,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__WOLVERHAMPTON_WANDERERS,161,Brighton,Wolves,A Madley,1,3,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__ARSENAL_FC,162,West Brom,Arsenal,M Atkinson,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__LEICESTER_CITY,163,Newcastle,Leicester,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__MANCHESTER_CITY,164,Chelsea,Man City,A Taylor,0,3,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__LIVERPOOL_FC,165,Southampton,Liverpool,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__NEWCASTLE_UNITED,166,Sheffield United,Newcastle,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__EVERTON_FC,168,Wolves,Everton,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__MANCHESTER_UNITED,167,Burnley,Man United,K Friend,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__BRIGHTON_AND_HOVE_ALBION,169,Man City,Brighton,D England,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__FULHAM_FC,170,Tottenham,Fulham,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__CRYSTAL_PALACE,171,Arsenal,Crystal Palace,A Marriner,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__WEST_BROMWICH_ALBION,172,Wolves,West Brom,M Oliver,2,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__BURNLEY_FC,174,West Ham,Burnley,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__BRIGHTON_AND_HOVE_ALBION,173,Leeds,Brighton,K Friend,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__CHELSEA_FC,175,Fulham,Chelsea,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__SOUTHAMPTON_FC,176,Leicester,Southampton,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__TOTTENHAM_HOTSPUR,177,Sheffield United,Tottenham,A Marriner,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__MANCHESTER_UNITED,178,Liverpool,Man United,P Tierney,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__CRYSTAL_PALACE,179,Man City,Crystal Palace,L Mason,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__NEWCASTLE_UNITED,180,Arsenal,Newcastle,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__WEST_BROMWICH_ALBION,181,West Ham,West Brom,G Scott,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__CHELSEA_FC,182,Leicester,Chelsea,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__ASTON_VILLA,183,Man City,Aston Villa,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__MANCHESTER_UNITED,184,Fulham,Man United,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__BURNLEY_FC,185,Liverpool,Burnley,M Dean,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__NEWCASTLE_UNITED,186,Aston Villa,Newcastle,S Hooper,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__LEEDS_UNITED_FC,188,Newcastle,Leeds,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__WEST_HAM_UNITED,187,Crystal Palace,West Ham,S Attwell,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__MANCHESTER_CITY,190,West Brom,Man City,C Kavanagh,0,4,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__ARSENAL_FC,189,Southampton,Arsenal,K Friend,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__ASTON_VILLA,191,Burnley,Aston Villa,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__WOLVERHAMPTON_WANDERERS,192,Chelsea,Wolves,A Madley,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__FULHAM_FC,193,Brighton,Fulham,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__LEICESTER_CITY,194,Everton,Leicester,M Dean,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__SHEFFIELD_UNITED,195,Man United,Sheffield United,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__LIVERPOOL_FC,196,Tottenham,Liverpool,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__NEWCASTLE_UNITED,197,Everton,Newcastle,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__SHEFFIELD_UNITED,199,Man City,Sheffield United,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__FULHAM_FC,200,West Brom,Fulham,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__WOLVERHAMPTON_WANDERERS,198,Crystal Palace,Wolves,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__MANCHESTER_UNITED,201,Arsenal,Man United,M Oliver,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__ASTON_VILLA,202,Southampton,Aston Villa,L Mason,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__BURNLEY_FC,203,Chelsea,Burnley,G Scott,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__LEEDS_UNITED_FC,204,Leicester,Leeds,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__LIVERPOOL_FC,205,West Ham,Liverpool,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__TOTTENHAM_HOTSPUR,206,Brighton,Tottenham,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__ARSENAL_FC,208,Wolves,Arsenal,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__WEST_BROMWICH_ALBION,207,Sheffield United,West Brom,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__SOUTHAMPTON_FC,209,Man United,Southampton,M Dean,4,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__CRYSTAL_PALACE,210,Newcastle,Crystal Palace,D England,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__LEICESTER_CITY,212,Fulham,Leicester,R Jones,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__MANCHESTER_CITY,211,Burnley,Man City,M Atkinson,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__EVERTON_FC,213,Leeds,Everton,M Oliver,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__WEST_HAM_UNITED,214,Aston Villa,West Ham,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__BRIGHTON_AND_HOVE_ALBION,215,Liverpool,Brighton,K Friend,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__CHELSEA_FC,216,Tottenham,Chelsea,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__ARSENAL_FC,217,Aston Villa,Arsenal,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__SOUTHAMPTON_FC,219,Newcastle,Southampton,C Pawson,3,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__BRIGHTON_AND_HOVE_ALBION,218,Burnley,Brighton,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__WEST_HAM_UNITED,220,Fulham,West Ham,M Dean,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__EVERTON_FC,221,Man United,Everton,J Moss,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__WEST_BROMWICH_ALBION,222,Tottenham,West Brom,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__LEICESTER_CITY,223,Wolves,Leicester,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__MANCHESTER_CITY,224,Liverpool,Man City,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__CHELSEA_FC,225,Sheffield United,Chelsea,K Friend,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__CRYSTAL_PALACE,226,Leeds,Crystal Palace,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__LIVERPOOL_FC,227,Leicester,Liverpool,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__BURNLEY_FC,228,Crystal Palace,Burnley,M Oliver,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__TOTTENHAM_HOTSPUR,229,Man City,Tottenham,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__ASTON_VILLA,230,Brighton,Aston Villa,D England,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__WOLVERHAMPTON_WANDERERS,231,Southampton,Wolves,G Scott,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__MANCHESTER_UNITED,232,West Brom,Man United,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__LEEDS_UNITED_FC,233,Arsenal,Leeds,S Attwell,3,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__FULHAM_FC,234,Everton,Fulham,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__SHEFFIELD_UNITED,235,West Ham,Sheffield United,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__NEWCASTLE_UNITED,236,Chelsea,Newcastle,P Bankes,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__FULHAM_FC,237,Burnley,Fulham,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__MANCHESTER_CITY,238,Everton,Man City,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__LEEDS_UNITED_FC,239,Wolves,Leeds,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__CHELSEA_FC,240,Southampton,Chelsea,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__WEST_BROMWICH_ALBION,241,Burnley,West Brom,M Dean,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__EVERTON_FC,242,Liverpool,Everton,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__SHEFFIELD_UNITED,243,Fulham,Sheffield United,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__TOTTENHAM_HOTSPUR,244,West Ham,Tottenham,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__LEICESTER_CITY,245,Aston Villa,Leicester,M Oliver,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__MANCHESTER_CITY,246,Arsenal,Man City,J Moss,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__NEWCASTLE_UNITED,247,Man United,Newcastle,P Tierney,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__CRYSTAL_PALACE,248,Brighton,Crystal Palace,K Friend,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__SOUTHAMPTON_FC,249,Leeds,Southampton,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__WEST_HAM_UNITED,250,Man City,West Ham,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__BRIGHTON_AND_HOVE_ALBION,251,West Brom,Brighton,L Mason,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__ASTON_VILLA,252,Leeds,Aston Villa,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__WOLVERHAMPTON_WANDERERS,253,Newcastle,Wolves,M Dean,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__ARSENAL_FC,255,Leicester,Arsenal,P Tierney,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__FULHAM_FC,254,Crystal Palace,Fulham,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__BURNLEY_FC,256,Tottenham,Burnley,K Friend,3,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__MANCHESTER_UNITED,257,Chelsea,Man United,S Attwell,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__LIVERPOOL_FC,258,Sheffield United,Liverpool,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__SOUTHAMPTON_FC,259,Everton,Southampton,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__WOLVERHAMPTON_WANDERERS,260,Man City,Wolves,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__ASTON_VILLA,262,Sheffield United,Aston Villa,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__LEICESTER_CITY,261,Burnley,Leicester,A Madley,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__MANCHESTER_UNITED,263,Crystal Palace,Man United,A Marriner,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__EVERTON_FC,265,West Brom,Everton,D England,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__TOTTENHAM_HOTSPUR,264,Fulham,Tottenham,D Coote,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__CHELSEA_FC,266,Liverpool,Chelsea,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__ARSENAL_FC,267,Burnley,Arsenal,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__SOUTHAMPTON_FC,268,Sheffield United,Southampton,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__WOLVERHAMPTON_WANDERERS,269,Aston Villa,Wolves,A Madley,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__LEICESTER_CITY,270,Brighton,Leicester,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__NEWCASTLE_UNITED,271,West Brom,Newcastle,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__FULHAM_FC,272,Liverpool,Fulham,K Friend,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__MANCHESTER_UNITED,273,Man City,Man United,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__CRYSTAL_PALACE,274,Tottenham,Crystal Palace,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__EVERTON_FC,275,Chelsea,Everton,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__LEEDS_UNITED_FC,276,West Ham,Leeds,M Dean,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__SOUTHAMPTON_FC,277,Man City,Southampton,J Moss,3,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__ASTON_VILLA,278,Newcastle,Aston Villa,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__CHELSEA_FC,279,Leeds,Chelsea,K Friend,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__WEST_BROMWICH_ALBION,280,Crystal Palace,West Brom,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__BURNLEY_FC,281,Everton,Burnley,J Moss,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__MANCHESTER_CITY,282,Fulham,Man City,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__BRIGHTON_AND_HOVE_ALBION,283,Southampton,Brighton,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__SHEFFIELD_UNITED,284,Leicester,Sheffield United,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__TOTTENHAM_HOTSPUR,285,Arsenal,Tottenham,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__WEST_HAM_UNITED,286,Man United,West Ham,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__LIVERPOOL_FC,287,Wolves,Liverpool,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__LEEDS_UNITED_FC,288,Fulham,Leeds,D Coote,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__NEWCASTLE_UNITED,289,Brighton,Newcastle,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__ARSENAL_FC,290,West Ham,Arsenal,J Moss,3,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__TOTTENHAM_HOTSPUR,291,Aston Villa,Tottenham,M Dean,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__WEST_BROMWICH_ALBION,292,Chelsea,West Brom,D Coote,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__SHEFFIELD_UNITED,293,Leeds,Sheffield United,G Scott,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__MANCHESTER_CITY,294,Leicester,Man City,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__LIVERPOOL_FC,295,Arsenal,Liverpool,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__BURNLEY_FC,296,Southampton,Burnley,A Marriner,2,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__TOTTENHAM_HOTSPUR,297,Newcastle,Tottenham,C Pawson,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__FULHAM_FC,298,Aston Villa,Fulham,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__BRIGHTON_AND_HOVE_ALBION,299,Man United,Brighton,M Dean,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__CRYSTAL_PALACE,300,Everton,Crystal Palace,K Friend,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__WEST_HAM_UNITED,301,Wolves,West Ham,M Oliver,1,3,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__WOLVERHAMPTON_WANDERERS,302,Fulham,Wolves,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__LEEDS_UNITED_FC,303,Man City,Leeds,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__ASTON_VILLA,304,Liverpool,Aston Villa,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__CHELSEA_FC,305,Crystal Palace,Chelsea,M Oliver,0,3,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__NEWCASTLE_UNITED,306,Burnley,Newcastle,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__LEICESTER_CITY,307,West Ham,Leicester,M Dean,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__MANCHESTER_UNITED,308,Tottenham,Man United,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__ARSENAL_FC,309,Sheffield United,Arsenal,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__SOUTHAMPTON_FC,310,West Brom,Southampton,S Hooper,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__EVERTON_FC,311,Brighton,Everton,D England,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__TOTTENHAM_HOTSPUR,312,Everton,Tottenham,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__WEST_HAM_UNITED,313,Newcastle,West Ham,K Friend,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__SHEFFIELD_UNITED,314,Wolves,Sheffield United,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__FULHAM_FC,315,Arsenal,Fulham,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__BURNLEY_FC,316,Man United,Burnley,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__LIVERPOOL_FC,317,Leeds,Liverpool,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__BRIGHTON_AND_HOVE_ALBION,318,Chelsea,Brighton,S Attwell,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__SOUTHAMPTON_FC,319,Tottenham,Southampton,D Coote,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__MANCHESTER_CITY,320,Aston Villa,Man City,P Bankes,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__WEST_BROMWICH_ALBION,321,Leicester,West Brom,A Madley,3,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__EVERTON_FC,322,Arsenal,Everton,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__NEWCASTLE_UNITED,323,Liverpool,Newcastle,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__CHELSEA_FC,324,West Ham,Chelsea,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__BRIGHTON_AND_HOVE_ALBION,325,Sheffield United,Brighton,K Friend,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__BURNLEY_FC,326,Wolves,Burnley,D England,0,3,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__MANCHESTER_UNITED,327,Leeds,Man United,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__WEST_BROMWICH_ALBION,328,Aston Villa,West Brom,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__CRYSTAL_PALACE,329,Leicester,Crystal Palace,G Scott,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__LEICESTER_CITY,330,Southampton,Leicester,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__MANCHESTER_CITY,331,Crystal Palace,Man City,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__LEEDS_UNITED_FC,332,Brighton,Leeds,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__FULHAM_FC,333,Chelsea,Fulham,K Friend,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__ASTON_VILLA,334,Everton,Aston Villa,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__ARSENAL_FC,335,Newcastle,Arsenal,M Dean,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__SHEFFIELD_UNITED,336,Tottenham,Sheffield United,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__WOLVERHAMPTON_WANDERERS,337,West Brom,Wolves,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__WEST_HAM_UNITED,338,Burnley,West Ham,A Taylor,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__NEWCASTLE_UNITED,339,Leicester,Newcastle,D England,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__TOTTENHAM_HOTSPUR,340,Leeds,Tottenham,M Oliver,2,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__CRYSTAL_PALACE,341,Sheffield United,Crystal Palace,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__CHELSEA_FC,342,Man City,Chelsea,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__SOUTHAMPTON_FC,343,Liverpool,Southampton,K Friend,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__BRIGHTON_AND_HOVE_ALBION,344,Wolves,Brighton,J Moss,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__MANCHESTER_UNITED,345,Aston Villa,Man United,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__EVERTON_FC,346,West Ham,Everton,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__WEST_BROMWICH_ALBION,347,Arsenal,West Brom,P Bankes,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__BURNLEY_FC,348,Fulham,Burnley,D Coote,0,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__LEICESTER_CITY,349,Man United,Leicester,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__CRYSTAL_PALACE,350,Southampton,Crystal Palace,A Madley,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__ARSENAL_FC,351,Chelsea,Arsenal,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__EVERTON_FC,352,Aston Villa,Everton,M Atkinson,0,0,1,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__LIVERPOOL_FC,353,Man United,Liverpool,A Taylor,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__MANCHESTER_CITY,354,Newcastle,Man City,K Friend,2,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__LEEDS_UNITED_FC,355,Burnley,Leeds,G Scott,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__FULHAM_FC,356,Southampton,Fulham,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__WEST_HAM_UNITED,357,Brighton,West Ham,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__ASTON_VILLA,358,Crystal Palace,Aston Villa,D Coote,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__WOLVERHAMPTON_WANDERERS,359,Tottenham,Wolves,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__LIVERPOOL_FC,360,West Brom,Liverpool,M Dean,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__SHEFFIELD_UNITED,361,Everton,Sheffield United,A Moss,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_UNITED__FULHAM_FC,362,Man United,Fulham,L Mason,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SOUTHAMPTON_FC__LEEDS_UNITED_FC,363,Southampton,Leeds,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_CITY,364,Brighton,Man City,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CHELSEA_FC__LEICESTER_CITY,365,Chelsea,Leicester,M Dean,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_NEWCASTLE_UNITED__SHEFFIELD_UNITED,367,Newcastle,Sheffield United,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_TOTTENHAM_HOTSPUR__ASTON_VILLA,368,Tottenham,Aston Villa,C Pawson,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_EVERTON_FC__WOLVERHAMPTON_WANDERERS,366,Everton,Wolves,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_CRYSTAL_PALACE__ARSENAL_FC,369,Crystal Palace,Arsenal,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_BROMWICH_ALBION__WEST_HAM_UNITED,371,West Brom,West Ham,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_BURNLEY_FC__LIVERPOOL_FC,370,Burnley,Liverpool,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_FULHAM_FC__NEWCASTLE_UNITED,374,Fulham,Newcastle,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ASTON_VILLA__CHELSEA_FC,373,Aston Villa,Chelsea,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LIVERPOOL_FC__CRYSTAL_PALACE,377,Liverpool,Crystal Palace,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_MANCHESTER_CITY__EVERTON_FC,378,Man City,Everton,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_ARSENAL_FC__BRIGHTON_AND_HOVE_ALBION,372,Arsenal,Brighton,J Moss,0,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_SHEFFIELD_UNITED__BURNLEY_FC,379,Sheffield United,Burnley,K Friend,1,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEICESTER_CITY__TOTTENHAM_HOTSPUR,376,Leicester,Tottenham,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WEST_HAM_UNITED__SOUTHAMPTON_FC,380,West Ham,Southampton,M Atkinson,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_LEEDS_UNITED_FC__WEST_BROMWICH_ALBION,375,Leeds,West Brom,D Coote,2,0,0,https://football-data.co.uk/mmz4281/2021/E0.csv
+ENG_PL_2020_WOLVERHAMPTON_WANDERERS__MANCHESTER_UNITED,381,Wolves,Man United,M Dean,1,2,0,https://football-data.co.uk/mmz4281/2021/E0.csv

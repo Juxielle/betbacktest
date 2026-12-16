@@ -1,0 +1,80 @@
+name: BETLAB checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+          MYSQL_DATABASE: betlab_ci_pipeline
+        ports: ['3306:3306']
+        options: --health-cmd="mysqladmin ping" --health-interval=5s --health-timeout=5s --health-retries=20
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: bcmath, pdo_mysql, pdo_sqlite
+      - run: cp .env.example .env
+      - run: composer install --prefer-dist --no-interaction
+      - run: php artisan key:generate
+      - run: php vendor/bin/phpunit
+        env:
+          DB_DATABASE: betlab_ci_pipeline
+      - run: docker compose -f ../infrastructure/docker/docker-compose.yml --profile app config --quiet
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci && npx playwright install --with-deps chromium && npm run test:e2e
+        working-directory: web
+      - uses: grafana/setup-k6-action@v1
+      - name: Check latency against synthetic matches
+        env:
+          APP_ENV: testing
+          DB_CONNECTION: sqlite
+          DB_DATABASE: ${{ runner.temp }}/load.sqlite
+          CACHE_STORE: array
+          SESSION_DRIVER: array
+        run: |
+          touch "$DB_DATABASE"
+          php artisan migrate
+          php artisan db:seed --class=DemoMatchesSeeder
+          php -S 127.0.0.1:8000 -t public public/index.php > /dev/null 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8000/api/v1/matches -o /dev/null
+          k6 run ../infrastructure/load/matches.js
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+  mobile:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.32.2'
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test

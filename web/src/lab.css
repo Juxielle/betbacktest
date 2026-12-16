@@ -1,0 +1,417 @@
+.lab .history-filter label {
+  width: min(100%, 390px);
+}
+.lab .history-filter select {
+  text-overflow: ellipsis;
+}
+.lab .training .filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+}
+.lab .training label {
+  flex: 1 1 170px;
+}
+.lab .training .filters {
+  margin-bottom: 14px;
+}
+.lab .training .filters label {
+  min-width: 0;
+  flex: 1 1 130px;
+}
+.lab .training .filters select {
+  text-overflow: ellipsis;
+}
+.lab {
+  max-width: 1180px;
+  margin: auto;
+  padding: 0 4% 5rem;
+  font-variant-numeric: tabular-nums;
+}
+.lab header,
+.lab nav,
+.lab strong,
+.lab button,
+.lab .bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.lab header {
+  padding: 23px 0;
+  border-bottom: 1px solid #22314a;
+}
+.lab strong {
+  font-size: 21px;
+  letter-spacing: 0.08em;
+  margin-right: auto;
+}
+.lab strong svg,
+.lab b,
+.lab small,
+.lab em {
+  color: #52e5ba;
+}
+.lab small {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+.lab h1 {
+  font-size: clamp(38px, 5.2vw, 70px);
+  font-weight: 680;
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  margin: 24px 0;
+}
+.lab h2 {
+  font-size: 21px;
+  font-weight: 650;
+  margin-bottom: 12px;
+}
+.lab h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 8px 0 16px;
+}
+.lab p {
+  color: #aabed2;
+  line-height: 1.65;
+  margin: 15px 0;
+  overflow-wrap: anywhere;
+}
+.lab p[role] {
+  padding: 14px;
+  background: #1a293e;
+  border-radius: 10px;
+  color: #ffe4a6;
+}
+.lab nav {
+  margin: 24px 0;
+}
+.lab nav button:last-child {
+  margin-left: auto;
+}
+.lab .bar {
+  justify-content: space-between;
+  margin: 16px 0;
+}
+.lab .intro,
+.lab .columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(290px, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+.lab .composer > section {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.lab .ticket-sidebar {
+  min-width: 0;
+  position: sticky;
+  top: 12px;
+}
+.lab .ticket-workspace {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  max-height: calc(100dvh - 24px);
+  gap: 12px;
+}
+.lab .ticket-workspace :is(.bar, h2, .builder) {
+  margin: 0;
+}
+.lab .ticket-scroll {
+  overflow: auto;
+  display: grid;
+  gap: 12px;
+  color: #b9c9de;
+  font-size: 14px;
+  overscroll-behavior: contain;
+}
+.lab .builder {
+  padding: 16px;
+  color: white;
+}
+.lab .ticket-matches summary {
+  cursor: pointer;
+  display: list-item;
+  list-style: disclosure-closed inside;
+  padding: 10px 0;
+  color: #52e5ba;
+  font-weight: 600;
+}
+.lab .ticket-matches[open] summary {
+  list-style-type: disclosure-open;
+}
+.lab .pick-row + .pick-row {
+  margin-top: 12px;
+}
+.lab .slip-line,
+.lab .pick-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+.lab .pick-row {
+  border-top: 1px solid #293953;
+  padding-top: 12px;
+}
+.lab .pick-row > div {
+  flex: 1;
+}
+.lab .pick-row button {
+  padding: 8px;
+}
+.lab .ticket-summary {
+  display: grid;
+  gap: 8px;
+  border-top: 1px solid #293953;
+  padding-top: 12px;
+  color: #ffe4a6;
+  font-size: 13px;
+}
+.lab .ticket-summary strong {
+  color: white;
+  font-size: 16px;
+  letter-spacing: normal;
+}
+.lab .ticket-actions {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 8px;
+}
+.lab .switches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.lab [data-verdict="won"] {
+  color: #52e5ba;
+}
+.lab [data-verdict="lost"] {
+  color: #ff988e;
+}
+.lab .intro {
+  padding-top: 12vh;
+  align-items: center;
+  gap: 8%;
+}
+.lab .panel,
+.lab article {
+  background: #0d1627;
+  border: 1px solid #22314a;
+  border-radius: 17px;
+  padding: 22px;
+  margin-bottom: 16px;
+}
+.lab .panel {
+  display: grid;
+  gap: 15px;
+}
+.lab label {
+  display: block;
+  color: #b9c9de;
+  font-size: 14px;
+  min-width: 0;
+}
+.lab input,
+.lab select,
+.lab button {
+  border: 1px solid #293953;
+  border-radius: 9px;
+  padding: 10px 13px;
+  color: white;
+  background: #142039;
+  font-size: 14px;
+}
+.lab input:not([type="checkbox"]),
+.lab label select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  background: #080f1c;
+}
+.lab button {
+  cursor: pointer;
+  justify-content: center;
+  font-weight: 550;
+}
+.lab button:hover,
+.lab button[aria-pressed="true"] {
+  border-color: #52e5ba;
+  background: #113a38;
+}
+.lab button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.lab button.primary {
+  background: #52e5ba;
+  color: #052721;
+  border: 0;
+  padding: 13px;
+}
+.lab .composer .fixture {
+  padding: 10px 12px;
+  margin: 0 0 10px;
+  border-radius: 12px;
+}
+.lab .fixture-heading {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap-reverse;
+}
+.lab .fixture-heading h3 {
+  margin: 0;
+  font-size: 15px;
+}
+.lab .fixture-heading small {
+  letter-spacing: 0;
+  color: #aabed2;
+}
+.lab .market-tabs {
+  margin: 5px 0 7px;
+  border-bottom: 1px solid #233452;
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #31665e transparent;
+}
+.lab .market-tabs button {
+  flex: 1 0 auto;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: #c5d6e9;
+  padding: 7px 5px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.lab .market-tabs button[aria-selected="true"] {
+  background: #113a38;
+  color: #52e5ba;
+  border-color: currentColor;
+}
+.lab .market-tabs button:focus-visible {
+  outline-offset: -4px;
+}
+.lab .odds,
+.lab .odds > div {
+  display: grid;
+  gap: 8px;
+}
+.lab .odds .price-source {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: #aabed2;
+}
+.lab .market-tabs {
+  flex-wrap: wrap;
+}
+.lab .odds .three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.lab .odds .two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lab .odds button {
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 13px;
+  padding: 7px 9px;
+  overflow-wrap: anywhere;
+}
+.lab .odds b {
+  font-size: 16px;
+}
+.lab .odds button[aria-pressed="true"] {
+  background: #52e5ba;
+  color: #052721;
+}
+.lab .odds button[aria-pressed="true"] b {
+  color: inherit;
+}
+.lab .actions button {
+  color: #52e5ba;
+  border-color: #31665e;
+}
+
+@media (max-width: 1020px) {
+  .lab .odds button {
+    flex-direction: column;
+    justify-content: center;
+    padding: 8px 3px;
+  }
+}
+@media (max-width: 760px) {
+  .lab .ticket-launch {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 6px;
+    position: fixed;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    left: 4%;
+    width: 92%;
+    z-index: 5;
+    background: #080f1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 24px #0009;
+  }
+  .lab .ticket-launch button {
+    gap: 4px;
+    padding: 12px 4px;
+  }
+  .lab .ticket-sheet {
+    margin: auto auto 0;
+    width: 100%;
+    max-width: none;
+    max-height: 95dvh;
+    background: #080f1c;
+    color: white;
+    border-radius: 18px 18px 0 0;
+    padding: 16px 4% calc(16px + env(safe-area-inset-bottom));
+  }
+  .lab .ticket-sheet::backdrop {
+    background: #020712bf;
+  }
+  .lab .ticket-workspace {
+    max-height: calc(95dvh - 32px - env(safe-area-inset-bottom));
+  }
+  .lab .composer article {
+    padding: 14px;
+  }
+  .lab .composer > section {
+    grid-area: auto;
+  }
+
+  .lab .intro,
+  .lab .columns {
+    grid-template-columns: 100%;
+    gap: 16px;
+    padding-top: 16px;
+  }
+  .lab header small {
+    order: 3;
+    width: 100%;
+  }
+  .lab nav {
+    gap: 5px;
+  }
+  .lab button {
+    font-size: 13px;
+    padding: 9px;
+  }
+  .lab .panel {
+    padding: 16px;
+  }
+}

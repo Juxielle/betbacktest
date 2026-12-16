@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ENG_PL_2025_LIVERPOOL_FC__AFC_BOURNEMOUTH,2,Liverpool,Bournemouth,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__NEWCASTLE_UNITED,3,Aston Villa,Newcastle,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__FULHAM_FC,4,Brighton,Fulham,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__WEST_HAM_UNITED,5,Sunderland,West Ham,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__BURNLEY_FC,6,Tottenham,Burnley,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__MANCHESTER_CITY,7,Wolves,Man City,J Gillett,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__BRENTFORD_FC,9,Nott'm Forest,Brentford,P Bankes,3,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__CRYSTAL_PALACE,8,Chelsea,Crystal Palace,D England,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__ARSENAL_FC,10,Man United,Arsenal,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__EVERTON_FC,11,Leeds,Everton,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__CHELSEA_FC,12,West Ham,Chelsea,M Oliver,1,3,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__TOTTENHAM_HOTSPUR,13,Man City,Tottenham,P Bankes,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__WOLVERHAMPTON_WANDERERS,14,Bournemouth,Wolves,T Bramall,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__ASTON_VILLA,15,Brentford,Aston Villa,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__SUNDERLAND_AFC,16,Burnley,Sunderland,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__LEEDS_UNITED_FC,17,Arsenal,Leeds,J Gillett,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__NOTTINGHAM_FOREST_FC,18,Crystal Palace,Nott'm Forest,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__BRIGHTON_AND_HOVE_ALBION,19,Everton,Brighton,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__MANCHESTER_UNITED,20,Fulham,Man United,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__LIVERPOOL_FC,21,Newcastle,Liverpool,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__FULHAM_FC,22,Chelsea,Fulham,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__BRENTFORD_FC,24,Sunderland,Brentford,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__BURNLEY_FC,23,Man United,Burnley,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__AFC_BOURNEMOUTH,25,Tottenham,Bournemouth,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__EVERTON_FC,26,Wolves,Everton,M Oliver,1,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__NEWCASTLE_UNITED,27,Leeds,Newcastle,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_CITY,28,Brighton,Man City,D England,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__WEST_HAM_UNITED,29,Nott'm Forest,West Ham,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__ARSENAL_FC,30,Liverpool,Arsenal,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__CRYSTAL_PALACE,31,Aston Villa,Crystal Palace,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__NOTTINGHAM_FOREST_FC,32,Arsenal,Nott'm Forest,D England,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__BRIGHTON_AND_HOVE_ALBION,33,Bournemouth,Brighton,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__SUNDERLAND_AFC,34,Crystal Palace,Sunderland,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__ASTON_VILLA,35,Everton,Aston Villa,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__LEEDS_UNITED_FC,36,Fulham,Leeds,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__WOLVERHAMPTON_WANDERERS,37,Newcastle,Wolves,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__TOTTENHAM_HOTSPUR,38,West Ham,Tottenham,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__CHELSEA_FC,39,Brentford,Chelsea,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__LIVERPOOL_FC,40,Burnley,Liverpool,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__MANCHESTER_UNITED,41,Man City,Man United,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__EVERTON_FC,42,Liverpool,Everton,D England,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__TOTTENHAM_HOTSPUR,43,Brighton,Tottenham,C Kavanagh,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__NOTTINGHAM_FOREST_FC,44,Burnley,Nott'm Forest,T Bramall,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__CRYSTAL_PALACE,45,West Ham,Crystal Palace,T Harrington,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__LEEDS_UNITED_FC,46,Wolves,Leeds,A Taylor,1,3,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__CHELSEA_FC,47,Man United,Chelsea,P Bankes,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__BRENTFORD_FC,48,Fulham,Brentford,M Oliver,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__NEWCASTLE_UNITED,49,Bournemouth,Newcastle,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__ASTON_VILLA,50,Sunderland,Aston Villa,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__MANCHESTER_CITY,51,Arsenal,Man City,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__MANCHESTER_UNITED,52,Brentford,Man United,C Pawson,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__LIVERPOOL_FC,54,Crystal Palace,Liverpool,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__BRIGHTON_AND_HOVE_ALBION,53,Chelsea,Brighton,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__AFC_BOURNEMOUTH,55,Leeds,Bournemouth,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__BURNLEY_FC,56,Man City,Burnley,R Jones,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__SUNDERLAND_AFC,57,Nott'm Forest,Sunderland,T Harrington,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__WOLVERHAMPTON_WANDERERS,58,Tottenham,Wolves,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__FULHAM_FC,59,Aston Villa,Fulham,A Madley,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__ARSENAL_FC,60,Newcastle,Arsenal,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__WEST_HAM_UNITED,61,Everton,West Ham,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__FULHAM_FC,62,Bournemouth,Fulham,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__TOTTENHAM_HOTSPUR,63,Leeds,Tottenham,T Bramall,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__WEST_HAM_UNITED,64,Arsenal,West Ham,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__SUNDERLAND_AFC,65,Man United,Sunderland,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__LIVERPOOL_FC,66,Chelsea,Liverpool,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__BURNLEY_FC,67,Aston Villa,Burnley,A Kitchen,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__CRYSTAL_PALACE,68,Everton,Crystal Palace,M Salisbury,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__NOTTINGHAM_FOREST_FC,69,Newcastle,Nott'm Forest,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__BRIGHTON_AND_HOVE_ALBION,70,Wolves,Brighton,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__MANCHESTER_CITY,71,Brentford,Man City,D England,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__CHELSEA_FC,72,Nott'm Forest,Chelsea,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__NEWCASTLE_UNITED,73,Brighton,Newcastle,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__AFC_BOURNEMOUTH,75,Crystal Palace,Bournemouth,J Gillett,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__LEEDS_UNITED_FC,74,Burnley,Leeds,T Robinson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__EVERTON_FC,76,Man City,Everton,T Harrington,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__WOLVERHAMPTON_WANDERERS,77,Sunderland,Wolves,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__ARSENAL_FC,78,Fulham,Arsenal,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__ASTON_VILLA,79,Tottenham,Aston Villa,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__MANCHESTER_UNITED,80,Liverpool,Man United,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__BRENTFORD_FC,81,West Ham,Brentford,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__WEST_HAM_UNITED,82,Leeds,West Ham,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__SUNDERLAND_AFC,83,Chelsea,Sunderland,A Madley,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__FULHAM_FC,84,Newcastle,Fulham,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__BRIGHTON_AND_HOVE_ALBION,85,Man United,Brighton,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__LIVERPOOL_FC,86,Brentford,Liverpool,S Hooper,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__NOTTINGHAM_FOREST_FC,89,Bournemouth,Nott'm Forest,S Barrott,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__MANCHESTER_CITY,88,Aston Villa,Man City,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__CRYSTAL_PALACE,87,Arsenal,Crystal Palace,T Bramall,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__BURNLEY_FC,90,Wolves,Burnley,T Harrington,2,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__TOTTENHAM_HOTSPUR,91,Everton,Tottenham,C Pawson,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__LEEDS_UNITED_FC,92,Brighton,Leeds,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__BRENTFORD_FC,94,Crystal Palace,Brentford,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__ARSENAL_FC,93,Burnley,Arsenal,C Kavanagh,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__WOLVERHAMPTON_WANDERERS,95,Fulham,Wolves,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__MANCHESTER_UNITED,96,Nott'm Forest,Man United,D England,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__CHELSEA_FC,97,Tottenham,Chelsea,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__ASTON_VILLA,98,Liverpool,Aston Villa,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__NEWCASTLE_UNITED,99,West Ham,Newcastle,R Jones,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__AFC_BOURNEMOUTH,100,Man City,Bournemouth,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__EVERTON_FC,101,Sunderland,Everton,T Bramall,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__MANCHESTER_UNITED,102,Tottenham,Man United,S Barrott,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__FULHAM_FC,103,Everton,Fulham,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__BURNLEY_FC,104,West Ham,Burnley,M Salisbury,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__ARSENAL_FC,105,Sunderland,Arsenal,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__WOLVERHAMPTON_WANDERERS,106,Chelsea,Wolves,A Kitchen,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__AFC_BOURNEMOUTH,107,Aston Villa,Bournemouth,J Brooks,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__BRIGHTON_AND_HOVE_ALBION,109,Crystal Palace,Brighton,T Robinson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__NEWCASTLE_UNITED,108,Brentford,Newcastle,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__LEEDS_UNITED_FC,110,Nott'm Forest,Leeds,J Gillett,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__LIVERPOOL_FC,111,Man City,Liverpool,C Kavanagh,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__CHELSEA_FC,112,Burnley,Chelsea,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__WEST_HAM_UNITED,113,Bournemouth,West Ham,T Bramall,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__BRENTFORD_FC,114,Brighton,Brentford,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__SUNDERLAND_AFC,115,Fulham,Sunderland,D England,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__NOTTINGHAM_FOREST_FC,116,Liverpool,Nott'm Forest,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__CRYSTAL_PALACE,117,Wolves,Crystal Palace,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__MANCHESTER_CITY,118,Newcastle,Man City,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__ASTON_VILLA,119,Leeds,Aston Villa,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__TOTTENHAM_HOTSPUR,120,Arsenal,Tottenham,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__EVERTON_FC,121,Man United,Everton,T Harrington,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__AFC_BOURNEMOUTH,124,Sunderland,Bournemouth,T Robinson,1,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__BURNLEY_FC,122,Brentford,Burnley,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__LEEDS_UNITED_FC,123,Man City,Leeds,P Bankes,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__NEWCASTLE_UNITED,125,Everton,Newcastle,C Pawson,0,3,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__FULHAM_FC,126,Tottenham,Fulham,S Attwell,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__MANCHESTER_UNITED,127,Crystal Palace,Man United,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__WOLVERHAMPTON_WANDERERS,128,Aston Villa,Wolves,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__BRIGHTON_AND_HOVE_ALBION,129,Nott'm Forest,Brighton,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__LIVERPOOL_FC,130,West Ham,Liverpool,D England,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__ARSENAL_FC,131,Chelsea,Arsenal,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__EVERTON_FC,132,Bournemouth,Everton,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__MANCHESTER_CITY,133,Fulham,Man City,C Pawson,1,3,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__TOTTENHAM_HOTSPUR,134,Newcastle,Tottenham,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__ASTON_VILLA,136,Brighton,Aston Villa,A Madley,2,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__BRENTFORD_FC,135,Arsenal,Brentford,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__CRYSTAL_PALACE,137,Burnley,Crystal Palace,T Kirk,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__NOTTINGHAM_FOREST_FC,138,Wolves,Nott'm Forest,T Robinson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__SUNDERLAND_AFC,140,Liverpool,Sunderland,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__CHELSEA_FC,139,Leeds,Chelsea,D England,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__WEST_HAM_UNITED,141,Man United,West Ham,A Kitchen,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__ARSENAL_FC,142,Aston Villa,Arsenal,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__CHELSEA_FC,143,Bournemouth,Chelsea,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__NOTTINGHAM_FOREST_FC,144,Everton,Nott'm Forest,C Kavanagh,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__SUNDERLAND_AFC,145,Man City,Sunderland,A Madley,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__BURNLEY_FC,146,Newcastle,Burnley,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__BRENTFORD_FC,147,Tottenham,Brentford,R Jones,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__LIVERPOOL_FC,148,Leeds,Liverpool,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__WEST_HAM_UNITED,149,Brighton,West Ham,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__CRYSTAL_PALACE,150,Fulham,Crystal Palace,S Barrott,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__MANCHESTER_UNITED,151,Wolves,Man United,M Salisbury,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__EVERTON_FC,152,Chelsea,Everton,T Bramall,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__BRIGHTON_AND_HOVE_ALBION,153,Liverpool,Brighton,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__FULHAM_FC,154,Burnley,Fulham,M Oliver,1,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__WOLVERHAMPTON_WANDERERS,155,Arsenal,Wolves,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__NEWCASTLE_UNITED,158,Sunderland,Newcastle,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__MANCHESTER_CITY,156,Crystal Palace,Man City,D England,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__TOTTENHAM_HOTSPUR,157,Nott'm Forest,Tottenham,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__ASTON_VILLA,159,West Ham,Aston Villa,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__LEEDS_UNITED_FC,160,Brentford,Leeds,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__AFC_BOURNEMOUTH,161,Man United,Bournemouth,S Hooper,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__CHELSEA_FC,162,Newcastle,Chelsea,A Madley,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__BURNLEY_FC,163,Bournemouth,Burnley,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__SUNDERLAND_AFC,164,Brighton,Sunderland,D England,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__WEST_HAM_UNITED,165,Man City,West Ham,P Tierney,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__BRENTFORD_FC,166,Wolves,Brentford,M Donohue,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__LIVERPOOL_FC,167,Tottenham,Liverpool,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__ARSENAL_FC,168,Everton,Arsenal,S Barrott,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__CRYSTAL_PALACE,169,Leeds,Crystal Palace,T Bramall,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__MANCHESTER_UNITED,170,Aston Villa,Man United,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__NOTTINGHAM_FOREST_FC,171,Fulham,Nott'm Forest,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__NEWCASTLE_UNITED,172,Man United,Newcastle,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__MANCHESTER_CITY,173,Nott'm Forest,Man City,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__BRIGHTON_AND_HOVE_ALBION,174,Arsenal,Brighton,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__AFC_BOURNEMOUTH,175,Brentford,Bournemouth,P Bankes,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__EVERTON_FC,176,Burnley,Everton,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__WOLVERHAMPTON_WANDERERS,177,Liverpool,Wolves,S Hooper,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__FULHAM_FC,178,West Ham,Fulham,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__ASTON_VILLA,179,Chelsea,Aston Villa,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__LEEDS_UNITED_FC,180,Sunderland,Leeds,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__TOTTENHAM_HOTSPUR,181,Crystal Palace,Tottenham,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__NEWCASTLE_UNITED,182,Burnley,Newcastle,R Jones,1,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__AFC_BOURNEMOUTH,183,Chelsea,Bournemouth,S Barrott,2,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__EVERTON_FC,184,Nott'm Forest,Everton,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__BRIGHTON_AND_HOVE_ALBION,185,West Ham,Brighton,M Salisbury,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__ASTON_VILLA,186,Arsenal,Aston Villa,D England,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__WOLVERHAMPTON_WANDERERS,187,Man United,Wolves,T Bramall,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__FULHAM_FC,188,Crystal Palace,Fulham,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__LEEDS_UNITED_FC,189,Liverpool,Leeds,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__MANCHESTER_CITY,191,Sunderland,Man City,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__TOTTENHAM_HOTSPUR,190,Brentford,Tottenham,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__NOTTINGHAM_FOREST_FC,192,Aston Villa,Nott'm Forest,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__BURNLEY_FC,193,Brighton,Burnley,T Robinson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__WEST_HAM_UNITED,194,Wolves,West Ham,P Bankes,3,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__ARSENAL_FC,195,Bournemouth,Arsenal,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__MANCHESTER_UNITED,196,Leeds,Man United,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__BRENTFORD_FC,197,Everton,Brentford,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__CRYSTAL_PALACE,198,Newcastle,Crystal Palace,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__SUNDERLAND_AFC,199,Tottenham,Sunderland,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__LIVERPOOL_FC,200,Fulham,Liverpool,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__CHELSEA_FC,201,Man City,Chelsea,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__NOTTINGHAM_FOREST_FC,202,West Ham,Nott'm Forest,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__TOTTENHAM_HOTSPUR,203,Bournemouth,Tottenham,D England,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__ASTON_VILLA,205,Crystal Palace,Aston Villa,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__SUNDERLAND_AFC,204,Brentford,Sunderland,M Donohue,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__WOLVERHAMPTON_WANDERERS,206,Everton,Wolves,T Kirk,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__CHELSEA_FC,207,Fulham,Chelsea,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__BRIGHTON_AND_HOVE_ALBION,208,Man City,Brighton,T Bramall,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__MANCHESTER_UNITED,209,Burnley,Man United,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__LEEDS_UNITED_FC,210,Newcastle,Leeds,M Salisbury,1,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__LIVERPOOL_FC,211,Arsenal,Liverpool,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__MANCHESTER_CITY,212,Man United,Man City,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__CRYSTAL_PALACE,216,Sunderland,Crystal Palace,R Jones,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__BRENTFORD_FC,213,Chelsea,Brentford,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__BURNLEY_FC,215,Liverpool,Burnley,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__FULHAM_FC,214,Leeds,Fulham,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__WEST_HAM_UNITED,217,Tottenham,West Ham,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__ARSENAL_FC,218,Nott'm Forest,Arsenal,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__NEWCASTLE_UNITED,219,Wolves,Newcastle,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__EVERTON_FC,220,Aston Villa,Everton,T Harrington,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__AFC_BOURNEMOUTH,221,Brighton,Bournemouth,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__SUNDERLAND_AFC,222,West Ham,Sunderland,T Bramall,3,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__TOTTENHAM_HOTSPUR,223,Burnley,Tottenham,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__BRIGHTON_AND_HOVE_ALBION,224,Fulham,Brighton,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__WOLVERHAMPTON_WANDERERS,225,Man City,Wolves,F Hallam,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__LIVERPOOL_FC,226,Bournemouth,Liverpool,M Salisbury,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__CHELSEA_FC,228,Crystal Palace,Chelsea,D England,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__NOTTINGHAM_FOREST_FC,227,Brentford,Nott'm Forest,S Barrott,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__ASTON_VILLA,229,Newcastle,Aston Villa,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__MANCHESTER_UNITED,230,Arsenal,Man United,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__LEEDS_UNITED_FC,231,Everton,Leeds,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__EVERTON_FC,232,Brighton,Everton,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__ARSENAL_FC,233,Leeds,Arsenal,S Attwell,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__AFC_BOURNEMOUTH,234,Wolves,Bournemouth,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__WEST_HAM_UNITED,235,Chelsea,West Ham,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__NEWCASTLE_UNITED,236,Liverpool,Newcastle,S Hooper,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__BRENTFORD_FC,237,Aston Villa,Brentford,T Robinson,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__FULHAM_FC,238,Man United,Fulham,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__CRYSTAL_PALACE,239,Nott'm Forest,Crystal Palace,M Salisbury,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__MANCHESTER_CITY,240,Tottenham,Man City,R Jones,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__BURNLEY_FC,241,Sunderland,Burnley,P Tierney,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__NOTTINGHAM_FOREST_FC,242,Leeds,Nott'm Forest,P Bankes,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__TOTTENHAM_HOTSPUR,243,Man United,Tottenham,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__ASTON_VILLA,245,Bournemouth,Aston Villa,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__SUNDERLAND_AFC,244,Arsenal,Sunderland,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__WEST_HAM_UNITED,246,Burnley,West Ham,D England,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__EVERTON_FC,247,Fulham,Everton,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__CHELSEA_FC,248,Wolves,Chelsea,J Gillett,0,3,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__BRENTFORD_FC,249,Newcastle,Brentford,A Madley,1,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__CRYSTAL_PALACE,250,Brighton,Crystal Palace,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__MANCHESTER_CITY,251,Liverpool,Man City,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__LEEDS_UNITED_FC,252,Chelsea,Leeds,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__AFC_BOURNEMOUTH,253,Everton,Bournemouth,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__NEWCASTLE_UNITED,254,Tottenham,Newcastle,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__MANCHESTER_UNITED,255,West Ham,Man United,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__BRIGHTON_AND_HOVE_ALBION,256,Aston Villa,Brighton,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__FULHAM_FC,258,Man City,Fulham,P Tierney,3,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__WOLVERHAMPTON_WANDERERS,259,Nott'm Forest,Wolves,T Robinson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__BURNLEY_FC,257,Crystal Palace,Burnley,F Hallam,2,3,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__LIVERPOOL_FC,260,Sunderland,Liverpool,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__ARSENAL_FC,261,Brentford,Arsenal,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__ARSENAL_FC,262,Wolves,Arsenal,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__LEEDS_UNITED_FC,263,Aston Villa,Leeds,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__BRIGHTON_AND_HOVE_ALBION,264,Brentford,Brighton,J Gillett,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__BURNLEY_FC,265,Chelsea,Burnley,L Smith,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__AFC_BOURNEMOUTH,266,West Ham,Bournemouth,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__NEWCASTLE_UNITED,267,Man City,Newcastle,T Bramall,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__FULHAM_FC,270,Sunderland,Fulham,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__WOLVERHAMPTON_WANDERERS,268,Crystal Palace,Wolves,T Kirk,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__LIVERPOOL_FC,269,Nott'm Forest,Liverpool,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__ARSENAL_FC,271,Tottenham,Arsenal,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__MANCHESTER_UNITED,272,Everton,Man United,D England,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__ASTON_VILLA,273,Wolves,Aston Villa,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__SUNDERLAND_AFC,274,Bournemouth,Sunderland,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__BRENTFORD_FC,275,Burnley,Brentford,S Barrott,1,3,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__WEST_HAM_UNITED,276,Liverpool,West Ham,T Robinson,3,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__EVERTON_FC,277,Newcastle,Everton,S Attwell,1,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__MANCHESTER_CITY,278,Leeds,Man City,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__NOTTINGHAM_FOREST_FC,279,Brighton,Nott'm Forest,A Madley,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__TOTTENHAM_HOTSPUR,280,Fulham,Tottenham,T Bramall,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__CRYSTAL_PALACE,281,Man United,Crystal Palace,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__CHELSEA_FC,282,Arsenal,Chelsea,D England,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__BRENTFORD_FC,283,Bournemouth,Brentford,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__BURNLEY_FC,284,Everton,Burnley,T Robinson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__SUNDERLAND_AFC,285,Leeds,Sunderland,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__LIVERPOOL_FC,286,Wolves,Liverpool,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__CHELSEA_FC,287,Aston Villa,Chelsea,J Gillett,1,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__ARSENAL_FC,288,Brighton,Arsenal,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__WEST_HAM_UNITED,289,Fulham,West Ham,M Donohue,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__NOTTINGHAM_FOREST_FC,290,Man City,Nott'm Forest,D England,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__MANCHESTER_UNITED,291,Newcastle,Man United,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__CRYSTAL_PALACE,292,Tottenham,Crystal Palace,A Madley,1,3,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__BRIGHTON_AND_HOVE_ALBION,294,Sunderland,Brighton,T Kirk,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__AFC_BOURNEMOUTH,293,Burnley,Bournemouth,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__EVERTON_FC,295,Arsenal,Everton,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__NEWCASTLE_UNITED,296,Chelsea,Newcastle,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__MANCHESTER_CITY,297,West Ham,Man City,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__LEEDS_UNITED_FC,298,Crystal Palace,Leeds,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__ASTON_VILLA,299,Man United,Aston Villa,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__FULHAM_FC,300,Nott'm Forest,Fulham,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__TOTTENHAM_HOTSPUR,301,Liverpool,Tottenham,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__WOLVERHAMPTON_WANDERERS,302,Brentford,Wolves,S Attwell,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__MANCHESTER_UNITED,303,Bournemouth,Man United,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__LIVERPOOL_FC,304,Brighton,Liverpool,D England,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__BURNLEY_FC,305,Fulham,Burnley,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__CHELSEA_FC,306,Everton,Chelsea,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__BRENTFORD_FC,307,Leeds,Brentford,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__SUNDERLAND_AFC,308,Newcastle,Sunderland,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__WEST_HAM_UNITED,309,Aston Villa,West Ham,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__NOTTINGHAM_FOREST_FC,310,Tottenham,Nott'm Forest,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__WOLVERHAMPTON_WANDERERS,311,West Ham,Wolves,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__AFC_BOURNEMOUTH,312,Arsenal,Bournemouth,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__EVERTON_FC,313,Brentford,Everton,F Hallam,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__BRIGHTON_AND_HOVE_ALBION,314,Burnley,Brighton,T Bramall,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__FULHAM_FC,315,Liverpool,Fulham,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__TOTTENHAM_HOTSPUR,318,Sunderland,Tottenham,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__NEWCASTLE_UNITED,316,Crystal Palace,Newcastle,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__ASTON_VILLA,317,Nott'm Forest,Aston Villa,M Salisbury,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__MANCHESTER_CITY,319,Chelsea,Man City,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__LEEDS_UNITED_FC,320,Man United,Leeds,P Tierney,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__FULHAM_FC,321,Brentford,Fulham,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__AFC_BOURNEMOUTH,323,Newcastle,Bournemouth,T Bramall,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__WOLVERHAMPTON_WANDERERS,322,Leeds,Wolves,F Hallam,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__BRIGHTON_AND_HOVE_ALBION,324,Tottenham,Brighton,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__MANCHESTER_UNITED,325,Chelsea,Man United,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__BURNLEY_FC,328,Nott'm Forest,Burnley,T Kirk,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__SUNDERLAND_AFC,326,Aston Villa,Sunderland,S Barrott,2,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__LIVERPOOL_FC,327,Everton,Liverpool,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__ARSENAL_FC,329,Man City,Arsenal,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__WEST_HAM_UNITED,330,Crystal Palace,West Ham,D England,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__CHELSEA_FC,331,Brighton,Chelsea,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__LEEDS_UNITED_FC,332,Bournemouth,Leeds,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__MANCHESTER_CITY,333,Burnley,Man City,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__NOTTINGHAM_FOREST_FC,334,Sunderland,Nott'm Forest,D England,0,4,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__ASTON_VILLA,335,Fulham,Aston Villa,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__CRYSTAL_PALACE,336,Liverpool,Crystal Palace,A Madley,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__EVERTON_FC,337,West Ham,Everton,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__TOTTENHAM_HOTSPUR,338,Wolves,Tottenham,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__NEWCASTLE_UNITED,339,Arsenal,Newcastle,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__BRENTFORD_FC,340,Man United,Brentford,C Kavanagh,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__BURNLEY_FC,341,Leeds,Burnley,T Bramall,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__WEST_HAM_UNITED,342,Brentford,West Ham,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__BRIGHTON_AND_HOVE_ALBION,343,Newcastle,Brighton,C Kavanagh,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__SUNDERLAND_AFC,344,Wolves,Sunderland,P Tierney,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__FULHAM_FC,345,Arsenal,Fulham,J Gillett,3,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__CRYSTAL_PALACE,346,Bournemouth,Crystal Palace,R Jones,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__LIVERPOOL_FC,347,Man United,Liverpool,D England,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__TOTTENHAM_HOTSPUR,348,Aston Villa,Tottenham,S Barrott,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__NOTTINGHAM_FOREST_FC,349,Chelsea,Nott'm Forest,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__MANCHESTER_CITY,350,Everton,Man City,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__CHELSEA_FC,351,Liverpool,Chelsea,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__MANCHESTER_UNITED,354,Sunderland,Man United,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__WOLVERHAMPTON_WANDERERS,352,Brighton,Wolves,J Brooks,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__AFC_BOURNEMOUTH,353,Fulham,Bournemouth,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__BRENTFORD_FC,355,Man City,Brentford,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__EVERTON_FC,357,Crystal Palace,Everton,T Bramall,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__ASTON_VILLA,356,Burnley,Aston Villa,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__NEWCASTLE_UNITED,358,Nott'm Forest,Newcastle,P Tierney,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__ARSENAL_FC,359,West Ham,Arsenal,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__LEEDS_UNITED_FC,360,Tottenham,Leeds,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__CRYSTAL_PALACE,361,Man City,Crystal Palace,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ASTON_VILLA__LIVERPOOL_FC,362,Aston Villa,Liverpool,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_UNITED__NOTTINGHAM_FOREST_FC,363,Man United,Nott'm Forest,M Salisbury,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRENTFORD_FC__CRYSTAL_PALACE,364,Brentford,Crystal Palace,S Barrott,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_EVERTON_FC__SUNDERLAND_AFC,365,Everton,Sunderland,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LEEDS_UNITED_FC__BRIGHTON_AND_HOVE_ALBION,366,Leeds,Brighton,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WOLVERHAMPTON_WANDERERS__FULHAM_FC,367,Wolves,Fulham,T Kirk,1,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NEWCASTLE_UNITED__WEST_HAM_UNITED,368,Newcastle,West Ham,J Gillett,2,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_ARSENAL_FC__BURNLEY_FC,369,Arsenal,Burnley,P Tierney,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_AFC_BOURNEMOUTH__MANCHESTER_CITY,370,Bournemouth,Man City,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CHELSEA_FC__TOTTENHAM_HOTSPUR,371,Chelsea,Tottenham,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_SUNDERLAND_AFC__CHELSEA_FC,379,Sunderland,Chelsea,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_UNITED,372,Brighton,Man United,S Barrott,0,2,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_CRYSTAL_PALACE__ARSENAL_FC,374,Crystal Palace,Arsenal,F Hallam,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_BURNLEY_FC__WOLVERHAMPTON_WANDERERS,373,Burnley,Wolves,A Kitchen,0,1,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_FULHAM_FC__NEWCASTLE_UNITED,375,Fulham,Newcastle,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_LIVERPOOL_FC__BRENTFORD_FC,376,Liverpool,Brentford,D England,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_MANCHESTER_CITY__ASTON_VILLA,377,Man City,Aston Villa,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_NOTTINGHAM_FOREST_FC__AFC_BOURNEMOUTH,378,Nott'm Forest,Bournemouth,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_TOTTENHAM_HOTSPUR__EVERTON_FC,380,Tottenham,Everton,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv
+ENG_PL_2025_WEST_HAM_UNITED__LEEDS_UNITED_FC,381,West Ham,Leeds,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2526/E0.csv

@@ -1,0 +1,211 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Domains\Simulation;
+
+use App\Domains\Backtesting\Metrics;
+use App\Domains\Subscription\Exceptions\EntitlementException;
+use App\Domains\Subscription\Services\EntitlementService;
+use App\Models\User;
+use App\Shared\Http\ApiResponse as Api;
+use Illuminate\Database\RecordNotFoundException;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Str;
+use Illuminate\Validation\ValidationException;
+use Symfony\Component\HttpKernel\Exception\HttpException;
+
+final class LabController
+{
+    public function __construct(private Ledger $ledger, private TicketService $tickets, private Fixtures $fixtures, private EntitlementService $plans) {}
+
+    public function matches(): JsonResponse
+    {
+        return Api::success($this->fixtures->upcoming());
+    }
+
+    /** @return list<object> */
+    private function portfolios(User $user): array
+    {
+        return Account::owned($user, 'portfolios')->orderBy('id')->get(['uuid', 'name', 'currency', 'initial_capital', 'available_balance'])->all();
+    }
+
+    public function index(Request $r): JsonResponse
+    {
+        return Api::success($this->portfolios($r->user()));
+    }
+
+    public function portfolio(Request $r, string $uuid): JsonResponse
+    {
+        $p = Account::owned($r->user(), 'portfolios')->where('uuid', $uuid)->firstOrFail();
+        $bets = DB::table('tickets as t')->join('ticket_settlements as s', 's.ticket_id', '=', 't.id')
+            ->where('t.portfolio_id', $p->id)->orderBy('s.id')->get(['s.status', 's.payout', 't.stake'])
+            ->map(fn (object $bet) => ['status' => $bet->status, 'stake' => (string) $bet->stake, 'payout' => (string) $bet->payout])->all();
+        unset($p->id,$p->user_id);
+
+        return Api::success(['portfolio' => $p, 'metrics' => Metrics::summarize($bets, (string) $p->initial_capital)]);
+    }
+
+    public function preview(Request $r): JsonResponse
+    {
+        $values = $r->validate(Staking::rules() + ['portfolio_id' => 'required|uuid', 'odds' => ['required', 'string', 'regex:/^\d{1,6}(\.\d{1,4})?$/', 'numeric', 'gt:1']]);
+        $p = Account::owned($r->user(), 'portfolios')->where('uuid', $values['portfolio_id'])->firstOrFail();
+        $balance = (string) $p->available_balance;
+
+        return Api::success(['method' => $values['method'], 'available_balance' => $balance, 'suggested_stake' => Staking::calculate($values, $balance, $values['odds'])]);
+    }
+
+    public function create(Request $r): JsonResponse
+    {
+        $data = $r->validate(['name' => 'required|string|max:80', 'currency' => 'required|in:EUR,USD,XAF', 'initial_capital' => ['required', 'string', 'regex:/^\d{1,9}(\.\d{1,2})?$/', 'numeric', 'gt:0', 'max:100000000']]);
+        $u = $r->user();
+
+        return Account::locked($u, function () use ($data, $u): JsonResponse {
+            $this->plans->assertQuota($u, 'max_portfolios', Account::owned($u, 'portfolios')->count());
+            $uuid = (string) Str::uuid();
+            $id = DB::table('portfolios')->insertGetId($data + ['uuid' => $uuid, 'user_id' => $u->id]);
+            $this->ledger->post($id, 'initial_capital', $data['initial_capital']);
+
+            return Api::success(['uuid' => $uuid] + $data, 201);
+        });
+    }
+
+    public function transactions(Request $r, string $uuid): JsonResponse
+    {
+        $p = Account::owned($r->user(), 'portfolios')->where('uuid', $uuid)->firstOrFail();
+
+        return Api::success(DB::table('portfolio_transactions')->where('portfolio_id', $p->id)->orderByDesc('id')->simplePaginate(50, ['uuid', 'type', 'amount', 'balance_after', 'created_at']));
+    }
+
+    public function training(Request $r, TrainingArchive $archive): JsonResponse
+    {
+        $filters = $r->validate(['competition' => 'required|string|max:60', 'season' => 'required|string|max:9']);
+
+        return Api::success($archive->fixtures($filters['competition'], $filters['season']));
+    }
+
+    public function history(Request $r): JsonResponse
+    {
+        $range = $r->validate([
+            'from' => 'sometimes|date_format:Y-m-d H:i:s',
+            'until' => 'sometimes|date_format:Y-m-d H:i:s',
+            'page' => 'sometimes|integer|min:1',
+            'simulation_id' => $r->input('simulation_id') === 'unassigned' ? 'in:unassigned' : 'sometimes|uuid',
+        ]);
+        $tickets = $this->tickets->list($r->user());
+        if (isset($range['from'])) {
+            $tickets->where('tickets.created_at', '>=', $range['from']);
+        }
+        if (isset($range['until'])) {
+            $tickets->where('tickets.created_at', '<', $range['until']);
+        }
+
+        $simulations = (clone $tickets)->reorder()
+            ->select('tickets.simulation_id')
+            ->selectRaw('MIN(tickets.created_at) AS started_at, COUNT(*) AS ticket_count')
+            ->groupBy('tickets.simulation_id')
+            ->orderByDesc('started_at')
+            ->orderByRaw('MAX(tickets.id) DESC')
+            ->get();
+
+        if (($range['simulation_id'] ?? null) === 'unassigned') {
+            $tickets->whereNull('tickets.simulation_id');
+        } elseif (isset($range['simulation_id'])) {
+            $tickets->where('tickets.simulation_id', $range['simulation_id']);
+        }
+
+        return Api::success($tickets->paginate(25)->toArray() + ['simulations' => $simulations]);
+    }
+
+    public function show(Request $r, string $uuid): JsonResponse
+    {
+        return Api::success($this->tickets->detail($r->user(), $uuid));
+    }
+
+    public function draft(Request $r): JsonResponse
+    {
+        return Api::success(['uuid' => $this->tickets->draft($r->user(), $r->all())], 201);
+    }
+
+    public function confirm(Request $r, string $uuid): JsonResponse
+    {
+        return Api::success($this->tickets->validate($r->user(), $uuid, Account::key($r)));
+    }
+
+    public function cancel(Request $r, string $uuid): JsonResponse
+    {
+        $t = Account::owned($r->user(), 'tickets')->where('uuid', $uuid)->firstOrFail();
+        $this->tickets->settle($t->id, $r->user());
+
+        return $this->show($r, $uuid);
+    }
+
+    public function pull(Request $r): JsonResponse
+    {
+        $u = $r->user();
+
+        return Api::success(['portfolios' => $this->portfolios($u), 'tickets' => $this->tickets->list($u)->limit(50)->get(), 'matches' => $this->fixtures->upcoming(), 'verified' => (bool) $u->email_verified_at, 'features' => $this->plans->getFeatureMap($u), 'strategies' => Account::owned($u, 'strategies')->get(['uuid', 'name', 'rules']), 'backtests' => Account::owned($u, 'backtests')->latest('id')->limit(20)->get(['uuid', 'status', 'created_at'])]);
+    }
+
+    public function sync(Request $r): JsonResponse
+    {
+        Account::key($r);
+        $items = $r->validate(['mutations' => 'required|array|list|min:1|max:50', 'mutations.*.client_mutation_id' => 'required|uuid|distinct'])['mutations'];
+
+        $this->tickets->prepareArchive($r->input('mutations'));
+
+        return Account::locked($r->user(), function () use ($r, $items): JsonResponse {
+            $out = [];
+            $simulationId = (string) Str::uuid();
+            $scores = [];
+            $pending = [];
+            foreach ($items as $i => $item) {
+                $key = $item['client_mutation_id'];
+                try {
+                    $input = $r->input("mutations.$i");
+                    if (($input['instant'] ?? false) === true) {
+                        $ticket = $this->tickets->validate($r->user(), null, $key, $input, $scores, $simulationId);
+                        if ($ticket->status === 'validated' && isset(json_decode($ticket->selections, true)[0]['verdict'])) {
+                            $pending[$i] = $ticket->uuid;
+                        }
+                    } else {
+                        $ticket = $this->tickets->validate($r->user(), null, $key, $input, simulationId: $simulationId);
+                    }
+                    $out[] = ['client_mutation_id' => $key, 'status' => 'accepted', 'ticket' => $ticket];
+                } catch (ValidationException|EntitlementException|HttpException|RecordNotFoundException $e) {
+                    $out[] = ['client_mutation_id' => $key, 'status' => $e->getMessage() === 'expired' ? 'expired' : 'rejected', 'message' => $e instanceof RecordNotFoundException ? 'Portefeuille introuvable' : $e->getMessage()];
+                }
+            }
+
+            foreach ($pending as $i => $uuid) {
+                $id = Account::owned($r->user(), 'tickets')->where('uuid', $uuid)->value('id');
+                $this->tickets->settle($id);
+                $out[$i]['ticket'] = $this->tickets->detail($r->user(), $uuid);
+            }
+
+            return Api::success(['results' => $out]);
+        });
+    }
+
+    public function send(Request $r): JsonResponse
+    {
+        if (! $r->user()->hasVerifiedEmail()) {
+            $r->user()->sendEmailVerificationNotification();
+        }
+
+        return Api::success(['sent' => true]);
+    }
+
+    public function verify(string $id, string $hash): JsonResponse
+    {
+        $u = User::findOrFail($id);
+        abort_unless(hash_equals(sha1($u->getEmailForVerification()), $hash), 403);
+        if (! $u->hasVerifiedEmail()) {
+            $u->markEmailAsVerified();
+        }
+
+        return Api::success(['message' => 'Adresse confirmée. Retournez dans BETLAB et actualisez.']);
+    }
+}

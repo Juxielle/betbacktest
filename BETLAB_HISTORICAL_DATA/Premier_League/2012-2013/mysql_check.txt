@@ -1,0 +1,19 @@
+MySQL 8.0.46 · lignes importées
+collection_report	1
+competitions	1
+football_data_details	380
+match_sources	380
+matches	380
+matches_without_odds	0
+matches_without_results	0
+missing_data	22
+odds	12534
+odds_aggregates	2660
+rounds	38
+seasons	1
+source_manifest	5
+statistics	2280
+teams	20
+
+matchs distincts / cotes distinctes / mi-temps NULL dans le socle / min / max
+380	12534	35	1.1200000	26.1800000

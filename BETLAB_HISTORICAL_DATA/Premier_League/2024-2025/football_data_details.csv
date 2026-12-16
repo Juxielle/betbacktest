@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ENG_PL_2024_MANCHESTER_UNITED__FULHAM_FC,2,Man United,Fulham,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__LIVERPOOL_FC,3,Ipswich,Liverpool,T Robinson,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__WOLVERHAMPTON_WANDERERS,4,Arsenal,Wolves,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__BRIGHTON_AND_HOVE_ALBION,5,Everton,Brighton,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__SOUTHAMPTON_FC,6,Newcastle,Southampton,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__AFC_BOURNEMOUTH,7,Nott'm Forest,Bournemouth,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__ASTON_VILLA,8,West Ham,Aston Villa,T Harrington,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__CRYSTAL_PALACE,9,Brentford,Crystal Palace,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__MANCHESTER_CITY,10,Chelsea,Man City,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__TOTTENHAM_HOTSPUR,11,Leicester,Tottenham,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_UNITED,12,Brighton,Man United,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__WEST_HAM_UNITED,13,Crystal Palace,West Ham,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__LEICESTER_CITY,14,Fulham,Leicester,D Bond,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__IPSWICH_TOWN_FC,15,Man City,Ipswich,M Salisbury,3,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__NOTTINGHAM_FOREST_FC,16,Southampton,Nott'm Forest,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__EVERTON_FC,17,Tottenham,Everton,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__ARSENAL_FC,18,Aston Villa,Arsenal,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__NEWCASTLE_UNITED,19,Bournemouth,Newcastle,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__CHELSEA_FC,20,Wolves,Chelsea,D England,2,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__BRENTFORD_FC,21,Liverpool,Brentford,S Attwell,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__BRIGHTON_AND_HOVE_ALBION,22,Arsenal,Brighton,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__SOUTHAMPTON_FC,23,Brentford,Southampton,J Smith,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__AFC_BOURNEMOUTH,24,Everton,Bournemouth,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__FULHAM_FC,25,Ipswich,Fulham,L Smith,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__ASTON_VILLA,26,Leicester,Aston Villa,D Coote,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__WOLVERHAMPTON_WANDERERS,27,Nott'm Forest,Wolves,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__MANCHESTER_CITY,28,West Ham,Man City,M Oliver,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__CRYSTAL_PALACE,29,Chelsea,Crystal Palace,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__TOTTENHAM_HOTSPUR,30,Newcastle,Tottenham,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__LIVERPOOL_FC,31,Man United,Liverpool,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__MANCHESTER_UNITED,32,Southampton,Man United,S Attwell,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__IPSWICH_TOWN_FC,33,Brighton,Ipswich,S Barrott,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__LEICESTER_CITY,34,Crystal Palace,Leicester,T Harrington,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__WEST_HAM_UNITED,35,Fulham,West Ham,T Robinson,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__NOTTINGHAM_FOREST_FC,36,Liverpool,Nott'm Forest,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__BRENTFORD_FC,37,Man City,Brentford,D Bond,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__EVERTON_FC,38,Aston Villa,Everton,C Pawson,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__CHELSEA_FC,39,Bournemouth,Chelsea,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__ARSENAL_FC,40,Tottenham,Arsenal,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__NEWCASTLE_UNITED,41,Wolves,Newcastle,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__CHELSEA_FC,42,West Ham,Chelsea,S Barrott,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__WOLVERHAMPTON_WANDERERS,43,Aston Villa,Wolves,T Robinson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__NEWCASTLE_UNITED,44,Fulham,Newcastle,P Bankes,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__EVERTON_FC,45,Leicester,Everton,D England,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__AFC_BOURNEMOUTH,46,Liverpool,Bournemouth,T Harrington,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__IPSWICH_TOWN_FC,47,Southampton,Ipswich,S Allison,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__BRENTFORD_FC,48,Tottenham,Brentford,J Brooks,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__MANCHESTER_UNITED,49,Crystal Palace,Man United,D Coote,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__NOTTINGHAM_FOREST_FC,50,Brighton,Nott'm Forest,R Jones,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__ARSENAL_FC,51,Man City,Arsenal,M Oliver,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__MANCHESTER_CITY,52,Newcastle,Man City,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__LEICESTER_CITY,53,Arsenal,Leicester,S Barrott,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__WEST_HAM_UNITED,54,Brentford,West Ham,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__BRIGHTON_AND_HOVE_ALBION,55,Chelsea,Brighton,P Bankes,4,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__CRYSTAL_PALACE,56,Everton,Crystal Palace,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__FULHAM_FC,57,Nott'm Forest,Fulham,J Smith,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__LIVERPOOL_FC,58,Wolves,Liverpool,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__ASTON_VILLA,59,Ipswich,Aston Villa,S Attwell,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__TOTTENHAM_HOTSPUR,60,Man United,Tottenham,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__SOUTHAMPTON_FC,61,Bournemouth,Southampton,M Oliver,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__LIVERPOOL_FC,62,Crystal Palace,Liverpool,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__SOUTHAMPTON_FC,63,Arsenal,Southampton,T Harrington,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__WOLVERHAMPTON_WANDERERS,64,Brentford,Wolves,A Madley,4,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__AFC_BOURNEMOUTH,65,Leicester,Bournemouth,D Bond,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__FULHAM_FC,66,Man City,Fulham,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__IPSWICH_TOWN_FC,67,West Ham,Ipswich,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__NEWCASTLE_UNITED,68,Everton,Newcastle,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__MANCHESTER_UNITED,69,Aston Villa,Man United,R Jones,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__NOTTINGHAM_FOREST_FC,70,Chelsea,Nott'm Forest,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__TOTTENHAM_HOTSPUR,71,Brighton,Tottenham,D Coote,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__WEST_HAM_UNITED,72,Tottenham,West Ham,A Madley,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__ASTON_VILLA,73,Fulham,Aston Villa,D England,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__EVERTON_FC,74,Ipswich,Everton,M Oliver,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__BRENTFORD_FC,75,Man United,Brentford,S Barrott,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__BRIGHTON_AND_HOVE_ALBION,76,Newcastle,Brighton,P Bankes,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__LEICESTER_CITY,77,Southampton,Leicester,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__ARSENAL_FC,78,Bournemouth,Arsenal,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__MANCHESTER_CITY,79,Wolves,Man City,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__CHELSEA_FC,80,Liverpool,Chelsea,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__CRYSTAL_PALACE,81,Nott'm Forest,Crystal Palace,T Robinson,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__NOTTINGHAM_FOREST_FC,82,Leicester,Nott'm Forest,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__AFC_BOURNEMOUTH,83,Aston Villa,Bournemouth,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__IPSWICH_TOWN_FC,84,Brentford,Ipswich,L Smith,2,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__WOLVERHAMPTON_WANDERERS,85,Brighton,Wolves,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__SOUTHAMPTON_FC,86,Man City,Southampton,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__FULHAM_FC,87,Everton,Fulham,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__NEWCASTLE_UNITED,88,Chelsea,Newcastle,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__TOTTENHAM_HOTSPUR,89,Crystal Palace,Tottenham,D Bond,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__MANCHESTER_UNITED,90,West Ham,Man United,D Coote,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__LIVERPOOL_FC,91,Arsenal,Liverpool,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__ARSENAL_FC,92,Newcastle,Arsenal,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__MANCHESTER_CITY,93,Bournemouth,Man City,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__LEICESTER_CITY,94,Ipswich,Leicester,T Robinson,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__BRIGHTON_AND_HOVE_ALBION,95,Liverpool,Brighton,T Harrington,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__WEST_HAM_UNITED,96,Nott'm Forest,West Ham,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__EVERTON_FC,97,Southampton,Everton,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__CRYSTAL_PALACE,98,Wolves,Crystal Palace,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__ASTON_VILLA,99,Tottenham,Aston Villa,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__CHELSEA_FC,100,Man United,Chelsea,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__BRENTFORD_FC,101,Fulham,Brentford,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__AFC_BOURNEMOUTH,102,Brentford,Bournemouth,D Bond,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__FULHAM_FC,103,Crystal Palace,Fulham,M Salisbury,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__EVERTON_FC,104,West Ham,Everton,S Attwell,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__SOUTHAMPTON_FC,105,Wolves,Southampton,T Bramall,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__MANCHESTER_CITY,106,Brighton,Man City,S Barrott,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__ASTON_VILLA,107,Liverpool,Aston Villa,D Coote,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__LEICESTER_CITY,108,Man United,Leicester,P Bankes,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__NEWCASTLE_UNITED,109,Nott'm Forest,Newcastle,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__IPSWICH_TOWN_FC,110,Tottenham,Ipswich,D England,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__ARSENAL_FC,111,Chelsea,Arsenal,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__CHELSEA_FC,112,Leicester,Chelsea,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__BRIGHTON_AND_HOVE_ALBION,115,Bournemouth,Brighton,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__NOTTINGHAM_FOREST_FC,113,Arsenal,Nott'm Forest,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__CRYSTAL_PALACE,114,Aston Villa,Crystal Palace,T Robinson,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__BRENTFORD_FC,116,Everton,Brentford,C Kavanagh,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__WOLVERHAMPTON_WANDERERS,117,Fulham,Wolves,R Jones,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__TOTTENHAM_HOTSPUR,118,Man City,Tottenham,J Brooks,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__LIVERPOOL_FC,119,Southampton,Liverpool,S Barrott,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__MANCHESTER_UNITED,120,Ipswich,Man United,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__WEST_HAM_UNITED,121,Newcastle,West Ham,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__SOUTHAMPTON_FC,122,Brighton,Southampton,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__LEICESTER_CITY,123,Brentford,Leicester,M Oliver,3,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__NEWCASTLE_UNITED,124,Crystal Palace,Newcastle,D England,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__IPSWICH_TOWN_FC,125,Nott'm Forest,Ipswich,T Harrington,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__AFC_BOURNEMOUTH,126,Wolves,Bournemouth,P Bankes,1,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__ARSENAL_FC,127,West Ham,Arsenal,A Taylor,2,5,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__ASTON_VILLA,128,Chelsea,Aston Villa,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__EVERTON_FC,129,Man United,Everton,J Brooks,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__FULHAM_FC,130,Tottenham,Fulham,D Bond,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__MANCHESTER_CITY,131,Liverpool,Man City,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__CRYSTAL_PALACE,132,Ipswich,Crystal Palace,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__WEST_HAM_UNITED,133,Leicester,West Ham,J Smith,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__WOLVERHAMPTON_WANDERERS,134,Everton,Wolves,M Salisbury,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__NOTTINGHAM_FOREST_FC,135,Man City,Nott'm Forest,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__LIVERPOOL_FC,136,Newcastle,Liverpool,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__CHELSEA_FC,137,Southampton,Chelsea,T Harrington,1,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__MANCHESTER_UNITED,138,Arsenal,Man United,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__BRENTFORD_FC,139,Aston Villa,Brentford,L Smith,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__BRIGHTON_AND_HOVE_ALBION,140,Fulham,Brighton,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__TOTTENHAM_HOTSPUR,141,Bournemouth,Tottenham,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__SOUTHAMPTON_FC,142,Aston Villa,Southampton,D Bond,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__NEWCASTLE_UNITED,143,Brentford,Newcastle,T Robinson,2,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__MANCHESTER_CITY,144,Crystal Palace,Man City,R Jones,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__NOTTINGHAM_FOREST_FC,145,Man United,Nott'm Forest,D England,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__ARSENAL_FC,146,Fulham,Arsenal,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__AFC_BOURNEMOUTH,147,Ipswich,Bournemouth,M Salisbury,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__BRIGHTON_AND_HOVE_ALBION,148,Leicester,Brighton,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__CHELSEA_FC,149,Tottenham,Chelsea,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__WOLVERHAMPTON_WANDERERS,150,West Ham,Wolves,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__EVERTON_FC,151,Arsenal,Everton,C Pawson,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__FULHAM_FC,152,Liverpool,Fulham,T Harrington,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__LEICESTER_CITY,153,Newcastle,Leicester,T Bramall,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__IPSWICH_TOWN_FC,154,Wolves,Ipswich,S Hooper,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__ASTON_VILLA,155,Nott'm Forest,Aston Villa,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__CRYSTAL_PALACE,156,Brighton,Crystal Palace,M Oliver,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__MANCHESTER_UNITED,157,Man City,Man United,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__BRENTFORD_FC,158,Chelsea,Brentford,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__TOTTENHAM_HOTSPUR,159,Southampton,Tottenham,D England,0,5,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__WEST_HAM_UNITED,160,Bournemouth,West Ham,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__MANCHESTER_CITY,161,Aston Villa,Man City,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__NOTTINGHAM_FOREST_FC,162,Brentford,Nott'm Forest,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__NEWCASTLE_UNITED,163,Ipswich,Newcastle,S Attwell,0,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__BRIGHTON_AND_HOVE_ALBION,164,West Ham,Brighton,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__ARSENAL_FC,165,Crystal Palace,Arsenal,S Hooper,1,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__CHELSEA_FC,166,Everton,Chelsea,C Kavanagh,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__SOUTHAMPTON_FC,167,Fulham,Southampton,T Robinson,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__WOLVERHAMPTON_WANDERERS,168,Leicester,Wolves,A Taylor,0,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__AFC_BOURNEMOUTH,169,Man United,Bournemouth,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__LIVERPOOL_FC,170,Tottenham,Liverpool,S Barrott,1,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__EVERTON_FC,171,Man City,Everton,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__CRYSTAL_PALACE,172,Bournemouth,Crystal Palace,T Bramall,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__FULHAM_FC,173,Chelsea,Fulham,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__ASTON_VILLA,174,Newcastle,Aston Villa,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__TOTTENHAM_HOTSPUR,175,Nott'm Forest,Tottenham,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__WEST_HAM_UNITED,176,Southampton,West Ham,L Smith,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__MANCHESTER_UNITED,177,Wolves,Man United,T Harrington,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__LEICESTER_CITY,178,Liverpool,Leicester,D Bond,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__BRENTFORD_FC,179,Brighton,Brentford,A Madley,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__IPSWICH_TOWN_FC,180,Arsenal,Ipswich,D England,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__MANCHESTER_CITY,181,Leicester,Man City,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__SOUTHAMPTON_FC,182,Crystal Palace,Southampton,M Salisbury,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__NOTTINGHAM_FOREST_FC,183,Everton,Nott'm Forest,T Harrington,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__AFC_BOURNEMOUTH,184,Fulham,Bournemouth,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__WOLVERHAMPTON_WANDERERS,185,Tottenham,Wolves,C Kavanagh,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__LIVERPOOL_FC,186,West Ham,Liverpool,A Taylor,0,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__BRIGHTON_AND_HOVE_ALBION,187,Aston Villa,Brighton,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__CHELSEA_FC,188,Ipswich,Chelsea,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__NEWCASTLE_UNITED,189,Man United,Newcastle,S Hooper,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__ARSENAL_FC,190,Brentford,Arsenal,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__NEWCASTLE_UNITED,191,Tottenham,Newcastle,A Madley,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__BRENTFORD_FC,196,Southampton,Brentford,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__CHELSEA_FC,194,Crystal Palace,Chelsea,T Robinson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__EVERTON_FC,193,Bournemouth,Everton,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__LEICESTER_CITY,192,Aston Villa,Leicester,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__WEST_HAM_UNITED,195,Man City,West Ham,M Salisbury,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__ARSENAL_FC,197,Brighton,Arsenal,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__IPSWICH_TOWN_FC,198,Fulham,Ipswich,D Bond,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__MANCHESTER_UNITED,199,Liverpool,Man United,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__NOTTINGHAM_FOREST_FC,200,Wolves,Nott'm Forest,P Bankes,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__FULHAM_FC,203,West Ham,Fulham,C Pawson,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__MANCHESTER_CITY,201,Brentford,Man City,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__AFC_BOURNEMOUTH,202,Chelsea,Bournemouth,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__LIVERPOOL_FC,204,Nott'm Forest,Liverpool,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__ASTON_VILLA,205,Everton,Aston Villa,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__CRYSTAL_PALACE,206,Leicester,Crystal Palace,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__WOLVERHAMPTON_WANDERERS,207,Newcastle,Wolves,D England,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__TOTTENHAM_HOTSPUR,208,Arsenal,Tottenham,S Hooper,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__BRIGHTON_AND_HOVE_ALBION,209,Ipswich,Brighton,T Harrington,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__SOUTHAMPTON_FC,210,Man United,Southampton,J Brooks,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__AFC_BOURNEMOUTH,211,Newcastle,Bournemouth,S Attwell,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__CRYSTAL_PALACE,214,West Ham,Crystal Palace,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__FULHAM_FC,213,Leicester,Fulham,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__LIVERPOOL_FC,212,Brentford,Liverpool,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__ASTON_VILLA,215,Arsenal,Aston Villa,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__BRIGHTON_AND_HOVE_ALBION,217,Man United,Brighton,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__SOUTHAMPTON_FC,218,Nott'm Forest,Southampton,A Taylor,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__TOTTENHAM_HOTSPUR,216,Everton,Tottenham,D England,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__MANCHESTER_CITY,219,Ipswich,Man City,S Barrott,0,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__WOLVERHAMPTON_WANDERERS,220,Chelsea,Wolves,S Hooper,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__IPSWICH_TOWN_FC,223,Liverpool,Ipswich,M Salisbury,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__ARSENAL_FC,225,Wolves,Arsenal,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__EVERTON_FC,222,Brighton,Everton,T Robinson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__NEWCASTLE_UNITED,224,Southampton,Newcastle,S Barrott,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__NOTTINGHAM_FOREST_FC,221,Bournemouth,Nott'm Forest,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__CHELSEA_FC,226,Man City,Chelsea,J Brooks,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__BRENTFORD_FC,227,Crystal Palace,Brentford,T Harrington,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__LEICESTER_CITY,228,Tottenham,Leicester,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__WEST_HAM_UNITED,229,Aston Villa,West Ham,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__MANCHESTER_UNITED,230,Fulham,Man United,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__BRIGHTON_AND_HOVE_ALBION,231,Nott'm Forest,Brighton,S Hooper,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__FULHAM_FC,235,Newcastle,Fulham,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__LEICESTER_CITY,233,Everton,Leicester,D Bond,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__LIVERPOOL_FC,232,Bournemouth,Liverpool,D England,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__SOUTHAMPTON_FC,234,Ipswich,Southampton,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__ASTON_VILLA,236,Wolves,Aston Villa,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__CRYSTAL_PALACE,238,Man United,Crystal Palace,J Brooks,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__TOTTENHAM_HOTSPUR,237,Brentford,Tottenham,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__MANCHESTER_CITY,239,Arsenal,Man City,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__WEST_HAM_UNITED,240,Chelsea,West Ham,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__LIVERPOOL_FC,241,Everton,Liverpool,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__CHELSEA_FC,242,Brighton,Chelsea,K Kavanagh,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__ARSENAL_FC,243,Leicester,Arsenal,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__AFC_BOURNEMOUTH,247,Southampton,Bournemouth,J Gillett,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__BRENTFORD_FC,248,West Ham,Brentford,D England,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__IPSWICH_TOWN_FC,244,Aston Villa,Ipswich,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__NEWCASTLE_UNITED,246,Man City,Newcastle,A Madley,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__NOTTINGHAM_FOREST_FC,245,Fulham,Nott'm Forest,T Bramall,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__EVERTON_FC,249,Crystal Palace,Everton,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__WOLVERHAMPTON_WANDERERS,250,Liverpool,Wolves,S Hooper,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__MANCHESTER_UNITED,251,Tottenham,Man United,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__LIVERPOOL_FC,252,Aston Villa,Liverpool,C Pawson,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__BRENTFORD_FC,253,Leicester,Brentford,T Harrington,0,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__MANCHESTER_UNITED,254,Everton,Man United,A Madley,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__TOTTENHAM_HOTSPUR,258,Ipswich,Tottenham,T Robinson,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__CRYSTAL_PALACE,257,Fulham,Crystal Palace,R Jones,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__WEST_HAM_UNITED,255,Arsenal,West Ham,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__WOLVERHAMPTON_WANDERERS,256,Bournemouth,Wolves,M Salisbury,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__BRIGHTON_AND_HOVE_ALBION,259,Southampton,Brighton,D Bond,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__CHELSEA_FC,260,Aston Villa,Chelsea,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__NOTTINGHAM_FOREST_FC,261,Newcastle,Nott'm Forest,J Gillett,4,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__LIVERPOOL_FC,262,Man City,Liverpool,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__AFC_BOURNEMOUTH,263,Brighton,Bournemouth,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__ASTON_VILLA,264,Crystal Palace,Aston Villa,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__FULHAM_FC,265,Wolves,Fulham,P Bankes,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__SOUTHAMPTON_FC,266,Chelsea,Southampton,T Bramall,3,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__ARSENAL_FC,269,Nott'm Forest,Arsenal,A Madley,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__EVERTON_FC,267,Brentford,Everton,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__MANCHESTER_CITY,270,Tottenham,Man City,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__IPSWICH_TOWN_FC,268,Man United,Ipswich,D England,2,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__NEWCASTLE_UNITED,271,Liverpool,Newcastle,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__LEICESTER_CITY,272,West Ham,Leicester,S Attwell,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__MANCHESTER_CITY,273,Nott'm Forest,Man City,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__FULHAM_FC,274,Brighton,Fulham,S Barrott,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__IPSWICH_TOWN_FC,275,Crystal Palace,Ipswich,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__SOUTHAMPTON_FC,276,Liverpool,Southampton,L Smith,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__ASTON_VILLA,277,Brentford,Aston Villa,J Gillett,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__EVERTON_FC,278,Wolves,Everton,S Attwell,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__AFC_BOURNEMOUTH,280,Tottenham,Bournemouth,J Brooks,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__LEICESTER_CITY,279,Chelsea,Leicester,T Robinson,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__ARSENAL_FC,281,Man United,Arsenal,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__NEWCASTLE_UNITED,282,West Ham,Newcastle,M Salisbury,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__WEST_HAM_UNITED,283,Everton,West Ham,D Bond,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__NOTTINGHAM_FOREST_FC,284,Ipswich,Nott'm Forest,M Salisbury,0,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__BRIGHTON_AND_HOVE_ALBION,285,Man City,Brighton,S Hooper,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__WOLVERHAMPTON_WANDERERS,286,Southampton,Wolves,R Jones,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__BRENTFORD_FC,287,Bournemouth,Brentford,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__CHELSEA_FC,288,Arsenal,Chelsea,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__TOTTENHAM_HOTSPUR,289,Fulham,Tottenham,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__MANCHESTER_UNITED,290,Leicester,Man United,T Bramall,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__FULHAM_FC,291,Arsenal,Fulham,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__WEST_HAM_UNITED,292,Wolves,West Ham,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__MANCHESTER_UNITED,293,Nott'm Forest,Man United,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__IPSWICH_TOWN_FC,294,Bournemouth,Ipswich,R Jones,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__ASTON_VILLA,295,Brighton,Aston Villa,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__LEICESTER_CITY,296,Man City,Leicester,D England,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__BRENTFORD_FC,297,Newcastle,Brentford,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__CRYSTAL_PALACE,298,Southampton,Crystal Palace,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__EVERTON_FC,299,Liverpool,Everton,S Barrott,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__TOTTENHAM_HOTSPUR,300,Chelsea,Tottenham,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__ARSENAL_FC,301,Everton,Arsenal,D England,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__BRIGHTON_AND_HOVE_ALBION,302,Crystal Palace,Brighton,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__WOLVERHAMPTON_WANDERERS,303,Ipswich,Wolves,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__AFC_BOURNEMOUTH,304,West Ham,Bournemouth,T Robinson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__NOTTINGHAM_FOREST_FC,305,Aston Villa,Nott'm Forest,S Hooper,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__CHELSEA_FC,306,Brentford,Chelsea,M Oliver,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__LIVERPOOL_FC,307,Fulham,Liverpool,C Kavanagh,3,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__SOUTHAMPTON_FC,308,Tottenham,Southampton,M Salisbury,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__MANCHESTER_CITY,309,Man United,Man City,J Brooks,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__NEWCASTLE_UNITED,310,Leicester,Newcastle,R Jones,0,3,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__CRYSTAL_PALACE,311,Man City,Crystal Palace,J Gillett,2,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__LEICESTER_CITY,312,Brighton,Leicester,D Bond,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__EVERTON_FC,313,Nott'm Forest,Everton,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__ASTON_VILLA,314,Southampton,Aston Villa,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__BRENTFORD_FC,315,Arsenal,Brentford,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__IPSWICH_TOWN_FC,316,Chelsea,Ipswich,S Attwell,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__WEST_HAM_UNITED,317,Liverpool,West Ham,A Madley,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__TOTTENHAM_HOTSPUR,318,Wolves,Tottenham,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__MANCHESTER_UNITED,319,Newcastle,Man United,C Kavanagh,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__FULHAM_FC,320,Bournemouth,Fulham,O Oliver,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__CRYSTAL_PALACE,321,Newcastle,Crystal Palace,D England,4,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__BRIGHTON_AND_HOVE_ALBION,322,Brentford,Brighton,T Robinson,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__AFC_BOURNEMOUTH,323,Crystal Palace,Bournemouth,S Barrott,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__MANCHESTER_CITY,324,Everton,Man City,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__SOUTHAMPTON_FC,325,West Ham,Southampton,A Kitchen,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__NEWCASTLE_UNITED,326,Aston Villa,Newcastle,J Gillett,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__CHELSEA_FC,327,Fulham,Chelsea,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__ARSENAL_FC,328,Ipswich,Arsenal,C Kavanagh,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__WOLVERHAMPTON_WANDERERS,329,Man United,Wolves,R Jones,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__LIVERPOOL_FC,330,Leicester,Liverpool,S Attwell,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__NOTTINGHAM_FOREST_FC,331,Tottenham,Nott'm Forest,P Bankes,0,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__ASTON_VILLA,332,Man City,Aston Villa,C Pawson,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__CRYSTAL_PALACE,333,Arsenal,Crystal Palace,M Salisbury,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__EVERTON_FC,334,Chelsea,Everton,C Kavanagh,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__WEST_HAM_UNITED,335,Brighton,West Ham,D England,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__IPSWICH_TOWN_FC,336,Newcastle,Ipswich,M Salisbury,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__FULHAM_FC,337,Southampton,Fulham,T Harrington,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__LEICESTER_CITY,338,Wolves,Leicester,S Barrott,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__MANCHESTER_UNITED,339,Bournemouth,Man United,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__TOTTENHAM_HOTSPUR,340,Liverpool,Tottenham,T Bramall,3,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__BRENTFORD_FC,341,Nott'm Forest,Brentford,D England,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__WOLVERHAMPTON_WANDERERS,342,Man City,Wolves,P Bankes,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__FULHAM_FC,343,Aston Villa,Fulham,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__IPSWICH_TOWN_FC,344,Everton,Ipswich,L Smith,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__SOUTHAMPTON_FC,345,Leicester,Southampton,D Webb,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__AFC_BOURNEMOUTH,346,Arsenal,Bournemouth,J Gillett,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__MANCHESTER_UNITED,347,Brentford,Man United,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__NEWCASTLE_UNITED,348,Brighton,Newcastle,C Pawson,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__TOTTENHAM_HOTSPUR,349,West Ham,Tottenham,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__LIVERPOOL_FC,350,Chelsea,Liverpool,S Hooper,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__NOTTINGHAM_FOREST_FC,351,Crystal Palace,Nott'm Forest,A Madley,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__EVERTON_FC,352,Fulham,Everton,M Salisbury,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__BRENTFORD_FC,353,Ipswich,Brentford,S Barrott,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__MANCHESTER_CITY,354,Southampton,Man City,T Robinson,0,0,1,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__BRIGHTON_AND_HOVE_ALBION,355,Wolves,Brighton,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__ASTON_VILLA,356,Bournemouth,Aston Villa,S Attwell,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__CHELSEA_FC,357,Newcastle,Chelsea,J Brooks,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__WEST_HAM_UNITED,358,Man United,West Ham,J Gillett,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__LEICESTER_CITY,359,Nott'm Forest,Leicester,T Harrington,1,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__CRYSTAL_PALACE,360,Tottenham,Crystal Palace,C Kavanagh,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__ARSENAL_FC,361,Liverpool,Arsenal,A Taylor,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ASTON_VILLA__TOTTENHAM_HOTSPUR,362,Aston Villa,Tottenham,P Bankes,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CHELSEA_FC__MANCHESTER_UNITED,363,Chelsea,Man United,C Kavanagh,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_EVERTON_FC__SOUTHAMPTON_FC,364,Everton,Southampton,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WEST_HAM_UNITED__NOTTINGHAM_FOREST_FC,365,West Ham,Nott'm Forest,S Barrott,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRENTFORD_FC__FULHAM_FC,366,Brentford,Fulham,J Gillett,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LEICESTER_CITY__IPSWICH_TOWN_FC,367,Leicester,Ipswich,A Kitchen,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_ARSENAL_FC__NEWCASTLE_UNITED,368,Arsenal,Newcastle,S Hooper,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_BRIGHTON_AND_HOVE_ALBION__LIVERPOOL_FC,369,Brighton,Liverpool,J Brooks,1,2,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_CRYSTAL_PALACE__WOLVERHAMPTON_WANDERERS,370,Crystal Palace,Wolves,D Webb,2,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_CITY__AFC_BOURNEMOUTH,371,Man City,Bournemouth,T Bramall,2,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_AFC_BOURNEMOUTH__LEICESTER_CITY,372,Bournemouth,Leicester,L Smith,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_FULHAM_FC__MANCHESTER_CITY,373,Fulham,Man City,A Madley,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_IPSWICH_TOWN_FC__WEST_HAM_UNITED,374,Ipswich,West Ham,T Robinson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_LIVERPOOL_FC__CRYSTAL_PALACE,375,Liverpool,Crystal Palace,D England,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_MANCHESTER_UNITED__ASTON_VILLA,376,Man United,Aston Villa,T Bramall,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NEWCASTLE_UNITED__EVERTON_FC,377,Newcastle,Everton,T Harrington,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_NOTTINGHAM_FOREST_FC__CHELSEA_FC,378,Nott'm Forest,Chelsea,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_SOUTHAMPTON_FC__ARSENAL_FC,379,Southampton,Arsenal,D Bond,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_TOTTENHAM_HOTSPUR__BRIGHTON_AND_HOVE_ALBION,380,Tottenham,Brighton,R Jones,1,0,0,https://football-data.co.uk/mmz4281/2425/E0.csv
+ENG_PL_2024_WOLVERHAMPTON_WANDERERS__BRENTFORD_FC,381,Wolves,Brentford,C Pawson,0,1,0,https://football-data.co.uk/mmz4281/2425/E0.csv

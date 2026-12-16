@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ENG_PL_2012_ARSENAL_FC__SUNDERLAND_AFC,2,Arsenal,Sunderland,C Foy,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__NORWICH_CITY,3,Fulham,Norwich,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__SWANSEA_CITY,5,QPR,Swansea,L Probert,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__STOKE_CITY,6,Reading,Stoke,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__LIVERPOOL_FC,7,West Brom,Liverpool,P Dowd,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__ASTON_VILLA,8,West Ham,Aston Villa,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__TOTTENHAM_HOTSPUR,4,Newcastle,Tottenham,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__SOUTHAMPTON_FC,9,Man City,Southampton,H Webb,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__CHELSEA_FC,10,Wigan,Chelsea,M Jones,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__MANCHESTER_UNITED,11,Everton,Man United,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__READING_FC,12,Chelsea,Reading,L Mason,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__EVERTON_FC,13,Aston Villa,Everton,M Oliver,0,3,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__FULHAM_FC,15,Man United,Fulham,K Friend,3,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__QUEENS_PARK_RANGERS,16,Norwich,QPR,M Clattenburg,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__WIGAN_ATHLETIC,17,Southampton,Wigan,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__WEST_BROMWICH_ALBION,19,Tottenham,West Brom,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__NEWCASTLE_UNITED,14,Chelsea,Newcastle,P Dowd,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__WEST_HAM_UNITED,18,Swansea,West Ham,M Atkinson,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__MANCHESTER_CITY,20,Liverpool,Man City,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__ARSENAL_FC,21,Stoke,Arsenal,L Mason,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__QUEENS_PARK_RANGERS,22,Man City,QPR,C Foy,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__FULHAM_FC,26,West Ham,Fulham,A Taylor,3,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__SUNDERLAND_AFC,23,Swansea,Sunderland,R East,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__NORWICH_CITY,24,Tottenham,Norwich,M Halsey,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__EVERTON_FC,25,West Brom,Everton,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__STOKE_CITY,27,Wigan,Stoke,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__ARSENAL_FC,28,Liverpool,Arsenal,H Webb,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__ASTON_VILLA,29,Newcastle,Aston Villa,L Probert,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__MANCHESTER_UNITED,30,Southampton,Man United,M Dean,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__WEST_BROMWICH_ALBION,33,Fulham,West Brom,R East,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__WEST_HAM_UNITED,35,Norwich,West Ham,C Foy,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__SOUTHAMPTON_FC,31,Arsenal,Southampton,K Friend,4,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__SWANSEA_CITY,32,Aston Villa,Swansea,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__LIVERPOOL_FC,38,Sunderland,Liverpool,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__WIGAN_ATHLETIC,34,Man United,Wigan,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__CHELSEA_FC,36,QPR,Chelsea,A Marriner,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__MANCHESTER_CITY,37,Stoke,Man City,M Clattenburg,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__TOTTENHAM_HOTSPUR,39,Reading,Tottenham,H Webb,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__NEWCASTLE_UNITED,40,Everton,Newcastle,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__FULHAM_FC,46,Wigan,Fulham,L Probert,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__EVERTON_FC,43,Swansea,Everton,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__STOKE_CITY,41,Chelsea,Stoke,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__ASTON_VILLA,42,Southampton,Aston Villa,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__READING_FC,44,West Brom,Reading,C Foy,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__SUNDERLAND_AFC,45,West Ham,Sunderland,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__MANCHESTER_UNITED,47,Liverpool,Man United,M Halsey,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__NORWICH_CITY,49,Newcastle,Norwich,N Swarbrick,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__ARSENAL_FC,48,Man City,Arsenal,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__QUEENS_PARK_RANGERS,50,Tottenham,QPR,P Dowd,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__SWANSEA_CITY,57,Stoke,Swansea,J Moss,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__CHELSEA_FC,51,Arsenal,Chelsea,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__SOUTHAMPTON_FC,52,Everton,Southampton,L Probert,3,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__MANCHESTER_CITY,53,Fulham,Man City,M Halsey,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__LIVERPOOL_FC,55,Norwich,Liverpool,M Jones,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__NEWCASTLE_UNITED,56,Reading,Newcastle,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__TOTTENHAM_HOTSPUR,54,Man United,Tottenham,C Foy,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__WIGAN_ATHLETIC,58,Sunderland,Wigan,H Webb,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__WEST_BROMWICH_ALBION,59,Aston Villa,West Brom,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__WEST_HAM_UNITED,60,QPR,West Ham,M Clattenburg,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__ARSENAL_FC,65,West Ham,Arsenal,P Dowd,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__SUNDERLAND_AFC,62,Man City,Sunderland,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__NORWICH_CITY,61,Chelsea,Norwich,A Taylor,3,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__READING_FC,63,Swansea,Reading,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__QUEENS_PARK_RANGERS,64,West Brom,QPR,M Jones,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__EVERTON_FC,66,Wigan,Everton,K Friend,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__STOKE_CITY,67,Liverpool,Stoke,L Mason,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__FULHAM_FC,69,Southampton,Fulham,M Clattenburg,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__MANCHESTER_UNITED,68,Newcastle,Man United,H Webb,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__ASTON_VILLA,70,Tottenham,Aston Villa,N Swarbrick,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__ARSENAL_FC,74,Norwich,Arsenal,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__CHELSEA_FC,76,Tottenham,Chelsea,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__ASTON_VILLA,71,Fulham,Aston Villa,C Foy,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__READING_FC,72,Liverpool,Reading,R East,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__STOKE_CITY,73,Man United,Stoke,A Taylor,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__WIGAN_ATHLETIC,75,Swansea,Wigan,M Jones,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__MANCHESTER_CITY,77,West Brom,Man City,M Clattenburg,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__SOUTHAMPTON_FC,78,West Ham,Southampton,N Swarbrick,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__NEWCASTLE_UNITED,80,Sunderland,Newcastle,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__EVERTON_FC,79,QPR,Everton,J Moss,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__SWANSEA_CITY,83,Man City,Swansea,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__NORWICH_CITY,82,Aston Villa,Norwich,P Dowd,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__QUEENS_PARK_RANGERS,81,Arsenal,QPR,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__FULHAM_FC,84,Reading,Fulham,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__SUNDERLAND_AFC,85,Stoke,Sunderland,M Halsey,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__WEST_HAM_UNITED,86,Wigan,West Ham,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__MANCHESTER_UNITED,87,Chelsea,Man United,M Clattenburg,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__LIVERPOOL_FC,88,Everton,Liverpool,A Marriner,2,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__WEST_BROMWICH_ALBION,89,Newcastle,West Brom,C Foy,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__TOTTENHAM_HOTSPUR,90,Southampton,Tottenham,L Mason,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__MANCHESTER_CITY,97,West Ham,Man City,H Webb,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__ARSENAL_FC,92,Man United,Arsenal,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__EVERTON_FC,91,Fulham,Everton,N Swarbrick,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__STOKE_CITY,93,Norwich,Stoke,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__ASTON_VILLA,94,Sunderland,Aston Villa,M Jones,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__CHELSEA_FC,95,Swansea,Chelsea,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__WIGAN_ATHLETIC,96,Tottenham,Wigan,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__READING_FC,99,QPR,Reading,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__NEWCASTLE_UNITED,98,Liverpool,Newcastle,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__SOUTHAMPTON_FC,100,West Brom,Southampton,M Halsey,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__SWANSEA_CITY,105,Southampton,Swansea,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__FULHAM_FC,101,Arsenal,Fulham,P Dowd,2,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__SUNDERLAND_AFC,103,Everton,Sunderland,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__NORWICH_CITY,104,Reading,Norwich,C Foy,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__WEST_BROMWICH_ALBION,107,Wigan,West Brom,N Swarbrick,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__QUEENS_PARK_RANGERS,106,Stoke,QPR,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__MANCHESTER_UNITED,102,Aston Villa,Man United,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__TOTTENHAM_HOTSPUR,109,Man City,Tottenham,M Oliver,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__WEST_HAM_UNITED,110,Newcastle,West Ham,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__LIVERPOOL_FC,108,Chelsea,Liverpool,H Webb,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__WIGAN_ATHLETIC,112,Liverpool,Wigan,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__TOTTENHAM_HOTSPUR,111,Arsenal,Tottenham,H Webb,3,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__CHELSEA_FC,118,West Brom,Chelsea,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__ASTON_VILLA,113,Man City,Aston Villa,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__SWANSEA_CITY,114,Newcastle,Swansea,P Dowd,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__SOUTHAMPTON_FC,116,QPR,Southampton,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__EVERTON_FC,117,Reading,Everton,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__MANCHESTER_UNITED,115,Norwich,Man United,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__SUNDERLAND_AFC,119,Fulham,Sunderland,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__STOKE_CITY,120,West Ham,Stoke,C Foy,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__WEST_BROMWICH_ALBION,125,Sunderland,West Brom,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__NORWICH_CITY,122,Everton,Norwich,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__QUEENS_PARK_RANGERS,123,Man United,QPR,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__FULHAM_FC,124,Stoke,Fulham,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__READING_FC,126,Wigan,Reading,H Webb,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__ARSENAL_FC,121,Aston Villa,Arsenal,L Mason,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__MANCHESTER_CITY,127,Chelsea,Man City,C Foy,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__LIVERPOOL_FC,129,Swansea,Liverpool,J Moss,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__NEWCASTLE_UNITED,128,Southampton,Newcastle,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__WEST_HAM_UNITED,130,Tottenham,West Ham,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__QUEENS_PARK_RANGERS,132,Sunderland,QPR,A Marriner,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__READING_FC,131,Aston Villa,Reading,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__WEST_BROMWICH_ALBION,138,Swansea,West Brom,L Mason,3,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__NORWICH_CITY,136,Southampton,Norwich,M Clattenburg,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__NEWCASTLE_UNITED,137,Stoke,Newcastle,H Webb,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__MANCHESTER_CITY,140,Wigan,Man City,M Halsey,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__LIVERPOOL_FC,139,Tottenham,Liverpool,P Dowd,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__FULHAM_FC,133,Chelsea,Fulham,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__ARSENAL_FC,134,Everton,Arsenal,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__WEST_HAM_UNITED,135,Man United,West Ham,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__TOTTENHAM_HOTSPUR,142,Fulham,Tottenham,C Foy,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__CHELSEA_FC,148,West Ham,Chelsea,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__SWANSEA_CITY,141,Arsenal,Swansea,M Clattenburg,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__MANCHESTER_UNITED,146,Reading,Man United,M Halsey,3,4,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__SOUTHAMPTON_FC,143,Liverpool,Southampton,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__EVERTON_FC,144,Man City,Everton,L Probert,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__ASTON_VILLA,145,QPR,Aston Villa,H Webb,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__STOKE_CITY,147,West Brom,Stoke,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__SUNDERLAND_AFC,149,Norwich,Sunderland,P Dowd,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__WIGAN_ATHLETIC,150,Newcastle,Wigan,M Jones,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__CHELSEA_FC,154,Sunderland,Chelsea,M Halsey,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__WEST_BROMWICH_ALBION,151,Arsenal,West Brom,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__STOKE_CITY,152,Aston Villa,Stoke,R East,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__READING_FC,153,Southampton,Reading,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__NORWICH_CITY,155,Swansea,Norwich,H Webb,0,3,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__QUEENS_PARK_RANGERS,156,Wigan,QPR,P Dowd,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__LIVERPOOL_FC,159,West Ham,Liverpool,L Probert,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__MANCHESTER_UNITED,158,Man City,Man United,M Atkinson,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__TOTTENHAM_HOTSPUR,157,Everton,Tottenham,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__NEWCASTLE_UNITED,160,Fulham,Newcastle,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__READING_FC,161,Sunderland,Reading,N Swarbrick,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__MANCHESTER_CITY,164,Newcastle,Man City,A Marriner,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__ASTON_VILLA,162,Liverpool,Aston Villa,N Swarbrick,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__SUNDERLAND_AFC,163,Man United,Sunderland,C Foy,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__WIGAN_ATHLETIC,165,Norwich,Wigan,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__FULHAM_FC,166,QPR,Fulham,M Atkinson,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__EVERTON_FC,167,Stoke,Everton,M Halsey,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__WEST_HAM_UNITED,169,West Brom,West Ham,P Dowd,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__SWANSEA_CITY,168,Tottenham,Swansea,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__ARSENAL_FC,170,Reading,Arsenal,A Taylor,0,3,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__FULHAM_FC,171,Liverpool,Fulham,M Clattenburg,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__ARSENAL_FC,178,Wigan,Arsenal,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__READING_FC,172,Man City,Reading,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__QUEENS_PARK_RANGERS,173,Newcastle,QPR,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__SUNDERLAND_AFC,174,Southampton,Sunderland,H Webb,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__STOKE_CITY,175,Tottenham,Stoke,L Mason,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__NORWICH_CITY,176,West Brom,Norwich,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__EVERTON_FC,177,West Ham,Everton,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__MANCHESTER_UNITED,180,Swansea,Man United,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__ASTON_VILLA,179,Chelsea,Aston Villa,P Dowd,3,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__CHELSEA_FC,185,Norwich,Chelsea,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__WIGAN_ATHLETIC,182,Everton,Wigan,L Mason,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__SOUTHAMPTON_FC,183,Fulham,Southampton,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__NEWCASTLE_UNITED,184,Man United,Newcastle,M Dean,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__LIVERPOOL_FC,188,Stoke,Liverpool,H Webb,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__WEST_BROMWICH_ALBION,186,QPR,West Brom,C Foy,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__SWANSEA_CITY,187,Reading,Swansea,M Jones,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__MANCHESTER_CITY,189,Sunderland,Man City,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__TOTTENHAM_HOTSPUR,181,Aston Villa,Tottenham,M Clattenburg,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__NEWCASTLE_UNITED,190,Arsenal,Newcastle,C Foy,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__SOUTHAMPTON_FC,196,Stoke,Southampton,M Clattenburg,1,3,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__TOTTENHAM_HOTSPUR,197,Sunderland,Tottenham,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__WIGAN_ATHLETIC,191,Aston Villa,Wigan,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__SWANSEA_CITY,192,Fulham,Swansea,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__WEST_BROMWICH_ALBION,193,Man United,West Brom,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__MANCHESTER_CITY,194,Norwich,Man City,M Jones,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__WEST_HAM_UNITED,195,Reading,West Ham,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__CHELSEA_FC,198,Everton,Chelsea,H Webb,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__LIVERPOOL_FC,199,QPR,Liverpool,A Taylor,0,3,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__MANCHESTER_UNITED,206,Wigan,Man United,A Marriner,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__READING_FC,203,Tottenham,Reading,H Webb,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__FULHAM_FC,204,West Brom,Fulham,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__STOKE_CITY,200,Man City,Stoke,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__ASTON_VILLA,202,Swansea,Aston Villa,M Halsey,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__NORWICH_CITY,205,West Ham,Norwich,M Clattenburg,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__ARSENAL_FC,201,Southampton,Arsenal,L Probert,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__SUNDERLAND_AFC,208,Liverpool,Sunderland,P Dowd,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__EVERTON_FC,209,Newcastle,Everton,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__QUEENS_PARK_RANGERS,207,Chelsea,QPR,L Mason,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__WIGAN_ATHLETIC,212,Fulham,Wigan,M Clattenburg,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__WEST_HAM_UNITED,217,Sunderland,West Ham,N Swarbrick,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__TOTTENHAM_HOTSPUR,214,QPR,Tottenham,L Probert,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__SOUTHAMPTON_FC,210,Aston Villa,Southampton,M Halsey,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__SWANSEA_CITY,211,Everton,Swansea,P Dowd,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__CHELSEA_FC,216,Stoke,Chelsea,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__NEWCASTLE_UNITED,213,Norwich,Newcastle,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__WEST_BROMWICH_ALBION,215,Reading,West Brom,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__LIVERPOOL_FC,219,Man United,Liverpool,H Webb,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__MANCHESTER_CITY,218,Arsenal,Man City,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__SOUTHAMPTON_FC,220,Chelsea,Southampton,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__FULHAM_FC,222,Man City,Fulham,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__NORWICH_CITY,221,Liverpool,Norwich,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__ASTON_VILLA,225,West Brom,Aston Villa,L Probert,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__READING_FC,223,Newcastle,Reading,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__STOKE_CITY,224,Swansea,Stoke,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__QUEENS_PARK_RANGERS,226,West Ham,QPR,H Webb,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__SUNDERLAND_AFC,227,Wigan,Sunderland,A Taylor,1,3,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__MANCHESTER_UNITED,229,Tottenham,Man United,C Foy,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__ARSENAL_FC,228,Chelsea,Arsenal,M Atkinson,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__EVERTON_FC,230,Southampton,Everton,N Swarbrick,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__WEST_HAM_UNITED,231,Arsenal,West Ham,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__MANCHESTER_CITY,233,QPR,Man City,P Dowd,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__WIGAN_ATHLETIC,234,Stoke,Wigan,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__SWANSEA_CITY,235,Sunderland,Swansea,A Marriner,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__NEWCASTLE_UNITED,232,Aston Villa,Newcastle,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__LIVERPOOL_FC,236,Arsenal,Liverpool,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__TOTTENHAM_HOTSPUR,240,Norwich,Tottenham,N Swarbrick,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__WEST_BROMWICH_ALBION,237,Everton,West Brom,M Oliver,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__SOUTHAMPTON_FC,239,Man United,Southampton,L Mason,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__CHELSEA_FC,241,Reading,Chelsea,M Halsey,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__WEST_HAM_UNITED,238,Fulham,West Ham,C Foy,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__NORWICH_CITY,246,QPR,Norwich,J Moss,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__STOKE_CITY,242,Arsenal,Stoke,C Foy,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__ASTON_VILLA,243,Everton,Aston Villa,M Jones,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__CHELSEA_FC,245,Newcastle,Chelsea,H Webb,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__SUNDERLAND_AFC,247,Reading,Sunderland,L Mason,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__SWANSEA_CITY,248,West Ham,Swansea,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__SOUTHAMPTON_FC,249,Wigan,Southampton,A Marriner,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__MANCHESTER_UNITED,244,Fulham,Man United,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__LIVERPOOL_FC,250,Man City,Liverpool,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__TOTTENHAM_HOTSPUR,251,West Brom,Tottenham,M Clattenburg,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__NEWCASTLE_UNITED,258,Tottenham,Newcastle,P Dowd,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__WIGAN_ATHLETIC,252,Chelsea,Wigan,M Dean,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__FULHAM_FC,253,Norwich,Fulham,H Webb,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__READING_FC,255,Stoke,Reading,M Oliver,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__ARSENAL_FC,256,Sunderland,Arsenal,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__QUEENS_PARK_RANGERS,257,Swansea,QPR,N Swarbrick,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__MANCHESTER_CITY,254,Southampton,Man City,M Atkinson,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__EVERTON_FC,260,Man United,Everton,M Halsey,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__WEST_HAM_UNITED,259,Aston Villa,West Ham,M Clattenburg,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__WEST_BROMWICH_ALBION,261,Liverpool,West Brom,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__SWANSEA_CITY,262,Liverpool,Swansea,H Webb,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__STOKE_CITY,264,Fulham,Stoke,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__ASTON_VILLA,263,Arsenal,Aston Villa,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__EVERTON_FC,265,Norwich,Everton,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__MANCHESTER_UNITED,266,QPR,Man United,A Taylor,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__WIGAN_ATHLETIC,267,Reading,Wigan,P Dowd,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__SUNDERLAND_AFC,268,West Brom,Sunderland,R East,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__SOUTHAMPTON_FC,270,Newcastle,Southampton,C Foy,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__CHELSEA_FC,269,Man City,Chelsea,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__TOTTENHAM_HOTSPUR,271,West Ham,Tottenham,H Webb,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__WEST_BROMWICH_ALBION,272,Chelsea,West Brom,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__READING_FC,273,Everton,Reading,A Taylor,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__NORWICH_CITY,274,Man United,Norwich,N Swarbrick,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__QUEENS_PARK_RANGERS,275,Southampton,QPR,H Webb,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__WEST_HAM_UNITED,276,Stoke,West Ham,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__FULHAM_FC,277,Sunderland,Fulham,M Halsey,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__NEWCASTLE_UNITED,278,Swansea,Newcastle,C Pawson,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__LIVERPOOL_FC,279,Wigan,Liverpool,M Atkinson,0,3,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__ARSENAL_FC,280,Tottenham,Arsenal,M Clattenburg,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__MANCHESTER_CITY,281,Aston Villa,Man City,M Dean,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__SOUTHAMPTON_FC,282,Norwich,Southampton,M Clattenburg,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__SUNDERLAND_AFC,283,QPR,Sunderland,M Jones,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__ASTON_VILLA,284,Reading,Aston Villa,J Moss,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__SWANSEA_CITY,285,West Brom,Swansea,L Mason,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__TOTTENHAM_HOTSPUR,286,Liverpool,Tottenham,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__STOKE_CITY,287,Newcastle,Stoke,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__ARSENAL_FC,293,Swansea,Arsenal,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__WEST_BROMWICH_ALBION,292,Stoke,West Brom,M Dean,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__LIVERPOOL_FC,291,Southampton,Liverpool,P Dowd,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__QUEENS_PARK_RANGERS,288,Aston Villa,QPR,K Friend,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__MANCHESTER_CITY,289,Everton,Man City,L Probert,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__READING_FC,290,Man United,Reading,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__WEST_HAM_UNITED,294,Chelsea,West Ham,M Oliver,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__NEWCASTLE_UNITED,297,Wigan,Newcastle,M Halsey,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__FULHAM_FC,296,Tottenham,Fulham,M Jones,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__NORWICH_CITY,295,Sunderland,Norwich,C Foy,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__NEWCASTLE_UNITED,300,Man City,Newcastle,N Swarbrick,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__STOKE_CITY,299,Everton,Stoke,M Jones,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__NORWICH_CITY,305,Wigan,Norwich,H Webb,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__WEST_BROMWICH_ALBION,304,West Ham,West Brom,A Marriner,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__MANCHESTER_UNITED,302,Sunderland,Man United,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__READING_FC,298,Arsenal,Reading,C Foy,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__CHELSEA_FC,301,Southampton,Chelsea,J Moss,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__TOTTENHAM_HOTSPUR,303,Swansea,Tottenham,A Taylor,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__LIVERPOOL_FC,306,Aston Villa,Liverpool,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__QUEENS_PARK_RANGERS,307,Fulham,QPR,L Probert,3,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__ARSENAL_FC,311,West Brom,Arsenal,H Webb,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__ASTON_VILLA,310,Stoke,Aston Villa,M Clattenburg,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__SOUTHAMPTON_FC,309,Reading,Southampton,M Jones,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__SWANSEA_CITY,308,Norwich,Swansea,M Oliver,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__SUNDERLAND_AFC,312,Chelsea,Sunderland,N Swarbrick,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__WIGAN_ATHLETIC,315,QPR,Wigan,P Dowd,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__FULHAM_FC,314,Newcastle,Fulham,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__EVERTON_FC,316,Tottenham,Everton,A Marriner,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__WEST_HAM_UNITED,313,Liverpool,West Ham,A Taylor,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__MANCHESTER_CITY,317,Man United,Man City,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__WEST_HAM_UNITED,322,Southampton,West Ham,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__FULHAM_FC,319,Aston Villa,Fulham,P Dowd,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__LIVERPOOL_FC,321,Reading,Liverpool,M Clattenburg,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__NORWICH_CITY,318,Arsenal,Norwich,M Jones,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__QUEENS_PARK_RANGERS,320,Everton,QPR,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__MANCHESTER_UNITED,324,Stoke,Man United,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__SUNDERLAND_AFC,323,Newcastle,Sunderland,H Webb,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__EVERTON_FC,325,Arsenal,Everton,N Swarbrick,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__MANCHESTER_UNITED,328,West Ham,Man United,L Probert,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__CHELSEA_FC,326,Fulham,Chelsea,M Dean,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__WIGAN_ATHLETIC,327,Man City,Wigan,J Moss,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__EVERTON_FC,332,Sunderland,Everton,P Dowd,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__SOUTHAMPTON_FC,333,Swansea,Southampton,M Halsey,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__WIGAN_ATHLETIC,335,West Ham,Wigan,N Swarbrick,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__ARSENAL_FC,329,Fulham,Arsenal,A Marriner,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__READING_FC,330,Norwich,Reading,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__STOKE_CITY,331,QPR,Stoke,C Foy,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__NEWCASTLE_UNITED,334,West Brom,Newcastle,M Jones,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__MANCHESTER_CITY,337,Tottenham,Man City,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__CHELSEA_FC,336,Liverpool,Chelsea,K Friend,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__ASTON_VILLA,338,Man United,Aston Villa,A Taylor,3,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__NORWICH_CITY,343,Stoke,Norwich,A Taylor,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__LIVERPOOL_FC,341,Newcastle,Liverpool,A Marriner,0,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__TOTTENHAM_HOTSPUR,344,Wigan,Tottenham,M Atkinson,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__WEST_HAM_UNITED,340,Man City,West Ham,H Webb,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__FULHAM_FC,339,Everton,Fulham,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__WEST_BROMWICH_ALBION,342,Southampton,West Brom,R Madley,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__MANCHESTER_UNITED,345,Arsenal,Man United,P Dowd,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__SWANSEA_CITY,346,Chelsea,Swansea,M Clattenburg,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__QUEENS_PARK_RANGERS,347,Reading,QPR,K Friend,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__SUNDERLAND_AFC,348,Aston Villa,Sunderland,L Probert,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__ARSENAL_FC,351,QPR,Arsenal,J Moss,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__SOUTHAMPTON_FC,353,Tottenham,Southampton,M Clattenburg,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__WIGAN_ATHLETIC,354,West Brom,Wigan,L Probert,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__READING_FC,349,Fulham,Reading,N Swarbrick,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__ASTON_VILLA,350,Norwich,Aston Villa,K Friend,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__MANCHESTER_CITY,352,Swansea,Man City,M Jones,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__NEWCASTLE_UNITED,355,West Ham,Newcastle,P Dowd,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__EVERTON_FC,356,Liverpool,Everton,M Oliver,0,0,1,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__CHELSEA_FC,357,Man United,Chelsea,H Webb,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__STOKE_CITY,358,Sunderland,Stoke,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__SWANSEA_CITY,360,Wigan,Swansea,K Friend,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__WEST_BROMWICH_ALBION,359,Man City,West Brom,P Dowd,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__TOTTENHAM_HOTSPUR,361,Chelsea,Tottenham,M Dean,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ASTON_VILLA__CHELSEA_FC,362,Aston Villa,Chelsea,L Mason,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_STOKE_CITY__TOTTENHAM_HOTSPUR,368,Stoke,Tottenham,K Friend,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_EVERTON_FC__WEST_HAM_UNITED,363,Everton,West Ham,P Dowd,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_FULHAM_FC__LIVERPOOL_FC,364,Fulham,Liverpool,M Halsey,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NORWICH_CITY__WEST_BROMWICH_ALBION,366,Norwich,West Brom,H Webb,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_QUEENS_PARK_RANGERS__NEWCASTLE_UNITED,367,QPR,Newcastle,L Probert,1,2,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SUNDERLAND_AFC__SOUTHAMPTON_FC,369,Sunderland,Southampton,M Dean,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_UNITED__SWANSEA_CITY,365,Man United,Swansea,J Moss,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_ARSENAL_FC__WIGAN_ATHLETIC,370,Arsenal,Wigan,M Dean,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_READING_FC__MANCHESTER_CITY,371,Reading,Man City,M Atkinson,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_CHELSEA_FC__EVERTON_FC,372,Chelsea,Everton,A Taylor,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_LIVERPOOL_FC__QUEENS_PARK_RANGERS,373,Liverpool,QPR,M Atkinson,1,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_MANCHESTER_CITY__NORWICH_CITY,374,Man City,Norwich,M Halsey,1,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_NEWCASTLE_UNITED__ARSENAL_FC,375,Newcastle,Arsenal,H Webb,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SOUTHAMPTON_FC__STOKE_CITY,376,Southampton,Stoke,L Probert,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_SWANSEA_CITY__FULHAM_FC,377,Swansea,Fulham,L Mason,0,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_TOTTENHAM_HOTSPUR__SUNDERLAND_AFC,378,Tottenham,Sunderland,A Marriner,0,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_BROMWICH_ALBION__MANCHESTER_UNITED,379,West Brom,Man United,M Oliver,1,3,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WEST_HAM_UNITED__READING_FC,380,West Ham,Reading,M Dean,2,0,0,https://football-data.co.uk/mmz4281/1213/E0.csv
+ENG_PL_2012_WIGAN_ATHLETIC__ASTON_VILLA,381,Wigan,Aston Villa,N Swarbrick,2,1,0,https://football-data.co.uk/mmz4281/1213/E0.csv

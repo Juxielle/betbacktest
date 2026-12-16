@@ -1,0 +1,25 @@
+{
+  "brand": {
+    "virtualBadge": "SIMULATION VIRTUELLE — ZÉRO ARGENT RÉEL",
+    "disclaimer": "Capital entièrement fictif sans valeur monétaire. Les performances passées de backtesting ne garantissent pas les résultats futurs."
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "history": "Historique",
+    "matches": "Matchs",
+    "simulator": "Simulateur",
+    "tickets": "Mes tickets",
+    "bankroll": "Bankroll",
+    "strategies": "Stratégies",
+    "backtesting": "Backtesting",
+    "comparator": "Comparateur",
+    "statistics": "Statistiques",
+    "challenges": "Challenges",
+    "subscription": "Abonnement",
+    "settings": "Paramètres"
+  },
+  "bootstrap": {
+    "title": "Plateforme d'entraînement et de backtesting quantitatif",
+    "subtitle": "Socle Frontend Web React + TypeScript prêt pour la connexion aux API Laravel /api/v1/."
+  }
+}
