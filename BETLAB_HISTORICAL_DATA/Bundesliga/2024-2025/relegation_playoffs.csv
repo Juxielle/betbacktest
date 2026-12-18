@@ -1,0 +1,3 @@
+match_id,season,leg,match_date,home,away,ht_h,ht_a,regulation_h,regulation_a,aet_h,aet_a,pens_h,pens_a,source
+DEU_BL1_2024_PO1,2024-2025,1,2025-05-22,1. FC Heidenheim,SV Elversberg,0,2,2,2,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2024/25#Relegation
+DEU_BL1_2024_PO2,2024-2025,2,2025-05-26,SV Elversberg,1. FC Heidenheim,1,1,1,2,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2024/25#Relegation

@@ -1,0 +1,10 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+FRA_L1_2016_FC_METZ__OLYMPIQUE_LYONNAIS,PSH,Pinnacle,1X2,1,pre_closing,
+FRA_L1_2016_FC_METZ__OLYMPIQUE_LYONNAIS,PSD,Pinnacle,1X2,X,pre_closing,
+FRA_L1_2016_FC_METZ__OLYMPIQUE_LYONNAIS,PSA,Pinnacle,1X2,2,pre_closing,
+FRA_L1_2016_SC_BASTIA__STADE_RENNAIS_FC,PSH,Pinnacle,1X2,1,pre_closing,
+FRA_L1_2016_SC_BASTIA__STADE_RENNAIS_FC,PSD,Pinnacle,1X2,X,pre_closing,
+FRA_L1_2016_SC_BASTIA__STADE_RENNAIS_FC,PSA,Pinnacle,1X2,2,pre_closing,
+FRA_L1_2016_PARIS_SAINT_GERMAIN__SM_CAEN,IWH,Interwetten,1X2,1,pre_closing,
+FRA_L1_2016_PARIS_SAINT_GERMAIN__SM_CAEN,IWD,Interwetten,1X2,X,pre_closing,
+FRA_L1_2016_PARIS_SAINT_GERMAIN__SM_CAEN,IWA,Interwetten,1X2,2,pre_closing,

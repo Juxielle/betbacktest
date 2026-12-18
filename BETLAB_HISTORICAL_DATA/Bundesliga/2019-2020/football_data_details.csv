@@ -1,0 +1,307 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_HERTHA,2,Bayern Munich,Hertha,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,2
+DEU_BL1_2019_DEU_DORTMUND__DEU_AUGSBURG,3,Dortmund,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,1,1,1
+DEU_BL1_2019_DEU_FREIBURG__DEU_MAINZ,4,Freiburg,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,0,0
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_PADERBORN,5,Leverkusen,Paderborn,,2,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,2,2,2
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_FORTUNA_DUSSELDORF,6,Werder Bremen,Fortuna Dusseldorf,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,1
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_FC_KOLN,7,Wolfsburg,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_SCHALKE_04,8,M'gladbach,Schalke 04,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_HOFFENHEIM,9,Ein Frankfurt,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,1,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_RB_LEIPZIG,10,Union Berlin,RB Leipzig,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,4,0,3
+DEU_BL1_2019_DEU_FC_KOLN__DEU_DORTMUND,11,FC Koln,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,1,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_UNION_BERLIN,12,Augsburg,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_LEVERKUSEN,13,Fortuna Dusseldorf,Leverkusen,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,3
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_WERDER_BREMEN,14,Hoffenheim,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,2,0,1
+DEU_BL1_2019_DEU_MAINZ__DEU_MGLADBACH,15,Mainz,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,1,1
+DEU_BL1_2019_DEU_PADERBORN__DEU_FREIBURG,16,Paderborn,Freiburg,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,1,2
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_BAYERN_MUNICH,17,Schalke 04,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,1
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_EIN_FRANKFURT,18,RB Leipzig,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_HERTHA__DEU_WOLFSBURG,19,Hertha,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,1
+DEU_BL1_2019_DEU_MGLADBACH__DEU_RB_LEIPZIG,20,M'gladbach,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,1
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_MAINZ,21,Bayern Munich,Mainz,,2,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,6,1,2,1
+DEU_BL1_2019_DEU_FREIBURG__DEU_FC_KOLN,22,Freiburg,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,1,0
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_HOFFENHEIM,23,Leverkusen,Hoffenheim,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_HERTHA,24,Schalke 04,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,1,0
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_PADERBORN,25,Wolfsburg,Paderborn,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,1
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_DORTMUND,26,Union Berlin,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,1,1
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_AUGSBURG,27,Werder Bremen,Augsburg,,2,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,2,2,1
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_FORTUNA_DUSSELDORF,28,Ein Frankfurt,Fortuna Dusseldorf,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,0,1
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_WOLFSBURG,29,Fortuna Dusseldorf,Wolfsburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_AUGSBURG__DEU_EIN_FRANKFURT,30,Augsburg,Ein Frankfurt,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,2,0
+DEU_BL1_2019_DEU_DORTMUND__DEU_LEVERKUSEN,31,Dortmund,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,1,0
+DEU_BL1_2019_DEU_FC_KOLN__DEU_MGLADBACH,32,FC Koln,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,1
+DEU_BL1_2019_DEU_MAINZ__DEU_HERTHA,33,Mainz,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_WERDER_BREMEN,34,Union Berlin,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,1,1
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_BAYERN_MUNICH,35,RB Leipzig,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_FREIBURG,36,Hoffenheim,Freiburg,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,2
+DEU_BL1_2019_DEU_PADERBORN__DEU_SCHALKE_04,37,Paderborn,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,5,1,1
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_MAINZ,38,Schalke 04,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_FC_KOLN,39,Bayern Munich,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,1,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_AUGSBURG,40,Freiburg,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_HERTHA__DEU_PADERBORN,41,Hertha,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_UNION_BERLIN,42,Leverkusen,Union Berlin,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,2,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_RB_LEIPZIG,43,Werder Bremen,RB Leipzig,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,2
+DEU_BL1_2019_DEU_MGLADBACH__DEU_FORTUNA_DUSSELDORF,44,M'gladbach,Fortuna Dusseldorf,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,0,1
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_DORTMUND,45,Ein Frankfurt,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,1
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_HOFFENHEIM,46,Wolfsburg,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_EIN_FRANKFURT,47,Union Berlin,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_LEVERKUSEN,48,Augsburg,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,1
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_MGLADBACH,49,Hoffenheim,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,1
+DEU_BL1_2019_DEU_MAINZ__DEU_WOLFSBURG,50,Mainz,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,1
+DEU_BL1_2019_DEU_PADERBORN__DEU_BAYERN_MUNICH,51,Paderborn,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,3,0,1
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_SCHALKE_04,52,RB Leipzig,Schalke 04,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,2
+DEU_BL1_2019_DEU_DORTMUND__DEU_WERDER_BREMEN,53,Dortmund,Werder Bremen,,2,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,2,1
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_FREIBURG,54,Fortuna Dusseldorf,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,1,1
+DEU_BL1_2019_DEU_FC_KOLN__DEU_HERTHA,55,FC Koln,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,4,0,1
+DEU_BL1_2019_DEU_HERTHA__DEU_FORTUNA_DUSSELDORF,56,Hertha,Fortuna Dusseldorf,,2,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,2,1
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_HOFFENHEIM,57,Bayern Munich,Hoffenheim,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_DORTMUND,58,Freiburg,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,0,1
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_RB_LEIPZIG,59,Leverkusen,RB Leipzig,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_PADERBORN__DEU_MAINZ,60,Paderborn,Mainz,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,1,2
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_FC_KOLN,61,Schalke 04,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_AUGSBURG,62,M'gladbach,Augsburg,,4,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,1,4,0
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_UNION_BERLIN,63,Wolfsburg,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_WERDER_BREMEN,64,Ein Frankfurt,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,0,1
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_LEVERKUSEN,65,Ein Frankfurt,Leverkusen,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,2,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_BAYERN_MUNICH,66,Augsburg,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,1
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_MAINZ,67,Fortuna Dusseldorf,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_WOLFSBURG,68,RB Leipzig,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_FREIBURG,69,Union Berlin,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,1,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_HERTHA,70,Werder Bremen,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,0
+DEU_BL1_2019_DEU_DORTMUND__DEU_MGLADBACH,71,Dortmund,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_FC_KOLN__DEU_PADERBORN,72,FC Koln,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,1,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_SCHALKE_04,73,Hoffenheim,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,0,0
+DEU_BL1_2019_DEU_MAINZ__DEU_FC_KOLN,74,Mainz,FC Koln,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,1,1
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_UNION_BERLIN,75,Bayern Munich,Union Berlin,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_RB_LEIPZIG,76,Freiburg,RB Leipzig,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_HERTHA__DEU_HOFFENHEIM,77,Hertha,Hoffenheim,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,3,0,2
+DEU_BL1_2019_DEU_PADERBORN__DEU_FORTUNA_DUSSELDORF,78,Paderborn,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,1,0
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_DORTMUND,79,Schalke 04,Dortmund,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_WERDER_BREMEN,80,Leverkusen,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,1
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_AUGSBURG,81,Wolfsburg,Augsburg,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_EIN_FRANKFURT,82,M'gladbach,Ein Frankfurt,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,2,2,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_PADERBORN,83,Hoffenheim,Paderborn,,3,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,3,0
+DEU_BL1_2019_DEU_DORTMUND__DEU_WOLFSBURG,84,Dortmund,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,0,0
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_BAYERN_MUNICH,85,Ein Frankfurt,Bayern Munich,,2,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,1,2,1
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_MGLADBACH,86,Leverkusen,M'gladbach,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,1,2
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_MAINZ,87,RB Leipzig,Mainz,,5,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,8,0,5,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_FREIBURG,88,Werder Bremen,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,1
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_HERTHA,89,Union Berlin,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_FC_KOLN,90,Fortuna Dusseldorf,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,1,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_SCHALKE_04,91,Augsburg,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,3,1,1
+DEU_BL1_2019_DEU_FC_KOLN__DEU_HOFFENHEIM,92,FC Koln,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,1,0
+DEU_BL1_2019_DEU_HERTHA__DEU_RB_LEIPZIG,93,Hertha,RB Leipzig,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,4,1,2
+DEU_BL1_2019_DEU_MAINZ__DEU_UNION_BERLIN,94,Mainz,Union Berlin,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,3,0,2
+DEU_BL1_2019_DEU_PADERBORN__DEU_AUGSBURG,95,Paderborn,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,1
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_FORTUNA_DUSSELDORF,96,Schalke 04,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,3,1,0
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_DORTMUND,97,Bayern Munich,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,1,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_WERDER_BREMEN,98,M'gladbach,Werder Bremen,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,2,0
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_LEVERKUSEN,99,Wolfsburg,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,1
+DEU_BL1_2019_DEU_FREIBURG__DEU_EIN_FRANKFURT,100,Freiburg,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_DORTMUND__DEU_PADERBORN,101,Dortmund,Paderborn,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,3,0,3
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_WOLFSBURG,102,Ein Frankfurt,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,1
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_BAYERN_MUNICH,103,Fortuna Dusseldorf,Bayern Munich,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,4,0,3
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_FREIBURG,104,Leverkusen,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_MGLADBACH,105,Union Berlin,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,1,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_SCHALKE_04,106,Werder Bremen,Schalke 04,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,1
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_FC_KOLN,107,RB Leipzig,FC Koln,,3,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,1,3,1
+DEU_BL1_2019_DEU_AUGSBURG__DEU_HERTHA,108,Augsburg,Hertha,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,2,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_MAINZ,109,Hoffenheim,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,5,0,1
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_UNION_BERLIN,110,Schalke 04,Union Berlin,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,1
+DEU_BL1_2019_DEU_FC_KOLN__DEU_AUGSBURG,111,FC Koln,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,1
+DEU_BL1_2019_DEU_HERTHA__DEU_DORTMUND,112,Hertha,Dortmund,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,1,2
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_FORTUNA_DUSSELDORF,113,Hoffenheim,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,0
+DEU_BL1_2019_DEU_PADERBORN__DEU_RB_LEIPZIG,114,Paderborn,RB Leipzig,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,3,0,3
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,115,Bayern Munich,Leverkusen,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,1,2
+DEU_BL1_2019_DEU_MGLADBACH__DEU_FREIBURG,116,M'gladbach,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,2,1,1
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_WERDER_BREMEN,117,Wolfsburg,Werder Bremen,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,3,1,2
+DEU_BL1_2019_DEU_MAINZ__DEU_EIN_FRANKFURT,118,Mainz,Ein Frankfurt,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,0,1
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_HERTHA,119,Ein Frankfurt,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,0,1
+DEU_BL1_2019_DEU_AUGSBURG__DEU_MAINZ,120,Augsburg,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,1
+DEU_BL1_2019_DEU_DORTMUND__DEU_FORTUNA_DUSSELDORF,121,Dortmund,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,0,1,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_WOLFSBURG,122,Freiburg,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_BAYERN_MUNICH,123,M'gladbach,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,0,0
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_HOFFENHEIM,124,RB Leipzig,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,1,0
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_SCHALKE_04,125,Leverkusen,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_FC_KOLN,126,Union Berlin,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,1,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_PADERBORN,127,Werder Bremen,Paderborn,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_AUGSBURG,128,Hoffenheim,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,4,1,1
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_WERDER_BREMEN,129,Bayern Munich,Werder Bremen,,2,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,6,1,2,1
+DEU_BL1_2019_DEU_FC_KOLN__DEU_LEVERKUSEN,130,FC Koln,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,0,0
+DEU_BL1_2019_DEU_HERTHA__DEU_FREIBURG,131,Hertha,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_MAINZ__DEU_DORTMUND,132,Mainz,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,4,0,1
+DEU_BL1_2019_DEU_PADERBORN__DEU_UNION_BERLIN,133,Paderborn,Union Berlin,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_RB_LEIPZIG,134,Fortuna Dusseldorf,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,1
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_MGLADBACH,135,Wolfsburg,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,1
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_EIN_FRANKFURT,136,Schalke 04,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_MAINZ,137,Werder Bremen,Mainz,,0,4,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,5,0,4
+DEU_BL1_2019_DEU_AUGSBURG__DEU_FORTUNA_DUSSELDORF,138,Augsburg,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,1,0
+DEU_BL1_2019_DEU_DORTMUND__DEU_RB_LEIPZIG,139,Dortmund,RB Leipzig,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,3,2,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_HOFFENHEIM,140,Union Berlin,Hoffenheim,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,0
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_HERTHA,141,Leverkusen,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,0
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_FC_KOLN,142,Ein Frankfurt,FC Koln,,2,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,4,2,1
+DEU_BL1_2019_DEU_FREIBURG__DEU_BAYERN_MUNICH,143,Freiburg,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,1
+DEU_BL1_2019_DEU_MGLADBACH__DEU_PADERBORN,144,M'gladbach,Paderborn,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,0,0
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_SCHALKE_04,145,Wolfsburg,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_DORTMUND,146,Hoffenheim,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,0,1
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_WOLFSBURG,147,Bayern Munich,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,0,0
+DEU_BL1_2019_DEU_FC_KOLN__DEU_WERDER_BREMEN,148,FC Koln,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,1,0
+DEU_BL1_2019_DEU_MAINZ__DEU_LEVERKUSEN,149,Mainz,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,0
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_AUGSBURG,150,RB Leipzig,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,0,1
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_FREIBURG,151,Schalke 04,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,0
+DEU_BL1_2019_DEU_HERTHA__DEU_MGLADBACH,152,Hertha,M'gladbach,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_UNION_BERLIN,153,Fortuna Dusseldorf,Union Berlin,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_PADERBORN__DEU_EIN_FRANKFURT,154,Paderborn,Ein Frankfurt,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,2,0
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_MGLADBACH,155,Schalke 04,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,0,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_DORTMUND,156,Augsburg,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,5,1,0
+DEU_BL1_2019_DEU_FC_KOLN__DEU_WOLFSBURG,157,FC Koln,Wolfsburg,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,2,0
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_WERDER_BREMEN,158,Fortuna Dusseldorf,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_EIN_FRANKFURT,159,Hoffenheim,Ein Frankfurt,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,1
+DEU_BL1_2019_DEU_MAINZ__DEU_FREIBURG,160,Mainz,Freiburg,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,2
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_UNION_BERLIN,161,RB Leipzig,Union Berlin,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,0,1
+DEU_BL1_2019_DEU_HERTHA__DEU_BAYERN_MUNICH,162,Hertha,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,4,0,0
+DEU_BL1_2019_DEU_PADERBORN__DEU_LEVERKUSEN,163,Paderborn,Leverkusen,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,4,0,3
+DEU_BL1_2019_DEU_DORTMUND__DEU_FC_KOLN,164,Dortmund,FC Koln,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,1,2,0
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_RB_LEIPZIG,165,Ein Frankfurt,RB Leipzig,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,0,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_PADERBORN,166,Freiburg,Paderborn,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_MAINZ,167,M'gladbach,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,1,1
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_AUGSBURG,168,Union Berlin,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,0,0
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_HERTHA,169,Wolfsburg,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,0
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_SCHALKE_04,170,Bayern Munich,Schalke 04,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,0,2,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_HOFFENHEIM,171,Werder Bremen,Hoffenheim,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,0
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_FORTUNA_DUSSELDORF,172,Leverkusen,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,1,0
+DEU_BL1_2019_DEU_HERTHA__DEU_SCHALKE_04,173,Hertha,Schalke 04,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_WERDER_BREMEN,174,Augsburg,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,0,1
+DEU_BL1_2019_DEU_DORTMUND__DEU_UNION_BERLIN,175,Dortmund,Union Berlin,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,0,2,0
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_EIN_FRANKFURT,176,Fortuna Dusseldorf,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_LEVERKUSEN,177,Hoffenheim,Leverkusen,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,1
+DEU_BL1_2019_DEU_MAINZ__DEU_BAYERN_MUNICH,178,Mainz,Bayern Munich,,1,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,1,3
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_MGLADBACH,179,RB Leipzig,M'gladbach,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,0,2
+DEU_BL1_2019_DEU_FC_KOLN__DEU_FREIBURG,180,FC Koln,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,1,0
+DEU_BL1_2019_DEU_PADERBORN__DEU_WOLFSBURG,181,Paderborn,Wolfsburg,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,4,1,2
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_AUGSBURG,182,Ein Frankfurt,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,0,1,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_HOFFENHEIM,183,Freiburg,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,1,0
+DEU_BL1_2019_DEU_HERTHA__DEU_MAINZ,184,Hertha,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,1
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_PADERBORN,185,Schalke 04,Paderborn,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_UNION_BERLIN,186,Werder Bremen,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,0
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_FORTUNA_DUSSELDORF,187,Wolfsburg,Fortuna Dusseldorf,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,1
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_DORTMUND,188,Leverkusen,Dortmund,,2,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,3,2,2
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_RB_LEIPZIG,189,Bayern Munich,RB Leipzig,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_DORTMUND__DEU_EIN_FRANKFURT,190,Dortmund,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,1,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_FREIBURG,191,Augsburg,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_WOLFSBURG,192,Hoffenheim,Wolfsburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,3,1,1
+DEU_BL1_2019_DEU_PADERBORN__DEU_HERTHA,193,Paderborn,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,1
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_WERDER_BREMEN,194,RB Leipzig,Werder Bremen,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,2,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_LEVERKUSEN,195,Union Berlin,Leverkusen,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,3,1,1
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_MGLADBACH,196,Fortuna Dusseldorf,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,4,1,1
+DEU_BL1_2019_DEU_FC_KOLN__DEU_BAYERN_MUNICH,197,FC Koln,Bayern Munich,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,4,0,3
+DEU_BL1_2019_DEU_MAINZ__DEU_SCHALKE_04,198,Mainz,Schalke 04,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_PADERBORN,199,Bayern Munich,Paderborn,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,2,1,1
+DEU_BL1_2019_DEU_FREIBURG__DEU_FORTUNA_DUSSELDORF,200,Freiburg,Fortuna Dusseldorf,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,1
+DEU_BL1_2019_DEU_HERTHA__DEU_FC_KOLN,201,Hertha,FC Koln,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,5,0,3
+DEU_BL1_2019_DEU_MGLADBACH__DEU_HOFFENHEIM,202,M'gladbach,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_DORTMUND,203,Werder Bremen,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,0
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_RB_LEIPZIG,204,Schalke 04,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,5,0,1
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_AUGSBURG,205,Leverkusen,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,1,0
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_MAINZ,206,Wolfsburg,Mainz,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,2,0
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_UNION_BERLIN,207,Ein Frankfurt,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,0
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_HERTHA,208,Fortuna Dusseldorf,Hertha,,3,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,3,3,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_MGLADBACH,209,Augsburg,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,3,0,0
+DEU_BL1_2019_DEU_DORTMUND__DEU_FREIBURG,210,Dortmund,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,1,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_BAYERN_MUNICH,211,Hoffenheim,Bayern Munich,,0,4,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,6,0,4
+DEU_BL1_2019_DEU_MAINZ__DEU_PADERBORN,212,Mainz,Paderborn,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,2,0
+DEU_BL1_2019_DEU_FC_KOLN__DEU_SCHALKE_04,213,FC Koln,Schalke 04,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,2,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_WOLFSBURG,214,Union Berlin,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,0
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_LEVERKUSEN,215,RB Leipzig,Leverkusen,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_PADERBORN__DEU_FC_KOLN,216,Paderborn,FC Koln,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,2
+DEU_BL1_2019_DEU_FREIBURG__DEU_UNION_BERLIN,217,Freiburg,Union Berlin,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,1,0
+DEU_BL1_2019_DEU_HERTHA__DEU_WERDER_BREMEN,218,Hertha,Werder Bremen,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,2
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_EIN_FRANKFURT,219,Leverkusen,Ein Frankfurt,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,2,0
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_HOFFENHEIM,220,Schalke 04,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,0
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_RB_LEIPZIG,221,Wolfsburg,RB Leipzig,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_DORTMUND,222,M'gladbach,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,1
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_AUGSBURG,223,Bayern Munich,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,0,0
+DEU_BL1_2019_DEU_MAINZ__DEU_FORTUNA_DUSSELDORF,224,Mainz,Fortuna Dusseldorf,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_FC_KOLN,225,M'gladbach,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_WOLFSBURG,226,Augsburg,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,1
+DEU_BL1_2019_DEU_DORTMUND__DEU_SCHALKE_04,227,Dortmund,Schalke 04,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,2,0
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_PADERBORN,228,Fortuna Dusseldorf,Paderborn,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_HERTHA,229,Hoffenheim,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,0
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_FREIBURG,230,RB Leipzig,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,1
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_MGLADBACH,231,Ein Frankfurt,M'gladbach,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,2
+DEU_BL1_2019_DEU_FC_KOLN__DEU_MAINZ,232,FC Koln,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_BAYERN_MUNICH,233,Union Berlin,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,1
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_LEVERKUSEN,234,Werder Bremen,Leverkusen,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,4,1,2
+DEU_BL1_2019_DEU_HERTHA__DEU_UNION_BERLIN,235,Hertha,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,0,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_WERDER_BREMEN,236,Freiburg,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,1
+DEU_BL1_2019_DEU_MGLADBACH__DEU_LEVERKUSEN,237,M'gladbach,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,1
+DEU_BL1_2019_DEU_PADERBORN__DEU_HOFFENHEIM,238,Paderborn,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_DORTMUND,239,Wolfsburg,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,1
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_EIN_FRANKFURT,240,Bayern Munich,Ein Frankfurt,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,2,2,0
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_AUGSBURG,241,Schalke 04,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,1
+DEU_BL1_2019_DEU_MAINZ__DEU_RB_LEIPZIG,242,Mainz,RB Leipzig,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,5,0,3
+DEU_BL1_2019_DEU_FC_KOLN__DEU_FORTUNA_DUSSELDORF,243,FC Koln,Fortuna Dusseldorf,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,0,1
+DEU_BL1_2019_DEU_DORTMUND__DEU_BAYERN_MUNICH,244,Dortmund,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,1
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_FREIBURG,245,Ein Frankfurt,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,3,1,1
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_WOLFSBURG,246,Leverkusen,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,4,0,1
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_MGLADBACH,247,Werder Bremen,M'gladbach,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_HERTHA,248,RB Leipzig,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,1
+DEU_BL1_2019_DEU_AUGSBURG__DEU_PADERBORN,249,Augsburg,Paderborn,,0,0,1,https://football-data.co.uk/mmz4281/1920/D1.csv,0,0,0,0
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_SCHALKE_04,250,Fortuna Dusseldorf,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,0,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_FC_KOLN,251,Hoffenheim,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,1,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_MAINZ,252,Union Berlin,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_FREIBURG__DEU_LEVERKUSEN,253,Freiburg,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,0
+DEU_BL1_2019_DEU_HERTHA__DEU_AUGSBURG,254,Hertha,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,1,0
+DEU_BL1_2019_DEU_MAINZ__DEU_HOFFENHEIM,255,Mainz,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,1
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_WERDER_BREMEN,256,Schalke 04,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,1
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_EIN_FRANKFURT,257,Wolfsburg,Ein Frankfurt,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,1
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_FORTUNA_DUSSELDORF,258,Bayern Munich,Fortuna Dusseldorf,,3,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,5,0,3,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_UNION_BERLIN,259,M'gladbach,Union Berlin,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,1,2,0
+DEU_BL1_2019_DEU_PADERBORN__DEU_DORTMUND,260,Paderborn,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,6,0,0
+DEU_BL1_2019_DEU_FC_KOLN__DEU_RB_LEIPZIG,261,FC Koln,RB Leipzig,,1,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,4,1,2
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_EIN_FRANKFURT,262,Werder Bremen,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,3,0,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_MGLADBACH,263,Freiburg,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_MAINZ,264,Ein Frankfurt,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,1
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_HOFFENHEIM,265,Fortuna Dusseldorf,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,1,1
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_BAYERN_MUNICH,266,Leverkusen,Bayern Munich,,1,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,4,1,3
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_PADERBORN,267,RB Leipzig,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,0
+DEU_BL1_2019_DEU_DORTMUND__DEU_HERTHA,268,Dortmund,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,0,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_WOLFSBURG,269,Werder Bremen,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_SCHALKE_04,270,Union Berlin,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_AUGSBURG__DEU_FC_KOLN,271,Augsburg,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_RB_LEIPZIG,272,Hoffenheim,RB Leipzig,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,2
+DEU_BL1_2019_DEU_FC_KOLN__DEU_UNION_BERLIN,273,FC Koln,Union Berlin,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,1
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_DORTMUND,274,Fortuna Dusseldorf,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,0
+DEU_BL1_2019_DEU_HERTHA__DEU_EIN_FRANKFURT,275,Hertha,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,4,1,0
+DEU_BL1_2019_DEU_PADERBORN__DEU_WERDER_BREMEN,276,Paderborn,Werder Bremen,,0,3,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,5,0,3
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_FREIBURG,277,Wolfsburg,Freiburg,,2,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,2,1
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_MGLADBACH,278,Bayern Munich,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,1
+DEU_BL1_2019_DEU_MAINZ__DEU_AUGSBURG,279,Mainz,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,1
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_LEVERKUSEN,280,Schalke 04,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,0,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_WOLFSBURG,281,M'gladbach,Wolfsburg,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,2,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_HERTHA,282,Freiburg,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,0,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_PADERBORN,283,Union Berlin,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,1,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_BAYERN_MUNICH,284,Werder Bremen,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,1,0,1
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_SCHALKE_04,285,Ein Frankfurt,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_AUGSBURG__DEU_HOFFENHEIM,286,Augsburg,Hoffenheim,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,0
+DEU_BL1_2019_DEU_DORTMUND__DEU_MAINZ,287,Dortmund,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,1
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_FC_KOLN,288,Leverkusen,FC Koln,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,2,0
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_FORTUNA_DUSSELDORF,289,RB Leipzig,Fortuna Dusseldorf,,0,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,2,0,0
+DEU_BL1_2019_DEU_BAYERN_MUNICH__DEU_FREIBURG,290,Bayern Munich,Freiburg,,3,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,3,1
+DEU_BL1_2019_DEU_FC_KOLN__DEU_EIN_FRANKFURT,291,FC Koln,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,0
+DEU_BL1_2019_DEU_FORTUNA_DUSSELDORF__DEU_AUGSBURG,292,Fortuna Dusseldorf,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,1,1,1
+DEU_BL1_2019_DEU_HERTHA__DEU_LEVERKUSEN,293,Hertha,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,0,1,0
+DEU_BL1_2019_DEU_HOFFENHEIM__DEU_UNION_BERLIN,294,Hoffenheim,Union Berlin,,3,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,3,0
+DEU_BL1_2019_DEU_MAINZ__DEU_WERDER_BREMEN,295,Mainz,Werder Bremen,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,1,2,0
+DEU_BL1_2019_DEU_PADERBORN__DEU_MGLADBACH,296,Paderborn,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,3,0,1
+DEU_BL1_2019_DEU_RB_LEIPZIG__DEU_DORTMUND,297,RB Leipzig,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,2,0,1
+DEU_BL1_2019_DEU_SCHALKE_04__DEU_WOLFSBURG,298,Schalke 04,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,4,0,1
+DEU_BL1_2019_DEU_AUGSBURG__DEU_RB_LEIPZIG,299,Augsburg,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,2,0,1
+DEU_BL1_2019_DEU_DORTMUND__DEU_HOFFENHEIM,300,Dortmund,Hoffenheim,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,4,0,2
+DEU_BL1_2019_DEU_EIN_FRANKFURT__DEU_PADERBORN,301,Ein Frankfurt,Paderborn,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,2,2,0
+DEU_BL1_2019_DEU_FREIBURG__DEU_SCHALKE_04,302,Freiburg,Schalke 04,,2,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,4,0,2,0
+DEU_BL1_2019_DEU_LEVERKUSEN__DEU_MAINZ,303,Leverkusen,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,1,0,1,0
+DEU_BL1_2019_DEU_MGLADBACH__DEU_HERTHA,304,M'gladbach,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,2,1,1,0
+DEU_BL1_2019_DEU_UNION_BERLIN__DEU_FORTUNA_DUSSELDORF,305,Union Berlin,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,3,0,1,0
+DEU_BL1_2019_DEU_WERDER_BREMEN__DEU_FC_KOLN,306,Werder Bremen,FC Koln,,3,0,0,https://football-data.co.uk/mmz4281/1920/D1.csv,6,1,3,0
+DEU_BL1_2019_DEU_WOLFSBURG__DEU_BAYERN_MUNICH,307,Wolfsburg,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/1920/D1.csv,0,4,0,2

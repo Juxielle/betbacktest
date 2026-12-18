@@ -1,0 +1,13 @@
+match_id,field,original,retained_value,verification_url
+DEU_BL1_2025_DEU_MAINZ__DEU_FC_KOLN,HT,"[0, 1]","[0, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_MGLADBACH,HT,"[1, 0]","[2, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,HT,"[0, 0]","[3, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_WOLFSBURG,HT,"[0, 0]","[0, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_STUTTGART__DEU_AUGSBURG,HT,"[1, 2]","[2, 2]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_FC_KOLN__DEU_ST_PAULI,HT,"[1, 0]","[0, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_LEVERKUSEN,HT,"[0, 0]","[1, 2]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_DORTMUND,HT,"[0, 0]","[1, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_DORTMUND__DEU_HEIDENHEIM,HT,"[0, 0]","[1, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_DORTMUND__DEU_AUGSBURG,HT,"[0, 0]","[1, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_DORTMUND,HT,"[0, 0]","[1, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json
+DEU_BL1_2025_DEU_STUTTGART__DEU_WERDER_BREMEN,HT,"[0, 0]","[0, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json

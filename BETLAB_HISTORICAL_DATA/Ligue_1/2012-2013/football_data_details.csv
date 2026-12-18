@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+FRA_L1_2012_MONTPELLIER_HSC__TOULOUSE_FC,2,Montpellier,Toulouse,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__GIRONDINS_DE_BORDEAUX,3,Evian Thonon Gaillard,Bordeaux,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,3,1,2
+FRA_L1_2012_AS_NANCY_LORRAINE__STADE_BRESTOIS_29,4,Nancy,Brest,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_OGC_NICE__AC_AJACCIO,5,Nice,Ajaccio,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_PARIS_SAINT_GERMAIN__FC_LORIENT,6,Paris SG,Lorient,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,0,2
+FRA_L1_2012_STADE_RENNAIS_FC__OLYMPIQUE_LYONNAIS,7,Rennes,Lyon,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__SC_BASTIA,8,Sochaux,Bastia,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,3,1,0
+FRA_L1_2012_AS_SAINT_ETIENNE__LOSC_LILLE,9,St Etienne,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,0
+FRA_L1_2012_ESTAC_TROYES__VALENCIENNES_FC,10,Troyes,Valenciennes,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_STADE_DE_REIMS__OLYMPIQUE_DE_MARSEILLE,11,Reims,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_LOSC_LILLE__AS_NANCY_LORRAINE,12,Lille,Nancy,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,1
+FRA_L1_2012_SC_BASTIA__STADE_DE_REIMS,13,Bastia,Reims,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,1
+FRA_L1_2012_STADE_BRESTOIS_29__EVIAN_THONON_GAILLARD,14,Brest,Evian Thonon Gaillard,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_FC_LORIENT__MONTPELLIER_HSC,15,Lorient,Montpellier,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,1
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__ESTAC_TROYES,16,Lyon,Troyes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,1,0,0
+FRA_L1_2012_TOULOUSE_FC__AS_SAINT_ETIENNE,17,Toulouse,St Etienne,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,0
+FRA_L1_2012_VALENCIENNES_FC__OGC_NICE,18,Valenciennes,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_AC_AJACCIO__PARIS_SAINT_GERMAIN,19,Ajaccio,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__STADE_RENNAIS_FC,20,Bordeaux,Rennes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__FC_SOCHAUX_MONTBELIARD,21,Marseille,Sochaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,0,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__OLYMPIQUE_LYONNAIS,22,Evian Thonon Gaillard,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,0
+FRA_L1_2012_AS_NANCY_LORRAINE__TOULOUSE_FC,23,Nancy,Toulouse,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_OGC_NICE__LOSC_LILLE,24,Nice,Lille,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,1
+FRA_L1_2012_STADE_DE_REIMS__FC_SOCHAUX_MONTBELIARD,25,Reims,Sochaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__SC_BASTIA,26,Rennes,Bastia,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,2,2,1
+FRA_L1_2012_ESTAC_TROYES__FC_LORIENT,27,Troyes,Lorient,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,1
+FRA_L1_2012_VALENCIENNES_FC__AC_AJACCIO,28,Valenciennes,Ajaccio,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,1,0
+FRA_L1_2012_MONTPELLIER_HSC__OLYMPIQUE_DE_MARSEILLE,29,Montpellier,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__GIRONDINS_DE_BORDEAUX,30,Paris SG,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__STADE_BRESTOIS_29,31,St Etienne,Brest,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,0,2,0
+FRA_L1_2012_AC_AJACCIO__EVIAN_THONON_GAILLARD,32,Ajaccio,Evian Thonon Gaillard,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,2,0
+FRA_L1_2012_SC_BASTIA__AS_SAINT_ETIENNE,33,Bastia,St Etienne,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,3,0,2
+FRA_L1_2012_STADE_BRESTOIS_29__ESTAC_TROYES,34,Brest,Troyes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,0
+FRA_L1_2012_FC_LORIENT__AS_NANCY_LORRAINE,35,Lorient,Nancy,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,2,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__VALENCIENNES_FC,36,Lyon,Valenciennes,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,2,2,1
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__MONTPELLIER_HSC,37,Sochaux,Montpellier,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,3,0,1
+FRA_L1_2012_TOULOUSE_FC__STADE_DE_REIMS,38,Toulouse,Reims,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__OGC_NICE,39,Bordeaux,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,0
+FRA_L1_2012_LOSC_LILLE__PARIS_SAINT_GERMAIN,40,Lille,Paris SG,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,2
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__STADE_RENNAIS_FC,41,Marseille,Rennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,1,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__TOULOUSE_FC,42,Paris SG,Toulouse,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_STADE_DE_REIMS__MONTPELLIER_HSC,43,Reims,Montpellier,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,1,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__SC_BASTIA,44,Evian Thonon Gaillard,Bastia,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,1,0
+FRA_L1_2012_OGC_NICE__STADE_BRESTOIS_29,45,Nice,Brest,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,2,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__FC_SOCHAUX_MONTBELIARD,46,St Etienne,Sochaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_ESTAC_TROYES__LOSC_LILLE,47,Troyes,Lille,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_VALENCIENNES_FC__GIRONDINS_DE_BORDEAUX,48,Valenciennes,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__AC_AJACCIO,49,Lyon,Ajaccio,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_AS_NANCY_LORRAINE__OLYMPIQUE_DE_MARSEILLE,50,Nancy,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__FC_LORIENT,51,Rennes,Lorient,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,2
+FRA_L1_2012_MONTPELLIER_HSC__AS_SAINT_ETIENNE,52,Montpellier,St Etienne,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_SC_BASTIA__PARIS_SAINT_GERMAIN,53,Bastia,Paris SG,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,4,0,2
+FRA_L1_2012_STADE_BRESTOIS_29__VALENCIENNES_FC,54,Brest,Valenciennes,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,1
+FRA_L1_2012_FC_LORIENT__OGC_NICE,55,Lorient,Nice,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_STADE_DE_REIMS__AS_NANCY_LORRAINE,56,Reims,Nancy,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__ESTAC_TROYES,57,Sochaux,Troyes,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,1,1
+FRA_L1_2012_TOULOUSE_FC__STADE_RENNAIS_FC,58,Toulouse,Rennes,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,1
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__AC_AJACCIO,59,Bordeaux,Ajaccio,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,0,0
+FRA_L1_2012_LOSC_LILLE__OLYMPIQUE_LYONNAIS,60,Lille,Lyon,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__EVIAN_THONON_GAILLARD,61,Marseille,Evian Thonon Gaillard,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_STADE_RENNAIS_FC__LOSC_LILLE,62,Rennes,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,0,0
+FRA_L1_2012_AC_AJACCIO__STADE_BRESTOIS_29,63,Ajaccio,Brest,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__FC_LORIENT,64,Evian Thonon Gaillard,Lorient,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_AS_NANCY_LORRAINE__MONTPELLIER_HSC,65,Nancy,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_OGC_NICE__SC_BASTIA,66,Nice,Bastia,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,1
+FRA_L1_2012_PARIS_SAINT_GERMAIN__FC_SOCHAUX_MONTBELIARD,67,Paris SG,Sochaux,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,2,0
+FRA_L1_2012_ESTAC_TROYES__TOULOUSE_FC,68,Troyes,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__GIRONDINS_DE_BORDEAUX,69,Lyon,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__STADE_DE_REIMS,70,St Etienne,Reims,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_VALENCIENNES_FC__OLYMPIQUE_DE_MARSEILLE,71,Valenciennes,Marseille,,3,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,1,3,0
+FRA_L1_2012_AS_SAINT_ETIENNE__AS_NANCY_LORRAINE,72,St Etienne,Nancy,,4,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,0,4,0
+FRA_L1_2012_SC_BASTIA__ESTAC_TROYES,73,Bastia,Troyes,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,2,2,1
+FRA_L1_2012_LOSC_LILLE__AC_AJACCIO,74,Lille,Ajaccio,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_MONTPELLIER_HSC__EVIAN_THONON_GAILLARD,75,Montpellier,Evian Thonon Gaillard,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,3,2,1
+FRA_L1_2012_STADE_DE_REIMS__OGC_NICE,76,Reims,Nice,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,1,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__STADE_RENNAIS_FC,77,Sochaux,Rennes,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_TOULOUSE_FC__VALENCIENNES_FC,78,Toulouse,Valenciennes,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,0,2
+FRA_L1_2012_STADE_BRESTOIS_29__GIRONDINS_DE_BORDEAUX,79,Brest,Bordeaux,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_FC_LORIENT__OLYMPIQUE_LYONNAIS,80,Lorient,Lyon,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__PARIS_SAINT_GERMAIN,81,Marseille,Paris SG,,2,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,2,2
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__LOSC_LILLE,82,Bordeaux,Lille,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__TOULOUSE_FC,83,Evian Thonon Gaillard,Toulouse,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,4,0,2
+FRA_L1_2012_AS_NANCY_LORRAINE__FC_SOCHAUX_MONTBELIARD,84,Nancy,Sochaux,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_OGC_NICE__AS_SAINT_ETIENNE,85,Nice,St Etienne,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__STADE_DE_REIMS,86,Paris SG,Reims,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__MONTPELLIER_HSC,87,Rennes,Montpellier,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,0
+FRA_L1_2012_VALENCIENNES_FC__FC_LORIENT,88,Valenciennes,Lorient,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,6,1,2,1
+FRA_L1_2012_AC_AJACCIO__SC_BASTIA,89,Ajaccio,Bastia,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__STADE_BRESTOIS_29,90,Lyon,Brest,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_ESTAC_TROYES__OLYMPIQUE_DE_MARSEILLE,91,Troyes,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__STADE_RENNAIS_FC,92,St Etienne,Rennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_LOSC_LILLE__VALENCIENNES_FC,93,Lille,Valenciennes,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,2,0
+FRA_L1_2012_MONTPELLIER_HSC__OGC_NICE,94,Montpellier,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,0,0
+FRA_L1_2012_AS_NANCY_LORRAINE__PARIS_SAINT_GERMAIN,95,Nancy,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_STADE_DE_REIMS__ESTAC_TROYES,96,Reims,Troyes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_TOULOUSE_FC__STADE_BRESTOIS_29,97,Toulouse,Brest,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,2,0
+FRA_L1_2012_SC_BASTIA__GIRONDINS_DE_BORDEAUX,98,Bastia,Bordeaux,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,2,1
+FRA_L1_2012_FC_LORIENT__AC_AJACCIO,99,Lorient,Ajaccio,,1,4,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,4,1,4
+FRA_L1_2012_STADE_BRESTOIS_29__FC_LORIENT,100,Brest,Lorient,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__LOSC_LILLE,101,Evian Thonon Gaillard,Lille,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,1
+FRA_L1_2012_OGC_NICE__AS_NANCY_LORRAINE,102,Nice,Nancy,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,1
+FRA_L1_2012_PARIS_SAINT_GERMAIN__AS_SAINT_ETIENNE,103,Paris SG,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__STADE_DE_REIMS,104,Rennes,Reims,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_ESTAC_TROYES__MONTPELLIER_HSC,105,Troyes,Montpellier,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,1
+FRA_L1_2012_VALENCIENNES_FC__FC_SOCHAUX_MONTBELIARD,106,Valenciennes,Sochaux,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,2,0
+FRA_L1_2012_AC_AJACCIO__OLYMPIQUE_DE_MARSEILLE,107,Ajaccio,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__TOULOUSE_FC,108,Bordeaux,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__SC_BASTIA,109,Lyon,Bastia,,2,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,5,2,2,2
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__EVIAN_THONON_GAILLARD,110,Sochaux,Evian Thonon Gaillard,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,2,0
+FRA_L1_2012_AS_NANCY_LORRAINE__STADE_RENNAIS_FC,111,Nancy,Rennes,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,3,0,1
+FRA_L1_2012_SC_BASTIA__VALENCIENNES_FC,112,Bastia,Valenciennes,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,3,1,1
+FRA_L1_2012_LOSC_LILLE__STADE_BRESTOIS_29,113,Lille,Brest,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_STADE_DE_REIMS__EVIAN_THONON_GAILLARD,114,Reims,Evian Thonon Gaillard,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,1
+FRA_L1_2012_AS_SAINT_ETIENNE__ESTAC_TROYES,115,St Etienne,Troyes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,0,0
+FRA_L1_2012_TOULOUSE_FC__AC_AJACCIO,116,Toulouse,Ajaccio,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,4,1,2
+FRA_L1_2012_FC_LORIENT__GIRONDINS_DE_BORDEAUX,117,Lorient,Bordeaux,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,4,0,2
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__OGC_NICE,118,Marseille,Nice,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,0
+FRA_L1_2012_MONTPELLIER_HSC__PARIS_SAINT_GERMAIN,119,Montpellier,Paris SG,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__OLYMPIQUE_LYONNAIS,120,Sochaux,Lyon,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_FC_LORIENT__LOSC_LILLE,121,Lorient,Lille,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_AC_AJACCIO__FC_SOCHAUX_MONTBELIARD,122,Ajaccio,Sochaux,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_STADE_BRESTOIS_29__SC_BASTIA,123,Brest,Bastia,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,1,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__AS_SAINT_ETIENNE,124,Evian Thonon Gaillard,St Etienne,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,0,2
+FRA_L1_2012_PARIS_SAINT_GERMAIN__STADE_RENNAIS_FC,125,Paris SG,Rennes,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,2
+FRA_L1_2012_ESTAC_TROYES__AS_NANCY_LORRAINE,126,Troyes,Nancy,,1,3,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,3,1,3
+FRA_L1_2012_VALENCIENNES_FC__MONTPELLIER_HSC,127,Valenciennes,Montpellier,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,1
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__OLYMPIQUE_DE_MARSEILLE,128,Bordeaux,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__STADE_DE_REIMS,129,Lyon,Reims,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,1,0
+FRA_L1_2012_OGC_NICE__TOULOUSE_FC,130,Nice,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__VALENCIENNES_FC,131,St Etienne,Valenciennes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_SC_BASTIA__FC_LORIENT,132,Bastia,Lorient,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,2,1
+FRA_L1_2012_AS_NANCY_LORRAINE__AC_AJACCIO,133,Nancy,Ajaccio,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__ESTAC_TROYES,134,Paris SG,Troyes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,0,1,0
+FRA_L1_2012_STADE_DE_REIMS__STADE_BRESTOIS_29,135,Reims,Brest,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__EVIAN_THONON_GAILLARD,136,Rennes,Evian Thonon Gaillard,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__OGC_NICE,137,Sochaux,Nice,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__LOSC_LILLE,138,Marseille,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_MONTPELLIER_HSC__GIRONDINS_DE_BORDEAUX,139,Montpellier,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_TOULOUSE_FC__OLYMPIQUE_LYONNAIS,140,Toulouse,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,0,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__OLYMPIQUE_LYONNAIS,141,Marseille,Lyon,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,4,0,2
+FRA_L1_2012_AC_AJACCIO__AS_SAINT_ETIENNE,142,Ajaccio,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__FC_SOCHAUX_MONTBELIARD,143,Bordeaux,Sochaux,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,1
+FRA_L1_2012_EVIAN_THONON_GAILLARD__AS_NANCY_LORRAINE,144,Evian Thonon Gaillard,Nancy,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_LOSC_LILLE__SC_BASTIA,145,Lille,Bastia,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__MONTPELLIER_HSC,146,Lyon,Montpellier,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_OGC_NICE__PARIS_SAINT_GERMAIN,147,Nice,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,0
+FRA_L1_2012_VALENCIENNES_FC__STADE_DE_REIMS,148,Valenciennes,Reims,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_STADE_BRESTOIS_29__OLYMPIQUE_DE_MARSEILLE,149,Brest,Marseille,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,1
+FRA_L1_2012_FC_LORIENT__TOULOUSE_FC,150,Lorient,Toulouse,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_ESTAC_TROYES__STADE_RENNAIS_FC,151,Troyes,Rennes,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,3,2,0
+FRA_L1_2012_TOULOUSE_FC__SC_BASTIA,152,Toulouse,Bastia,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_MONTPELLIER_HSC__AC_AJACCIO,153,Montpellier,Ajaccio,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,2,0
+FRA_L1_2012_AS_NANCY_LORRAINE__VALENCIENNES_FC,154,Nancy,Valenciennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__EVIAN_THONON_GAILLARD,155,Paris SG,Evian Thonon Gaillard,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,0,2,0
+FRA_L1_2012_STADE_RENNAIS_FC__STADE_BRESTOIS_29,156,Rennes,Brest,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,0,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__LOSC_LILLE,157,Sochaux,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,0
+FRA_L1_2012_ESTAC_TROYES__OGC_NICE,158,Troyes,Nice,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__FC_LORIENT,159,Marseille,Lorient,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,3,0,1
+FRA_L1_2012_STADE_DE_REIMS__GIRONDINS_DE_BORDEAUX,160,Reims,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__OLYMPIQUE_LYONNAIS,161,St Etienne,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_LOSC_LILLE__TOULOUSE_FC,162,Lille,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,0,0
+FRA_L1_2012_OGC_NICE__STADE_RENNAIS_FC,163,Nice,Rennes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_VALENCIENNES_FC__PARIS_SAINT_GERMAIN,164,Valenciennes,Paris SG,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,4,0,1
+FRA_L1_2012_AC_AJACCIO__STADE_DE_REIMS,165,Ajaccio,Reims,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_SC_BASTIA__OLYMPIQUE_DE_MARSEILLE,166,Bastia,Marseille,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,1
+FRA_L1_2012_STADE_BRESTOIS_29__MONTPELLIER_HSC,167,Brest,Montpellier,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,1
+FRA_L1_2012_EVIAN_THONON_GAILLARD__ESTAC_TROYES,168,Evian Thonon Gaillard,Troyes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_FC_LORIENT__FC_SOCHAUX_MONTBELIARD,169,Lorient,Sochaux,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__AS_NANCY_LORRAINE,170,Lyon,Nancy,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__AS_SAINT_ETIENNE,171,Bordeaux,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__VALENCIENNES_FC,172,Rennes,Valenciennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_MONTPELLIER_HSC__SC_BASTIA,173,Montpellier,Bastia,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,0,1,0
+FRA_L1_2012_OGC_NICE__EVIAN_THONON_GAILLARD,174,Nice,Evian Thonon Gaillard,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,2,1,2
+FRA_L1_2012_STADE_DE_REIMS__LOSC_LILLE,175,Reims,Lille,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__STADE_BRESTOIS_29,176,Sochaux,Brest,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,0
+FRA_L1_2012_TOULOUSE_FC__OLYMPIQUE_DE_MARSEILLE,177,Toulouse,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_ESTAC_TROYES__AC_AJACCIO,178,Troyes,Ajaccio,,3,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,2,3,0
+FRA_L1_2012_AS_NANCY_LORRAINE__GIRONDINS_DE_BORDEAUX,179,Nancy,Bordeaux,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__OLYMPIQUE_LYONNAIS,180,Paris SG,Lyon,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_AS_SAINT_ETIENNE__FC_LORIENT,181,St Etienne,Lorient,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,2
+FRA_L1_2012_STADE_BRESTOIS_29__PARIS_SAINT_GERMAIN,182,Brest,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,3,0,0
+FRA_L1_2012_AC_AJACCIO__STADE_RENNAIS_FC,183,Ajaccio,Rennes,,2,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,4,2,2
+FRA_L1_2012_SC_BASTIA__AS_NANCY_LORRAINE,184,Bastia,Nancy,,3,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,2,3,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__ESTAC_TROYES,185,Bordeaux,Troyes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_LOSC_LILLE__MONTPELLIER_HSC,186,Lille,Montpellier,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,1,2,0
+FRA_L1_2012_FC_LORIENT__STADE_DE_REIMS,187,Lorient,Reims,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,0,1
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__OGC_NICE,188,Lyon,Nice,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,1,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__AS_SAINT_ETIENNE,189,Marseille,St Etienne,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_TOULOUSE_FC__FC_SOCHAUX_MONTBELIARD,190,Toulouse,Sochaux,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_VALENCIENNES_FC__EVIAN_THONON_GAILLARD,191,Valenciennes,Evian Thonon Gaillard,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,1
+FRA_L1_2012_PARIS_SAINT_GERMAIN__AC_AJACCIO,192,Paris SG,Ajaccio,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__TOULOUSE_FC,193,St Etienne,Toulouse,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,2
+FRA_L1_2012_EVIAN_THONON_GAILLARD__STADE_BRESTOIS_29,194,Evian Thonon Gaillard,Brest,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,1
+FRA_L1_2012_MONTPELLIER_HSC__FC_LORIENT,195,Montpellier,Lorient,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,0,0
+FRA_L1_2012_AS_NANCY_LORRAINE__LOSC_LILLE,196,Nancy,Lille,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,2
+FRA_L1_2012_STADE_RENNAIS_FC__GIRONDINS_DE_BORDEAUX,197,Rennes,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_ESTAC_TROYES__OLYMPIQUE_LYONNAIS,198,Troyes,Lyon,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,1
+FRA_L1_2012_OGC_NICE__VALENCIENNES_FC,199,Nice,Valenciennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,5,0,1,0
+FRA_L1_2012_STADE_DE_REIMS__SC_BASTIA,200,Reims,Bastia,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,1
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__OLYMPIQUE_DE_MARSEILLE,201,Sochaux,Marseille,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,2,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__EVIAN_THONON_GAILLARD,202,Lyon,Evian Thonon Gaillard,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_AC_AJACCIO__VALENCIENNES_FC,203,Ajaccio,Valenciennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_STADE_BRESTOIS_29__AS_SAINT_ETIENNE,204,Brest,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_FC_LORIENT__ESTAC_TROYES,205,Lorient,Troyes,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,2,2,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__MONTPELLIER_HSC,206,Marseille,Montpellier,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,2,1,1
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__STADE_DE_REIMS,207,Sochaux,Reims,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_TOULOUSE_FC__AS_NANCY_LORRAINE,208,Toulouse,Nancy,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,0
+FRA_L1_2012_SC_BASTIA__STADE_RENNAIS_FC,209,Bastia,Rennes,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,1
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__PARIS_SAINT_GERMAIN,210,Bordeaux,Paris SG,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_LOSC_LILLE__OGC_NICE,211,Lille,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_VALENCIENNES_FC__OLYMPIQUE_LYONNAIS,212,Valenciennes,Lyon,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,2
+FRA_L1_2012_EVIAN_THONON_GAILLARD__AC_AJACCIO,213,Evian Thonon Gaillard,Ajaccio,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_MONTPELLIER_HSC__FC_SOCHAUX_MONTBELIARD,214,Montpellier,Sochaux,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,2,0
+FRA_L1_2012_AS_NANCY_LORRAINE__FC_LORIENT,215,Nancy,Lorient,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,0
+FRA_L1_2012_STADE_DE_REIMS__TOULOUSE_FC,216,Reims,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__OLYMPIQUE_DE_MARSEILLE,217,Rennes,Marseille,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,0,1
+FRA_L1_2012_ESTAC_TROYES__STADE_BRESTOIS_29,218,Troyes,Brest,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,0
+FRA_L1_2012_OGC_NICE__GIRONDINS_DE_BORDEAUX,219,Nice,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__LOSC_LILLE,220,Paris SG,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__SC_BASTIA,221,St Etienne,Bastia,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,1,0
+FRA_L1_2012_TOULOUSE_FC__PARIS_SAINT_GERMAIN,222,Toulouse,Paris SG,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,4,0,2
+FRA_L1_2012_SC_BASTIA__EVIAN_THONON_GAILLARD,223,Bastia,Evian Thonon Gaillard,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__VALENCIENNES_FC,224,Bordeaux,Valenciennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_STADE_BRESTOIS_29__OGC_NICE,225,Brest,Nice,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,1
+FRA_L1_2012_LOSC_LILLE__ESTAC_TROYES,226,Lille,Troyes,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_FC_LORIENT__STADE_RENNAIS_FC,227,Lorient,Rennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__AS_SAINT_ETIENNE,228,Sochaux,St Etienne,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,1
+FRA_L1_2012_AC_AJACCIO__OLYMPIQUE_LYONNAIS,229,Ajaccio,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,0,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__AS_NANCY_LORRAINE,230,Marseille,Nancy,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_MONTPELLIER_HSC__STADE_DE_REIMS,231,Montpellier,Reims,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,0,1
+FRA_L1_2012_PARIS_SAINT_GERMAIN__SC_BASTIA,232,Paris SG,Bastia,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,0,0
+FRA_L1_2012_AC_AJACCIO__GIRONDINS_DE_BORDEAUX,233,Ajaccio,Bordeaux,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_AS_NANCY_LORRAINE__STADE_DE_REIMS,234,Nancy,Reims,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,0
+FRA_L1_2012_OGC_NICE__FC_LORIENT,235,Nice,Lorient,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__MONTPELLIER_HSC,236,St Etienne,Montpellier,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,1,2,0
+FRA_L1_2012_ESTAC_TROYES__FC_SOCHAUX_MONTBELIARD,237,Troyes,Sochaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_VALENCIENNES_FC__STADE_BRESTOIS_29,238,Valenciennes,Brest,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,2,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__OLYMPIQUE_DE_MARSEILLE,239,Evian Thonon Gaillard,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__LOSC_LILLE,240,Lyon,Lille,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,3,0,2
+FRA_L1_2012_STADE_RENNAIS_FC__TOULOUSE_FC,241,Rennes,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,0,0
+FRA_L1_2012_LOSC_LILLE__STADE_RENNAIS_FC,242,Lille,Rennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_SC_BASTIA__OGC_NICE,243,Bastia,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_STADE_BRESTOIS_29__AC_AJACCIO,244,Brest,Ajaccio,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_FC_LORIENT__EVIAN_THONON_GAILLARD,245,Lorient,Evian Thonon Gaillard,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__VALENCIENNES_FC,246,Marseille,Valenciennes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_MONTPELLIER_HSC__AS_NANCY_LORRAINE,247,Montpellier,Nancy,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_TOULOUSE_FC__ESTAC_TROYES,248,Toulouse,Troyes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__OLYMPIQUE_LYONNAIS,249,Bordeaux,Lyon,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,4,0,1
+FRA_L1_2012_STADE_DE_REIMS__AS_SAINT_ETIENNE,250,Reims,St Etienne,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__PARIS_SAINT_GERMAIN,251,Sochaux,Paris SG,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,2,1,1
+FRA_L1_2012_OGC_NICE__STADE_DE_REIMS,252,Nice,Reims,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_AC_AJACCIO__LOSC_LILLE,253,Ajaccio,Lille,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,3,0,1
+FRA_L1_2012_EVIAN_THONON_GAILLARD__MONTPELLIER_HSC,254,Evian Thonon Gaillard,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_AS_NANCY_LORRAINE__AS_SAINT_ETIENNE,255,Nancy,St Etienne,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,3,0,2
+FRA_L1_2012_STADE_RENNAIS_FC__FC_SOCHAUX_MONTBELIARD,256,Rennes,Sochaux,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,1
+FRA_L1_2012_ESTAC_TROYES__SC_BASTIA,257,Troyes,Bastia,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_VALENCIENNES_FC__TOULOUSE_FC,258,Valenciennes,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__STADE_BRESTOIS_29,259,Bordeaux,Brest,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,1
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__FC_LORIENT,260,Lyon,Lorient,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,1,1
+FRA_L1_2012_PARIS_SAINT_GERMAIN__OLYMPIQUE_DE_MARSEILLE,261,Paris SG,Marseille,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_MONTPELLIER_HSC__STADE_RENNAIS_FC,262,Montpellier,Rennes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,0,0
+FRA_L1_2012_SC_BASTIA__AC_AJACCIO,263,Bastia,Ajaccio,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_FC_LORIENT__VALENCIENNES_FC,264,Lorient,Valenciennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_STADE_DE_REIMS__PARIS_SAINT_GERMAIN,265,Reims,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__AS_NANCY_LORRAINE,266,Sochaux,Nancy,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,2
+FRA_L1_2012_AS_SAINT_ETIENNE__OGC_NICE,267,St Etienne,Nice,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,0,1,0
+FRA_L1_2012_TOULOUSE_FC__EVIAN_THONON_GAILLARD,268,Toulouse,Evian Thonon Gaillard,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_STADE_BRESTOIS_29__OLYMPIQUE_LYONNAIS,269,Brest,Lyon,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_LOSC_LILLE__GIRONDINS_DE_BORDEAUX,270,Lille,Bordeaux,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,1
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__ESTAC_TROYES,271,Marseille,Troyes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__AS_SAINT_ETIENNE,272,Rennes,St Etienne,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,1
+FRA_L1_2012_AC_AJACCIO__FC_LORIENT,273,Ajaccio,Lorient,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_STADE_BRESTOIS_29__TOULOUSE_FC,274,Brest,Toulouse,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_EVIAN_THONON_GAILLARD__FC_SOCHAUX_MONTBELIARD,275,Evian Thonon Gaillard,Sochaux,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,5,1,1,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__AS_NANCY_LORRAINE,276,Paris SG,Nancy,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,1
+FRA_L1_2012_ESTAC_TROYES__STADE_DE_REIMS,277,Troyes,Reims,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,2,1,0
+FRA_L1_2012_VALENCIENNES_FC__LOSC_LILLE,278,Valenciennes,Lille,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,3,1,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__SC_BASTIA,279,Bordeaux,Bastia,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__OLYMPIQUE_DE_MARSEILLE,280,Lyon,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_OGC_NICE__MONTPELLIER_HSC,281,Nice,Montpellier,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,2,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__AC_AJACCIO,282,Marseille,Ajaccio,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_SC_BASTIA__OLYMPIQUE_LYONNAIS,283,Bastia,Lyon,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,1,1,0
+FRA_L1_2012_LOSC_LILLE__EVIAN_THONON_GAILLARD,284,Lille,Evian Thonon Gaillard,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,1
+FRA_L1_2012_FC_LORIENT__STADE_BRESTOIS_29,285,Lorient,Brest,,3,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,0,3,0
+FRA_L1_2012_MONTPELLIER_HSC__ESTAC_TROYES,286,Montpellier,Troyes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_STADE_DE_REIMS__STADE_RENNAIS_FC,287,Reims,Rennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__VALENCIENNES_FC,288,Sochaux,Valenciennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_AS_NANCY_LORRAINE__OGC_NICE,289,Nancy,Nice,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_AS_SAINT_ETIENNE__PARIS_SAINT_GERMAIN,290,St Etienne,Paris SG,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,2
+FRA_L1_2012_TOULOUSE_FC__GIRONDINS_DE_BORDEAUX,291,Toulouse,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__MONTPELLIER_HSC,292,Paris SG,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_AC_AJACCIO__TOULOUSE_FC,293,Ajaccio,Toulouse,,2,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,3,2,2
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__FC_LORIENT,294,Bordeaux,Lorient,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_EVIAN_THONON_GAILLARD__STADE_DE_REIMS,295,Evian Thonon Gaillard,Reims,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,0,1
+FRA_L1_2012_STADE_RENNAIS_FC__AS_NANCY_LORRAINE,296,Rennes,Nancy,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_ESTAC_TROYES__AS_SAINT_ETIENNE,297,Troyes,St Etienne,,2,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,2,2
+FRA_L1_2012_VALENCIENNES_FC__SC_BASTIA,298,Valenciennes,Bastia,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,4,2,1
+FRA_L1_2012_STADE_BRESTOIS_29__LOSC_LILLE,299,Brest,Lille,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,1
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__FC_SOCHAUX_MONTBELIARD,300,Lyon,Sochaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,0
+FRA_L1_2012_OGC_NICE__OLYMPIQUE_DE_MARSEILLE,301,Nice,Marseille,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__GIRONDINS_DE_BORDEAUX,302,Marseille,Bordeaux,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_SC_BASTIA__STADE_BRESTOIS_29,303,Bastia,Brest,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,0,1,0
+FRA_L1_2012_MONTPELLIER_HSC__VALENCIENNES_FC,304,Montpellier,Valenciennes,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,1,1
+FRA_L1_2012_AS_NANCY_LORRAINE__ESTAC_TROYES,305,Nancy,Troyes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__PARIS_SAINT_GERMAIN,306,Rennes,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__AC_AJACCIO,307,Sochaux,Ajaccio,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_TOULOUSE_FC__OGC_NICE,308,Toulouse,Nice,,2,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,4,2,2
+FRA_L1_2012_LOSC_LILLE__FC_LORIENT,309,Lille,Lorient,,4,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,5,0,4,0
+FRA_L1_2012_STADE_DE_REIMS__OLYMPIQUE_LYONNAIS,310,Reims,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_AS_SAINT_ETIENNE__EVIAN_THONON_GAILLARD,311,St Etienne,Evian Thonon Gaillard,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_VALENCIENNES_FC__AS_SAINT_ETIENNE,312,Valenciennes,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_AC_AJACCIO__AS_NANCY_LORRAINE,313,Ajaccio,Nancy,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,1
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__MONTPELLIER_HSC,314,Bordeaux,Montpellier,,3,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,2,3,1
+FRA_L1_2012_STADE_BRESTOIS_29__STADE_DE_REIMS,315,Brest,Reims,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,1
+FRA_L1_2012_EVIAN_THONON_GAILLARD__STADE_RENNAIS_FC,316,Evian Thonon Gaillard,Rennes,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,2,2,1
+FRA_L1_2012_FC_LORIENT__SC_BASTIA,317,Lorient,Bastia,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,1,1,0
+FRA_L1_2012_ESTAC_TROYES__PARIS_SAINT_GERMAIN,318,Troyes,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_LOSC_LILLE__OLYMPIQUE_DE_MARSEILLE,319,Lille,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__TOULOUSE_FC,320,Lyon,Toulouse,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,1,1
+FRA_L1_2012_OGC_NICE__FC_SOCHAUX_MONTBELIARD,321,Nice,Sochaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,0,0
+FRA_L1_2012_MONTPELLIER_HSC__OLYMPIQUE_LYONNAIS,322,Montpellier,Lyon,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,1
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__STADE_BRESTOIS_29,323,Marseille,Brest,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_SC_BASTIA__LOSC_LILLE,324,Bastia,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,0
+FRA_L1_2012_AS_NANCY_LORRAINE__EVIAN_THONON_GAILLARD,325,Nancy,Evian Thonon Gaillard,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,1,1
+FRA_L1_2012_PARIS_SAINT_GERMAIN__OGC_NICE,326,Paris SG,Nice,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,1,0
+FRA_L1_2012_STADE_DE_REIMS__VALENCIENNES_FC,327,Reims,Valenciennes,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__GIRONDINS_DE_BORDEAUX,328,Sochaux,Bordeaux,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,2,1,0
+FRA_L1_2012_TOULOUSE_FC__FC_LORIENT,329,Toulouse,Lorient,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_STADE_RENNAIS_FC__ESTAC_TROYES,330,Rennes,Troyes,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,2
+FRA_L1_2012_AS_SAINT_ETIENNE__AC_AJACCIO,331,St Etienne,Ajaccio,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,2,1,1
+FRA_L1_2012_LOSC_LILLE__FC_SOCHAUX_MONTBELIARD,332,Lille,Sochaux,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,3,2,0
+FRA_L1_2012_AC_AJACCIO__MONTPELLIER_HSC,333,Ajaccio,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,0
+FRA_L1_2012_SC_BASTIA__TOULOUSE_FC,334,Bastia,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__STADE_DE_REIMS,335,Bordeaux,Reims,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_STADE_BRESTOIS_29__STADE_RENNAIS_FC,336,Brest,Rennes,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,2
+FRA_L1_2012_FC_LORIENT__OLYMPIQUE_DE_MARSEILLE,337,Lorient,Marseille,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_VALENCIENNES_FC__AS_NANCY_LORRAINE,338,Valenciennes,Nancy,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__PARIS_SAINT_GERMAIN,339,Evian Thonon Gaillard,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__AS_SAINT_ETIENNE,340,Lyon,St Etienne,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_OGC_NICE__ESTAC_TROYES,341,Nice,Troyes,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,2,1
+FRA_L1_2012_AS_SAINT_ETIENNE__GIRONDINS_DE_BORDEAUX,342,St Etienne,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__SC_BASTIA,343,Marseille,Bastia,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,0
+FRA_L1_2012_MONTPELLIER_HSC__STADE_BRESTOIS_29,344,Montpellier,Brest,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,1
+FRA_L1_2012_STADE_DE_REIMS__AC_AJACCIO,345,Reims,Ajaccio,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,1
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__FC_LORIENT,346,Sochaux,Lorient,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_TOULOUSE_FC__LOSC_LILLE,347,Toulouse,Lille,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,2,2,1
+FRA_L1_2012_ESTAC_TROYES__EVIAN_THONON_GAILLARD,348,Troyes,Evian Thonon Gaillard,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_AS_NANCY_LORRAINE__OLYMPIQUE_LYONNAIS,349,Nancy,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,3,0,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__VALENCIENNES_FC,350,Paris SG,Valenciennes,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,1
+FRA_L1_2012_STADE_RENNAIS_FC__OGC_NICE,351,Rennes,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,3,0,0
+FRA_L1_2012_LOSC_LILLE__STADE_DE_REIMS,352,Lille,Reims,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,0,1,0
+FRA_L1_2012_AC_AJACCIO__ESTAC_TROYES,353,Ajaccio,Troyes,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,1
+FRA_L1_2012_SC_BASTIA__MONTPELLIER_HSC,354,Bastia,Montpellier,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,2,1
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__AS_NANCY_LORRAINE,355,Bordeaux,Nancy,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,2,2,0
+FRA_L1_2012_STADE_BRESTOIS_29__FC_SOCHAUX_MONTBELIARD,356,Brest,Sochaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__TOULOUSE_FC,357,Marseille,Toulouse,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,1,0
+FRA_L1_2012_VALENCIENNES_FC__STADE_RENNAIS_FC,358,Valenciennes,Rennes,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,1,1,1
+FRA_L1_2012_EVIAN_THONON_GAILLARD__OGC_NICE,359,Evian Thonon Gaillard,Nice,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,4,0,1,0
+FRA_L1_2012_FC_LORIENT__AS_SAINT_ETIENNE,360,Lorient,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__PARIS_SAINT_GERMAIN,361,Lyon,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,1,0,0
+FRA_L1_2012_EVIAN_THONON_GAILLARD__VALENCIENNES_FC,362,Evian Thonon Gaillard,Valenciennes,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,2,0
+FRA_L1_2012_MONTPELLIER_HSC__LOSC_LILLE,363,Montpellier,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_AS_NANCY_LORRAINE__SC_BASTIA,364,Nancy,Bastia,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,0
+FRA_L1_2012_PARIS_SAINT_GERMAIN__STADE_BRESTOIS_29,365,Paris SG,Brest,,3,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,3,1,3,0
+FRA_L1_2012_STADE_DE_REIMS__FC_LORIENT,366,Reims,Lorient,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,1,0
+FRA_L1_2012_STADE_RENNAIS_FC__AC_AJACCIO,367,Rennes,Ajaccio,,1,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,1
+FRA_L1_2012_FC_SOCHAUX_MONTBELIARD__TOULOUSE_FC,368,Sochaux,Toulouse,,1,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,1,2
+FRA_L1_2012_AS_SAINT_ETIENNE__OLYMPIQUE_DE_MARSEILLE,369,St Etienne,Marseille,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,2,0
+FRA_L1_2012_ESTAC_TROYES__GIRONDINS_DE_BORDEAUX,370,Troyes,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,0,0,0
+FRA_L1_2012_OGC_NICE__OLYMPIQUE_LYONNAIS,371,Nice,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,0,0
+FRA_L1_2012_AC_AJACCIO__OGC_NICE,372,Ajaccio,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,2,0,0
+FRA_L1_2012_SC_BASTIA__FC_SOCHAUX_MONTBELIARD,373,Bastia,Sochaux,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_GIRONDINS_DE_BORDEAUX__EVIAN_THONON_GAILLARD,374,Bordeaux,Evian Thonon Gaillard,,2,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,2,1
+FRA_L1_2012_STADE_BRESTOIS_29__AS_NANCY_LORRAINE,375,Brest,Nancy,,0,2,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,2,0,2
+FRA_L1_2012_LOSC_LILLE__AS_SAINT_ETIENNE,376,Lille,St Etienne,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,1,1,0
+FRA_L1_2012_FC_LORIENT__PARIS_SAINT_GERMAIN,377,Lorient,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,1,3,0,0
+FRA_L1_2012_OLYMPIQUE_LYONNAIS__STADE_RENNAIS_FC,378,Lyon,Rennes,,1,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,1,0
+FRA_L1_2012_OLYMPIQUE_DE_MARSEILLE__STADE_DE_REIMS,379,Marseille,Reims,,0,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,0,0,0,0
+FRA_L1_2012_TOULOUSE_FC__MONTPELLIER_HSC,380,Toulouse,Montpellier,,2,0,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,0,2,0
+FRA_L1_2012_VALENCIENNES_FC__ESTAC_TROYES,381,Valenciennes,Troyes,,0,1,1,https://football-data.co.uk/mmz4281/1213/F1.csv,2,1,0,1

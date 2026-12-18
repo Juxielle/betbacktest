@@ -1,0 +1,7 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+FRA_L1_2010_OLYMPIQUE_LYONNAIS__AS_SAINT_ETIENNE,SJH,Stan James,1X2,1,pre_closing,
+FRA_L1_2010_OLYMPIQUE_LYONNAIS__AS_SAINT_ETIENNE,SJD,Stan James,1X2,X,pre_closing,
+FRA_L1_2010_OLYMPIQUE_LYONNAIS__AS_SAINT_ETIENNE,SJA,Stan James,1X2,2,pre_closing,
+FRA_L1_2010_AS_NANCY_LORRAINE__LOSC_LILLE,SJH,Stan James,1X2,1,pre_closing,
+FRA_L1_2010_AS_NANCY_LORRAINE__LOSC_LILLE,SJD,Stan James,1X2,X,pre_closing,
+FRA_L1_2010_AS_NANCY_LORRAINE__LOSC_LILLE,SJA,Stan James,1X2,2,pre_closing,

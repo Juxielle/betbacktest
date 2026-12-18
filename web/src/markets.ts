@@ -1,27 +1,20 @@
 export const markets = [
   { title: "Résultat du match", codes: ["1", "X", "2"] },
+  { title: "Score exact", codes: ["SCORE_1_1"] },
   { title: "Double chance", codes: ["1X", "12", "X2"] },
+  { title: "Remboursé si nul", codes: ["DNB_HOME", "DNB_AWAY"] },
   { title: "Les deux équipes marquent", codes: ["BTTS", "NO_BTTS"] },
   {
     title: "Total de buts",
-    codes: [
-      "OVER_0.5",
-      "UNDER_0.5",
-      "OVER_1.5",
-      "UNDER_1.5",
-      "OVER_2.5",
-      "UNDER_2.5",
-      "OVER_3.5",
-      "UNDER_3.5",
-      "OVER_4.5",
-      "UNDER_4.5",
-      "OVER_5.5",
-      "UNDER_5.5",
-    ],
+    codes: Array.from({ length: 21 }, (_, i) => (i + 2) / 4).flatMap((value) => {
+      const line = Number.isInteger(value) ? value.toFixed(1) : String(value);
+      return ["OVER_" + line, "UNDER_" + line];
+    }),
   },
 ];
 
 const labels: Record<string, string> = {
+  SCORE_1_1: "Score exact · 1–1",
   "1": "1 · Domicile",
   X: "X · Nul",
   "2": "2 · Extérieur",
@@ -32,6 +25,9 @@ const labels: Record<string, string> = {
   NO_BTTS: "Non",
 };
 export function selectionLabel(code: string, standalone = false) {
+  if (code === "DNB_HOME" || code === "DNB_AWAY")
+    return (standalone ? "Remboursé si nul · " : "") +
+      (code === "DNB_HOME" ? "Domicile" : "Extérieur");
   const handicap = /^AH_(HOME|AWAY)_(-?\d+)$/.exec(code);
   if (handicap) {
     const line = Number(handicap[2]) / 4;

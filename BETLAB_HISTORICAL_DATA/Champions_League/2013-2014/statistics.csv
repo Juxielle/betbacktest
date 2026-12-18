@@ -1,0 +1,10 @@
+match_id,statistic_name,home_value,away_value,source
+UCL_2011883,shots,21,10,https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final
+UCL_2011883,shots_on_target,12,6,https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final
+UCL_2011883,corners,9,9,https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final
+UCL_2011883,yellow_cards,5,7,https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final
+UCL_2011883,red_cards,0,0,https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final
+UCL_2011883,possession_pct,61,39,https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final
+UCL_2011883,fouls,19,27,https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final
+UCL_2011883,offsides,0,4,https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final
+UCL_2011883,saves,3,6,https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final

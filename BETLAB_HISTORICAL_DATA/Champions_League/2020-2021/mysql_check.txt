@@ -1,0 +1,26 @@
+MySQL Community 8.0.46 · lignes importées
+anomalies	0
+collection_report	1
+competitions	1
+exceptions	3
+match_sources	178
+matches	178
+matches_without_named_1x2	0
+matches_without_odds	0
+matches_without_results	0
+missing_data	17
+missing_odds	60
+missing_statistics	304
+odds	9866
+odds_aggregates	0
+odds_samples	0
+outcomes	178
+provider_matches	448
+rounds	59
+seasons	1
+source_manifest	7
+statistics	1390
+teams	79
+
+Matchs joints, cotes distinctes, mi-temps vides, minimum et maximum
+178	9866	2	1.0100000	49.3000000

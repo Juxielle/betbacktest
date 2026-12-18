@@ -1,0 +1,2 @@
+match_id,field,original,retained_value,verification_url
+DEU_BL1_2022_DEU_WOLFSBURG__DEU_AUGSBURG,HT,"[0, 1]","[0, 2]",https://raw.githubusercontent.com/openfootball/football.json/master/2022-23/de.1.json

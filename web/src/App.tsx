@@ -36,6 +36,8 @@ type Fixture = {
   away: string;
   kickoff_at: string;
   day?: number;
+  round_label?: string;
+  playoff?: boolean;
   season?: string;
   data_origin: string;
   odds: Quote[];

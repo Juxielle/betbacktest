@@ -1,0 +1,4 @@
+match_id,field,original,retained_value,verification_url
+DEU_BL1_2014_DEU_HANNOVER__DEU_MGLADBACH,HT,"[0, 3]","[0, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/de.1.json
+DEU_BL1_2014_DEU_MGLADBACH__DEU_WERDER_BREMEN,HT,"[2, 1]","[2, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/de.1.json
+DEU_BL1_2014_DEU_FC_KOLN__DEU_EIN_FRANKFURT,HT,"[1, 1]","[1, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/de.1.json

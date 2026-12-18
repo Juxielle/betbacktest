@@ -1,0 +1,2 @@
+match_id,field,first_value,second_value,retained_value,verification_url
+ESP_L1_2015_SPORTING_DE_GIJON__DEPORTIVO_DE_LA_CORUNA,match_date,22:05,06/02/16,2016-02-06,https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/es.1.json

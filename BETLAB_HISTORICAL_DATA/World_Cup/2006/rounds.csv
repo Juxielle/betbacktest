@@ -1,0 +1,30 @@
+round_id,season_id,stage,group_name,round_name,round_number
+WC_2006_A1,WC_2006,Group stage,A,Matchday 1,1
+WC_2006_A2,WC_2006,Group stage,A,Matchday 2,2
+WC_2006_A3,WC_2006,Group stage,A,Matchday 3,3
+WC_2006_B1,WC_2006,Group stage,B,Matchday 1,1
+WC_2006_B2,WC_2006,Group stage,B,Matchday 2,2
+WC_2006_B3,WC_2006,Group stage,B,Matchday 3,3
+WC_2006_C1,WC_2006,Group stage,C,Matchday 1,1
+WC_2006_C2,WC_2006,Group stage,C,Matchday 2,2
+WC_2006_C3,WC_2006,Group stage,C,Matchday 3,3
+WC_2006_D1,WC_2006,Group stage,D,Matchday 1,1
+WC_2006_D2,WC_2006,Group stage,D,Matchday 2,2
+WC_2006_D3,WC_2006,Group stage,D,Matchday 3,3
+WC_2006_E1,WC_2006,Group stage,E,Matchday 1,1
+WC_2006_E2,WC_2006,Group stage,E,Matchday 2,2
+WC_2006_E3,WC_2006,Group stage,E,Matchday 3,3
+WC_2006_F1,WC_2006,Group stage,F,Matchday 1,1
+WC_2006_F2,WC_2006,Group stage,F,Matchday 2,2
+WC_2006_F3,WC_2006,Group stage,F,Matchday 3,3
+WC_2006_G1,WC_2006,Group stage,G,Matchday 1,1
+WC_2006_G2,WC_2006,Group stage,G,Matchday 2,2
+WC_2006_G3,WC_2006,Group stage,G,Matchday 3,3
+WC_2006_H1,WC_2006,Group stage,H,Matchday 1,1
+WC_2006_H2,WC_2006,Group stage,H,Matchday 2,2
+WC_2006_H3,WC_2006,Group stage,H,Matchday 3,3
+WC_2006_ROUND_OF_16,WC_2006,Round of 16,,Round of 16,
+WC_2006_QUARTER_FINALS,WC_2006,Quarter-finals,,Quarter-finals,
+WC_2006_SEMI_FINALS,WC_2006,Semi-finals,,Semi-finals,
+WC_2006_MATCH_FOR_THIRD_PLACE,WC_2006,Match for third place,,Match for third place,
+WC_2006_FINAL,WC_2006,Final,,Final,

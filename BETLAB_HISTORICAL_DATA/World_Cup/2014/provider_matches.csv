@@ -1,0 +1,129 @@
+match_id,source,external_id,provider_home,provider_away,provider_date
+WC_2014_300186456,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,779856,Brazil,Croatia,2014-06-12
+WC_2014_300186456,https://tipsterarea.com/match/brazil-croatia-world-championship-group-stage-336625,336625,Brazil,Croatia,2014-06-12
+WC_2014_300186492,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,779904,Mexico,Cameroon,2014-06-13
+WC_2014_300186492,https://tipsterarea.com/match/mexico-cameroon-world-championship-group-stage-336636,336636,Mexico,Cameroon,2014-06-13
+WC_2014_300186509,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780454,Brazil,Mexico,2014-06-17
+WC_2014_300186509,https://tipsterarea.com/match/brazil-mexico-world-championship-group-stage-336874,336874,Brazil,Mexico,2014-06-17
+WC_2014_300186453,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780597,Cameroon,Croatia,2014-06-19
+WC_2014_300186453,https://tipsterarea.com/match/cameroon-croatia-world-championship-group-stage-336900,336900,Cameroon,Croatia,2014-06-18
+WC_2014_300186472,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781060,Cameroon,Brazil,2014-06-23
+WC_2014_300186472,https://tipsterarea.com/match/cameroon-brazil-world-championship-group-stage-337147,337147,Cameroon,Brazil,2014-06-23
+WC_2014_300186452,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781061,Croatia,Mexico,2014-06-23
+WC_2014_300186452,https://tipsterarea.com/match/croatia-mexico-world-championship-group-stage-337148,337148,Croatia,Mexico,2014-06-23
+WC_2014_300186510,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,779905,Spain,Netherlands,2014-06-13
+WC_2014_300186510,https://tipsterarea.com/match/spain-netherlands-world-championship-group-stage-336662,336662,Spain,Netherlands,2014-06-13
+WC_2014_300186473,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780141,Chile,Australia,2014-06-14
+WC_2014_300186473,https://tipsterarea.com/match/chile-australia-world-championship-group-stage-336663,336663,Chile,Australia,2014-06-13
+WC_2014_300186478,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780539,Australia,Netherlands,2014-06-18
+WC_2014_300186478,https://tipsterarea.com/match/australia-netherlands-world-championship-group-stage-336901,336901,Australia,Netherlands,2014-06-18
+WC_2014_300186498,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780540,Spain,Chile,2014-06-18
+WC_2014_300186498,https://tipsterarea.com/match/spain-chile-world-championship-group-stage-336902,336902,Spain,Chile,2014-06-18
+WC_2014_300186467,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781058,Australia,Spain,2014-06-23
+WC_2014_300186467,https://tipsterarea.com/match/australia-spain-world-championship-group-stage-337149,337149,Australia,Spain,2014-06-23
+WC_2014_300186470,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781059,Netherlands,Chile,2014-06-23
+WC_2014_300186470,https://tipsterarea.com/match/netherlands-chile-world-championship-group-stage-337150,337150,Netherlands,Chile,2014-06-23
+WC_2014_300186471,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780142,Colombia,Greece,2014-06-14
+WC_2014_300186471,https://tipsterarea.com/match/colombia-greece-world-championship-group-stage-336728,336728,Colombia,Greece,2014-06-14
+WC_2014_300186507,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780372,Ivory Coast,Japan,2014-06-15
+WC_2014_300186507,https://tipsterarea.com/match/cote-d-ivoire-japan-world-championship-group-stage-336737,336737,Cote d'Ivoire,Japan,2014-06-15
+WC_2014_300186468,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780598,Colombia,Ivory Coast,2014-06-19
+WC_2014_300186468,https://tipsterarea.com/match/colombia-cote-d-ivoire-world-championship-group-stage-336957,336957,Colombia,Cote d'Ivoire,2014-06-19
+WC_2014_300186454,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780650,Japan,Greece,2014-06-20
+WC_2014_300186454,https://tipsterarea.com/match/japan-greece-world-championship-group-stage-336958,336958,Japan,Greece,2014-06-19
+WC_2014_300186457,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781106,Japan,Colombia,2014-06-24
+WC_2014_300186457,https://tipsterarea.com/match/japan-colombia-world-championship-group-stage-337188,337188,Japan,Colombia,2014-06-24
+WC_2014_300186455,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781105,Greece,Ivory Coast,2014-06-24
+WC_2014_300186455,https://tipsterarea.com/match/greece-cote-d-ivoire-world-championship-group-stage-337187,337187,Greece,Cote d'Ivoire,2014-06-24
+WC_2014_300186489,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780143,Uruguay,Costa Rica,2014-06-14
+WC_2014_300186489,https://tipsterarea.com/match/uruguay-costa-rica-world-championship-group-stage-336729,336729,Uruguay,Costa Rica,2014-06-14
+WC_2014_300186513,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780371,England,Italy,2014-06-15
+WC_2014_300186513,https://tipsterarea.com/match/england-italy-world-championship-group-stage-336730,336730,England,Italy,2014-06-14
+WC_2014_300186486,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780599,Uruguay,England,2014-06-19
+WC_2014_300186486,https://tipsterarea.com/match/uruguay-england-world-championship-group-stage-336959,336959,Uruguay,England,2014-06-19
+WC_2014_300186500,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780651,Italy,Costa Rica,2014-06-20
+WC_2014_300186500,https://tipsterarea.com/match/italy-costa-rica-world-championship-group-stage-336972,336972,Italy,Costa Rica,2014-06-20
+WC_2014_300186465,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781104,Italy,Uruguay,2014-06-24
+WC_2014_300186465,https://tipsterarea.com/match/italy-uruguay-world-championship-group-stage-337190,337190,Italy,Uruguay,2014-06-24
+WC_2014_300186484,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781103,Costa Rica,England,2014-06-24
+WC_2014_300186484,https://tipsterarea.com/match/costa-rica-england-world-championship-group-stage-337189,337189,Costa Rica,England,2014-06-24
+WC_2014_300186494,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780373,Switzerland,Ecuador,2014-06-15
+WC_2014_300186494,https://tipsterarea.com/match/switzerland-ecuador-world-championship-group-stage-336793,336793,Switzerland,Ecuador,2014-06-15
+WC_2014_300186496,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780374,France,Honduras,2014-06-15
+WC_2014_300186496,https://tipsterarea.com/match/france-honduras-world-championship-group-stage-336794,336794,France,Honduras,2014-06-15
+WC_2014_300186514,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780652,Switzerland,France,2014-06-20
+WC_2014_300186514,https://tipsterarea.com/match/switzerland-france-world-championship-group-stage-336973,336973,Switzerland,France,2014-06-20
+WC_2014_300186463,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780817,Honduras,Ecuador,2014-06-21
+WC_2014_300186463,https://tipsterarea.com/match/honduras-ecuador-world-championship-group-stage-336974,336974,Honduras,Ecuador,2014-06-20
+WC_2014_300186482,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781177,Honduras,Switzerland,2014-06-25
+WC_2014_300186482,https://tipsterarea.com/match/honduras-switzerland-world-championship-group-stage-337238,337238,Honduras,Switzerland,2014-06-25
+WC_2014_300186515,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781176,Ecuador,France,2014-06-25
+WC_2014_300186515,https://tipsterarea.com/match/ecuador-france-world-championship-group-stage-337237,337237,Ecuador,France,2014-06-25
+WC_2014_300186477,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780415,Argentina,Bosnia &amp; Herzego,2014-06-16
+WC_2014_300186477,https://tipsterarea.com/match/argentina-bosnia-and-herzegovina-world-championship-group-stage-336795,336795,Argentina,Bosnia and Herzegovina,2014-06-15
+WC_2014_300186505,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780417,Iran,Nigeria,2014-06-16
+WC_2014_300186505,https://tipsterarea.com/match/iran-nigeria-world-championship-group-stage-336814,336814,Iran,Nigeria,2014-06-16
+WC_2014_300186466,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780818,Argentina,Iran,2014-06-21
+WC_2014_300186466,https://tipsterarea.com/match/argentina-iran-world-championship-group-stage-337010,337010,Argentina,Iran,2014-06-21
+WC_2014_300186511,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781003,Nigeria,Bosnia &amp; Herzego,2014-06-22
+WC_2014_300186511,https://tipsterarea.com/match/nigeria-bosnia-and-herzegovina-world-championship-group-stage-337011,337011,Nigeria,Bosnia and Herzegovina,2014-06-21
+WC_2014_300186458,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781175,Nigeria,Argentina,2014-06-25
+WC_2014_300186458,https://tipsterarea.com/match/nigeria-argentina-world-championship-group-stage-337240,337240,Nigeria,Argentina,2014-06-25
+WC_2014_300186464,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781174,Bosnia &amp; Herzego,Iran,2014-06-25
+WC_2014_300186464,https://tipsterarea.com/match/bosnia-and-herzegovina-iran-world-championship-group-stage-337239,337239,Bosnia and Herzegovina,Iran,2014-06-25
+WC_2014_300186475,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780416,Germany,Portugal,2014-06-16
+WC_2014_300186475,https://tipsterarea.com/match/germany-portugal-world-championship-group-stage-336815,336815,Germany,Portugal,2014-06-16
+WC_2014_300186512,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780452,Ghana,USA,2014-06-17
+WC_2014_300186512,https://tipsterarea.com/match/ghana-usa-world-championship-group-stage-336816,336816,Ghana,USA,2014-06-16
+WC_2014_300186493,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780819,Germany,Ghana,2014-06-21
+WC_2014_300186493,https://tipsterarea.com/match/germany-ghana-world-championship-group-stage-337012,337012,Germany,Ghana,2014-06-21
+WC_2014_300186483,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781057,USA,Portugal,2014-06-23
+WC_2014_300186483,https://tipsterarea.com/match/usa-portugal-world-championship-group-stage-337070,337070,USA,Portugal,2014-06-22
+WC_2014_300186469,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781251,USA,Germany,2014-06-26
+WC_2014_300186469,https://tipsterarea.com/match/usa-germany-world-championship-group-stage-337275,337275,USA,Germany,2014-06-26
+WC_2014_300186476,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781250,Portugal,Ghana,2014-06-26
+WC_2014_300186476,https://tipsterarea.com/match/portugal-ghana-world-championship-group-stage-337274,337274,Portugal,Ghana,2014-06-26
+WC_2014_300186479,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780453,Belgium,Algeria,2014-06-17
+WC_2014_300186479,https://tipsterarea.com/match/belgium-algeria-world-championship-group-stage-336875,336875,Belgium,Algeria,2014-06-17
+WC_2014_300186499,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,780538,Russia,South Korea,2014-06-18
+WC_2014_300186499,https://tipsterarea.com/match/russia-south-korea-world-championship-group-stage-336876,336876,Russia,South Korea,2014-06-17
+WC_2014_300186481,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781004,Belgium,Russia,2014-06-22
+WC_2014_300186481,https://tipsterarea.com/match/belgium-russia-world-championship-group-stage-337071,337071,Belgium,Russia,2014-06-22
+WC_2014_300186495,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781005,South Korea,Algeria,2014-06-22
+WC_2014_300186495,https://tipsterarea.com/match/south-korea-algeria-world-championship-group-stage-337072,337072,South Korea,Algeria,2014-06-22
+WC_2014_300186480,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781253,South Korea,Belgium,2014-06-26
+WC_2014_300186480,https://tipsterarea.com/match/south-korea-belgium-world-championship-group-stage-337277,337277,South Korea,Belgium,2014-06-26
+WC_2014_300186506,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781252,Algeria,Russia,2014-06-26
+WC_2014_300186506,https://tipsterarea.com/match/algeria-russia-world-championship-group-stage-337276,337276,Algeria,Russia,2014-06-26
+WC_2014_300186487,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781497,Brazil,Chile,2014-06-28
+WC_2014_300186487,https://tipsterarea.com/match/brazil-chile-world-championship-final-stage-337436,337436,Brazil,Chile,2014-06-28
+WC_2014_300186491,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781498,Colombia,Uruguay,2014-06-28
+WC_2014_300186491,https://tipsterarea.com/match/colombia-uruguay-world-championship-final-stage-337437,337437,Colombia,Uruguay,2014-06-28
+WC_2014_300186508,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781695,Netherlands,Mexico,2014-06-29
+WC_2014_300186508,https://tipsterarea.com/match/netherlands-mexico-world-championship-final-stage-337448,337448,Netherlands,Mexico,2014-06-29
+WC_2014_300186459,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781696,Costa Rica,Greece,2014-06-29
+WC_2014_300186459,https://tipsterarea.com/match/costa-rica-greece-world-championship-final-stage-337449,337449,Costa Rica,Greece,2014-06-29
+WC_2014_300186462,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781732,France,Nigeria,2014-06-30
+WC_2014_300186462,https://tipsterarea.com/match/france-nigeria-world-championship-final-stage-337519,337519,France,Nigeria,2014-06-30
+WC_2014_300186460,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781733,Germany,Algeria,2014-06-30
+WC_2014_300186460,https://tipsterarea.com/match/germany-algeria-world-championship-final-stage-337520,337520,Germany,Algeria,2014-06-30
+WC_2014_300186503,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781754,Argentina,Switzerland,2014-07-01
+WC_2014_300186503,https://tipsterarea.com/match/argentina-switzerland-world-championship-final-stage-337570,337570,Argentina,Switzerland,2014-07-01
+WC_2014_300186497,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781755,Belgium,USA,2014-07-01
+WC_2014_300186497,https://tipsterarea.com/match/belgium-usa-world-championship-final-stage-337571,337571,Belgium,USA,2014-07-01
+WC_2014_300186485,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781985,France,Germany,2014-07-04
+WC_2014_300186485,https://tipsterarea.com/match/france-germany-world-championship-final-stage-337691,337691,France,Germany,2014-07-04
+WC_2014_300186461,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781986,Brazil,Colombia,2014-07-04
+WC_2014_300186461,https://tipsterarea.com/match/brazil-colombia-world-championship-final-stage-337692,337692,Brazil,Colombia,2014-07-04
+WC_2014_300186504,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782142,Argentina,Belgium,2014-07-05
+WC_2014_300186504,https://tipsterarea.com/match/argentina-belgium-world-championship-final-stage-337699,337699,Argentina,Belgium,2014-07-05
+WC_2014_300186488,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782143,Netherlands,Costa Rica,2014-07-05
+WC_2014_300186488,https://tipsterarea.com/match/netherlands-costa-rica-world-championship-final-stage-337700,337700,Netherlands,Costa Rica,2014-07-05
+WC_2014_300186474,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782480,Brazil,Germany,2014-07-08
+WC_2014_300186474,https://tipsterarea.com/match/brazil-germany-world-championship-final-stage-338000,338000,Brazil,Germany,2014-07-08
+WC_2014_300186490,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782553,Netherlands,Argentina,2014-07-09
+WC_2014_300186490,https://tipsterarea.com/match/netherlands-argentina-world-championship-final-stage-338006,338006,Netherlands,Argentina,2014-07-09
+WC_2014_300186502,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783010,Brazil,Netherlands,2014-07-12
+WC_2014_300186502,https://tipsterarea.com/match/brazil-netherlands-world-championship-final-stage-338259,338259,Brazil,Netherlands,2014-07-12
+WC_2014_300186501,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783249,Germany,Argentina,2014-07-13
+WC_2014_300186501,https://tipsterarea.com/match/germany-argentina-world-championship-final-stage-338336,338336,Germany,Argentina,2014-07-13

@@ -1,0 +1,9 @@
+match_id,field,original,retained_value,verification_url
+DEU_BL1_2012_DEU_AUGSBURG__DEU_HAMBURG,HT,"[0, 0]","[0, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json
+DEU_BL1_2012_DEU_FORTUNA_DUSSELDORF__DEU_HAMBURG,HT,"[0, 0]","[1, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json
+DEU_BL1_2012_DEU_BAYERN_MUNICH__DEU_HANNOVER,HT,"[0, 0]","[3, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json
+DEU_BL1_2012_DEU_MAINZ__DEU_DORTMUND,HT,"[0, 0]","[1, 2]",https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json
+DEU_BL1_2012_DEU_SCHALKE_04__DEU_EIN_FRANKFURT,HT,"[0, 0]","[1, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json
+DEU_BL1_2012_DEU_WOLFSBURG__DEU_WERDER_BREMEN,HT,"[0, 0]","[0, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json
+DEU_BL1_2012_DEU_FREIBURG__DEU_STUTTGART,HT,"[0, 0]","[1, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json
+DEU_BL1_2012_DEU_NURNBERG__DEU_HOFFENHEIM,HT,"[1, 0]","[2, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json

@@ -1,0 +1,33 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+CAN_2017_20170114_GABON__GUINEA_BISSAU,Gabon,Guinea-Bissau,1,1,Libreville,Gabon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170114_BURKINA_FASO__CAMEROON,Burkina Faso,Cameroon,1,1,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170118_GABON__BURKINA_FASO,Gabon,Burkina Faso,1,1,Libreville,Gabon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170118_CAMEROON__GUINEA_BISSAU,Cameroon,Guinea-Bissau,2,1,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170122_CAMEROON__GABON,Gabon,Cameroon,0,0,Libreville,Gabon,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170122_GUINEA_BISSAU__BURKINA_FASO,Guinea-Bissau,Burkina Faso,0,2,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170115_ALGERIA__ZIMBABWE,Algeria,Zimbabwe,2,2,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170115_TUNISIA__SENEGAL,Tunisia,Senegal,0,2,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170119_ALGERIA__TUNISIA,Algeria,Tunisia,1,2,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170119_SENEGAL__ZIMBABWE,Senegal,Zimbabwe,2,0,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170123_SENEGAL__ALGERIA,Senegal,Algeria,2,2,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170123_ZIMBABWE__TUNISIA,Zimbabwe,Tunisia,2,4,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170116_IVORY_COAST__TOGO,Ivory Coast,Togo,0,0,Oyem,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170116_DR_CONGO__MOROCCO,DR Congo,Morocco,1,0,Oyem,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170120_IVORY_COAST__DR_CONGO,Ivory Coast,DR Congo,2,2,Oyem,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170120_MOROCCO__TOGO,Morocco,Togo,3,1,Oyem,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170124_MOROCCO__IVORY_COAST,Morocco,Ivory Coast,1,0,Oyem,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170124_TOGO__DR_CONGO,Togo,DR Congo,1,3,Port-Gentil,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170117_GHANA__UGANDA,Ghana,Uganda,1,0,Port-Gentil,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170117_MALI__EGYPT,Mali,Egypt,0,0,Port-Gentil,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170121_GHANA__MALI,Ghana,Mali,1,0,Port-Gentil,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170121_EGYPT__UGANDA,Egypt,Uganda,1,0,Port-Gentil,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170125_EGYPT__GHANA,Egypt,Ghana,1,0,Port-Gentil,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170125_UGANDA__MALI,Uganda,Mali,1,1,Oyem,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170128_BURKINA_FASO__TUNISIA,Burkina Faso,Tunisia,2,0,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170128_SENEGAL__CAMEROON,Senegal,Cameroon,0,0,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170129_DR_CONGO__GHANA,DR Congo,Ghana,1,2,Oyem,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170129_EGYPT__MOROCCO,Egypt,Morocco,1,0,Port-Gentil,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170201_BURKINA_FASO__EGYPT,Burkina Faso,Egypt,1,1,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170202_CAMEROON__GHANA,Cameroon,Ghana,2,0,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170204_BURKINA_FASO__GHANA,Burkina Faso,Ghana,1,0,Port-Gentil,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2017_20170205_EGYPT__CAMEROON,Egypt,Cameroon,1,2,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

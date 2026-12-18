@@ -1,0 +1,10 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ESP_L1_2010_SPORTING_DE_GIJON__RACING_DE_SANTANDER,SBH,Sportingbet,1X2,1,pre_closing,
+ESP_L1_2010_SPORTING_DE_GIJON__RACING_DE_SANTANDER,SBD,Sportingbet,1X2,X,pre_closing,
+ESP_L1_2010_SPORTING_DE_GIJON__RACING_DE_SANTANDER,SBA,Sportingbet,1X2,2,pre_closing,
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__VALENCIA_CF,SBH,Sportingbet,1X2,1,pre_closing,
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__VALENCIA_CF,SBD,Sportingbet,1X2,X,pre_closing,
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__VALENCIA_CF,SBA,Sportingbet,1X2,2,pre_closing,
+ESP_L1_2010_LEVANTE_UD__REAL_ZARAGOZA,SBH,Sportingbet,1X2,1,pre_closing,
+ESP_L1_2010_LEVANTE_UD__REAL_ZARAGOZA,SBD,Sportingbet,1X2,X,pre_closing,
+ESP_L1_2010_LEVANTE_UD__REAL_ZARAGOZA,SBA,Sportingbet,1X2,2,pre_closing,

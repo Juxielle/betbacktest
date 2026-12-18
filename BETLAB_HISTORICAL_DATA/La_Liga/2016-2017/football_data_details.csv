@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__SD_EIBAR,2,La Coruna,Eibar,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__CA_OSASUNA,3,Malaga,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__REAL_BETIS,4,Barcelona,Betis,,3,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__VILLARREAL_CF,5,Granada,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__RCD_ESPANYOL,6,Sevilla,Espanol,,3,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__DEPORTIVO_ALAVES,7,Ath Madrid,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__REAL_MADRID,8,Sociedad,Real Madrid,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__ATHLETIC_CLUB,9,Sp Gijon,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__CD_LEGANES,10,Celta,Leganes,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__UD_LAS_PALMAS,11,Valencia,Las Palmas,,2,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__DEPORTIVO_DE_LA_CORUNA,12,Betis,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__MALAGA_CF,13,Espanol,Malaga,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__VALENCIA_CF,14,Eibar,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__ATLETICO_DE_MADRID,15,Leganes,Ath Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__REAL_SOCIEDAD,16,Osasuna,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__RC_CELTA_DE_VIGO,17,Real Madrid,Celta,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__SPORTING_DE_GIJON,18,Alaves,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__FC_BARCELONA,19,Ath Bilbao,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__GRANADA_CF,20,Las Palmas,Granada,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__SEVILLA_FC,21,Villarreal,Sevilla,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__RCD_ESPANYOL,22,Sociedad,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__DEPORTIVO_ALAVES,23,Barcelona,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__ATLETICO_DE_MADRID,24,Celta,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__VILLARREAL_CF,25,Malaga,Villarreal,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__CA_OSASUNA,26,Real Madrid,Osasuna,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__UD_LAS_PALMAS,27,Sevilla,Las Palmas,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__SD_EIBAR,28,Granada,Eibar,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__ATHLETIC_CLUB,29,La Coruna,Ath Bilbao,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__CD_LEGANES,30,Sp Gijon,Leganes,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__REAL_BETIS,31,Valencia,Betis,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__GRANADA_CF,32,Betis,Granada,,1,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__SPORTING_DE_GIJON,33,Ath Madrid,Sp Gijon,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__SEVILLA_FC,34,Eibar,Sevilla,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__MALAGA_CF,35,Las Palmas,Malaga,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__FC_BARCELONA,36,Leganes,Barcelona,,0,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__VALENCIA_CF,37,Ath Bilbao,Valencia,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__REAL_MADRID,38,Espanol,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__RC_CELTA_DE_VIGO,39,Osasuna,Celta,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__REAL_SOCIEDAD,40,Villarreal,Sociedad,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__DEPORTIVO_DE_LA_CORUNA,41,Alaves,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__SD_EIBAR,42,Malaga,Eibar,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__REAL_BETIS,43,Sevilla,Betis,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__ATLETICO_DE_MADRID,44,Barcelona,Ath Madrid,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__SPORTING_DE_GIJON,45,Celta,Sp Gijon,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__ATHLETIC_CLUB,46,Granada,Ath Bilbao,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__VILLARREAL_CF,47,Real Madrid,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__UD_LAS_PALMAS,48,Sociedad,Las Palmas,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__CD_LEGANES,49,La Coruna,Leganes,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__RCD_ESPANYOL,50,Osasuna,Espanol,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__DEPORTIVO_ALAVES,51,Valencia,Alaves,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__MALAGA_CF,52,Betis,Malaga,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__SEVILLA_FC,53,Ath Bilbao,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__REAL_SOCIEDAD,54,Eibar,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__REAL_MADRID,55,Las Palmas,Real Madrid,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__FC_BARCELONA,56,Sp Gijon,Barcelona,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__DEPORTIVO_DE_LA_CORUNA,57,Ath Madrid,La Coruna,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__RC_CELTA_DE_VIGO,58,Espanol,Celta,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__VALENCIA_CF,59,Leganes,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__CA_OSASUNA,60,Villarreal,Osasuna,,3,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__GRANADA_CF,61,Alaves,Granada,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__REAL_BETIS,62,Sociedad,Betis,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__CD_LEGANES,63,Granada,Leganes,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__SPORTING_DE_GIJON,64,La Coruna,Sp Gijon,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__UD_LAS_PALMAS,65,Osasuna,Las Palmas,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__DEPORTIVO_ALAVES,66,Sevilla,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__FC_BARCELONA,67,Celta,Barcelona,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__VILLARREAL_CF,68,Espanol,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__ATHLETIC_CLUB,69,Malaga,Ath Bilbao,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__SD_EIBAR,70,Real Madrid,Eibar,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__ATLETICO_DE_MADRID,71,Valencia,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__RCD_ESPANYOL,72,Las Palmas,Espanol,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__GRANADA_CF,73,Ath Madrid,Granada,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__DEPORTIVO_DE_LA_CORUNA,74,Barcelona,La Coruna,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__REAL_MADRID,75,Betis,Real Madrid,,0,4,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__SEVILLA_FC,76,Leganes,Sevilla,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__MALAGA_CF,77,Alaves,Malaga,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__REAL_SOCIEDAD,78,Ath Bilbao,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__VALENCIA_CF,79,Sp Gijon,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__RC_CELTA_DE_VIGO,80,Villarreal,Celta,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__CA_OSASUNA,81,Eibar,Osasuna,,2,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__REAL_BETIS,82,Osasuna,Betis,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__SD_EIBAR,83,Espanol,Eibar,,0,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__SPORTING_DE_GIJON,84,Granada,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__DEPORTIVO_ALAVES,85,Sociedad,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__FC_BARCELONA,86,Valencia,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__DEPORTIVO_DE_LA_CORUNA,87,Celta,La Coruna,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__CD_LEGANES,88,Malaga,Leganes,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__ATHLETIC_CLUB,89,Real Madrid,Ath Bilbao,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__ATLETICO_DE_MADRID,90,Sevilla,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__UD_LAS_PALMAS,91,Villarreal,Las Palmas,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__REAL_SOCIEDAD,92,Leganes,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__REAL_MADRID,93,Alaves,Real Madrid,,1,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__MALAGA_CF,94,Ath Madrid,Malaga,,3,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__GRANADA_CF,95,Barcelona,Granada,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__SEVILLA_FC,96,Sp Gijon,Sevilla,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__CA_OSASUNA,97,Ath Bilbao,Osasuna,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__RCD_ESPANYOL,98,Betis,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__VILLARREAL_CF,99,Eibar,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__RC_CELTA_DE_VIGO,100,Las Palmas,Celta,,0,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__VALENCIA_CF,101,La Coruna,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__SPORTING_DE_GIJON,102,Malaga,Sp Gijon,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__DEPORTIVO_DE_LA_CORUNA,103,Granada,La Coruna,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__SD_EIBAR,104,Las Palmas,Eibar,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__DEPORTIVO_ALAVES,105,Osasuna,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__ATLETICO_DE_MADRID,106,Sociedad,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__VALENCIA_CF,107,Celta,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__ATHLETIC_CLUB,108,Espanol,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__CD_LEGANES,109,Real Madrid,Leganes,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__FC_BARCELONA,110,Sevilla,Barcelona,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__REAL_BETIS,111,Villarreal,Betis,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__UD_LAS_PALMAS,112,Betis,Las Palmas,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__REAL_MADRID,113,Ath Madrid,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__MALAGA_CF,114,Barcelona,Malaga,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__RC_CELTA_DE_VIGO,115,Eibar,Celta,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__SEVILLA_FC,116,La Coruna,Sevilla,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__RCD_ESPANYOL,117,Alaves,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__VILLARREAL_CF,118,Ath Bilbao,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__REAL_SOCIEDAD,119,Sp Gijon,Sociedad,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__GRANADA_CF,120,Valencia,Granada,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__CA_OSASUNA,121,Leganes,Osasuna,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__REAL_BETIS,122,Eibar,Betis,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__CD_LEGANES,123,Espanol,Leganes,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__DEPORTIVO_DE_LA_CORUNA,124,Malaga,La Coruna,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__SPORTING_DE_GIJON,125,Real Madrid,Sp Gijon,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__VALENCIA_CF,126,Sevilla,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__GRANADA_CF,127,Celta,Granada,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__ATLETICO_DE_MADRID,128,Osasuna,Ath Madrid,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__FC_BARCELONA,129,Sociedad,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__DEPORTIVO_ALAVES,130,Villarreal,Alaves,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__ATHLETIC_CLUB,131,Las Palmas,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__RCD_ESPANYOL,132,Ath Madrid,Espanol,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__REAL_MADRID,133,Barcelona,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__SEVILLA_FC,134,Granada,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__VILLARREAL_CF,135,Leganes,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__UD_LAS_PALMAS,136,Alaves,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__SD_EIBAR,137,Ath Bilbao,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__RC_CELTA_DE_VIGO,138,Betis,Celta,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__CA_OSASUNA,139,Sp Gijon,Osasuna,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__MALAGA_CF,140,Valencia,Malaga,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__REAL_SOCIEDAD,141,La Coruna,Sociedad,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__GRANADA_CF,142,Malaga,Granada,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__CD_LEGANES,143,Las Palmas,Leganes,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__FC_BARCELONA,144,Osasuna,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__DEPORTIVO_DE_LA_CORUNA,145,Real Madrid,La Coruna,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__VALENCIA_CF,146,Sociedad,Valencia,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__ATHLETIC_CLUB,147,Betis,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__SEVILLA_FC,148,Celta,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__DEPORTIVO_ALAVES,149,Eibar,Alaves,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__SPORTING_DE_GIJON,150,Espanol,Sp Gijon,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__ATLETICO_DE_MADRID,151,Villarreal,Ath Madrid,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__REAL_BETIS,152,Alaves,Betis,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__UD_LAS_PALMAS,153,Ath Madrid,Las Palmas,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__REAL_SOCIEDAD,154,Granada,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__MALAGA_CF,155,Sevilla,Malaga,,4,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__VILLARREAL_CF,156,Sp Gijon,Villarreal,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__RCD_ESPANYOL,157,Barcelona,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__CA_OSASUNA,158,La Coruna,Osasuna,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__SD_EIBAR,159,Leganes,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__RC_CELTA_DE_VIGO,160,Ath Bilbao,Celta,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__DEPORTIVO_DE_LA_CORUNA,161,Espanol,La Coruna,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__ATLETICO_DE_MADRID,162,Eibar,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__SPORTING_DE_GIJON,163,Las Palmas,Sp Gijon,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__GRANADA_CF,164,Real Madrid,Granada,,4,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__SEVILLA_FC,165,Sociedad,Sevilla,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__DEPORTIVO_ALAVES,166,Ath Bilbao,Alaves,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__CD_LEGANES,167,Betis,Leganes,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__MALAGA_CF,168,Celta,Malaga,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__FC_BARCELONA,169,Villarreal,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__VALENCIA_CF,170,Osasuna,Valencia,,1,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__REAL_BETIS,171,Ath Madrid,Betis,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__UD_LAS_PALMAS,172,Barcelona,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__VILLARREAL_CF,173,La Coruna,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__ATHLETIC_CLUB,174,Leganes,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__DEPORTIVO_ALAVES,175,Celta,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__CA_OSASUNA,176,Granada,Osasuna,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__REAL_MADRID,177,Sevilla,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__SD_EIBAR,178,Sp Gijon,Eibar,,1,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__RCD_ESPANYOL,179,Valencia,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__REAL_SOCIEDAD,180,Malaga,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__DEPORTIVO_DE_LA_CORUNA,181,Las Palmas,La Coruna,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__CD_LEGANES,182,Alaves,Leganes,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__GRANADA_CF,183,Espanol,Granada,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__MALAGA_CF,184,Real Madrid,Malaga,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__VALENCIA_CF,185,Villarreal,Valencia,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__ATLETICO_DE_MADRID,186,Ath Bilbao,Ath Madrid,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__SPORTING_DE_GIJON,187,Betis,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__FC_BARCELONA,188,Eibar,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__SEVILLA_FC,189,Osasuna,Sevilla,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__RC_CELTA_DE_VIGO,190,Sociedad,Celta,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__MALAGA_CF,191,Osasuna,Malaga,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__ATLETICO_DE_MADRID,192,Alaves,Ath Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__DEPORTIVO_DE_LA_CORUNA,193,Eibar,La Coruna,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__RC_CELTA_DE_VIGO,194,Leganes,Celta,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__GRANADA_CF,195,Villarreal,Granada,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__SPORTING_DE_GIJON,196,Ath Bilbao,Sp Gijon,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__FC_BARCELONA,197,Betis,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__SEVILLA_FC,198,Espanol,Sevilla,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__REAL_SOCIEDAD,199,Real Madrid,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__VALENCIA_CF,200,Las Palmas,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__CD_LEGANES,201,Ath Madrid,Leganes,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__ATHLETIC_CLUB,202,Barcelona,Ath Bilbao,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__RCD_ESPANYOL,203,Malaga,Espanol,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__SD_EIBAR,204,Valencia,Eibar,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__VILLARREAL_CF,205,Sevilla,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__CA_OSASUNA,206,Sociedad,Osasuna,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__DEPORTIVO_ALAVES,207,Sp Gijon,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__UD_LAS_PALMAS,208,Granada,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__REAL_SOCIEDAD,209,Espanol,Sociedad,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__FC_BARCELONA,210,Alaves,Barcelona,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__DEPORTIVO_DE_LA_CORUNA,211,Ath Bilbao,La Coruna,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__VALENCIA_CF,212,Betis,Valencia,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__REAL_MADRID,213,Osasuna,Real Madrid,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__RC_CELTA_DE_VIGO,214,Ath Madrid,Celta,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__SEVILLA_FC,215,Las Palmas,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__SPORTING_DE_GIJON,216,Leganes,Sp Gijon,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__MALAGA_CF,217,Villarreal,Malaga,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__GRANADA_CF,218,Eibar,Granada,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__REAL_BETIS,219,Granada,Betis,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__DEPORTIVO_ALAVES,220,La Coruna,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__RCD_ESPANYOL,221,Real Madrid,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__SD_EIBAR,222,Sevilla,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__ATLETICO_DE_MADRID,223,Sp Gijon,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__CD_LEGANES,224,Barcelona,Leganes,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__CA_OSASUNA,225,Celta,Osasuna,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__VILLARREAL_CF,226,Sociedad,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__ATHLETIC_CLUB,227,Valencia,Ath Bilbao,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__UD_LAS_PALMAS,228,Malaga,Las Palmas,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__REAL_MADRID,229,Valencia,Real Madrid,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__REAL_SOCIEDAD,230,Las Palmas,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__VALENCIA_CF,231,Alaves,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__SEVILLA_FC,232,Betis,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__MALAGA_CF,233,Eibar,Malaga,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__DEPORTIVO_DE_LA_CORUNA,234,Leganes,La Coruna,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__GRANADA_CF,235,Ath Bilbao,Granada,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__FC_BARCELONA,236,Ath Madrid,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__CA_OSASUNA,237,Espanol,Osasuna,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__RC_CELTA_DE_VIGO,238,Sp Gijon,Celta,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__REAL_MADRID,239,Villarreal,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__REAL_BETIS,240,Malaga,Betis,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__SD_EIBAR,241,Sociedad,Eibar,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__CD_LEGANES,242,Valencia,Leganes,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__SPORTING_DE_GIJON,243,Barcelona,Sp Gijon,,3,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__RCD_ESPANYOL,244,Celta,Espanol,,2,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__DEPORTIVO_ALAVES,245,Granada,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__VILLARREAL_CF,246,Osasuna,Villarreal,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__UD_LAS_PALMAS,247,Real Madrid,Las Palmas,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__ATLETICO_DE_MADRID,248,La Coruna,Ath Madrid,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__ATHLETIC_CLUB,249,Sevilla,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__REAL_SOCIEDAD,250,Betis,Sociedad,,1,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__RC_CELTA_DE_VIGO,251,Barcelona,Celta,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__REAL_MADRID,252,Eibar,Real Madrid,,0,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__GRANADA_CF,253,Leganes,Granada,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__RCD_ESPANYOL,254,Villarreal,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__MALAGA_CF,255,Ath Bilbao,Malaga,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__VALENCIA_CF,256,Ath Madrid,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__CA_OSASUNA,257,Las Palmas,Osasuna,,1,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__DEPORTIVO_DE_LA_CORUNA,258,Sp Gijon,La Coruna,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__SEVILLA_FC,259,Alaves,Sevilla,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__REAL_BETIS,260,La Coruna,Betis,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__UD_LAS_PALMAS,261,Espanol,Las Palmas,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__ATLETICO_DE_MADRID,262,Granada,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__DEPORTIVO_ALAVES,263,Malaga,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__CD_LEGANES,264,Sevilla,Leganes,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__SPORTING_DE_GIJON,265,Valencia,Sp Gijon,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__VILLARREAL_CF,266,Celta,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__FC_BARCELONA,267,La Coruna,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__REAL_BETIS,268,Real Madrid,Betis,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__ATHLETIC_CLUB,269,Sociedad,Ath Bilbao,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__SD_EIBAR,270,Osasuna,Eibar,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__VILLARREAL_CF,271,Las Palmas,Villarreal,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__REAL_SOCIEDAD,272,Alaves,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__REAL_MADRID,273,Ath Bilbao,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__CA_OSASUNA,274,Betis,Osasuna,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__RCD_ESPANYOL,275,Eibar,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__SEVILLA_FC,276,Ath Madrid,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__VALENCIA_CF,277,Barcelona,Valencia,,2,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__RC_CELTA_DE_VIGO,278,La Coruna,Celta,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__MALAGA_CF,279,Leganes,Malaga,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__GRANADA_CF,280,Sp Gijon,Granada,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__REAL_BETIS,281,Espanol,Betis,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__ATLETICO_DE_MADRID,282,Malaga,Ath Madrid,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__ATHLETIC_CLUB,283,Osasuna,Ath Bilbao,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__CD_LEGANES,284,Sociedad,Leganes,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__SD_EIBAR,285,Villarreal,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__FC_BARCELONA,286,Granada,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__DEPORTIVO_ALAVES,287,Real Madrid,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__SPORTING_DE_GIJON,288,Sevilla,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__DEPORTIVO_DE_LA_CORUNA,289,Valencia,La Coruna,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__UD_LAS_PALMAS,290,Celta,Las Palmas,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__RCD_ESPANYOL,291,Ath Bilbao,Espanol,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__REAL_SOCIEDAD,292,Ath Madrid,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__VILLARREAL_CF,293,Betis,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__CA_OSASUNA,294,Alaves,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__SEVILLA_FC,295,Barcelona,Sevilla,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__GRANADA_CF,296,La Coruna,Granada,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__REAL_MADRID,297,Leganes,Real Madrid,,2,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__MALAGA_CF,298,Sp Gijon,Malaga,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__UD_LAS_PALMAS,299,Eibar,Las Palmas,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__RC_CELTA_DE_VIGO,300,Valencia,Celta,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__ATHLETIC_CLUB,301,Villarreal,Ath Bilbao,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__DEPORTIVO_ALAVES,302,Espanol,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__FC_BARCELONA,303,Malaga,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__ATLETICO_DE_MADRID,304,Real Madrid,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__DEPORTIVO_DE_LA_CORUNA,305,Sevilla,La Coruna,,3,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__SD_EIBAR,306,Celta,Eibar,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__VALENCIA_CF,307,Granada,Valencia,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__REAL_BETIS,308,Las Palmas,Betis,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__CD_LEGANES,309,Osasuna,Leganes,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__SPORTING_DE_GIJON,310,Sociedad,Sp Gijon,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__UD_LAS_PALMAS,311,Ath Bilbao,Las Palmas,,3,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__CA_OSASUNA,312,Ath Madrid,Osasuna,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__REAL_SOCIEDAD,313,Barcelona,Sociedad,,3,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__MALAGA_CF,314,La Coruna,Malaga,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__REAL_MADRID,315,Sp Gijon,Real Madrid,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__SD_EIBAR,316,Betis,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__RC_CELTA_DE_VIGO,317,Granada,Celta,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__RCD_ESPANYOL,318,Leganes,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__SEVILLA_FC,319,Valencia,Sevilla,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__VILLARREAL_CF,320,Alaves,Villarreal,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__GRANADA_CF,321,Sevilla,Granada,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__ATLETICO_DE_MADRID,322,Espanol,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__VALENCIA_CF,323,Malaga,Valencia,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__SPORTING_DE_GIJON,324,Osasuna,Sp Gijon,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__CD_LEGANES,325,Villarreal,Leganes,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__REAL_BETIS,326,Celta,Betis,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__DEPORTIVO_ALAVES,327,Las Palmas,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__FC_BARCELONA,328,Real Madrid,Barcelona,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__DEPORTIVO_DE_LA_CORUNA,329,Sociedad,La Coruna,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__ATHLETIC_CLUB,330,Eibar,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__VILLARREAL_CF,331,Ath Madrid,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__MALAGA_CF,332,Granada,Malaga,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__RCD_ESPANYOL,333,Sp Gijon,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__CA_OSASUNA,334,Barcelona,Osasuna,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__REAL_MADRID,335,La Coruna,Real Madrid,,1,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__UD_LAS_PALMAS,336,Leganes,Las Palmas,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__REAL_SOCIEDAD,337,Valencia,Sociedad,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__SD_EIBAR,338,Alaves,Eibar,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__REAL_BETIS,339,Ath Bilbao,Betis,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__RC_CELTA_DE_VIGO,340,Sevilla,Celta,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__SPORTING_DE_GIJON,341,Villarreal,Sp Gijon,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__FC_BARCELONA,342,Espanol,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__ATLETICO_DE_MADRID,343,Las Palmas,Ath Madrid,,0,3,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__VALENCIA_CF,344,Real Madrid,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__GRANADA_CF,345,Sociedad,Granada,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__DEPORTIVO_ALAVES,346,Betis,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__ATHLETIC_CLUB,347,Celta,Ath Bilbao,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__CD_LEGANES,348,Eibar,Leganes,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__DEPORTIVO_DE_LA_CORUNA,349,Osasuna,La Coruna,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__SEVILLA_FC,350,Malaga,Sevilla,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__REAL_SOCIEDAD,351,Sevilla,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__SD_EIBAR,352,Ath Madrid,Eibar,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__VILLARREAL_CF,353,Barcelona,Villarreal,,2,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__REAL_MADRID,354,Granada,Real Madrid,,0,4,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__UD_LAS_PALMAS,355,Sp Gijon,Las Palmas,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__ATHLETIC_CLUB,356,Alaves,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__RCD_ESPANYOL,357,La Coruna,Espanol,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__RC_CELTA_DE_VIGO,358,Malaga,Celta,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__CA_OSASUNA,359,Valencia,Osasuna,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__REAL_BETIS,360,Leganes,Betis,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RCD_ESPANYOL__VALENCIA_CF,361,Espanol,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CA_OSASUNA__GRANADA_CF,362,Osasuna,Granada,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_ALAVES__RC_CELTA_DE_VIGO,363,Alaves,Celta,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATHLETIC_CLUB__CD_LEGANES,364,Ath Bilbao,Leganes,,1,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_BETIS__ATLETICO_DE_MADRID,365,Betis,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SD_EIBAR__SPORTING_DE_GIJON,366,Eibar,Sp Gijon,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_UD_LAS_PALMAS__FC_BARCELONA,367,Las Palmas,Barcelona,,0,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_MADRID__SEVILLA_FC,368,Real Madrid,Sevilla,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_REAL_SOCIEDAD__MALAGA_CF,369,Sociedad,Malaga,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VILLARREAL_CF__DEPORTIVO_DE_LA_CORUNA,370,Villarreal,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__REAL_MADRID,371,Celta,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_GRANADA_CF__RCD_ESPANYOL,372,Granada,Espanol,,1,2,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__UD_LAS_PALMAS,373,La Coruna,Las Palmas,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_CD_LEGANES__DEPORTIVO_ALAVES,374,Leganes,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SEVILLA_FC__CA_OSASUNA,375,Sevilla,Osasuna,,3,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_SPORTING_DE_GIJON__REAL_BETIS,376,Sp Gijon,Betis,,1,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_ATLETICO_DE_MADRID__ATHLETIC_CLUB,377,Ath Madrid,Ath Bilbao,,2,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_FC_BARCELONA__SD_EIBAR,378,Barcelona,Eibar,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_RC_CELTA_DE_VIGO__REAL_SOCIEDAD,379,Celta,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_MALAGA_CF__REAL_MADRID,380,Malaga,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv
+ESP_L1_2016_VALENCIA_CF__VILLARREAL_CF,381,Valencia,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/1617/SP1.csv

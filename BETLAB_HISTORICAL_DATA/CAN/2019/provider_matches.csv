@@ -1,0 +1,100 @@
+match_id,source,external_id,provider_home,provider_away,provider_date
+CAN_2019_20190621_EGYPT__ZIMBABWE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117896,Egypt,Zimbabwe,2019-06-21 20:00:00 UTC
+CAN_2019_20190621_EGYPT__ZIMBABWE,https://tipsterarea.com/match/egypt-zimbabwe-africa-cup-of-nations-group-stage-566214,566214,Egypt,Zimbabwe,2019-06-21
+CAN_2019_20190622_DR_CONGO__UGANDA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117897,Congo DR,Uganda,2019-06-22 14:30:00 UTC
+CAN_2019_20190622_DR_CONGO__UGANDA,https://tipsterarea.com/match/congo-dr-uganda-africa-cup-of-nations-group-stage-566256,566256,Congo DR,Uganda,2019-06-22
+CAN_2019_20190626_UGANDA__ZIMBABWE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117909,Uganda,Zimbabwe,2019-06-26 17:00:00 UTC
+CAN_2019_20190626_UGANDA__ZIMBABWE,https://tipsterarea.com/match/uganda-zimbabwe-africa-cup-of-nations-group-stage-566555,566555,Uganda,Zimbabwe,2019-06-26
+CAN_2019_20190626_EGYPT__DR_CONGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117910,Egypt,Congo DR,2019-06-26 20:00:00 UTC
+CAN_2019_20190626_EGYPT__DR_CONGO,https://tipsterarea.com/match/egypt-congo-dr-africa-cup-of-nations-group-stage-566556,566556,Egypt,Congo DR,2019-06-26
+CAN_2019_20190630_UGANDA__EGYPT,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117922,Uganda,Egypt,2019-06-30 19:00:00 UTC
+CAN_2019_20190630_UGANDA__EGYPT,https://tipsterarea.com/match/uganda-egypt-africa-cup-of-nations-group-stage-566827,566827,Uganda,Egypt,2019-06-30
+CAN_2019_20190630_ZIMBABWE__DR_CONGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117923,Zimbabwe,Congo DR,2019-06-30 19:00:00 UTC
+CAN_2019_20190630_ZIMBABWE__DR_CONGO,https://tipsterarea.com/match/zimbabwe-congo-dr-africa-cup-of-nations-group-stage-566828,566828,Zimbabwe,Congo DR,2019-06-30
+CAN_2019_20190622_NIGERIA__BURUNDI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117898,Nigeria,Burundi,2019-06-22 17:00:00 UTC
+CAN_2019_20190622_NIGERIA__BURUNDI,https://tipsterarea.com/match/nigeria-burundi-africa-cup-of-nations-group-stage-566257,566257,Nigeria,Burundi,2019-06-22
+CAN_2019_20190622_GUINEA__MADAGASCAR,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117899,Guinea,Madagascar,2019-06-22 20:00:00 UTC
+CAN_2019_20190622_GUINEA__MADAGASCAR,https://tipsterarea.com/match/guinea-madagascar-africa-cup-of-nations-group-stage-566258,566258,Guinea,Madagascar,2019-06-22
+CAN_2019_20190626_NIGERIA__GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117908,Nigeria,Guinea,2019-06-26 14:30:00 UTC
+CAN_2019_20190626_NIGERIA__GUINEA,https://tipsterarea.com/match/nigeria-guinea-africa-cup-of-nations-group-stage-566557,566557,Nigeria,Guinea,2019-06-26
+CAN_2019_20190627_MADAGASCAR__BURUNDI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117911,Madagascar,Burundi,2019-06-27 14:30:00 UTC
+CAN_2019_20190627_MADAGASCAR__BURUNDI,https://tipsterarea.com/match/madagascar-burundi-africa-cup-of-nations-group-stage-566601,566601,Madagascar,Burundi,2019-06-27
+CAN_2019_20190630_MADAGASCAR__NIGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117920,Madagascar,Nigeria,2019-06-30 16:00:00 UTC
+CAN_2019_20190630_MADAGASCAR__NIGERIA,https://tipsterarea.com/match/madagascar-nigeria-africa-cup-of-nations-group-stage-566830,566830,Madagascar,Nigeria,2019-06-30
+CAN_2019_20190630_BURUNDI__GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117921,Burundi,Guinea,2019-06-30 16:00:00 UTC
+CAN_2019_20190630_BURUNDI__GUINEA,https://tipsterarea.com/match/burundi-guinea-africa-cup-of-nations-group-stage-566829,566829,Burundi,Guinea,2019-06-30
+CAN_2019_20190623_SENEGAL__TANZANIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117901,Senegal,Tanzania,2019-06-23 17:00:00 UTC
+CAN_2019_20190623_SENEGAL__TANZANIA,https://tipsterarea.com/match/senegal-tanzania-africa-cup-of-nations-group-stage-566372,566372,Senegal,Tanzania,2019-06-23
+CAN_2019_20190623_ALGERIA__KENYA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117902,Algeria,Kenya,2019-06-23 20:00:00 UTC
+CAN_2019_20190623_ALGERIA__KENYA,https://tipsterarea.com/match/algeria-kenya-africa-cup-of-nations-group-stage-566373,566373,Algeria,Kenya,2019-06-23
+CAN_2019_20190627_SENEGAL__ALGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117912,Senegal,Algeria,2019-06-27 17:00:00 UTC
+CAN_2019_20190627_SENEGAL__ALGERIA,https://tipsterarea.com/match/senegal-algeria-africa-cup-of-nations-group-stage-566602,566602,Senegal,Algeria,2019-06-27
+CAN_2019_20190627_KENYA__TANZANIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117913,Kenya,Tanzania,2019-06-27 20:00:00 UTC
+CAN_2019_20190627_KENYA__TANZANIA,https://tipsterarea.com/match/kenya-tanzania-africa-cup-of-nations-group-stage-566603,566603,Kenya,Tanzania,2019-06-27
+CAN_2019_20190701_KENYA__SENEGAL,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117926,Kenya,Senegal,2019-07-01 19:00:00 UTC
+CAN_2019_20190701_KENYA__SENEGAL,https://tipsterarea.com/match/kenya-senegal-africa-cup-of-nations-group-stage-566923,566923,Kenya,Senegal,2019-07-01
+CAN_2019_20190701_TANZANIA__ALGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117927,Tanzania,Algeria,2019-07-01 19:00:00 UTC
+CAN_2019_20190701_TANZANIA__ALGERIA,https://tipsterarea.com/match/tanzania-algeria-africa-cup-of-nations-group-stage-566924,566924,Tanzania,Algeria,2019-07-01
+CAN_2019_20190623_MOROCCO__NAMIBIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117900,Morocco,Namibia,2019-06-23 14:30:00 UTC
+CAN_2019_20190623_MOROCCO__NAMIBIA,https://tipsterarea.com/match/morocco-namibia-africa-cup-of-nations-group-stage-566374,566374,Morocco,Namibia,2019-06-23
+CAN_2019_20190624_IVORY_COAST__SOUTH_AFRICA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117903,Ivory Coast,South Africa,2019-06-24 14:30:00 UTC
+CAN_2019_20190624_IVORY_COAST__SOUTH_AFRICA,https://tipsterarea.com/match/cote-d-ivoire-south-africa-africa-cup-of-nations-group-stage-566484,566484,Cote d'Ivoire,South Africa,2019-06-24
+CAN_2019_20190628_MOROCCO__IVORY_COAST,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117915,Morocco,Ivory Coast,2019-06-28 17:00:00 UTC
+CAN_2019_20190628_MOROCCO__IVORY_COAST,https://tipsterarea.com/match/morocco-cote-d-ivoire-africa-cup-of-nations-group-stage-566645,566645,Morocco,Cote d'Ivoire,2019-06-28
+CAN_2019_20190628_SOUTH_AFRICA__NAMIBIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117916,South Africa,Namibia,2019-06-28 20:00:00 UTC
+CAN_2019_20190628_SOUTH_AFRICA__NAMIBIA,https://tipsterarea.com/match/south-africa-namibia-africa-cup-of-nations-group-stage-566646,566646,South Africa,Namibia,2019-06-28
+CAN_2019_20190701_SOUTH_AFRICA__MOROCCO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117924,South Africa,Morocco,2019-07-01 16:00:00 UTC
+CAN_2019_20190701_SOUTH_AFRICA__MOROCCO,https://tipsterarea.com/match/south-africa-morocco-africa-cup-of-nations-group-stage-566926,566926,South Africa,Morocco,2019-07-01
+CAN_2019_20190701_NAMIBIA__IVORY_COAST,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117925,Namibia,Ivory Coast,2019-07-01 16:00:00 UTC
+CAN_2019_20190701_NAMIBIA__IVORY_COAST,https://tipsterarea.com/match/namibia-cote-d-ivoire-africa-cup-of-nations-group-stage-566925,566925,Namibia,Cote d'Ivoire,2019-07-01
+CAN_2019_20190624_TUNISIA__ANGOLA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117904,Tunisia,Angola,2019-06-24 17:00:00 UTC
+CAN_2019_20190624_TUNISIA__ANGOLA,https://tipsterarea.com/match/tunisia-angola-africa-cup-of-nations-group-stage-566535,566535,Tunisia,Angola,2019-06-24
+CAN_2019_20190624_MALI__MAURITANIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117905,Mali,Mauritania,2019-06-24 20:00:00 UTC
+CAN_2019_20190624_MALI__MAURITANIA,https://tipsterarea.com/match/mali-mauritania-africa-cup-of-nations-group-stage-566536,566536,Mali,Mauritania,2019-06-24
+CAN_2019_20190628_TUNISIA__MALI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117914,Tunisia,Mali,2019-06-28 14:30:00 UTC
+CAN_2019_20190628_TUNISIA__MALI,https://tipsterarea.com/match/tunisia-mali-africa-cup-of-nations-group-stage-566647,566647,Tunisia,Mali,2019-06-28
+CAN_2019_20190629_MAURITANIA__ANGOLA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117917,Mauritania,Angola,2019-06-29 14:30:00 UTC
+CAN_2019_20190629_MAURITANIA__ANGOLA,https://tipsterarea.com/match/mauritania-angola-africa-cup-of-nations-group-stage-566721,566721,Mauritania,Angola,2019-06-29
+CAN_2019_20190702_MAURITANIA__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117930,Mauritania,Tunisia,2019-07-02 19:00:00 UTC
+CAN_2019_20190702_MAURITANIA__TUNISIA,https://tipsterarea.com/match/mauritania-tunisia-africa-cup-of-nations-group-stage-566951,566951,Mauritania,Tunisia,2019-07-02
+CAN_2019_20190702_ANGOLA__MALI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117931,Angola,Mali,2019-07-02 19:00:00 UTC
+CAN_2019_20190702_ANGOLA__MALI,https://tipsterarea.com/match/angola-mali-africa-cup-of-nations-group-stage-566950,566950,Angola,Mali,2019-07-02
+CAN_2019_20190625_CAMEROON__GUINEA_BISSAU,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117906,Cameroon,Guinea-Bissau,2019-06-25 17:00:00 UTC
+CAN_2019_20190625_CAMEROON__GUINEA_BISSAU,https://tipsterarea.com/match/cameroon-guinea-bissau-africa-cup-of-nations-group-stage-566539,566539,Cameroon,Guinea-Bissau,2019-06-25
+CAN_2019_20190625_GHANA__BENIN,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117907,Ghana,Benin,2019-06-25 20:00:00 UTC
+CAN_2019_20190625_GHANA__BENIN,https://tipsterarea.com/match/ghana-benin-africa-cup-of-nations-group-stage-566540,566540,Ghana,Benin,2019-06-25
+CAN_2019_20190629_CAMEROON__GHANA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117918,Cameroon,Ghana,2019-06-29 17:00:00 UTC
+CAN_2019_20190629_CAMEROON__GHANA,https://tipsterarea.com/match/cameroon-ghana-africa-cup-of-nations-group-stage-566722,566722,Cameroon,Ghana,2019-06-29
+CAN_2019_20190629_BENIN__GUINEA_BISSAU,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117919,Benin,Guinea-Bissau,2019-06-29 20:00:00 UTC
+CAN_2019_20190629_BENIN__GUINEA_BISSAU,https://tipsterarea.com/match/benin-guinea-bissau-africa-cup-of-nations-group-stage-566723,566723,Benin,Guinea-Bissau,2019-06-29
+CAN_2019_20190702_BENIN__CAMEROON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117928,Benin,Cameroon,2019-07-02 16:00:00 UTC
+CAN_2019_20190702_BENIN__CAMEROON,https://tipsterarea.com/match/benin-cameroon-africa-cup-of-nations-group-stage-566952,566952,Benin,Cameroon,2019-07-02
+CAN_2019_20190702_GUINEA_BISSAU__GHANA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,117929,Guinea-Bissau,Ghana,2019-07-02 16:00:00 UTC
+CAN_2019_20190702_GUINEA_BISSAU__GHANA,https://tipsterarea.com/match/guinea-bissau-ghana-africa-cup-of-nations-group-stage-566953,566953,Guinea-Bissau,Ghana,2019-07-02
+CAN_2019_20190705_MOROCCO__BENIN,https://tipsterarea.com/match/morocco-benin-africa-cup-of-nations-final-stage-567250,567250,Morocco,Benin,2019-07-05
+CAN_2019_20190705_UGANDA__SENEGAL,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,171217,Uganda,Senegal,2019-07-05 19:00:00 UTC
+CAN_2019_20190705_UGANDA__SENEGAL,https://tipsterarea.com/match/uganda-senegal-africa-cup-of-nations-final-stage-567241,567241,Uganda,Senegal,2019-07-05
+CAN_2019_20190706_NIGERIA__CAMEROON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,171218,Nigeria,Cameroon,2019-07-06 16:00:00 UTC
+CAN_2019_20190706_NIGERIA__CAMEROON,https://tipsterarea.com/match/nigeria-cameroon-africa-cup-of-nations-final-stage-567251,567251,Nigeria,Cameroon,2019-07-06
+CAN_2019_20190706_EGYPT__SOUTH_AFRICA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,171219,Egypt,South Africa,2019-07-06 19:00:00 UTC
+CAN_2019_20190706_EGYPT__SOUTH_AFRICA,https://tipsterarea.com/match/egypt-south-africa-africa-cup-of-nations-final-stage-567252,567252,Egypt,South Africa,2019-07-06
+CAN_2019_20190707_MADAGASCAR__DR_CONGO,https://tipsterarea.com/match/madagascar-congo-dr-africa-cup-of-nations-final-stage-567406,567406,Madagascar,Congo DR,2019-07-07
+CAN_2019_20190707_ALGERIA__GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,171221,Algeria,Guinea,2019-07-07 19:00:00 UTC
+CAN_2019_20190707_ALGERIA__GUINEA,https://tipsterarea.com/match/algeria-guinea-africa-cup-of-nations-final-stage-567407,567407,Algeria,Guinea,2019-07-07
+CAN_2019_20190708_MALI__IVORY_COAST,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,171222,Mali,Ivory Coast,2019-07-08 16:00:00 UTC
+CAN_2019_20190708_MALI__IVORY_COAST,https://tipsterarea.com/match/mali-cote-d-ivoire-africa-cup-of-nations-final-stage-567555,567555,Mali,Cote d'Ivoire,2019-07-08
+CAN_2019_20190708_GHANA__TUNISIA,https://tipsterarea.com/match/ghana-tunisia-africa-cup-of-nations-final-stage-567556,567556,Ghana,Tunisia,2019-07-08
+CAN_2019_20190710_SENEGAL__BENIN,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,198687,Senegal,Benin,2019-07-10 16:00:00 UTC
+CAN_2019_20190710_SENEGAL__BENIN,https://tipsterarea.com/match/senegal-benin-africa-cup-of-nations-final-stage-567660,567660,Senegal,Benin,2019-07-10
+CAN_2019_20190710_NIGERIA__SOUTH_AFRICA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,198688,Nigeria,South Africa,2019-07-10 19:00:00 UTC
+CAN_2019_20190710_NIGERIA__SOUTH_AFRICA,https://tipsterarea.com/match/nigeria-south-africa-africa-cup-of-nations-final-stage-567661,567661,Nigeria,South Africa,2019-07-10
+CAN_2019_20190711_IVORY_COAST__ALGERIA,https://tipsterarea.com/match/cote-d-ivoire-algeria-africa-cup-of-nations-final-stage-567881,567881,Cote d'Ivoire,Algeria,2019-07-11
+CAN_2019_20190711_MADAGASCAR__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,205618,Madagascar,Tunisia,2019-07-11 19:00:00 UTC
+CAN_2019_20190711_MADAGASCAR__TUNISIA,https://tipsterarea.com/match/madagascar-tunisia-africa-cup-of-nations-final-stage-567882,567882,Madagascar,Tunisia,2019-07-11
+CAN_2019_20190714_SENEGAL__TUNISIA,https://tipsterarea.com/match/senegal-tunisia-africa-cup-of-nations-final-stage-568243,568243,Senegal,Tunisia,2019-07-14
+CAN_2019_20190714_ALGERIA__NIGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,209527,Algeria,Nigeria,2019-07-14 19:00:00 UTC
+CAN_2019_20190714_ALGERIA__NIGERIA,https://tipsterarea.com/match/algeria-nigeria-africa-cup-of-nations-final-stage-568244,568244,Algeria,Nigeria,2019-07-14
+CAN_2019_20190717_TUNISIA__NIGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,210271,Tunisia,Nigeria,2019-07-17 19:00:00 UTC
+CAN_2019_20190717_TUNISIA__NIGERIA,https://tipsterarea.com/match/tunisia-nigeria-africa-cup-of-nations-final-stage-568549,568549,Tunisia,Nigeria,2019-07-17
+CAN_2019_20190719_SENEGAL__ALGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,210272,Senegal,Algeria,2019-07-19 19:00:00 UTC
+CAN_2019_20190719_SENEGAL__ALGERIA,https://tipsterarea.com/match/senegal-algeria-africa-cup-of-nations-final-stage-568590,568590,Senegal,Algeria,2019-07-19

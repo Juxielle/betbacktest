@@ -1,0 +1,30 @@
+round_id,season_id,stage,group_name,round_name,round_number
+WC_2014_A1,WC_2014,Group stage,A,Matchday 1,1
+WC_2014_A2,WC_2014,Group stage,A,Matchday 2,2
+WC_2014_A3,WC_2014,Group stage,A,Matchday 3,3
+WC_2014_B1,WC_2014,Group stage,B,Matchday 1,1
+WC_2014_B2,WC_2014,Group stage,B,Matchday 2,2
+WC_2014_B3,WC_2014,Group stage,B,Matchday 3,3
+WC_2014_C1,WC_2014,Group stage,C,Matchday 1,1
+WC_2014_C2,WC_2014,Group stage,C,Matchday 2,2
+WC_2014_C3,WC_2014,Group stage,C,Matchday 3,3
+WC_2014_D1,WC_2014,Group stage,D,Matchday 1,1
+WC_2014_D2,WC_2014,Group stage,D,Matchday 2,2
+WC_2014_D3,WC_2014,Group stage,D,Matchday 3,3
+WC_2014_E1,WC_2014,Group stage,E,Matchday 1,1
+WC_2014_E2,WC_2014,Group stage,E,Matchday 2,2
+WC_2014_E3,WC_2014,Group stage,E,Matchday 3,3
+WC_2014_F1,WC_2014,Group stage,F,Matchday 1,1
+WC_2014_F2,WC_2014,Group stage,F,Matchday 2,2
+WC_2014_F3,WC_2014,Group stage,F,Matchday 3,3
+WC_2014_G1,WC_2014,Group stage,G,Matchday 1,1
+WC_2014_G2,WC_2014,Group stage,G,Matchday 2,2
+WC_2014_G3,WC_2014,Group stage,G,Matchday 3,3
+WC_2014_H1,WC_2014,Group stage,H,Matchday 1,1
+WC_2014_H2,WC_2014,Group stage,H,Matchday 2,2
+WC_2014_H3,WC_2014,Group stage,H,Matchday 3,3
+WC_2014_ROUND_OF_16,WC_2014,Round of 16,,Round of 16,
+WC_2014_QUARTER_FINALS,WC_2014,Quarter-finals,,Quarter-finals,
+WC_2014_SEMI_FINALS,WC_2014,Semi-finals,,Semi-finals,
+WC_2014_MATCH_FOR_THIRD_PLACE,WC_2014,Match for third place,,Match for third place,
+WC_2014_FINAL,WC_2014,Final,,Final,

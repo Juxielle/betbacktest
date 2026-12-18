@@ -1,0 +1,19 @@
+team_id,team_name,country,external_id,source
+DEU_AUGSBURG,FC Augsburg,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_BAYERN_MUNICH,FC Bayern München,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_BIELEFELD,Arminia Bielefeld,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_BOCHUM,VfL Bochum 1848,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_DORTMUND,Borussia Dortmund,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_EIN_FRANKFURT,Eintracht Frankfurt,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_FC_KOLN,1. FC Köln,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_FREIBURG,SC Freiburg,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_GREUTHER_FURTH,SpVgg Greuther Fürth 1903,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_HERTHA,Hertha BSC,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_HOFFENHEIM,TSG 1899 Hoffenheim,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_LEVERKUSEN,Bayer 04 Leverkusen,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_MGLADBACH,Borussia Mönchengladbach,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_MAINZ,1. FSV Mainz 05,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_RB_LEIPZIG,RB Leipzig,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_STUTTGART,VfB Stuttgart,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_UNION_BERLIN,1. FC Union Berlin,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json
+DEU_WOLFSBURG,VfL Wolfsburg,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json

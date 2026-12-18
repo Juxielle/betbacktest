@@ -1,0 +1,2 @@
+match_id,field,first_value,second_value,retained_value,verification_url
+ESP_L1_2012_REAL_VALLADOLID__REAL_SOCIEDAD,match_date,28 de octubre,29/10/12,2012-10-29,https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/es.1.json

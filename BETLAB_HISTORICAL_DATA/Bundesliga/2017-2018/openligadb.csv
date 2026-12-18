@@ -1,0 +1,307 @@
+match_id,external_id,league_id,group_id,home_id,away_id,kickoff_iso_utc,ht_home,ht_away,ft_home,ft_away,stadium,city,spectators,source
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,45437,4153,28947,40,6,2017-08-18T18:30:00Z,2,0,3,1,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_AUGSBURG,45443,4153,28947,100,95,2017-08-19T13:30:00Z,1,0,1,0,Volksparkstadion,Hamburg,49449,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_STUTTGART,45439,4153,28947,54,16,2017-08-19T13:30:00Z,0,0,2,0,Olympiastadion,Berlin,44751,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_WERDER_BREMEN,45438,4153,28947,175,134,2017-08-19T13:30:00Z,0,0,1,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_HANNOVER,45444,4153,28947,81,55,2017-08-19T13:30:00Z,0,0,0,1,Opel Arena,Mainz,28279,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_RB_LEIPZIG,45442,4153,28947,9,1635,2017-08-19T16:30:00Z,1,0,2,0,Veltins-Arena,Gelsenkirchen,61435,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_DORTMUND,45445,4153,28947,131,7,2017-08-19T13:30:00Z,0,2,0,3,Volkswagen Arena ,Wolfsburg,30000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_EIN_FRANKFURT,45440,4153,28947,112,91,2017-08-20T13:30:00Z,0,0,0,0,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_FC_KOLN,45441,4153,28947,87,65,2017-08-20T16:00:00Z,0,0,1,0,Borussia-Park,Mönchengladbach,54018,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_HAMBURG,45448,4153,28948,65,100,2017-08-25T18:30:00Z,0,2,1,3,RheinEnergieStadion ,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_MGLADBACH,45452,4153,28948,95,87,2017-08-26T13:30:00Z,1,2,2,2,WWK-Arena,Augsburg,29243,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_HERTHA,45446,4153,28948,7,54,2017-08-26T16:30:00Z,1,0,2,0,Signal Iduna Park,Dortmund,80860,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_WOLFSBURG,45450,4153,28948,91,131,2017-08-26T13:30:00Z,0,1,0,1,Commerzbank-Arena,Frankfurt,46000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_HOFFENHEIM,45451,4153,28948,6,175,2017-08-26T13:30:00Z,1,0,2,2,BayArena,Leverkusen,27106,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_MAINZ,45454,4153,28948,16,81,2017-08-26T13:30:00Z,0,0,1,0,Mercedes-Benz Arena,Stuttgart,53150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_BAYERN_MUNICH,45449,4153,28948,134,40,2017-08-26T13:30:00Z,0,0,0,2,Weser-Stadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_SCHALKE_04,45453,4153,28948,55,9,2017-08-27T16:00:00Z,0,0,1,0,HDI-Arena,Hannover,43000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_FREIBURG,45447,4153,28948,1635,112,2017-08-27T13:30:00Z,0,1,4,1,Red Bull Arena,Leipzig,39265,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_RB_LEIPZIG,45461,4153,28949,100,1635,2017-09-08T18:30:00Z,0,0,0,2,Volksparkstadion,Hamburg,50231,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_FC_KOLN,45460,4153,28949,95,65,2017-09-09T13:30:00Z,2,0,3,0,WWK Arena,Augsburg,27510,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_DORTMUND,45457,4153,28949,112,7,2017-09-09T13:30:00Z,0,0,0,0,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_BAYERN_MUNICH,45455,4153,28949,175,40,2017-09-09T16:30:00Z,1,0,2,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_LEVERKUSEN,45462,4153,28949,81,6,2017-09-09T13:30:00Z,1,1,3,1,Opel Arena,Mainz,24876,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_EIN_FRANKFURT,45458,4153,28949,87,91,2017-09-09T13:30:00Z,0,1,0,1,Borussia-Park,Mönchengladbach,51431,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_HANNOVER,45463,4153,28949,131,55,2017-09-09T13:30:00Z,0,0,1,1,Volkswagen Arena ,Wolfsburg,27321,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_WERDER_BREMEN,45456,4153,28949,54,134,2017-09-10T13:30:00Z,1,0,1,1,Olympiastadion,Berlin,49118,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_STUTTGART,45459,4153,28949,9,16,2017-09-10T16:00:00Z,1,1,3,1,Veltins-Arena,Gelsenkirchen,61098,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_HAMBURG,45471,4153,28950,55,100,2017-09-15T18:30:00Z,0,0,2,0,HDI-Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_MAINZ,45464,4153,28950,40,81,2017-09-16T13:30:00Z,2,0,4,0,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_AUGSBURG,45469,4153,28950,91,95,2017-09-16T13:30:00Z,0,1,1,2,Commerzbank-Arena,Frankfurt,46500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_MGLADBACH,45466,4153,28950,1635,87,2017-09-16T16:30:00Z,2,1,2,2,Red Bull Arena,Leipzig,42558,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_WOLFSBURG,45472,4153,28950,16,131,2017-09-16T13:30:00Z,1,0,1,0,Mercedes-Benz Arena,Stuttgart,50500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_SCHALKE_04,45468,4153,28950,134,9,2017-09-16T13:30:00Z,1,1,1,2,Weser-Stadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_FC_KOLN,45465,4153,28950,7,65,2017-09-17T16:00:00Z,2,0,5,0,Signal Iduna Park,Dortmund,81000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_HERTHA,45467,4153,28950,175,54,2017-09-17T11:30:00Z,1,0,1,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,27243,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_FREIBURG,45470,4153,28950,6,112,2017-09-17T13:30:00Z,3,0,4,0,BayArena,Leverkusen,26232,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_RB_LEIPZIG,45478,4153,28951,95,1635,2017-09-19T18:30:00Z,1,0,1,0,WWK-Arena,Augsburg,26113,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_STUTTGART,45476,4153,28951,87,16,2017-09-19T16:30:00Z,0,0,2,0,Borussia-Park,Mönchengladbach,44063,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_BAYERN_MUNICH,45477,4153,28951,9,40,2017-09-19T18:30:00Z,0,2,0,3,Veltins-Arena,Gelsenkirchen,62271,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_WERDER_BREMEN,45481,4153,28951,131,134,2017-09-19T18:30:00Z,1,0,1,1,Volkswagen Arena ,Wolfsburg,26174,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_EIN_FRANKFURT,45473,4153,28951,65,91,2017-09-20T16:30:00Z,0,1,0,1,RheinEnergieStadion ,Köln,49000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_HANNOVER,45475,4153,28951,112,55,2017-09-20T18:30:00Z,0,0,1,1,Schwarzwald-Stadion,Freiburg,22900,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_DORTMUND,45479,4153,28951,100,7,2017-09-20T18:30:00Z,0,1,0,3,Volksparkstadion,Hamburg,52962,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_LEVERKUSEN,45474,4153,28951,54,6,2017-09-20T18:30:00Z,2,0,2,1,Olympiastadion,Berlin,32825,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_HOFFENHEIM,45480,4153,28951,81,175,2017-09-20T18:30:00Z,2,2,2,3,Opel Arena,Mainz,23477,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_WOLFSBURG,45482,4153,28952,40,131,2017-09-22T18:30:00Z,2,0,2,2,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_MGLADBACH,45483,4153,28952,7,87,2017-09-23T16:30:00Z,3,0,6,1,Signal Iduna Park,Dortmund,81360,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_SCHALKE_04,45485,4153,28952,175,9,2017-09-23T13:30:00Z,1,0,2,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_HERTHA,45488,4153,28952,81,54,2017-09-23T13:30:00Z,0,0,1,0,Opel Arena,Mainz,23517,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_EIN_FRANKFURT,45484,4153,28952,1635,91,2017-09-23T13:30:00Z,1,0,2,1,Red Bull Arena,Leipzig,40606,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_AUGSBURG,45490,4153,28952,16,95,2017-09-23T13:30:00Z,0,0,0,0,Mercedes-Benz Arena,Stuttgart,55202,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_FREIBURG,45486,4153,28952,134,112,2017-09-23T13:30:00Z,0,0,0,0,Weser-Stadion,Bremen,41000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_FC_KOLN,45489,4153,28952,55,65,2017-09-24T13:30:00Z,0,0,0,0,HDI-Arena,Hannover,47000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_HAMBURG,45487,4153,28952,6,100,2017-09-24T16:00:00Z,2,0,3,0,BayArena,Leverkusen,27601,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_LEVERKUSEN,45495,4153,28953,9,6,2017-09-29T18:30:00Z,1,0,1,1,Veltins Arena,Gelsenkirchen,61515,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_DORTMUND,45497,4153,28953,95,7,2017-09-30T13:30:00Z,1,2,1,2,WWK Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_STUTTGART,45496,4153,28953,91,16,2017-09-30T13:30:00Z,1,0,2,1,Commerzbank-Arena,Frankfurt,51500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_WERDER_BREMEN,45498,4153,28953,100,134,2017-09-30T16:30:00Z,0,0,0,0,Volksparkstadion,Hamburg,54613,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_HANNOVER,45494,4153,28953,87,55,2017-09-30T13:30:00Z,0,0,2,1,Borussia-Park,Mönchengladbach,50542,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_MAINZ,45499,4153,28953,131,81,2017-09-30T13:30:00Z,0,0,1,1,Volkswagen Arena ,Wolfsburg,24352,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_RB_LEIPZIG,45491,4153,28953,65,1635,2017-10-01T16:00:00Z,0,1,1,2,RheinEnergieStadion ,Köln,48700,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_HOFFENHEIM,45493,4153,28953,112,175,2017-10-01T11:30:00Z,2,1,3,2,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_BAYERN_MUNICH,45492,4153,28953,54,40,2017-10-01T13:30:00Z,0,1,2,2,Olympiastadion,Berlin,71212,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_FC_KOLN,45508,4153,28954,16,65,2017-10-13T18:30:00Z,1,0,2,1,Mercedes-Benz Arena,Stuttgart,58716,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_FREIBURG,45500,4153,28954,40,112,2017-10-14T13:30:00Z,2,0,5,0,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_RB_LEIPZIG,45501,4153,28954,7,1635,2017-10-14T16:30:00Z,1,2,2,3,Signal Iduna Park,Dortmund,80100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_EIN_FRANKFURT,45507,4153,28954,55,91,2017-10-14T13:30:00Z,1,1,1,2,HDI-Arena,Hannover,43500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_SCHALKE_04,45503,4153,28954,54,9,2017-10-14T13:30:00Z,0,0,0,2,Olympiastadion,Berlin,50590,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_AUGSBURG,45502,4153,28954,175,95,2017-10-14T13:30:00Z,0,0,2,2,WIRSOL Rhein-Neckar-Arena,Sinsheim,27014,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_HAMBURG,45506,4153,28954,81,100,2017-10-14T13:30:00Z,1,1,3,2,Opel Arena,Mainz,30371,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_WOLFSBURG,45505,4153,28954,6,131,2017-10-15T13:30:00Z,1,1,2,2,BayArena,Leverkusen,29104,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_MGLADBACH,45504,4153,28954,134,87,2017-10-15T16:00:00Z,0,2,0,2,Weser-Stadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_MAINZ,45513,4153,28955,9,81,2017-10-20T18:30:00Z,1,0,2,0,Veltins-Arena,Gelsenkirchen,59476,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_HANNOVER,45515,4153,28955,95,55,2017-10-21T13:30:00Z,1,0,1,2,WWK Arena,Augsburg,25971,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_DORTMUND,45514,4153,28955,91,7,2017-10-21T13:30:00Z,0,1,2,2,Commerzbank-Arena,Frankfurt,51500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_BAYERN_MUNICH,45516,4153,28955,100,40,2017-10-21T16:30:00Z,0,0,0,1,Volksparkstadion,Hamburg,57000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_LEVERKUSEN,45512,4153,28955,87,6,2017-10-21T13:30:00Z,1,0,1,5,Borussia-Park,Mönchengladbach,53053,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_STUTTGART,45509,4153,28955,1635,16,2017-10-21T13:30:00Z,1,0,1,0,Red Bull Arena,Leipzig,42558,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_WERDER_BREMEN,45510,4153,28955,65,134,2017-10-22T11:30:00Z,0,0,0,0,RheinEnergieStadion ,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_HERTHA,45511,4153,28955,112,54,2017-10-22T13:30:00Z,0,0,1,1,Schwarzwald-Stadion,Freiburg,23800,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_HOFFENHEIM,45517,4153,28955,131,175,2017-10-22T16:00:00Z,0,0,1,1,Volkswagen Arena ,Wolfsburg,23514,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_EIN_FRANKFURT,45524,4153,28956,81,91,2017-10-27T18:30:00Z,0,1,1,1,Opel Arena,Mainz,33794,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_RB_LEIPZIG,45518,4153,28956,40,1635,2017-10-28T16:30:00Z,2,0,2,0,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_DORTMUND,45525,4153,28956,55,7,2017-10-28T13:30:00Z,2,1,4,2,HDI-Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_HAMBURG,45520,4153,28956,54,100,2017-10-28T13:30:00Z,1,0,2,1,Olympiastadion,Berlin,52131,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_MGLADBACH,45519,4153,28956,175,87,2017-10-28T13:30:00Z,1,0,1,3,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_FC_KOLN,45523,4153,28956,6,65,2017-10-28T13:30:00Z,0,1,2,1,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_WOLFSBURG,45522,4153,28956,9,131,2017-10-28T13:30:00Z,1,0,1,1,Veltins-Arena,Gelsenkirchen,60429,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_FREIBURG,45526,4153,28956,16,112,2017-10-29T17:00:00Z,2,0,3,0,Mercedes-Benz Arena,Stuttgart,58872,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_AUGSBURG,45521,4153,28956,134,95,2017-10-29T14:30:00Z,0,2,0,3,Weser-Stadion,Bremen,40500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_WERDER_BREMEN,45532,4153,28957,91,134,2017-11-03T19:30:00Z,1,1,2,1,Commerzbank-Arena,Frankfurt,51500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_LEVERKUSEN,45533,4153,28957,95,6,2017-11-04T14:30:00Z,0,0,1,1,WWK Arena,Augsburg,26133,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_BAYERN_MUNICH,45527,4153,28957,7,40,2017-11-04T17:30:00Z,0,2,1,3,Signal Iduna Park,Dortmund,81360,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_SCHALKE_04,45530,4153,28957,112,9,2017-11-04T14:30:00Z,0,0,0,1,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_STUTTGART,45534,4153,28957,100,16,2017-11-04T14:30:00Z,1,0,3,1,Volksparkstadion,Hamburg,54976,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_MAINZ,45531,4153,28957,87,81,2017-11-04T14:30:00Z,0,1,1,1,Borussia-Park,Mönchengladbach,52659,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_HANNOVER,45528,4153,28957,1635,55,2017-11-04T14:30:00Z,0,0,2,1,Red Bull Arena,Leipzig,40461,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_HOFFENHEIM,45529,4153,28957,65,175,2017-11-05T14:30:00Z,0,1,0,3,RheinEnergieStadion ,Köln,49200,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_HERTHA,45535,4153,28957,131,54,2017-11-05T17:00:00Z,2,1,3,3,Volkswagen Arena ,Wolfsburg,25214,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_DORTMUND,45544,4153,28958,16,7,2017-11-17T19:30:00Z,1,1,2,1,Mercedes-Benz Arena,Stuttgart,58932,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_AUGSBURG,45536,4153,28958,40,95,2017-11-18T14:30:00Z,2,0,3,0,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_MGLADBACH,45538,4153,28958,54,87,2017-11-18T17:30:00Z,1,3,2,4,Olympiastadion,Berlin,48304,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_EIN_FRANKFURT,45537,4153,28958,175,91,2017-11-18T14:30:00Z,0,1,1,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_RB_LEIPZIG,45541,4153,28958,6,1635,2017-11-18T14:30:00Z,1,1,2,2,BayArena,Leverkusen,29218,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_FC_KOLN,45542,4153,28958,81,65,2017-11-18T14:30:00Z,1,0,1,0,Opel Arena,Mainz,30473,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_FREIBURG,45543,4153,28958,131,112,2017-11-18T14:30:00Z,2,0,3,1,Volkswagen Arena ,Wolfsburg,23744,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_HAMBURG,45540,4153,28958,9,100,2017-11-19T14:30:00Z,1,0,2,0,Veltins-Arena,Gelsenkirchen,62271,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_HANNOVER,45539,4153,28958,134,55,2017-11-19T17:00:00Z,1,0,4,0,Weser-Stadion,Bremen,41500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_STUTTGART,45553,4153,28959,55,16,2017-11-24T19:30:00Z,0,1,1,1,HDI-Arena,Hannover,43500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_WOLFSBURG,45551,4153,28959,95,131,2017-11-25T14:30:00Z,0,1,2,1,WWK Arena,Augsburg,26541,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_SCHALKE_04,45545,4153,28959,7,9,2017-11-25T14:30:00Z,4,0,4,4,Signal Iduna Park,Dortmund,80179,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_LEVERKUSEN,45550,4153,28959,91,6,2017-11-25T14:30:00Z,0,0,0,1,Commerzbank-Arena,Frankfurt,50000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_MAINZ,45548,4153,28959,112,81,2017-11-25T14:30:00Z,0,0,2,1,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_BAYERN_MUNICH,45549,4153,28959,87,40,2017-11-25T17:30:00Z,2,0,2,1,Borussia-Park,Mönchengladbach,54018,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_WERDER_BREMEN,45546,4153,28959,1635,134,2017-11-25T14:30:00Z,1,0,2,0,Red Bull Arena,Leipzig,40172,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_HERTHA,45547,4153,28959,65,54,2017-11-26T17:00:00Z,0,1,0,2,RheinEnergieStadion ,Köln,47800,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_HOFFENHEIM,45552,4153,28959,100,175,2017-11-26T14:30:00Z,1,0,3,0,Volksparkstadion,Hamburg,46470,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_HAMBURG,45557,4153,28960,112,100,2017-12-01T19:30:00Z,0,0,0,0,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_HANNOVER,45554,4153,28960,40,55,2017-12-02T14:30:00Z,1,1,3,1,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_RB_LEIPZIG,45555,4153,28960,175,1635,2017-12-02T14:30:00Z,1,0,4,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,28299,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_DORTMUND,45560,4153,28960,6,7,2017-12-02T14:30:00Z,1,0,1,1,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_AUGSBURG,45561,4153,28960,81,95,2017-12-02T14:30:00Z,0,2,1,3,Opel Arena,Mainz,25037,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_FC_KOLN,45559,4153,28960,9,65,2017-12-02T17:30:00Z,1,0,2,2,Veltins-Arena,Gelsenkirchen,61761,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_STUTTGART,45558,4153,28960,134,16,2017-12-02T14:30:00Z,1,0,1,0,Weser-Stadion,Bremen,41500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_EIN_FRANKFURT,45556,4153,28960,54,91,2017-12-03T14:30:00Z,1,1,1,2,Olympiastadion,Berlin,38781,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_MGLADBACH,45562,4153,28960,131,87,2017-12-03T17:00:00Z,2,0,3,0,Volkswagen Arena ,Wolfsburg,24265,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_LEVERKUSEN,45571,4153,28961,16,6,2017-12-08T19:30:00Z,0,1,0,2,Mercedes-Benz Arena,Stuttgart,54650,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_WERDER_BREMEN,45563,4153,28961,7,134,2017-12-09T14:30:00Z,0,1,1,2,Signal Iduna Park,Dortmund,81160,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_BAYERN_MUNICH,45567,4153,28961,91,40,2017-12-09T14:30:00Z,0,1,0,1,Commerzbank-Arena,Frankfurt,51500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_WOLFSBURG,45569,4153,28961,100,131,2017-12-09T14:30:00Z,0,0,0,0,Volksparkstadion,Hamburg,45226,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_SCHALKE_04,45566,4153,28961,87,9,2017-12-09T17:30:00Z,1,0,1,1,Borussia-Park,Mönchengladbach,54018,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_MAINZ,45564,4153,28961,1635,81,2017-12-09T14:30:00Z,2,1,2,2,Red Bull Arena,Leipzig,32817,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_HERTHA,45568,4153,28961,95,54,2017-12-10T17:00:00Z,0,0,1,1,WWK Arena,Augsburg,26641,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_FREIBURG,45565,4153,28961,65,112,2017-12-10T12:30:00Z,3,1,3,4,RheinEnergieStadion ,Köln,45100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_HOFFENHEIM,45570,4153,28961,55,175,2017-12-10T14:30:00Z,0,0,2,0,HDI-Arena,Hannover,36800,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_MGLADBACH,45575,4153,28962,112,87,2017-12-12T19:30:00Z,1,0,1,0,Schwarzwald-Stadion,Freiburg,23800,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_EIN_FRANKFURT,45578,4153,28962,100,91,2017-12-12T19:30:00Z,1,2,1,2,Volksparkstadion,Hamburg,40983,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_DORTMUND,45579,4153,28962,81,7,2017-12-12T19:30:00Z,0,0,0,2,Opel Arena,Mainz,32976,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_RB_LEIPZIG,45580,4153,28962,131,1635,2017-12-12T17:30:00Z,1,0,1,1,Volkswagen Arena ,Wolfsburg,22827,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_FC_KOLN,45572,4153,28962,40,65,2017-12-13T19:30:00Z,0,0,1,0,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_HANNOVER,45574,4153,28962,54,55,2017-12-13T19:30:00Z,2,0,3,1,Olympiastadion,Berlin,29231,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_STUTTGART,45573,4153,28962,175,16,2017-12-13T17:30:00Z,0,0,1,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_WERDER_BREMEN,45577,4153,28962,6,134,2017-12-13T19:30:00Z,1,0,1,0,BayArena,Leverkusen,26620,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_AUGSBURG,45576,4153,28962,9,95,2017-12-13T19:30:00Z,1,0,3,2,Veltins-Arena,Gelsenkirchen,59215,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_HAMBURG,45585,4153,28963,87,100,2017-12-15T19:30:00Z,1,0,3,1,Borussia-Park,Mönchengladbach,51409,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_FREIBURG,45587,4153,28963,95,112,2017-12-16T14:30:00Z,1,1,3,3,WWK Arena,Augsburg,26345,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_HOFFENHEIM,45581,4153,28963,7,175,2017-12-16T17:30:00Z,0,1,2,1,Signal Iduna Park,Dortmund,81000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_SCHALKE_04,45586,4153,28963,91,9,2017-12-16T14:30:00Z,1,0,2,2,Commerzbank-Arena,Frankfurt,50600,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_WOLFSBURG,45583,4153,28963,65,131,2017-12-16T14:30:00Z,0,0,1,0,RheinEnergieStadion ,Köln,41100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_BAYERN_MUNICH,45589,4153,28963,16,40,2017-12-16T14:30:00Z,0,0,0,1,Mercedes-Benz Arena,Stuttgart,58885,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_MAINZ,45584,4153,28963,134,81,2017-12-16T14:30:00Z,2,0,2,2,Weser-Stadion,Bremen,38200,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_LEVERKUSEN,45588,4153,28963,55,6,2017-12-17T14:30:00Z,3,2,4,4,HDI-Arena,Hannover,32800,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_HERTHA,45582,4153,28963,1635,54,2017-12-17T17:00:00Z,0,2,2,3,Red Bull Arena,Leipzig,36109,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_BAYERN_MUNICH,45595,4153,28964,6,40,2018-01-12T19:30:00Z,0,1,1,3,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_HAMBURG,45596,4153,28964,95,100,2018-01-13T14:30:00Z,0,0,1,0,WWK Arena,Augsburg,30087,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_FREIBURG,45594,4153,28964,91,112,2018-01-13T14:30:00Z,1,0,1,1,Commerzbank-Arena,Frankfurt,45300,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_MAINZ,45597,4153,28964,55,81,2018-01-13T14:30:00Z,2,2,3,2,HDI-Arena,Hannover,34500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_SCHALKE_04,45591,4153,28964,1635,9,2018-01-13T17:30:00Z,1,0,3,1,Red Bull Arena,Leipzig,42558,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_HERTHA,45598,4153,28964,16,54,2018-01-13T14:30:00Z,0,0,1,0,Mercedes-Benz Arena,Stuttgart,57181,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_HOFFENHEIM,45593,4153,28964,134,175,2018-01-13T14:30:00Z,0,1,1,1,Weser-Stadion,Bremen,37500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_WOLFSBURG,45590,4153,28964,7,131,2018-01-14T17:00:00Z,0,0,0,0,Signal Iduna Park,Dortmund,80600,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_MGLADBACH,45592,4153,28964,65,87,2018-01-14T14:30:00Z,1,0,2,1,RheinEnergieStadion ,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_DORTMUND,45601,4153,28965,54,7,2018-01-19T19:30:00Z,0,0,1,1,Olympiastadion,Berlin,65893,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_RB_LEIPZIG,45602,4153,28965,112,1635,2018-01-20T14:30:00Z,0,0,2,1,Schwarzwald-Stadion,Freiburg,23700,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_FC_KOLN,45605,4153,28965,100,65,2018-01-20T17:30:00Z,0,1,0,2,Volksparkstadion,Hamburg,52647,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_LEVERKUSEN,45600,4153,28965,175,6,2018-01-20T14:30:00Z,0,1,1,4,WIRSOL Rhein-Neckar-Arena,Sinsheim,28017,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_STUTTGART,45606,4153,28965,81,16,2018-01-20T14:30:00Z,1,1,3,2,Opel Arena,Mainz,25736,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_AUGSBURG,45603,4153,28965,87,95,2018-01-20T14:30:00Z,1,0,2,0,Borussia-Park,Mönchengladbach,42016,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_EIN_FRANKFURT,45607,4153,28965,131,91,2018-01-20T14:30:00Z,0,2,1,3,Volkswagen Arena ,Wolfsburg,24450,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_WERDER_BREMEN,45599,4153,28965,40,134,2018-01-21T14:30:00Z,1,1,4,2,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_HANNOVER,45604,4153,28965,9,55,2018-01-21T17:00:00Z,1,0,1,1,Veltins-Arena,Gelsenkirchen,60650,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_MGLADBACH,45613,4153,28966,91,87,2018-01-26T19:30:00Z,1,0,2,0,Commerzbank-Arena,Frankfurt,47500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_HOFFENHEIM,45608,4153,28966,40,175,2018-01-27T14:30:00Z,2,2,5,2,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_FREIBURG,45609,4153,28966,7,112,2018-01-27T14:30:00Z,1,1,2,2,Signal Iduna Park,Dortmund,81360,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_AUGSBURG,45611,4153,28966,65,95,2018-01-27T14:30:00Z,1,0,1,1,RheinEnergieStadion ,Köln,49900,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_HAMBURG,45610,4153,28966,1635,100,2018-01-27T14:30:00Z,1,1,1,1,Red Bull Arena,Leipzig,42558,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_SCHALKE_04,45616,4153,28966,16,9,2018-01-27T14:30:00Z,0,2,0,2,Mercedes-Benz Arena,Stuttgart,55096,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_HERTHA,45612,4153,28966,134,54,2018-01-27T17:30:00Z,0,0,0,0,Weser-Stadion,Bremen,40030,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_WOLFSBURG,45615,4153,28966,55,131,2018-01-28T17:00:00Z,0,0,0,1,HDI-Arena,Hannover,34300,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_MAINZ,45614,4153,28966,6,81,2018-01-28T14:30:00Z,0,0,2,0,BayArena,Leverkusen,25471,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_DORTMUND,45617,4153,28967,65,7,2018-02-02T19:30:00Z,0,1,2,3,RheinEnergieStadion ,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_LEVERKUSEN,45619,4153,28967,112,6,2018-02-03T14:30:00Z,0,0,0,0,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_HOFFENHEIM,45618,4153,28967,54,175,2018-02-03T14:30:00Z,0,1,1,1,Olympiastadion,Berlin,32598,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_BAYERN_MUNICH,45624,4153,28967,81,40,2018-02-03T14:30:00Z,0,2,0,2,Opel Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_RB_LEIPZIG,45620,4153,28967,87,1635,2018-02-03T17:30:00Z,0,0,0,1,Borussia-Park,Mönchengladbach,49018,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_WERDER_BREMEN,45621,4153,28967,9,134,2018-02-03T14:30:00Z,1,0,1,2,Veltins-Arena,Gelsenkirchen,62271,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_STUTTGART,45625,4153,28967,131,16,2018-02-03T14:30:00Z,1,0,1,1,Volkswagen Arena ,Wolfsburg,24378,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_EIN_FRANKFURT,45622,4153,28967,95,91,2018-02-04T14:30:00Z,1,0,3,0,WWK Arena,Augsburg,27188,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_HANNOVER,45623,4153,28967,100,55,2018-02-04T17:00:00Z,0,1,1,1,Volksparkstadion,Hamburg,46016,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_AUGSBURG,45628,4153,28968,1635,95,2018-02-09T19:30:00Z,1,0,2,0,Red Bull Arena,Leipzig,34286,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_SCHALKE_04,45626,4153,28968,40,9,2018-02-10T17:30:00Z,2,1,2,1,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_HAMBURG,45627,4153,28968,7,100,2018-02-10T14:30:00Z,0,0,2,0,Signal Iduna Park,Dortmund,81360,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_FC_KOLN,45631,4153,28968,91,65,2018-02-10T14:30:00Z,1,0,4,2,Commerzbank-Arena,Frankfurt,47700,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_FREIBURG,45633,4153,28968,55,112,2018-02-10T14:30:00Z,1,0,2,1,HDI-Arena,Hannover,37800,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_MAINZ,45629,4153,28968,175,81,2018-02-10T14:30:00Z,1,1,4,2,WIRSOL Rhein-Neckar-Arena,Sinsheim,24105,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_HERTHA,45632,4153,28968,6,54,2018-02-10T14:30:00Z,0,1,0,2,BayArena,Leverkusen,25601,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_MGLADBACH,45634,4153,28968,16,87,2018-02-11T14:30:00Z,1,0,1,0,Mercedes-Benz Arena,Stuttgart,53296,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_WOLFSBURG,45630,4153,28968,134,131,2018-02-11T17:00:00Z,2,0,3,1,Weser-Stadion,Bremen,38062,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_MAINZ,45636,4153,28969,54,81,2018-02-16T19:30:00Z,0,1,0,2,Olympiastadion,Berlin,30908,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_HANNOVER,45635,4153,28969,65,55,2018-02-17T14:30:00Z,1,1,1,1,RheinEnergieStadion ,Köln,48400,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_WERDER_BREMEN,45637,4153,28969,112,134,2018-02-17T14:30:00Z,1,0,1,0,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_LEVERKUSEN,45642,4153,28969,100,6,2018-02-17T14:30:00Z,0,1,1,2,Volksparkstadion,Hamburg,45691,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_HOFFENHEIM,45639,4153,28969,9,175,2018-02-17T17:30:00Z,2,0,2,1,Veltins-Arena,Gelsenkirchen,60741,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_BAYERN_MUNICH,45643,4153,28969,131,40,2018-02-17T14:30:00Z,1,0,1,2,Volkswagen Arena ,Wolfsburg,30000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_STUTTGART,45641,4153,28969,95,16,2018-02-18T14:30:00Z,0,1,0,1,WWK Arena,Augsburg,30007,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_DORTMUND,45638,4153,28969,87,7,2018-02-18T17:00:00Z,0,1,0,1,Borussia-Park,Mönchengladbach,54018,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_RB_LEIPZIG,45640,4153,28969,91,1635,2018-02-19T19:30:00Z,2,1,2,1,Commerzbank-Arena,Frankfurt,45100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_WOLFSBURG,45650,4153,28970,81,131,2018-02-23T19:30:00Z,1,1,1,1,Opel Arena,Mainz,25173,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_HERTHA,45644,4153,28970,40,54,2018-02-24T14:30:00Z,0,0,0,0,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_MGLADBACH,45651,4153,28970,55,87,2018-02-24T14:30:00Z,0,0,0,1,HDI-Arena,Hannover,43000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_FREIBURG,45647,4153,28970,175,112,2018-02-24T14:30:00Z,1,0,1,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_EIN_FRANKFURT,45652,4153,28970,16,91,2018-02-24T14:30:00Z,1,0,1,0,Mercedes-Benz Arena,Stuttgart,55418,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_HAMBURG,45648,4153,28970,134,100,2018-02-24T17:30:00Z,0,0,1,0,Weser-Stadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_SCHALKE_04,45649,4153,28970,6,9,2018-02-25T14:30:00Z,0,1,0,2,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_FC_KOLN,45646,4153,28970,1635,65,2018-02-25T17:00:00Z,1,0,1,2,Red Bull Arena,Leipzig,31793,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_AUGSBURG,45645,4153,28970,7,95,2018-02-26T19:30:00Z,1,0,1,1,Signal Iduna Park,Dortmund,54300,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_WERDER_BREMEN,45656,4153,28971,87,134,2018-03-02T19:30:00Z,2,0,2,2,Borussia-Park,Mönchengladbach,52211,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_HOFFENHEIM,45659,4153,28971,95,175,2018-03-03T14:30:00Z,0,1,0,2,WWK Arena,Augsburg,27100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_HANNOVER,45658,4153,28971,91,55,2018-03-03T14:30:00Z,1,0,1,0,Commerzbank-Arena,Frankfurt,48500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_MAINZ,45660,4153,28971,100,81,2018-03-03T14:30:00Z,0,0,0,0,Volksparkstadion,Hamburg,46739,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_DORTMUND,45653,4153,28971,1635,7,2018-03-03T17:30:00Z,1,1,1,1,Red Bull Arena,Leipzig,42558,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_HERTHA,45657,4153,28971,9,54,2018-03-03T14:30:00Z,1,0,1,0,Veltins-Arena,Gelsenkirchen,61578,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_LEVERKUSEN,45661,4153,28971,131,6,2018-03-03T14:30:00Z,0,1,1,2,Volkswagen Arena ,Wolfsburg,24354,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_STUTTGART,45654,4153,28971,65,16,2018-03-04T14:30:00Z,1,2,2,3,RheinEnergieStadion ,Köln,49000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_BAYERN_MUNICH,45655,4153,28971,112,40,2018-03-04T17:00:00Z,0,2,0,4,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_SCHALKE_04,45668,4153,28972,81,9,2018-03-09T19:30:00Z,0,0,0,1,Opel Arena,Mainz,30655,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_HAMBURG,45662,4153,28972,40,100,2018-03-10T14:30:00Z,3,0,6,0,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_AUGSBURG,45669,4153,28972,55,95,2018-03-10T14:30:00Z,1,2,1,3,HDI-Arena,Hannover,36500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_FREIBURG,45665,4153,28972,54,112,2018-03-10T14:30:00Z,0,0,0,0,Olympiastadion,Berlin,38625,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_WOLFSBURG,45664,4153,28972,175,131,2018-03-10T14:30:00Z,1,0,3,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,25550,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_MGLADBACH,45667,4153,28972,6,87,2018-03-10T17:30:00Z,1,0,2,0,BayArena,Leverkusen,28809,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_EIN_FRANKFURT,45663,4153,28972,7,91,2018-03-11T17:00:00Z,1,0,3,2,Signal Iduna Park,Dortmund,81360,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_RB_LEIPZIG,45670,4153,28972,16,1635,2018-03-11T14:30:00Z,0,0,0,0,Mercedes-Benz Arena,Stuttgart,52000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_FC_KOLN,45666,4153,28972,134,65,2018-03-12T19:30:00Z,1,0,3,1,Weser-Stadion,Bremen,40000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_STUTTGART,45674,4153,28973,112,16,2018-03-16T19:30:00Z,0,1,1,2,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_WERDER_BREMEN,45677,4153,28973,95,134,2018-03-17T14:30:00Z,0,2,1,3,WWK-Arena,Augsburg,30080,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_MAINZ,45676,4153,28973,91,81,2018-03-17T14:30:00Z,3,0,3,0,Commerzbank-Arena,Frankfurt,49500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_HERTHA,45678,4153,28973,100,54,2018-03-17T14:30:00Z,1,0,1,2,Volksparkstadion,Hamburg,52159,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_HOFFENHEIM,45675,4153,28973,87,175,2018-03-17T14:30:00Z,1,1,3,3,Borussia-Park,Mönchengladbach,51049,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_SCHALKE_04,45679,4153,28973,131,9,2018-03-17T17:30:00Z,0,0,0,1,Volkswagen-Arena,Wolfsburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_HANNOVER,45671,4153,28973,7,55,2018-03-18T12:30:00Z,1,0,1,0,Signal Iduna Park,Dortmund,81360,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_LEVERKUSEN,45673,4153,28973,65,6,2018-03-18T14:30:00Z,1,0,2,0,RheinEnergieStadion ,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_BAYERN_MUNICH,45672,4153,28973,1635,40,2018-03-18T17:00:00Z,1,1,2,1,Red Bull Arena,Leipzig,42558,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_DORTMUND,45680,4153,28974,40,7,2018-03-31T16:30:00Z,5,0,6,0,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_RB_LEIPZIG,45687,4153,28974,55,1635,2018-03-31T13:30:00Z,0,1,2,3,HDI-Arena,Hannover,42300,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_WOLFSBURG,45682,4153,28974,54,131,2018-03-31T18:30:00Z,0,0,0,0,Olympiastadion,Berlin,34765,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_FC_KOLN,45681,4153,28974,175,65,2018-03-31T13:30:00Z,1,0,6,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_AUGSBURG,45685,4153,28974,6,95,2018-03-31T13:30:00Z,0,0,0,0,BayArena,Leverkusen,25831,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_FREIBURG,45684,4153,28974,9,112,2018-03-31T13:30:00Z,0,0,2,0,Veltins-Arena,Gelsenkirchen,61688,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_HAMBURG,45688,4153,28974,16,100,2018-03-31T13:30:00Z,1,1,1,1,Mercedes-Benz Arena,Stuttgart,60449,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_MGLADBACH,45686,4153,28974,81,87,2018-04-01T16:00:00Z,0,0,0,0,Opel Arena,Mainz,30173,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_EIN_FRANKFURT,45683,4153,28974,134,91,2018-04-01T13:30:00Z,1,0,2,1,Weser-Stadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_WERDER_BREMEN,45697,4153,28975,55,134,2018-04-06T18:30:00Z,2,0,2,1,HDI-Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_BAYERN_MUNICH,45695,4153,28975,95,40,2018-04-07T13:30:00Z,1,2,1,4,WWK Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_MAINZ,45691,4153,28975,65,81,2018-04-07T13:30:00Z,1,0,1,1,RheinEnergieStadion ,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_WOLFSBURG,45692,4153,28975,112,131,2018-04-07T13:30:00Z,0,1,0,2,Schwarzwald-Stadion,Freiburg,23500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_SCHALKE_04,45696,4153,28975,100,9,2018-04-07T16:30:00Z,1,1,3,2,Volksparkstadion,Hamburg,52000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_HERTHA,45693,4153,28975,87,54,2018-04-07T13:30:00Z,0,1,2,1,Borussia-Park,Mönchengladbach,54018,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_STUTTGART,45689,4153,28975,7,16,2018-04-08T13:30:00Z,1,0,3,0,Signal Iduna Park,Dortmund,81000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_HOFFENHEIM,45694,4153,28975,91,175,2018-04-08T16:00:00Z,0,0,1,1,Commerzbank-Arena,Frankfurt,50500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_LEVERKUSEN,45690,4153,28975,1635,6,2018-04-09T18:30:00Z,1,1,1,4,Red Bull Arena,Leipzig,40000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_AUGSBURG,45705,4153,28976,131,95,2018-04-13T18:30:00Z,0,0,0,0,Volkswagen Arena ,Wolfsburg,23512,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_MGLADBACH,45698,4153,28976,40,87,2018-04-14T16:30:00Z,2,1,5,1,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_FC_KOLN,45700,4153,28976,54,65,2018-04-14T13:30:00Z,0,1,2,1,Olympiastadion,Berlin,49253,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_HAMBURG,45699,4153,28976,175,100,2018-04-14T13:30:00Z,2,0,2,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_EIN_FRANKFURT,45703,4153,28976,6,91,2018-04-14T13:30:00Z,1,1,4,1,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_HANNOVER,45706,4153,28976,16,55,2018-04-14T13:30:00Z,0,0,1,1,Mercedes-Benz Arena,Stuttgart,57131,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_DORTMUND,45702,4153,28976,9,7,2018-04-15T13:30:00Z,0,0,2,0,Veltins-Arena,Gelsenkirchen,61786,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_RB_LEIPZIG,45701,4153,28976,134,1635,2018-04-15T16:00:00Z,1,0,1,1,Weser-Stadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_FREIBURG,45704,4153,28976,81,112,2018-04-16T18:30:00Z,1,0,2,0,Opel Arena,Mainz,26407,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_WOLFSBURG,45710,4153,28977,87,131,2018-04-20T18:30:00Z,3,0,3,0,Borussia-Park,Mönchengladbach,47797,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_LEVERKUSEN,45707,4153,28977,7,6,2018-04-21T16:30:00Z,1,0,4,0,Signal Iduna Park,Dortmund,81360,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_HERTHA,45711,4153,28977,91,54,2018-04-21T13:30:00Z,0,0,0,3,Commerzbank-Arena,Frankfurt,51000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_FREIBURG,45713,4153,28977,100,112,2018-04-21T13:30:00Z,0,0,1,0,Volksparkstadion,Hamburg,54847,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_BAYERN_MUNICH,45714,4153,28977,55,40,2018-04-21T13:30:00Z,0,0,0,3,HDI-Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_HOFFENHEIM,45708,4153,28977,1635,175,2018-04-21T13:30:00Z,0,3,2,5,Red Bull Arena,Leipzig,41780,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_WERDER_BREMEN,45715,4153,28977,16,134,2018-04-21T13:30:00Z,1,0,2,0,Mercedes-Benz Arena,Stuttgart,58932,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_MAINZ,45712,4153,28977,95,81,2018-04-22T13:30:00Z,1,0,2,0,WWK Arena,Augsburg,29110,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_SCHALKE_04,45709,4153,28977,65,9,2018-04-22T16:00:00Z,1,2,2,2,RheinEnergieStadion ,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_HANNOVER,45717,4153,28978,175,55,2018-04-27T18:30:00Z,1,1,3,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,26452,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_EIN_FRANKFURT,45716,4153,28978,40,91,2018-04-28T13:30:00Z,1,0,4,1,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_FC_KOLN,45719,4153,28978,112,65,2018-04-28T13:30:00Z,1,0,3,2,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_AUGSBURG,45718,4153,28978,54,95,2018-04-28T13:30:00Z,0,1,2,2,Olympiastadion,Berlin,40935,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_STUTTGART,45722,4153,28978,6,16,2018-04-28T16:30:00Z,0,0,0,1,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_MGLADBACH,45721,4153,28978,9,87,2018-04-28T13:30:00Z,1,1,1,1,Veltins-Arena,Gelsenkirchen,62271,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_HAMBURG,45724,4153,28978,131,100,2018-04-28T13:30:00Z,0,2,1,3,Volkswagen Arena ,Wolfsburg,29400,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_RB_LEIPZIG,45723,4153,28978,81,1635,2018-04-29T13:30:00Z,1,0,3,0,Opel Arena,Mainz,30083,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_DORTMUND,45720,4153,28978,134,7,2018-04-29T16:00:00Z,1,1,1,1,Weser-Stadion,Bremen,41000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_AUGSBURG__DEU_SCHALKE_04,45731,4153,28979,95,9,2018-05-05T13:30:00Z,1,2,1,2,WWK Arena,Augsburg,28000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_DORTMUND__DEU_MAINZ,45725,4153,28979,7,81,2018-05-05T13:30:00Z,1,2,1,2,Signal Iduna Park,Dortmund,80000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_EIN_FRANKFURT__DEU_HAMBURG,45730,4153,28979,91,100,2018-05-05T13:30:00Z,1,0,3,0,Commerzbank-Arena,Frankfurt,51500,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FC_KOLN__DEU_BAYERN_MUNICH,45727,4153,28979,65,40,2018-05-05T13:30:00Z,1,0,1,3,RheinEnergieStadion ,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HANNOVER__DEU_HERTHA,45732,4153,28979,55,54,2018-05-05T13:30:00Z,3,0,3,1,HDI-Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MGLADBACH__DEU_FREIBURG,45729,4153,28979,87,112,2018-05-05T13:30:00Z,1,0,3,1,Borussia-Park,Mönchengladbach,54000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_RB_LEIPZIG__DEU_WOLFSBURG,45726,4153,28979,1635,131,2018-05-05T13:30:00Z,2,0,4,1,Red Bull Arena,Leipzig,40000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_STUTTGART__DEU_HOFFENHEIM,45733,4153,28979,16,175,2018-05-05T13:30:00Z,1,0,2,0,Mercedes-Benz Arena,Stuttgart,60000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WERDER_BREMEN__DEU_LEVERKUSEN,45728,4153,28979,134,6,2018-05-05T13:30:00Z,0,0,0,0,Weser-Stadion,Bremen,42000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_BAYERN_MUNICH__DEU_STUTTGART,45734,4153,28980,40,16,2018-05-12T13:30:00Z,1,2,1,4,Allianz Arena,München,75000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_FREIBURG__DEU_AUGSBURG,45737,4153,28980,112,95,2018-05-12T13:30:00Z,0,0,2,0,Schwarzwald-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HAMBURG__DEU_MGLADBACH,45740,4153,28980,100,87,2018-05-12T13:30:00Z,1,1,2,1,Volksparkstadion,Hamburg,57000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HERTHA__DEU_RB_LEIPZIG,45736,4153,28980,54,1635,2018-05-12T13:30:00Z,1,3,2,6,Olympiastadion,Berlin,60502,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_DORTMUND,45735,4153,28980,175,7,2018-05-12T13:30:00Z,1,0,3,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_LEVERKUSEN__DEU_HANNOVER,45739,4153,28980,6,55,2018-05-12T13:30:00Z,2,0,3,2,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_MAINZ__DEU_WERDER_BREMEN,45741,4153,28980,81,134,2018-05-12T13:30:00Z,1,1,1,2,Opel Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_SCHALKE_04__DEU_EIN_FRANKFURT,45738,4153,28980,9,91,2018-05-12T13:30:00Z,1,0,1,0,Veltins-Arena,Gelsenkirchen,61585,https://api.openligadb.de/getmatchdata/bl1/2017
+DEU_BL1_2017_DEU_WOLFSBURG__DEU_FC_KOLN,45742,4153,28980,131,65,2018-05-12T13:30:00Z,1,1,4,1,Volkswagen Arena ,Wolfsburg,26112,https://api.openligadb.de/getmatchdata/bl1/2017

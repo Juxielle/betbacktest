@@ -1,0 +1,307 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_RB_LEIPZIG,2,Bayern Munich,RB Leipzig,,3,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,6,0,3,0
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_WERDER_BREMEN,3,Ein Frankfurt,Werder Bremen,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,1,2,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_AUGSBURG,4,Freiburg,Augsburg,,0,3,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,0,3
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_WOLFSBURG,5,Heidenheim,Wolfsburg,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,1,1
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_HOFFENHEIM,6,Leverkusen,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_STUTTGART,7,Union Berlin,Stuttgart,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,2,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_DORTMUND,8,St Pauli,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,0,1
+DEU_BL1_2025_DEU_MAINZ__DEU_FC_KOLN,9,Mainz,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,0
+DEU_BL1_2025_DEU_MGLADBACH__DEU_HAMBURG,10,M'gladbach,Hamburg,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_ST_PAULI,11,Hamburg,St Pauli,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,2,0,1
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_EIN_FRANKFURT,12,Hoffenheim,Ein Frankfurt,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,0,2
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_HEIDENHEIM,13,RB Leipzig,Heidenheim,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,0,0
+DEU_BL1_2025_DEU_STUTTGART__DEU_MGLADBACH,14,Stuttgart,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_LEVERKUSEN,15,Werder Bremen,Leverkusen,,1,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,1,2
+DEU_BL1_2025_DEU_AUGSBURG__DEU_BAYERN_MUNICH,16,Augsburg,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,3,0,2
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_MAINZ,17,Wolfsburg,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,0
+DEU_BL1_2025_DEU_DORTMUND__DEU_UNION_BERLIN,18,Dortmund,Union Berlin,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,0,1,0
+DEU_BL1_2025_DEU_FC_KOLN__DEU_FREIBURG,19,FC Koln,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,1,1,0
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_EIN_FRANKFURT,20,Leverkusen,Ein Frankfurt,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_STUTTGART,21,Freiburg,Stuttgart,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,0,1
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_DORTMUND,22,Heidenheim,Dortmund,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,2,0,2
+DEU_BL1_2025_DEU_MAINZ__DEU_RB_LEIPZIG,23,Mainz,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_HOFFENHEIM,24,Union Berlin,Hoffenheim,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,4,0,2
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_FC_KOLN,25,Wolfsburg,FC Koln,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,1,1
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_HAMBURG,26,Bayern Munich,Hamburg,,4,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,5,0,4,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_AUGSBURG,27,St Pauli,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,1
+DEU_BL1_2025_DEU_MGLADBACH__DEU_WERDER_BREMEN,28,M'gladbach,Werder Bremen,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,4,0,2
+DEU_BL1_2025_DEU_STUTTGART__DEU_ST_PAULI,29,Stuttgart,St Pauli,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_MAINZ,30,Augsburg,Mainz,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,4,0,2
+DEU_BL1_2025_DEU_HAMBURG__DEU_HEIDENHEIM,31,Hamburg,Heidenheim,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_BAYERN_MUNICH,32,Hoffenheim,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,4,0,1
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_FREIBURG,33,Werder Bremen,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,1
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_FC_KOLN,34,RB Leipzig,FC Koln,,3,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,3,1
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_UNION_BERLIN,35,Ein Frankfurt,Union Berlin,,1,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,4,1,2
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_MGLADBACH,36,Leverkusen,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_DORTMUND__DEU_WOLFSBURG,37,Dortmund,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,1,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_WERDER_BREMEN,38,Bayern Munich,Werder Bremen,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,2,0
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_AUGSBURG,39,Heidenheim,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,0,0
+DEU_BL1_2025_DEU_MAINZ__DEU_DORTMUND,40,Mainz,Dortmund,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,2,0,2
+DEU_BL1_2025_DEU_ST_PAULI__DEU_LEVERKUSEN,41,St Pauli,Leverkusen,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,1
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_RB_LEIPZIG,42,Wolfsburg,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,1
+DEU_BL1_2025_DEU_MGLADBACH__DEU_EIN_FRANKFURT,43,M'gladbach,Ein Frankfurt,,0,5,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,6,0,5
+DEU_BL1_2025_DEU_FREIBURG__DEU_HOFFENHEIM,44,Freiburg,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,1
+DEU_BL1_2025_DEU_FC_KOLN__DEU_STUTTGART,45,FC Koln,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_HAMBURG,46,Union Berlin,Hamburg,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_FC_KOLN,47,Hoffenheim,FC Koln,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,1
+DEU_BL1_2025_DEU_AUGSBURG__DEU_WOLFSBURG,48,Augsburg,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,1,0
+DEU_BL1_2025_DEU_DORTMUND__DEU_RB_LEIPZIG,49,Dortmund,RB Leipzig,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,1
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_UNION_BERLIN,50,Leverkusen,Union Berlin,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_ST_PAULI,51,Werder Bremen,St Pauli,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,1,0
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_BAYERN_MUNICH,52,Ein Frankfurt,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,2
+DEU_BL1_2025_DEU_STUTTGART__DEU_HEIDENHEIM,53,Stuttgart,Heidenheim,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_MAINZ,54,Hamburg,Mainz,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,2,0
+DEU_BL1_2025_DEU_MGLADBACH__DEU_FREIBURG,55,M'gladbach,Freiburg,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_MGLADBACH,56,Union Berlin,M'gladbach,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,1
+DEU_BL1_2025_DEU_FC_KOLN__DEU_AUGSBURG,57,FC Koln,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_WERDER_BREMEN,58,Heidenheim,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,0,0
+DEU_BL1_2025_DEU_MAINZ__DEU_LEVERKUSEN,59,Mainz,Leverkusen,,1,3,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,4,1,3
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_HAMBURG,60,RB Leipzig,Hamburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_STUTTGART,61,Wolfsburg,Stuttgart,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,1
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_DORTMUND,62,Bayern Munich,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_EIN_FRANKFURT,63,Freiburg,Ein Frankfurt,,1,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,1,2
+DEU_BL1_2025_DEU_ST_PAULI__DEU_HOFFENHEIM,64,St Pauli,Hoffenheim,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,0
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_UNION_BERLIN,65,Werder Bremen,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_RB_LEIPZIG,66,Augsburg,RB Leipzig,,0,4,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,6,0,4
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_ST_PAULI,67,Ein Frankfurt,St Pauli,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_WOLFSBURG,68,Hamburg,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,1
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_HEIDENHEIM,69,Hoffenheim,Heidenheim,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,0
+DEU_BL1_2025_DEU_MGLADBACH__DEU_BAYERN_MUNICH,70,M'gladbach,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,0
+DEU_BL1_2025_DEU_DORTMUND__DEU_FC_KOLN,71,Dortmund,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_FREIBURG,72,Leverkusen,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_STUTTGART__DEU_MAINZ,73,Stuttgart,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,1
+DEU_BL1_2025_DEU_AUGSBURG__DEU_DORTMUND,74,Augsburg,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,1
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_EIN_FRANKFURT,75,Heidenheim,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,0
+DEU_BL1_2025_DEU_MAINZ__DEU_WERDER_BREMEN,76,Mainz,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_STUTTGART,77,RB Leipzig,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,1,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_MGLADBACH,78,St Pauli,M'gladbach,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,4,0,2
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_FREIBURG,79,Union Berlin,Freiburg,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,80,Bayern Munich,Leverkusen,,3,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,0,3,0
+DEU_BL1_2025_DEU_FC_KOLN__DEU_HAMBURG,81,FC Koln,Hamburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,1,1,0
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_HOFFENHEIM,82,Wolfsburg,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,3,1,1
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_WOLFSBURG,83,Werder Bremen,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,0,1
+DEU_BL1_2025_DEU_HAMBURG__DEU_DORTMUND,84,Hamburg,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_RB_LEIPZIG,85,Hoffenheim,RB Leipzig,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,1
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_HEIDENHEIM,86,Leverkusen,Heidenheim,,5,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,6,0,5,0
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_BAYERN_MUNICH,87,Union Berlin,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,1,1
+DEU_BL1_2025_DEU_MGLADBACH__DEU_FC_KOLN,88,M'gladbach,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,1,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_ST_PAULI,89,Freiburg,St Pauli,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_STUTTGART__DEU_AUGSBURG,90,Stuttgart,Augsburg,,2,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,2,2
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_MAINZ,91,Ein Frankfurt,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_MAINZ__DEU_HOFFENHEIM,92,Mainz,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,1
+DEU_BL1_2025_DEU_AUGSBURG__DEU_HAMBURG,93,Augsburg,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_FREIBURG,94,Bayern Munich,Freiburg,,2,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,6,2,2,2
+DEU_BL1_2025_DEU_DORTMUND__DEU_STUTTGART,95,Dortmund,Stuttgart,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,2,0
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_MGLADBACH,96,Heidenheim,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,1
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_LEVERKUSEN,97,Wolfsburg,Leverkusen,,0,3,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,0,3
+DEU_BL1_2025_DEU_FC_KOLN__DEU_EIN_FRANKFURT,98,FC Koln,Ein Frankfurt,,1,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,4,1,2
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_WERDER_BREMEN,99,RB Leipzig,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,0,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_UNION_BERLIN,100,St Pauli,Union Berlin,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,1
+DEU_BL1_2025_DEU_MGLADBACH__DEU_RB_LEIPZIG,101,M'gladbach,RB Leipzig,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_ST_PAULI,102,Bayern Munich,St Pauli,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,1,1
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_AUGSBURG,103,Hoffenheim,Augsburg,,3,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,0,3,0
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_HEIDENHEIM,104,Union Berlin,Heidenheim,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,0
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_FC_KOLN,105,Werder Bremen,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,0
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_DORTMUND,106,Leverkusen,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,1
+DEU_BL1_2025_DEU_HAMBURG__DEU_STUTTGART,107,Hamburg,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_WOLFSBURG,108,Ein Frankfurt,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_MAINZ,109,Freiburg,Mainz,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,2,0
+DEU_BL1_2025_DEU_MAINZ__DEU_MGLADBACH,110,Mainz,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_LEVERKUSEN,111,Augsburg,Leverkusen,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,2,0
+DEU_BL1_2025_DEU_FC_KOLN__DEU_ST_PAULI,112,FC Koln,St Pauli,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_FREIBURG,113,Heidenheim,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,0,1
+DEU_BL1_2025_DEU_STUTTGART__DEU_BAYERN_MUNICH,114,Stuttgart,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,5,0,1
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_UNION_BERLIN,115,Wolfsburg,Union Berlin,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_EIN_FRANKFURT,116,RB Leipzig,Ein Frankfurt,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,6,0,2,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_WERDER_BREMEN,117,Hamburg,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,0,1
+DEU_BL1_2025_DEU_DORTMUND__DEU_HOFFENHEIM,118,Dortmund,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_RB_LEIPZIG,119,Union Berlin,RB Leipzig,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,0,0
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_AUGSBURG,120,Ein Frankfurt,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_HAMBURG,121,Hoffenheim,Hamburg,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,1,2,0
+DEU_BL1_2025_DEU_MGLADBACH__DEU_WOLFSBURG,122,M'gladbach,Wolfsburg,,1,3,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,1,3
+DEU_BL1_2025_DEU_ST_PAULI__DEU_HEIDENHEIM,123,St Pauli,Heidenheim,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_FC_KOLN,124,Leverkusen,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,0,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_DORTMUND,125,Freiburg,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,1
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_MAINZ,126,Bayern Munich,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,1,1
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_STUTTGART,127,Werder Bremen,Stuttgart,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,4,0,2
+DEU_BL1_2025_DEU_DORTMUND__DEU_MGLADBACH,128,Dortmund,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_WERDER_BREMEN,129,Augsburg,Werder Bremen,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_FC_KOLN__DEU_UNION_BERLIN,130,FC Koln,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_EIN_FRANKFURT,131,Hamburg,Ein Frankfurt,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,1
+DEU_BL1_2025_DEU_STUTTGART__DEU_HOFFENHEIM,132,Stuttgart,Hoffenheim,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_FREIBURG,133,Wolfsburg,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,4,1,1
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_LEVERKUSEN,134,RB Leipzig,Leverkusen,,1,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,1,2
+DEU_BL1_2025_DEU_MAINZ__DEU_ST_PAULI,135,Mainz,St Pauli,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_BAYERN_MUNICH,136,Heidenheim,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,4,0,2
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_DORTMUND,137,Ein Frankfurt,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,1,1
+DEU_BL1_2025_DEU_FREIBURG__DEU_HAMBURG,138,Freiburg,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,0,0
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_FC_KOLN,139,Heidenheim,FC Koln,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,2,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_MAINZ,140,Union Berlin,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,0,1
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_STUTTGART,141,Leverkusen,Stuttgart,,0,4,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,4,0,4
+DEU_BL1_2025_DEU_MGLADBACH__DEU_AUGSBURG,142,M'gladbach,Augsburg,,3,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,3,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_WOLFSBURG,143,Bayern Munich,Wolfsburg,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,8,1,2,1
+DEU_BL1_2025_DEU_STUTTGART__DEU_EIN_FRANKFURT,144,Stuttgart,Ein Frankfurt,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,2,1
+DEU_BL1_2025_DEU_DORTMUND__DEU_WERDER_BREMEN,145,Dortmund,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,0,1,0
+DEU_BL1_2025_DEU_MAINZ__DEU_HEIDENHEIM,146,Mainz,Heidenheim,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_ST_PAULI,147,Wolfsburg,St Pauli,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,1
+DEU_BL1_2025_DEU_FC_KOLN__DEU_BAYERN_MUNICH,148,FC Koln,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,1,1
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_MGLADBACH,149,Hoffenheim,M'gladbach,,4,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,5,1,4,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_FREIBURG,150,RB Leipzig,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,0,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_UNION_BERLIN,151,Augsburg,Union Berlin,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,0
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_EIN_FRANKFURT,152,Werder Bremen,Ein Frankfurt,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,1,1
+DEU_BL1_2025_DEU_DORTMUND__DEU_ST_PAULI,153,Dortmund,St Pauli,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,1,0
+DEU_BL1_2025_DEU_FC_KOLN__DEU_MAINZ,154,FC Koln,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,0,1
+DEU_BL1_2025_DEU_HAMBURG__DEU_MGLADBACH,155,Hamburg,M'gladbach,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_LEVERKUSEN,156,Hoffenheim,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,1,0
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_HEIDENHEIM,157,Wolfsburg,Heidenheim,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,1
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_BAYERN_MUNICH,158,RB Leipzig,Bayern Munich,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,5,1,0
+DEU_BL1_2025_DEU_STUTTGART__DEU_UNION_BERLIN,159,Stuttgart,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_FREIBURG,160,Augsburg,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,0,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_HAMBURG,161,St Pauli,Hamburg,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_AUGSBURG,162,Bayern Munich,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,0
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_HOFFENHEIM,163,Ein Frankfurt,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,1,0
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_RB_LEIPZIG,164,Heidenheim,RB Leipzig,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,0
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_WERDER_BREMEN,165,Leverkusen,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,1,0
+DEU_BL1_2025_DEU_MAINZ__DEU_WOLFSBURG,166,Mainz,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,0,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_DORTMUND,167,Union Berlin,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,1
+DEU_BL1_2025_DEU_MGLADBACH__DEU_STUTTGART,168,M'gladbach,Stuttgart,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,1
+DEU_BL1_2025_DEU_FREIBURG__DEU_FC_KOLN,169,Freiburg,FC Koln,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,2,1
+DEU_BL1_2025_DEU_ST_PAULI__DEU_RB_LEIPZIG,170,St Pauli,RB Leipzig,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_HOFFENHEIM,171,Werder Bremen,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,2,0,1
+DEU_BL1_2025_DEU_FC_KOLN__DEU_WOLFSBURG,172,FC Koln,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,1,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_ST_PAULI,173,Augsburg,St Pauli,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,1
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_LEVERKUSEN,174,Ein Frankfurt,Leverkusen,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,0,2
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_UNION_BERLIN,175,Hoffenheim,Union Berlin,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_MAINZ,176,RB Leipzig,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,1
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_MGLADBACH,177,Werder Bremen,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_BAYERN_MUNICH,178,Hamburg,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,1,1
+DEU_BL1_2025_DEU_STUTTGART__DEU_FREIBURG,179,Stuttgart,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_DORTMUND__DEU_HEIDENHEIM,180,Dortmund,Heidenheim,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,1,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_EIN_FRANKFURT,181,Union Berlin,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_WERDER_BREMEN,182,Freiburg,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,1,0
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_HAMBURG,183,Heidenheim,Hamburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,2,0,1
+DEU_BL1_2025_DEU_MAINZ__DEU_AUGSBURG,184,Mainz,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_STUTTGART,185,St Pauli,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_DORTMUND,186,Wolfsburg,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,1
+DEU_BL1_2025_DEU_MGLADBACH__DEU_LEVERKUSEN,187,M'gladbach,Leverkusen,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,1
+DEU_BL1_2025_DEU_FC_KOLN__DEU_RB_LEIPZIG,188,FC Koln,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,1
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_HOFFENHEIM,189,Bayern Munich,Hoffenheim,,3,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,5,1,3,1
+DEU_BL1_2025_DEU_DORTMUND__DEU_MAINZ,190,Dortmund,Mainz,,3,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,3,0
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_MGLADBACH,191,Ein Frankfurt,M'gladbach,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,0,2,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_UNION_BERLIN,192,Hamburg,Union Berlin,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,2,1
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_FREIBURG,193,Hoffenheim,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,0,0,0
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_ST_PAULI,194,Leverkusen,St Pauli,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,2,0
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_BAYERN_MUNICH,195,Werder Bremen,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,3,0,2
+DEU_BL1_2025_DEU_STUTTGART__DEU_FC_KOLN,196,Stuttgart,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,1,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_HEIDENHEIM,197,Augsburg,Heidenheim,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_WOLFSBURG,198,RB Leipzig,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,0,0
+DEU_BL1_2025_DEU_MAINZ__DEU_HAMBURG,199,Mainz,Hamburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_EIN_FRANKFURT,200,Bayern Munich,Ein Frankfurt,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,2,0
+DEU_BL1_2025_DEU_FC_KOLN__DEU_HOFFENHEIM,201,FC Koln,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,1,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_LEVERKUSEN,202,Union Berlin,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,1,0
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_AUGSBURG,203,Wolfsburg,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,3,1,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_DORTMUND,204,RB Leipzig,Dortmund,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,2,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_MGLADBACH,205,Freiburg,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_WERDER_BREMEN,206,St Pauli,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,0,0
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_STUTTGART,207,Heidenheim,Stuttgart,,2,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,2,2
+DEU_BL1_2025_DEU_AUGSBURG__DEU_FC_KOLN,208,Augsburg,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,0,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_ST_PAULI,209,Hoffenheim,St Pauli,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,1
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_MAINZ,210,Leverkusen,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_MGLADBACH__DEU_UNION_BERLIN,211,M'gladbach,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_HEIDENHEIM,212,Werder Bremen,Heidenheim,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,0,0
+DEU_BL1_2025_DEU_DORTMUND__DEU_BAYERN_MUNICH,213,Dortmund,Bayern Munich,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,3,1,0
+DEU_BL1_2025_DEU_STUTTGART__DEU_WOLFSBURG,214,Stuttgart,Wolfsburg,,3,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,3,0
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_FREIBURG,215,Ein Frankfurt,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,0,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_RB_LEIPZIG,216,Hamburg,RB Leipzig,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,1
+DEU_BL1_2025_DEU_HAMBURG__DEU_LEVERKUSEN,217,Hamburg,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_MGLADBACH,218,Bayern Munich,M'gladbach,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,1,2,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_LEVERKUSEN,219,Freiburg,Leverkusen,,2,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,2,2
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_HOFFENHEIM,220,Heidenheim,Hoffenheim,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,4,0,2
+DEU_BL1_2025_DEU_MAINZ__DEU_STUTTGART,221,Mainz,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,1,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_AUGSBURG,222,RB Leipzig,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,0,1
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_HAMBURG,223,Wolfsburg,Hamburg,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,1
+DEU_BL1_2025_DEU_FC_KOLN__DEU_DORTMUND,224,FC Koln,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,1
+DEU_BL1_2025_DEU_ST_PAULI__DEU_EIN_FRANKFURT,225,St Pauli,Ein Frankfurt,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_WERDER_BREMEN,226,Union Berlin,Werder Bremen,,1,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,4,1,2
+DEU_BL1_2025_DEU_MGLADBACH__DEU_ST_PAULI,227,M'gladbach,St Pauli,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_DORTMUND__DEU_AUGSBURG,228,Dortmund,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_HEIDENHEIM,229,Ein Frankfurt,Heidenheim,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_WOLFSBURG,230,Hoffenheim,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_BAYERN_MUNICH,231,Leverkusen,Bayern Munich,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_FC_KOLN,232,Hamburg,FC Koln,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,1
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_MAINZ,233,Werder Bremen,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,2,0,1
+DEU_BL1_2025_DEU_FREIBURG__DEU_UNION_BERLIN,234,Freiburg,Union Berlin,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,0
+DEU_BL1_2025_DEU_STUTTGART__DEU_RB_LEIPZIG,235,Stuttgart,RB Leipzig,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_HOFFENHEIM,236,RB Leipzig,Hoffenheim,,4,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,5,0,4,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_UNION_BERLIN,237,Bayern Munich,Union Berlin,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,2,0
+DEU_BL1_2025_DEU_FC_KOLN__DEU_MGLADBACH,238,FC Koln,M'gladbach,,2,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,2,2
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_LEVERKUSEN,239,Heidenheim,Leverkusen,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,0,2
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_WERDER_BREMEN,240,Wolfsburg,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,0
+DEU_BL1_2025_DEU_DORTMUND__DEU_HAMBURG,241,Dortmund,Hamburg,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,0,2
+DEU_BL1_2025_DEU_MAINZ__DEU_EIN_FRANKFURT,242,Mainz,Ein Frankfurt,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,1
+DEU_BL1_2025_DEU_ST_PAULI__DEU_FREIBURG,243,St Pauli,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_STUTTGART,244,Augsburg,Stuttgart,,0,3,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,5,0,3
+DEU_BL1_2025_DEU_FREIBURG__DEU_BAYERN_MUNICH,245,Freiburg,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,3,0,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_AUGSBURG,246,Hamburg,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,1
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_MAINZ,247,Hoffenheim,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,1
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_WOLFSBURG,248,Leverkusen,Wolfsburg,,2,3,0,https://football-data.co.uk/mmz4281/2526/D1.csv,6,3,2,3
+DEU_BL1_2025_DEU_MGLADBACH__DEU_HEIDENHEIM,249,M'gladbach,Heidenheim,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,1,1
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_RB_LEIPZIG,250,Werder Bremen,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,1
+DEU_BL1_2025_DEU_STUTTGART__DEU_DORTMUND,251,Stuttgart,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,2,0,0
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_ST_PAULI,252,Union Berlin,St Pauli,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,1
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_FC_KOLN,253,Ein Frankfurt,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,0,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_HOFFENHEIM,254,Augsburg,Hoffenheim,,2,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,2,2
+DEU_BL1_2025_DEU_DORTMUND__DEU_LEVERKUSEN,255,Dortmund,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,1
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_UNION_BERLIN,256,Heidenheim,Union Berlin,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_MGLADBACH,257,RB Leipzig,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_EIN_FRANKFURT,258,Wolfsburg,Ein Frankfurt,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,2
+DEU_BL1_2025_DEU_ST_PAULI__DEU_BAYERN_MUNICH,259,St Pauli,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,5,0,1
+DEU_BL1_2025_DEU_FC_KOLN__DEU_WERDER_BREMEN,260,FC Koln,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,1,0
+DEU_BL1_2025_DEU_STUTTGART__DEU_HAMBURG,261,Stuttgart,Hamburg,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,2,0
+DEU_BL1_2025_DEU_MAINZ__DEU_FREIBURG,262,Mainz,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_FC_KOLN,263,St Pauli,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_DORTMUND,264,Hoffenheim,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_AUGSBURG,265,Leverkusen,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_WOLFSBURG,266,Union Berlin,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,1
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_HAMBURG,267,Werder Bremen,Hamburg,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,1,1
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_RB_LEIPZIG,268,Ein Frankfurt,RB Leipzig,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,1,1
+DEU_BL1_2025_DEU_FREIBURG__DEU_HEIDENHEIM,269,Freiburg,Heidenheim,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_STUTTGART,270,Bayern Munich,Stuttgart,,3,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,2,3,1
+DEU_BL1_2025_DEU_MGLADBACH__DEU_MAINZ,271,M'gladbach,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_UNION_BERLIN,272,RB Leipzig,Union Berlin,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,0
+DEU_BL1_2025_DEU_AUGSBURG__DEU_EIN_FRANKFURT,273,Augsburg,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,1,0
+DEU_BL1_2025_DEU_FC_KOLN__DEU_LEVERKUSEN,274,FC Koln,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,1
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_ST_PAULI,275,Heidenheim,St Pauli,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,0,1,0
+DEU_BL1_2025_DEU_MAINZ__DEU_BAYERN_MUNICH,276,Mainz,Bayern Munich,,3,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,4,3,0
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_MGLADBACH,277,Wolfsburg,M'gladbach,,0,0,1,https://football-data.co.uk/mmz4281/2526/D1.csv,0,0,0,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_HOFFENHEIM,278,Hamburg,Hoffenheim,,1,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,1,2
+DEU_BL1_2025_DEU_STUTTGART__DEU_WERDER_BREMEN,279,Stuttgart,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,1
+DEU_BL1_2025_DEU_DORTMUND__DEU_FREIBURG,280,Dortmund,Freiburg,,3,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,3,0
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_HEIDENHEIM,281,Bayern Munich,Heidenheim,,1,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,1,2
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_HAMBURG,282,Ein Frankfurt,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_STUTTGART,283,Hoffenheim,Stuttgart,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,3,2,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_FC_KOLN,284,Union Berlin,FC Koln,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,0,1
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_AUGSBURG,285,Werder Bremen,Augsburg,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,0,2
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_RB_LEIPZIG,286,Leverkusen,RB Leipzig,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,1,2,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_MAINZ,287,St Pauli,Mainz,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,2,0,2
+DEU_BL1_2025_DEU_MGLADBACH__DEU_DORTMUND,288,M'gladbach,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,0,0
+DEU_BL1_2025_DEU_FREIBURG__DEU_WOLFSBURG,289,Freiburg,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_DORTMUND__DEU_EIN_FRANKFURT,290,Dortmund,Ein Frankfurt,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,2,1
+DEU_BL1_2025_DEU_AUGSBURG__DEU_MGLADBACH,291,Augsburg,M'gladbach,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,0
+DEU_BL1_2025_DEU_HOFFENHEIM__DEU_WERDER_BREMEN,292,Hoffenheim,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,0,1,0
+DEU_BL1_2025_DEU_RB_LEIPZIG__DEU_ST_PAULI,293,RB Leipzig,St Pauli,,1,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,1,1,0
+DEU_BL1_2025_DEU_STUTTGART__DEU_LEVERKUSEN,294,Stuttgart,Leverkusen,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,1,2,1
+DEU_BL1_2025_DEU_WOLFSBURG__DEU_BAYERN_MUNICH,295,Wolfsburg,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,1,0,0
+DEU_BL1_2025_DEU_HAMBURG__DEU_FREIBURG,296,Hamburg,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,3,2,1,1
+DEU_BL1_2025_DEU_FC_KOLN__DEU_HEIDENHEIM,297,FC Koln,Heidenheim,,1,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,1,2
+DEU_BL1_2025_DEU_MAINZ__DEU_UNION_BERLIN,298,Mainz,Union Berlin,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,0,1
+DEU_BL1_2025_DEU_BAYERN_MUNICH__DEU_FC_KOLN,299,Bayern Munich,FC Koln,,3,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,5,1,3,1
+DEU_BL1_2025_DEU_EIN_FRANKFURT__DEU_STUTTGART,300,Ein Frankfurt,Stuttgart,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,2,2,0,2
+DEU_BL1_2025_DEU_FREIBURG__DEU_RB_LEIPZIG,301,Freiburg,RB Leipzig,,2,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,1,2,1
+DEU_BL1_2025_DEU_HEIDENHEIM__DEU_MAINZ,302,Heidenheim,Mainz,,0,2,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,2,0,2
+DEU_BL1_2025_DEU_LEVERKUSEN__DEU_HAMBURG,303,Leverkusen,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,1,0,0
+DEU_BL1_2025_DEU_MGLADBACH__DEU_HOFFENHEIM,304,M'gladbach,Hoffenheim,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,2,0
+DEU_BL1_2025_DEU_ST_PAULI__DEU_WOLFSBURG,305,St Pauli,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/2526/D1.csv,1,3,0,1
+DEU_BL1_2025_DEU_UNION_BERLIN__DEU_AUGSBURG,306,Union Berlin,Augsburg,,2,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,4,0,2,0
+DEU_BL1_2025_DEU_WERDER_BREMEN__DEU_DORTMUND,307,Werder Bremen,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/2526/D1.csv,0,2,0,0

@@ -1,0 +1,24 @@
+round_id,season_id,stage,group_name,round_name,round_number
+CAN_2023_A1,CAN_2023,Group stage,A,Matchday 1,1
+CAN_2023_A2,CAN_2023,Group stage,A,Matchday 2,2
+CAN_2023_A3,CAN_2023,Group stage,A,Matchday 3,3
+CAN_2023_B1,CAN_2023,Group stage,B,Matchday 1,1
+CAN_2023_B2,CAN_2023,Group stage,B,Matchday 2,2
+CAN_2023_B3,CAN_2023,Group stage,B,Matchday 3,3
+CAN_2023_C1,CAN_2023,Group stage,C,Matchday 1,1
+CAN_2023_C2,CAN_2023,Group stage,C,Matchday 2,2
+CAN_2023_C3,CAN_2023,Group stage,C,Matchday 3,3
+CAN_2023_D1,CAN_2023,Group stage,D,Matchday 1,1
+CAN_2023_D2,CAN_2023,Group stage,D,Matchday 2,2
+CAN_2023_D3,CAN_2023,Group stage,D,Matchday 3,3
+CAN_2023_E1,CAN_2023,Group stage,E,Matchday 1,1
+CAN_2023_E2,CAN_2023,Group stage,E,Matchday 2,2
+CAN_2023_E3,CAN_2023,Group stage,E,Matchday 3,3
+CAN_2023_F1,CAN_2023,Group stage,F,Matchday 1,1
+CAN_2023_F2,CAN_2023,Group stage,F,Matchday 2,2
+CAN_2023_F3,CAN_2023,Group stage,F,Matchday 3,3
+CAN_2023_ROUND_OF_16,CAN_2023,Round of 16,,Round of 16,
+CAN_2023_QUARTER_FINALS,CAN_2023,Quarter-finals,,Quarter-finals,
+CAN_2023_SEMI_FINALS,CAN_2023,Semi-finals,,Semi-finals,
+CAN_2023_THIRD_PLACE_PLAY_OFF,CAN_2023,Third place play-off,,Third place play-off,
+CAN_2023_FINAL,CAN_2023,Final,,Final,

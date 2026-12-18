@@ -1,0 +1,4 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ITA_A_2015_NAPOLI__CHIEVO_VERONA,VCH,VC Bet,1X2,1,pre_closing,
+ITA_A_2015_NAPOLI__CHIEVO_VERONA,VCD,VC Bet,1X2,X,pre_closing,
+ITA_A_2015_NAPOLI__CHIEVO_VERONA,VCA,VC Bet,1X2,2,pre_closing,

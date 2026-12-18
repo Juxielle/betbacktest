@@ -1,0 +1,3 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+FRA_L1_2019_STADE_RENNAIS_FC__PARIS_SAINT_GERMAIN,P>2.5,Pinnacle,total_goals,over,pre_closing,
+FRA_L1_2019_STADE_RENNAIS_FC__PARIS_SAINT_GERMAIN,P<2.5,Pinnacle,total_goals,under,pre_closing,

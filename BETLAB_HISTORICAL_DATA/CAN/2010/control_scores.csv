@@ -1,0 +1,30 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+CAN_2010_20100110_ANGOLA__MALI,Angola,Mali,4,4,Luanda,Angola,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100111_MALAWI__ALGERIA,Malawi,Algeria,3,0,Luanda,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100114_MALI__ALGERIA,Mali,Algeria,0,1,Luanda,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100114_ANGOLA__MALAWI,Angola,Malawi,2,0,Luanda,Angola,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100118_ANGOLA__ALGERIA,Angola,Algeria,0,0,Luanda,Angola,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100118_MALI__MALAWI,Mali,Malawi,3,1,Cabinda,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100111_IVORY_COAST__BURKINA_FASO,Ivory Coast,Burkina Faso,0,0,Cabinda,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100115_IVORY_COAST__GHANA,Ivory Coast,Ghana,3,1,Cabinda,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100119_BURKINA_FASO__GHANA,Burkina Faso,Ghana,0,1,Luanda,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100112_EGYPT__NIGERIA,Egypt,Nigeria,3,1,Benguela,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100112_MOZAMBIQUE__BENIN,Mozambique,Benin,2,2,Benguela,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100116_NIGERIA__BENIN,Nigeria,Benin,1,0,Benguela,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100116_EGYPT__MOZAMBIQUE,Egypt,Mozambique,2,0,Benguela,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100120_EGYPT__BENIN,Egypt,Benin,2,0,Benguela,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100120_NIGERIA__MOZAMBIQUE,Nigeria,Mozambique,3,0,Lubango,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100113_CAMEROON__GABON,Cameroon,Gabon,0,1,Lubango,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100113_ZAMBIA__TUNISIA,Zambia,Tunisia,1,1,Lubango,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100117_GABON__TUNISIA,Gabon,Tunisia,0,0,Lubango,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100117_CAMEROON__ZAMBIA,Cameroon,Zambia,3,2,Lubango,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100121_GABON__ZAMBIA,Gabon,Zambia,1,2,Benguela,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100121_CAMEROON__TUNISIA,Cameroon,Tunisia,2,2,Lubango,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100124_ANGOLA__GHANA,Angola,Ghana,0,1,Luanda,Angola,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100124_IVORY_COAST__ALGERIA,Ivory Coast,Algeria,2,3,Cabinda,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100125_EGYPT__CAMEROON,Egypt,Cameroon,3,1,Benguela,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100125_ZAMBIA__NIGERIA,Zambia,Nigeria,0,0,Lubango,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100128_GHANA__NIGERIA,Ghana,Nigeria,1,0,Luanda,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100128_ALGERIA__EGYPT,Algeria,Egypt,0,4,Benguela,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100130_NIGERIA__ALGERIA,Nigeria,Algeria,1,0,Benguela,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2010_20100131_GHANA__EGYPT,Ghana,Egypt,0,1,Luanda,Angola,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

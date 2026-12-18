@@ -15,11 +15,84 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Notification;
 use Illuminate\Support\Str;
+use PHPUnit\Framework\Attributes\TestWith;
 use Tests\TestCase;
 
 final class LabTest extends TestCase
 {
+    public function test_asian_goal_totals(): void
+    {
+        $football = new Football;
+        foreach ([
+            'OVER_2.5' => 'won', 'UNDER_2.5' => 'lost',
+            'OVER_2.75' => 'half_won', 'UNDER_2.75' => 'half_lost',
+            'OVER_3.0' => 'void', 'UNDER_3.0' => 'void',
+            'OVER_3.25' => 'half_lost', 'UNDER_3.25' => 'half_won',
+        ] as $selection => $expected) {
+            $this->assertSame($expected, $football->verdict(2, 1, $selection));
+        }
+    }
+
     use RefreshDatabase;
+
+    #[TestWith(['Europa_League', '2025-2026', 0, 3])]
+    #[TestWith(['CAN', '2025', 0, 0])]
+    #[TestWith(['World_Cup', '2006', 1, 1])]
+    #[TestWith(['World_Cup', '2026', 0, 0])]
+    public function test_mobile_training_result_and_history_use_the_archived_score(string $competition, string $season, int $home, int $away): void
+    {
+        $archive = storage_path("app/private/training/{$competition}_{$season}.json");
+        if (! is_file($archive)) {
+            $this->markTestSkipped("Archive absente pour $competition $season");
+        }
+        $page = $this->getJson("/api/v1/training?competition=$competition&season=$season&day=17")
+            ->assertOk()->assertJsonCount(1, 'data.matches')->json('data');
+        $match = $page['matches'][0];
+        $this->assertSame('Finale', $match['round_label']);
+        $refund = $competition === 'World_Cup' && $season === '2026';
+        $quote = $refund ? collect($match['odds'])->firstWhere('selection', 'DNB_HOME') : $match['odds'][0];
+        $id = (string) Str::uuid();
+        $item = [
+            'client_mutation_id' => (string) Str::uuid(), 'portfolio_id' => $this->portfolio,
+            'stake' => '10', 'selections' => [$quote['uuid']],
+            'instant' => true, 'training' => true, 'batch' => $id,
+        ];
+        $ticket = $this->postJson('/api/v1/sync', ['mutations' => [$item]], ['Idempotency-Key' => $id])
+            ->assertOk()->assertJsonPath('data.results.0.status', 'accepted')->json('data.results.0.ticket');
+        $leg = json_decode($ticket['selections'], true)[0];
+        $this->assertSame(['home_score' => $home, 'away_score' => $away], $leg['actual_score']);
+        $this->assertArrayNotHasKey('simulated_score', $leg);
+        if ($refund) {
+            $this->assertSame('void', $leg['verdict']);
+            $this->assertSame('refunded', $ticket['status']);
+            $this->assertEquals(10, $ticket['payout']);
+        }
+        $this->getJson('/api/v1/tickets?simulation_id='.$ticket['simulation_id'])
+            ->assertOk()->assertJsonPath('data.data.0.uuid', $ticket['uuid']);
+    }
+
+    public function test_training_catalog_and_mobile_round_filter(): void
+    {
+        if (! is_file(storage_path('app/private/competitions.json'))) {
+            $this->markTestSkipped('Catalogue local non importé');
+        }
+        $catalog = $this->getJson('/api/v1/training/competitions')->assertOk()->json('data');
+        foreach ($catalog as $competition) {
+            if (! $competition['seasons']) {
+                continue;
+            }
+            $base = '/api/v1/training?competition='.$competition['id'].'&season='.end($competition['seasons']);
+            $page = $this->getJson($base.'&day=1')->assertOk()->json('data');
+            $this->assertNotEmpty($page['matches']);
+            $this->assertSame([1], array_values(array_unique(array_column($page['matches'], 'day'))));
+            $this->assertArrayNotHasKey('score', $page['matches'][0]);
+            $this->assertGreaterThan(count($page['matches']), $page['total']);
+            $first = $page['days'][0]['day'];
+            if ($first < 0) {
+                $this->getJson($base.'&day='.$first)->assertOk()->assertJsonPath('data.matches.0.day', $first);
+            }
+        }
+    }
 
     private User $user;
 

@@ -1,0 +1,17 @@
+round_id,season_id,stage,group_name,round_name,round_number
+CAN_2010_A1,CAN_2010,Group stage,A,Matchday 1,1
+CAN_2010_A2,CAN_2010,Group stage,A,Matchday 2,2
+CAN_2010_A3,CAN_2010,Group stage,A,Matchday 3,3
+CAN_2010_B1,CAN_2010,Group stage,B,Matchday 1,1
+CAN_2010_B2,CAN_2010,Group stage,B,Matchday 2,2
+CAN_2010_B3,CAN_2010,Group stage,B,Matchday 3,3
+CAN_2010_C1,CAN_2010,Group stage,C,Matchday 1,1
+CAN_2010_C2,CAN_2010,Group stage,C,Matchday 2,2
+CAN_2010_C3,CAN_2010,Group stage,C,Matchday 3,3
+CAN_2010_D1,CAN_2010,Group stage,D,Matchday 1,1
+CAN_2010_D2,CAN_2010,Group stage,D,Matchday 2,2
+CAN_2010_D3,CAN_2010,Group stage,D,Matchday 3,3
+CAN_2010_QUARTER_FINALS,CAN_2010,Quarter-finals,,Quarter-finals,
+CAN_2010_SEMI_FINALS,CAN_2010,Semi-finals,,Semi-finals,
+CAN_2010_THIRD_PLACE_PLAY_OFF,CAN_2010,Third place play-off,,Third place play-off,
+CAN_2010_FINAL,CAN_2010,Final,,Final,

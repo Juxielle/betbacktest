@@ -1,0 +1,7 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ESP_L1_2013_REAL_BETIS__MALAGA_CF,IWH,Interwetten,1X2,1,pre_closing,
+ESP_L1_2013_REAL_BETIS__MALAGA_CF,IWD,Interwetten,1X2,X,pre_closing,
+ESP_L1_2013_REAL_BETIS__MALAGA_CF,IWA,Interwetten,1X2,2,pre_closing,
+ESP_L1_2013_VILLARREAL_CF__LEVANTE_UD,IWH,Interwetten,1X2,1,pre_closing,
+ESP_L1_2013_VILLARREAL_CF__LEVANTE_UD,IWD,Interwetten,1X2,X,pre_closing,
+ESP_L1_2013_VILLARREAL_CF__LEVANTE_UD,IWA,Interwetten,1X2,2,pre_closing,

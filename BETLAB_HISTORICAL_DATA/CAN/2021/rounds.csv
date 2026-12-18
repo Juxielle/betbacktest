@@ -1,0 +1,24 @@
+round_id,season_id,stage,group_name,round_name,round_number
+CAN_2021_A1,CAN_2021,Group stage,A,Matchday 1,1
+CAN_2021_A2,CAN_2021,Group stage,A,Matchday 2,2
+CAN_2021_A3,CAN_2021,Group stage,A,Matchday 3,3
+CAN_2021_B1,CAN_2021,Group stage,B,Matchday 1,1
+CAN_2021_B2,CAN_2021,Group stage,B,Matchday 2,2
+CAN_2021_B3,CAN_2021,Group stage,B,Matchday 3,3
+CAN_2021_C1,CAN_2021,Group stage,C,Matchday 1,1
+CAN_2021_C2,CAN_2021,Group stage,C,Matchday 2,2
+CAN_2021_C3,CAN_2021,Group stage,C,Matchday 3,3
+CAN_2021_D1,CAN_2021,Group stage,D,Matchday 1,1
+CAN_2021_D2,CAN_2021,Group stage,D,Matchday 2,2
+CAN_2021_D3,CAN_2021,Group stage,D,Matchday 3,3
+CAN_2021_E1,CAN_2021,Group stage,E,Matchday 1,1
+CAN_2021_E2,CAN_2021,Group stage,E,Matchday 2,2
+CAN_2021_E3,CAN_2021,Group stage,E,Matchday 3,3
+CAN_2021_F1,CAN_2021,Group stage,F,Matchday 1,1
+CAN_2021_F2,CAN_2021,Group stage,F,Matchday 2,2
+CAN_2021_F3,CAN_2021,Group stage,F,Matchday 3,3
+CAN_2021_ROUND_OF_16,CAN_2021,Round of 16,,Round of 16,
+CAN_2021_QUARTER_FINALS,CAN_2021,Quarter-finals,,Quarter-finals,
+CAN_2021_SEMI_FINALS,CAN_2021,Semi-finals,,Semi-finals,
+CAN_2021_THIRD_PLACE_PLAY_OFF,CAN_2021,Third place play-off,,Third place play-off,
+CAN_2021_FINAL,CAN_2021,Final,,Final,

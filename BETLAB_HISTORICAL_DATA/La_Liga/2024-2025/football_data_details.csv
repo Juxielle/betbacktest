@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ESP_L1_2024_ATHLETIC_CLUB__GETAFE_CF,2,Ath Bilbao,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__GIRONA_FC,3,Betis,Girona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__DEPORTIVO_ALAVES,4,Celta,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__SEVILLA_FC,5,Las Palmas,Sevilla,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__CD_LEGANES,6,Osasuna,Leganes,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__FC_BARCELONA,7,Valencia,Barcelona,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__RAYO_VALLECANO,8,Sociedad,Vallecano,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__REAL_MADRID,9,Mallorca,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__RCD_ESPANYOL,10,Valladolid,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__ATLETICO_DE_MADRID,11,Villarreal,Ath Madrid,,2,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__VALENCIA_CF,12,Celta,Valencia,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__VILLARREAL_CF,13,Sevilla,Villarreal,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__RCD_MALLORCA,14,Osasuna,Mallorca,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__ATHLETIC_CLUB,15,Barcelona,Ath Bilbao,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__REAL_SOCIEDAD,16,Espanol,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__RAYO_VALLECANO,17,Getafe,Vallecano,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__REAL_VALLADOLID,18,Real Madrid,Valladolid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__UD_LAS_PALMAS,19,Leganes,Las Palmas,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__REAL_BETIS,20,Alaves,Betis,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__GIRONA_FC,21,Ath Madrid,Girona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__RC_CELTA_DE_VIGO,22,Villarreal,Celta,,1,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__SEVILLA_FC,23,Mallorca,Sevilla,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__FC_BARCELONA,24,Vallecano,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__VALENCIA_CF,25,Ath Bilbao,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__CD_LEGANES,26,Valladolid,Leganes,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__RCD_ESPANYOL,27,Ath Madrid,Espanol,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__DEPORTIVO_ALAVES,28,Sociedad,Alaves,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__CA_OSASUNA,29,Girona,Osasuna,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__REAL_MADRID,30,Las Palmas,Real Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__REAL_VALLADOLID,31,Barcelona,Valladolid,,3,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__ATLETICO_DE_MADRID,32,Ath Bilbao,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__RAYO_VALLECANO,33,Espanol,Vallecano,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__RCD_MALLORCA,34,Leganes,Mallorca,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__VILLARREAL_CF,35,Valencia,Villarreal,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__UD_LAS_PALMAS,36,Alaves,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__RC_CELTA_DE_VIGO,37,Osasuna,Celta,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__GIRONA_FC,38,Sevilla,Girona,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__REAL_SOCIEDAD,39,Getafe,Sociedad,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__REAL_BETIS,40,Real Madrid,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__CD_LEGANES,41,Betis,Leganes,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__VILLARREAL_CF,42,Mallorca,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__DEPORTIVO_ALAVES,43,Espanol,Alaves,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__GETAFE_CF,44,Sevilla,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__REAL_MADRID,45,Sociedad,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__REAL_VALLADOLID,46,Celta,Valladolid,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__FC_BARCELONA,47,Girona,Barcelona,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__ATHLETIC_CLUB,48,Las Palmas,Ath Bilbao,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__VALENCIA_CF,49,Ath Madrid,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__CA_OSASUNA,50,Vallecano,Osasuna,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__REAL_SOCIEDAD,51,Mallorca,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__GETAFE_CF,52,Betis,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__ATHLETIC_CLUB,53,Leganes,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__SEVILLA_FC,54,Alaves,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__REAL_SOCIEDAD,55,Valladolid,Sociedad,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__UD_LAS_PALMAS,56,Osasuna,Las Palmas,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__GIRONA_FC,57,Valencia,Girona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__RCD_ESPANYOL,58,Real Madrid,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__CD_LEGANES,59,Getafe,Leganes,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__RC_CELTA_DE_VIGO,60,Ath Bilbao,Celta,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__FC_BARCELONA,61,Villarreal,Barcelona,,1,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__ATLETICO_DE_MADRID,62,Vallecano,Ath Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__RCD_MALLORCA,63,Betis,Mallorca,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__REAL_VALLADOLID,64,Sevilla,Valladolid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__CA_OSASUNA,65,Valencia,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__DEPORTIVO_ALAVES,66,Real Madrid,Alaves,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__RAYO_VALLECANO,67,Girona,Vallecano,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__GETAFE_CF,68,Barcelona,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__VILLARREAL_CF,69,Espanol,Villarreal,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__REAL_BETIS,70,Las Palmas,Betis,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__ATLETICO_DE_MADRID,71,Celta,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__RCD_MALLORCA,72,Valladolid,Mallorca,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__DEPORTIVO_ALAVES,73,Getafe,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__CD_LEGANES,74,Vallecano,Leganes,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__VALENCIA_CF,75,Sociedad,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__FC_BARCELONA,76,Osasuna,Barcelona,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__GIRONA_FC,77,Celta,Girona,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__SEVILLA_FC,78,Ath Bilbao,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__RCD_ESPANYOL,79,Betis,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__REAL_MADRID,80,Ath Madrid,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__UD_LAS_PALMAS,81,Villarreal,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__VALENCIA_CF,82,Leganes,Valencia,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__RCD_MALLORCA,83,Espanol,Mallorca,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__CA_OSASUNA,84,Getafe,Osasuna,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__RC_CELTA_DE_VIGO,85,Las Palmas,Celta,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__RAYO_VALLECANO,86,Valladolid,Vallecano,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__VILLARREAL_CF,87,Real Madrid,Villarreal,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__ATHLETIC_CLUB,88,Girona,Ath Bilbao,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__FC_BARCELONA,89,Alaves,Barcelona,,0,3,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__REAL_BETIS,90,Sevilla,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__ATLETICO_DE_MADRID,91,Sociedad,Ath Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__REAL_VALLADOLID,92,Alaves,Valladolid,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__RCD_ESPANYOL,93,Ath Bilbao,Espanol,,3,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__REAL_BETIS,94,Osasuna,Betis,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__REAL_SOCIEDAD,95,Girona,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__REAL_MADRID,96,Celta,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__RAYO_VALLECANO,97,Mallorca,Vallecano,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__CD_LEGANES,98,Ath Madrid,Leganes,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__GETAFE_CF,99,Villarreal,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__SEVILLA_FC,100,Barcelona,Sevilla,,3,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__UD_LAS_PALMAS,101,Valencia,Las Palmas,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__SEVILLA_FC,102,Espanol,Sevilla,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__VILLARREAL_CF,103,Valladolid,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__DEPORTIVO_ALAVES,104,Vallecano,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__GIRONA_FC,105,Las Palmas,Girona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__FC_BARCELONA,106,Real Madrid,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__RC_CELTA_DE_VIGO,107,Leganes,Celta,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__VALENCIA_CF,108,Getafe,Valencia,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__ATLETICO_DE_MADRID,109,Betis,Ath Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__CA_OSASUNA,110,Sociedad,Osasuna,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__ATHLETIC_CLUB,111,Mallorca,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__RCD_MALLORCA,112,Alaves,Mallorca,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__REAL_VALLADOLID,113,Osasuna,Valladolid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__CD_LEGANES,114,Girona,Leganes,,2,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__UD_LAS_PALMAS,115,Ath Madrid,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__RCD_ESPANYOL,116,Barcelona,Espanol,,3,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__REAL_SOCIEDAD,117,Sevilla,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__REAL_BETIS,118,Ath Bilbao,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__GETAFE_CF,119,Celta,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__UD_LAS_PALMAS,120,Vallecano,Las Palmas,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__CA_OSASUNA,121,Real Madrid,Osasuna,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__DEPORTIVO_ALAVES,122,Villarreal,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__SEVILLA_FC,123,Leganes,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__RC_CELTA_DE_VIGO,124,Betis,Celta,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__ATLETICO_DE_MADRID,125,Mallorca,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__GIRONA_FC,126,Getafe,Girona,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__ATHLETIC_CLUB,127,Valladolid,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__FC_BARCELONA,128,Sociedad,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__REAL_VALLADOLID,129,Getafe,Valladolid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__REAL_BETIS,130,Valencia,Betis,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__DEPORTIVO_ALAVES,131,Ath Madrid,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__RCD_ESPANYOL,132,Girona,Espanol,,4,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__RCD_MALLORCA,133,Las Palmas,Mallorca,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__FC_BARCELONA,134,Celta,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__VILLARREAL_CF,135,Osasuna,Villarreal,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__RAYO_VALLECANO,136,Sevilla,Vallecano,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__REAL_MADRID,137,Leganes,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__REAL_SOCIEDAD,138,Ath Bilbao,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__VALENCIA_CF,139,Mallorca,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__UD_LAS_PALMAS,140,Barcelona,Las Palmas,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__CD_LEGANES,141,Alaves,Leganes,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__RC_CELTA_DE_VIGO,142,Espanol,Celta,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__ATLETICO_DE_MADRID,143,Valladolid,Ath Madrid,,0,3,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__GIRONA_FC,144,Villarreal,Girona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__GETAFE_CF,145,Real Madrid,Getafe,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__ATHLETIC_CLUB,146,Vallecano,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__REAL_BETIS,147,Sociedad,Betis,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__CA_OSASUNA,148,Sevilla,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__FC_BARCELONA,149,Mallorca,Barcelona,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__REAL_MADRID,150,Ath Bilbao,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__RCD_MALLORCA,151,Celta,Mallorca,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__REAL_VALLADOLID,152,Las Palmas,Valladolid,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__FC_BARCELONA,153,Betis,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__RAYO_VALLECANO,154,Valencia,Vallecano,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__REAL_MADRID,155,Girona,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__REAL_SOCIEDAD,156,Leganes,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__VILLARREAL_CF,157,Ath Bilbao,Villarreal,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__DEPORTIVO_ALAVES,158,Osasuna,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__SEVILLA_FC,159,Ath Madrid,Sevilla,,1,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__RCD_ESPANYOL,160,Getafe,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__VALENCIA_CF,161,Valladolid,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__CA_OSASUNA,162,Espanol,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__GIRONA_FC,163,Mallorca,Girona,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__RC_CELTA_DE_VIGO,164,Sevilla,Celta,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__REAL_MADRID,165,Vallecano,Real Madrid,,2,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__GETAFE_CF,166,Ath Madrid,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__ATHLETIC_CLUB,167,Alaves,Ath Bilbao,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__UD_LAS_PALMAS,168,Sociedad,Las Palmas,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__REAL_BETIS,169,Villarreal,Betis,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__CD_LEGANES,170,Barcelona,Leganes,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__VALENCIA_CF,171,Espanol,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__RAYO_VALLECANO,172,Villarreal,Vallecano,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__REAL_VALLADOLID,173,Girona,Valladolid,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__RCD_MALLORCA,174,Getafe,Mallorca,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__REAL_SOCIEDAD,175,Celta,Sociedad,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__ATHLETIC_CLUB,176,Osasuna,Ath Bilbao,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__ATLETICO_DE_MADRID,177,Barcelona,Ath Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__DEPORTIVO_ALAVES,178,Valencia,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__SEVILLA_FC,179,Real Madrid,Sevilla,,3,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__RCD_ESPANYOL,180,Las Palmas,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__VILLARREAL_CF,181,Leganes,Villarreal,,2,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__RAYO_VALLECANO,182,Betis,Vallecano,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__REAL_MADRID,183,Valencia,Real Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__RC_CELTA_DE_VIGO,184,Vallecano,Celta,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__GIRONA_FC,185,Alaves,Girona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__REAL_BETIS,186,Valladolid,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__CD_LEGANES,187,Espanol,Leganes,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__VALENCIA_CF,188,Sevilla,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__GETAFE_CF,189,Las Palmas,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__CA_OSASUNA,190,Ath Madrid,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__VILLARREAL_CF,191,Sociedad,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__REAL_VALLADOLID,192,Espanol,Valladolid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__SEVILLA_FC,193,Girona,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__ATLETICO_DE_MADRID,194,Leganes,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__DEPORTIVO_ALAVES,195,Betis,Alaves,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__FC_BARCELONA,196,Getafe,Barcelona,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__ATHLETIC_CLUB,197,Celta,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__UD_LAS_PALMAS,198,Real Madrid,Las Palmas,,3,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__RAYO_VALLECANO,199,Osasuna,Vallecano,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__REAL_SOCIEDAD,200,Valencia,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__RCD_MALLORCA,201,Villarreal,Mallorca,,4,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__CA_OSASUNA,202,Las Palmas,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__REAL_BETIS,203,Mallorca,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__VILLARREAL_CF,204,Ath Madrid,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__RCD_ESPANYOL,205,Sevilla,Espanol,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__REAL_MADRID,206,Valladolid,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__GIRONA_FC,207,Vallecano,Girona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__GETAFE_CF,208,Sociedad,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__CD_LEGANES,209,Ath Bilbao,Leganes,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__VALENCIA_CF,210,Barcelona,Valencia,,5,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__RC_CELTA_DE_VIGO,211,Alaves,Celta,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__RAYO_VALLECANO,212,Leganes,Vallecano,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__SEVILLA_FC,213,Getafe,Sevilla,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__REAL_VALLADOLID,214,Villarreal,Valladolid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__RCD_MALLORCA,215,Ath Madrid,Mallorca,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__REAL_MADRID,216,Espanol,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__DEPORTIVO_ALAVES,217,Barcelona,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__RC_CELTA_DE_VIGO,218,Valencia,Celta,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__REAL_SOCIEDAD,219,Osasuna,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__ATHLETIC_CLUB,220,Betis,Ath Bilbao,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__UD_LAS_PALMAS,221,Girona,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__REAL_VALLADOLID,222,Vallecano,Valladolid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__REAL_BETIS,223,Celta,Betis,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__GIRONA_FC,224,Ath Bilbao,Girona,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__VILLARREAL_CF,225,Las Palmas,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__ATLETICO_DE_MADRID,226,Real Madrid,Ath Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__GETAFE_CF,227,Alaves,Getafe,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__CD_LEGANES,228,Valencia,Leganes,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__RCD_ESPANYOL,229,Sociedad,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__FC_BARCELONA,230,Sevilla,Barcelona,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__CA_OSASUNA,231,Mallorca,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__GETAFE_CF,232,Girona,Getafe,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__DEPORTIVO_ALAVES,233,Leganes,Alaves,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__REAL_MADRID,234,Osasuna,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__RC_CELTA_DE_VIGO,235,Ath Madrid,Celta,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__VALENCIA_CF,236,Villarreal,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__ATHLETIC_CLUB,237,Espanol,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__SEVILLA_FC,238,Valladolid,Sevilla,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__UD_LAS_PALMAS,239,Mallorca,Las Palmas,,3,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__REAL_SOCIEDAD,240,Betis,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__RAYO_VALLECANO,241,Barcelona,Vallecano,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__CA_OSASUNA,242,Celta,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__RCD_ESPANYOL,243,Alaves,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__VILLARREAL_CF,244,Vallecano,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__ATLETICO_DE_MADRID,245,Valencia,Ath Madrid,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__FC_BARCELONA,246,Las Palmas,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__REAL_VALLADOLID,247,Ath Bilbao,Valladolid,,4,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__GIRONA_FC,248,Real Madrid,Girona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__REAL_BETIS,249,Getafe,Betis,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__CD_LEGANES,250,Sociedad,Leganes,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__RCD_MALLORCA,251,Sevilla,Mallorca,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__UD_LAS_PALMAS,252,Valladolid,Las Palmas,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__RC_CELTA_DE_VIGO,253,Girona,Celta,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__SEVILLA_FC,254,Vallecano,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__REAL_MADRID,255,Betis,Real Madrid,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__ATHLETIC_CLUB,256,Ath Madrid,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__GETAFE_CF,257,Leganes,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__REAL_SOCIEDAD,258,Barcelona,Sociedad,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__DEPORTIVO_ALAVES,259,Mallorca,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__VALENCIA_CF,260,Osasuna,Valencia,,3,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__CD_LEGANES,261,Celta,Leganes,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__VILLARREAL_CF,262,Alaves,Villarreal,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__REAL_VALLADOLID,263,Valencia,Valladolid,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__ATLETICO_DE_MADRID,264,Getafe,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__RAYO_VALLECANO,265,Real Madrid,Vallecano,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__RCD_MALLORCA,266,Ath Bilbao,Mallorca,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__UD_LAS_PALMAS,267,Betis,Las Palmas,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__SEVILLA_FC,268,Sociedad,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__GIRONA_FC,269,Espanol,Girona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__DEPORTIVO_ALAVES,270,Las Palmas,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__RC_CELTA_DE_VIGO,271,Valladolid,Celta,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__RCD_ESPANYOL,272,Mallorca,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__REAL_MADRID,273,Villarreal,Real Madrid,,1,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__VALENCIA_CF,274,Girona,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__REAL_BETIS,275,Leganes,Betis,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__ATHLETIC_CLUB,276,Sevilla,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__GETAFE_CF,277,Osasuna,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__REAL_SOCIEDAD,278,Vallecano,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__FC_BARCELONA,279,Ath Madrid,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__CA_OSASUNA,280,Barcelona,Osasuna,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__REAL_VALLADOLID,281,Sociedad,Valladolid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__ATLETICO_DE_MADRID,282,Espanol,Ath Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__RAYO_VALLECANO,283,Alaves,Vallecano,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__CD_LEGANES,284,Real Madrid,Leganes,,1,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__VILLARREAL_CF,285,Getafe,Villarreal,,1,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__GIRONA_FC,286,Barcelona,Girona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__CA_OSASUNA,287,Ath Bilbao,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__RCD_MALLORCA,288,Valencia,Mallorca,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__SEVILLA_FC,289,Betis,Sevilla,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__UD_LAS_PALMAS,290,Celta,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__RCD_ESPANYOL,291,Vallecano,Espanol,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__DEPORTIVO_ALAVES,292,Girona,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__VALENCIA_CF,293,Real Madrid,Valencia,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__RC_CELTA_DE_VIGO,294,Mallorca,Celta,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__REAL_BETIS,295,Barcelona,Betis,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__REAL_SOCIEDAD,296,Las Palmas,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__ATLETICO_DE_MADRID,297,Sevilla,Ath Madrid,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__GETAFE_CF,298,Valladolid,Getafe,,0,3,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__ATHLETIC_CLUB,299,Villarreal,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__CA_OSASUNA,300,Leganes,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__SEVILLA_FC,301,Valencia,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__RCD_MALLORCA,302,Sociedad,Mallorca,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__UD_LAS_PALMAS,303,Getafe,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__RCD_ESPANYOL,304,Celta,Espanol,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__FC_BARCELONA,305,Leganes,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__GIRONA_FC,306,Osasuna,Girona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__REAL_MADRID,307,Alaves,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__VILLARREAL_CF,308,Betis,Villarreal,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__RAYO_VALLECANO,309,Ath Bilbao,Vallecano,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__REAL_VALLADOLID,310,Ath Madrid,Valladolid,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__GETAFE_CF,311,Espanol,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__VALENCIA_CF,312,Vallecano,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__RC_CELTA_DE_VIGO,313,Barcelona,Celta,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__CD_LEGANES,314,Mallorca,Leganes,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__ATLETICO_DE_MADRID,315,Las Palmas,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__CA_OSASUNA,316,Valladolid,Osasuna,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__REAL_SOCIEDAD,317,Villarreal,Sociedad,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__DEPORTIVO_ALAVES,318,Sevilla,Alaves,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__ATHLETIC_CLUB,319,Real Madrid,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__REAL_BETIS,320,Girona,Betis,,0,3,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__RCD_ESPANYOL,321,Valencia,Espanol,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__RCD_MALLORCA,322,Barcelona,Mallorca,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__UD_LAS_PALMAS,323,Ath Bilbao,Las Palmas,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__VILLARREAL_CF,324,Celta,Villarreal,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__REAL_SOCIEDAD,325,Alaves,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__REAL_MADRID,326,Getafe,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__GIRONA_FC,327,Leganes,Girona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__SEVILLA_FC,328,Osasuna,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__RAYO_VALLECANO,329,Ath Madrid,Vallecano,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__REAL_VALLADOLID,330,Betis,Valladolid,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__RCD_ESPANYOL,331,Villarreal,Espanol,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__GETAFE_CF,332,Vallecano,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__ATLETICO_DE_MADRID,333,Alaves,Ath Madrid,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__CA_OSASUNA,334,Villarreal,Osasuna,,3,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__VALENCIA_CF,335,Las Palmas,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__FC_BARCELONA,336,Valladolid,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__RC_CELTA_DE_VIGO,337,Real Madrid,Celta,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__CD_LEGANES,338,Sevilla,Leganes,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__REAL_BETIS,339,Espanol,Betis,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__ATHLETIC_CLUB,340,Sociedad,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__RCD_MALLORCA,341,Girona,Mallorca,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__RAYO_VALLECANO,342,Las Palmas,Vallecano,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__GETAFE_CF,343,Valencia,Getafe,,3,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__SEVILLA_FC,344,Celta,Sevilla,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__VILLARREAL_CF,345,Girona,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__REAL_VALLADOLID,346,Mallorca,Valladolid,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__REAL_SOCIEDAD,347,Ath Madrid,Sociedad,,4,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__RCD_ESPANYOL,348,Leganes,Espanol,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__REAL_MADRID,349,Barcelona,Real Madrid,,4,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__DEPORTIVO_ALAVES,350,Ath Bilbao,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__CA_OSASUNA,351,Betis,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__GIRONA_FC,352,Valladolid,Girona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__RC_CELTA_DE_VIGO,353,Sociedad,Celta,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__UD_LAS_PALMAS,354,Sevilla,Las Palmas,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__VALENCIA_CF,355,Alaves,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__CD_LEGANES,356,Villarreal,Leganes,,3,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__RCD_MALLORCA,357,Real Madrid,Mallorca,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__REAL_BETIS,358,Vallecano,Betis,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__ATLETICO_DE_MADRID,359,Osasuna,Ath Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__FC_BARCELONA,360,Espanol,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__ATHLETIC_CLUB,361,Getafe,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATLETICO_DE_MADRID__REAL_BETIS,362,Ath Madrid,Betis,,2,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_FC_BARCELONA__VILLARREAL_CF,363,Barcelona,Villarreal,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RC_CELTA_DE_VIGO__RAYO_VALLECANO,364,Celta,Vallecano,,1,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_UD_LAS_PALMAS__CD_LEGANES,365,Las Palmas,Leganes,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_MALLORCA__GETAFE_CF,366,Mallorca,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CA_OSASUNA__RCD_ESPANYOL,367,Osasuna,Espanol,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_SEVILLA_FC__REAL_MADRID,368,Sevilla,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_SOCIEDAD__GIRONA_FC,369,Sociedad,Girona,,2,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VALENCIA_CF__ATHLETIC_CLUB,370,Valencia,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_VALLADOLID__DEPORTIVO_ALAVES,371,Valladolid,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_BETIS__VALENCIA_CF,372,Betis,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_REAL_MADRID__REAL_SOCIEDAD,373,Real Madrid,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RCD_ESPANYOL__UD_LAS_PALMAS,374,Espanol,Las Palmas,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_CD_LEGANES__REAL_VALLADOLID,375,Leganes,Valladolid,,3,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_DEPORTIVO_ALAVES__CA_OSASUNA,376,Alaves,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GETAFE_CF__RC_CELTA_DE_VIGO,377,Getafe,Celta,,1,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_RAYO_VALLECANO__RCD_MALLORCA,378,Vallecano,Mallorca,,0,0,1,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_GIRONA_FC__ATLETICO_DE_MADRID,379,Girona,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_VILLARREAL_CF__SEVILLA_FC,380,Villarreal,Sevilla,,3,1,0,https://football-data.co.uk/mmz4281/2425/SP1.csv
+ESP_L1_2024_ATHLETIC_CLUB__FC_BARCELONA,381,Ath Bilbao,Barcelona,,0,2,0,https://football-data.co.uk/mmz4281/2425/SP1.csv

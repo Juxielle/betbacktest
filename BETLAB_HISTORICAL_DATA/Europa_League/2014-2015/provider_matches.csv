@@ -1,0 +1,1160 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UEL_2014635,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sioni Bolnisi,Flamurtari Vlorë,HT et score concordants
+UEL_2014635,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781903,Bolnisi,Flamurtari,closing_odds
+UEL_2014674,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Flamurtari Vlorë,Sioni Bolnisi,HT et score concordants
+UEL_2014674,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782654,Flamurtari,Bolnisi,closing_odds
+UEL_2014636,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Tiraspol,Şamaxı FK,HT et score concordants
+UEL_2014636,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781904,FC Tiraspol,Inter Baku,closing_odds
+UEL_2014675,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Şamaxı FK,FC Tiraspol,HT et score concordants
+UEL_2014675,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782648,Inter Baku,FC Tiraspol,closing_odds
+UEL_2014637,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hibernians,Spartak Trnava,HT et score concordants
+UEL_2014637,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781912,Hibernians,Trnava,closing_odds
+UEL_2014676,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Spartak Trnava,Hibernians,HT et score concordants
+UEL_2014676,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782660,Trnava,Hibernians,closing_odds
+UEL_2014638,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Čukarički Stankom,UE Sant Julià,HT et score concordants
+UEL_2014638,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781911,Cukaricki,Sant Julia,closing_odds
+UEL_2014677,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,UE Sant Julià,Čukarički Stankom,HT et score concordants
+UEL_2014677,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782651,Sant Julia,Cukaricki,closing_odds
+UEL_2014639,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Čelik Nikšić,FC Koper,HT et score concordants
+UEL_2014639,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781897,Celik Niksic,Koper,closing_odds
+UEL_2014678,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Koper,Čelik Nikšić,HT et score concordants
+UEL_2014678,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782667,Koper,Celik Niksic,closing_odds
+UEL_2014640,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Turnovo,FC Chikhura,HT et score concordants
+UEL_2014640,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781899,Turnovo,Chikhura,closing_odds
+UEL_2014679,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Chikhura,Turnovo,HT et score concordants
+UEL_2014679,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782646,Chikhura,Turnovo,closing_odds
+UEL_2014641,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shirak,Shakhter Karagandy,HT et score concordants
+UEL_2014641,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781892,Shirak Gyumri,Shakhtar Karagandy,closing_odds
+UEL_2014680,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shakhter Karagandy,Shirak,HT et score concordants
+UEL_2014680,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782637,Shakhtar Karagandy,Shirak Gyumri,closing_odds
+UEL_2014642,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qəbələ ,Široki Brijeg,HT et score concordants
+UEL_2014642,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781895,Gabala,Siroki Brijeg,closing_odds
+UEL_2014681,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Široki Brijeg,Qəbələ ,HT et score concordants
+UEL_2014681,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782669,Siroki Brijeg,Gabala,closing_odds
+UEL_2014643,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Diósgyőri VTK,Birkirkara,HT et score concordants
+UEL_2014643,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781916,DVTK,Birkirkara,closing_odds
+UEL_2014682,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Birkirkara,Diósgyőri VTK,HT et score concordants
+UEL_2014682,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782658,Birkirkara,DVTK,closing_odds
+UEL_2014644,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Vaduz,Europa FC,HT et score concordants
+UEL_2014644,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781907,Vaduz,College Europa,closing_odds
+UEL_2014683,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Europa FC,Vaduz,HT et score concordants
+UEL_2014683,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782663,College Europa,Vaduz,closing_odds
+UEL_2014645,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Veris Chișinău,Litex Lovech,HT et score concordants
+UEL_2014645,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781893,Veris Chisinau,Litex Lovech,closing_odds
+UEL_2014684,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Litex Lovech,Veris Chișinău,HT et score concordants
+UEL_2014684,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782745,Litex Lovech,Veris Chisinau,closing_odds
+UEL_2014646,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,UE Santa Coloma,Metalurg Skopje,HT et score concordants
+UEL_2014646,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781900,UE Santa Coloma,Met. Skopje,closing_odds
+UEL_2014685,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalurg Skopje,UE Santa Coloma,HT et score concordants
+UEL_2014685,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782672,Met. Skopje,UE Santa Coloma,closing_odds
+UEL_2014647,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Kairat Almaty,Kukësi,HT et score concordants
+UEL_2014647,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781890,K. Almaty,Kukesi,closing_odds
+UEL_2014686,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Kukësi,Kairat Almaty,HT et score concordants
+UEL_2014686,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782659,Kukesi,K. Almaty,closing_odds
+UEL_2014648,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SS Folgore,Budućnost Podgorica,HT et score concordants
+UEL_2014648,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781917,Folgore,Buducnost,closing_odds
+UEL_2014687,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Budućnost Podgorica,SS Folgore,HT et score concordants
+UEL_2014687,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782642,Buducnost,Folgore,closing_odds
+UEL_2014649,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,RNK Split,Mika,HT et score concordants
+UEL_2014649,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781913,RNK Split,Mika,closing_odds
+UEL_2014688,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Mika,RNK Split,HT et score concordants
+UEL_2014688,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782639,Mika,RNK Split,closing_odds
+UEL_2014650,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Botev Plovdiv,AC Libertas,HT et score concordants
+UEL_2014650,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781902,Botev Plovdiv,Libertas,closing_odds
+UEL_2014689,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AC Libertas,Botev Plovdiv,HT et score concordants
+UEL_2014689,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782668,Libertas,Botev Plovdiv,closing_odds
+UEL_2014651,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Željezničar Sarajevo,Lovćen Cetinje,HT et score concordants
+UEL_2014651,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781924,Zeljeznicar,Lovcen,closing_odds
+UEL_2014690,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lovćen Cetinje,Željezničar Sarajevo,HT et score concordants
+UEL_2014690,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782644,Lovcen,Zeljeznicar,closing_odds
+UEL_2014652,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shkëndija Tetovo,Zimbru Chișinău,HT et score concordants
+UEL_2014652,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781747,Shkendija,Zimbru Chisinau,closing_odds
+UEL_2014691,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zimbru Chișinău,Shkëndija Tetovo,HT et score concordants
+UEL_2014691,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782657,Zimbru Chisinau,Shkendija,closing_odds
+UEL_2014653,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sliema Wanderers,Ferencváros,HT et score concordants
+UEL_2014653,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781746,Sliema,Ferencvaros,closing_odds
+UEL_2014692,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ferencváros,Sliema Wanderers,HT et score concordants
+UEL_2014692,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782666,Ferencvaros,Sliema,closing_odds
+UEL_2014654,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Pyunik,Astana,HT et score concordants
+UEL_2014654,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781891,Pyunik Yerevan,FC Astana,closing_odds
+UEL_2014693,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Astana,Pyunik,HT et score concordants
+UEL_2014693,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782638,FC Astana,Pyunik Yerevan,closing_odds
+UEL_2014655,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rudar Velenje,KF Laçi,HT et score concordants
+UEL_2014655,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781914,Velenje,Laci,closing_odds
+UEL_2014694,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782641,Laci,Velenje,closing_odds
+UEL_2014656,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Differdange 03,Atlantas Klaipėda,HT et score concordants
+UEL_2014656,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781908,Differdange,Atlantas,closing_odds
+UEL_2014695,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Atlantas Klaipėda,FC Differdange 03,HT et score concordants
+UEL_2014695,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782645,Atlantas,Differdange,closing_odds
+UEL_2014657,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Vaasan Palloseura,IF Brommapojkarna,HT et score concordants
+UEL_2014657,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781901,VPS,Brommapojkarna,closing_odds
+UEL_2014696,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IF Brommapojkarna,Vaasan Palloseura,HT et score concordants
+UEL_2014696,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782653,Brommapojkarna,VPS,closing_odds
+UEL_2014658,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,B36 Tórshavn,Linfield,HT et score concordants
+UEL_2014658,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781910,B36 Torshavn,Linfield,closing_odds
+UEL_2014697,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Linfield,B36 Tórshavn,HT et score concordants
+UEL_2014697,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782458,Linfield,B36 Torshavn,closing_odds
+UEL_2014659,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fram Reykjavík,Nõmme Kalju,HT et score concordants
+UEL_2014659,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781921,Fram,Kalju,closing_odds
+UEL_2014698,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Nõmme Kalju,Fram Reykjavík,HT et score concordants
+UEL_2014698,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782650,Kalju,Fram,closing_odds
+UEL_2014660,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rosenborg BK,FK Jelgava,HT et score concordants
+UEL_2014660,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781906,Rosenborg,Jelgava,closing_odds
+UEL_2014699,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Jelgava,Rosenborg BK,HT et score concordants
+UEL_2014699,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782649,Jelgava,Rosenborg,closing_odds
+UEL_2014661,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Derry City,Aberystwyth Town,HT et score concordants
+UEL_2014661,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781920,Derry City,Aberystwyth,closing_odds
+UEL_2014700,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aberystwyth Town,Derry City,HT et score concordants
+UEL_2014700,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782661,Aberystwyth,Derry City,closing_odds
+UEL_2014662,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aberdeen,Daugava Riga,HT et score concordants
+UEL_2014662,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781918,Aberdeen,Daugava Riga,closing_odds
+UEL_2014701,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Daugava Riga,Aberdeen,HT et score concordants
+UEL_2014701,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782652,Daugava Riga,Aberdeen,closing_odds
+UEL_2014663,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Santos Tartu,Tromsø IL,HT et score concordants
+UEL_2014663,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781896,Santos Tartu,Tromso,closing_odds
+UEL_2014702,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Tromsø IL,Santos Tartu,HT et score concordants
+UEL_2014702,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782656,Tromso,Santos Tartu,closing_odds
+UEL_2014664,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Crusaders,Ekranas Panevėžys,HT et score concordants
+UEL_2014664,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781919,Crusaders,Ekranas,closing_odds
+UEL_2014703,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ekranas Panevėžys,Crusaders,HT et score concordants
+UEL_2014703,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782643,Ekranas,Crusaders,closing_odds
+UEL_2014665,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Stjarnan,Bangor City,HT et score concordants
+UEL_2014665,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781923,Stjarnan,Bangor,closing_odds
+UEL_2014704,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bangor City,Stjarnan,HT et score concordants
+UEL_2014704,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782662,Bangor,Stjarnan,closing_odds
+UEL_2014666,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Jeunesse Esch,Dundalk,HT et score concordants
+UEL_2014666,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781745,Jeunesse Esch,Dundalk,closing_odds
+UEL_2014705,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dundalk,Jeunesse Esch,HT et score concordants
+UEL_2014705,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782670,Dundalk,Jeunesse Esch,closing_odds
+UEL_2014667,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781898,MyPa,IF Fuglafjordur,closing_odds
+UEL_2014706,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782664,IF Fuglafjordur,MyPa,closing_odds
+UEL_2014668,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FH Hafnarfjörður,Glenavon,HT et score concordants
+UEL_2014668,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781922,Hafnarfjordur,Glenavon,closing_odds
+UEL_2014707,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Glenavon,FH Hafnarfjörður,HT et score concordants
+UEL_2014707,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782671,Glenavon,Hafnarfjordur,closing_odds
+UEL_2014669,https://tipsterarea.com/matches/date-03-07-2014,337631,Sillamae Kalev,Honka Espoo,https://tipsterarea.com/match/sillamae-kalev-honka-espoo-europa-league-qualification-337631
+UEL_2014708,https://tipsterarea.com/matches/date-10-07-2014,338041,Honka Espoo,Sillamae Kalev,https://tipsterarea.com/match/honka-espoo-sillamae-kalev-europa-league-qualification-338041
+UEL_2014670,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Banga Gargždai,Sligo Rovers,HT et score concordants
+UEL_2014670,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781894,Banga,Sligo Rovers,closing_odds
+UEL_2014709,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sligo Rovers,Banga Gargždai,HT et score concordants
+UEL_2014709,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782665,Sligo Rovers,Banga,closing_odds
+UEL_2014671,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Víkingur Gøta,Daugava Daugavpils,HT et score concordants
+UEL_2014671,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781915,Vikingur,FC Daugava,closing_odds
+UEL_2014710,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Daugava Daugavpils,Víkingur Gøta,HT et score concordants
+UEL_2014710,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782640,FC Daugava,Vikingur,closing_odds
+UEL_2014672,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IFK Göteborg,CS Fola Esch,HT et score concordants
+UEL_2014672,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781905,Goteborg,Fola,closing_odds
+UEL_2014711,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CS Fola Esch,IFK Göteborg,HT et score concordants
+UEL_2014711,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782655,Fola,Goteborg,closing_odds
+UEL_2014673,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Airbus UK Broughton,FK Haugesund,HT et score concordants
+UEL_2014673,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781909,Airbus,Haugesund,closing_odds
+UEL_2014712,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Haugesund,Airbus UK Broughton,HT et score concordants
+UEL_2014712,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782647,Haugesund,Airbus,closing_odds
+UEL_2014713,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Győri ETO FC,IFK Göteborg,HT et score concordants
+UEL_2014713,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783599,Gyor,Goteborg,closing_odds
+UEL_2014753,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IFK Göteborg,Győri ETO FC,HT et score concordants
+UEL_2014753,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784663,Goteborg,Gyor,closing_odds
+UEL_2014714,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Molde,ND Gorica,HT et score concordants
+UEL_2014714,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783604,Molde,ND Gorica,closing_odds
+UEL_2014754,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,ND Gorica,Molde,HT et score concordants
+UEL_2014754,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784684,ND Gorica,Molde,closing_odds
+UEL_2014715,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalurg Skopje,Željezničar Sarajevo,HT et score concordants
+UEL_2014715,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783603,Met. Skopje,Zeljeznicar,closing_odds
+UEL_2014755,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Željezničar Sarajevo,Metalurg Skopje,HT et score concordants
+UEL_2014755,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784442,Zeljeznicar,Met. Skopje,closing_odds
+UEL_2014716,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Nõmme Kalju,Lech Poznań,HT et score concordants
+UEL_2014716,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783585,Kalju,Lech Poznan,closing_odds
+UEL_2014756,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lech Poznań,Nõmme Kalju,HT et score concordants
+UEL_2014756,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784665,Lech Poznan,Kalju,closing_odds
+UEL_2014717,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Minsk,MyPa Anjalankoski,HT et score concordants
+UEL_2014717,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783581,Din. Minsk,MyPa,closing_odds
+UEL_2014757,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,MyPa Anjalankoski,Dinamo Minsk,HT et score concordants
+UEL_2014757,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784655,MyPa,Din. Minsk,closing_odds
+UEL_2014718,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Neman Grodno,FH Hafnarfjörður,HT et score concordants
+UEL_2014718,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783593,Neman,Hafnarfjordur,closing_odds
+UEL_2014758,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FH Hafnarfjörður,Neman Grodno,HT et score concordants
+UEL_2014758,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784689,Hafnarfjordur,Neman,closing_odds
+UEL_2014719,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,RNK Split,Hapoel Beer Sheva,HT et score concordants
+UEL_2014719,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783606,RNK Split,H. Beer Sheva,closing_odds
+UEL_2014759,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hapoel Beer Sheva,RNK Split,HT et score concordants
+UEL_2014759,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784654,H. Beer Sheva,RNK Split,closing_odds
+UEL_2014720,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,MFK Košice,Slovan Liberec,HT et score concordants
+UEL_2014720,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783577,Kosice,Liberec,closing_odds
+UEL_2014760,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Slovan Liberec,MFK Košice,HT et score concordants
+UEL_2014760,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784666,Liberec,Kosice,closing_odds
+UEL_2014721,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Víkingur Gøta,Tromsø IL,HT et score concordants
+UEL_2014721,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783600,Vikingur,Tromso,closing_odds
+UEL_2014761,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Tromsø IL,Víkingur Gøta,HT et score concordants
+UEL_2014761,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784668,Tromso,Vikingur,closing_odds
+UEL_2014722,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Petrolul Ploiești,Flamurtari Vlorë,HT et score concordants
+UEL_2014722,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783589,Petrolul,Flamurtari,closing_odds
+UEL_2014762,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Flamurtari Vlorë,Petrolul Ploiești,HT et score concordants
+UEL_2014762,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784662,Flamurtari,Petrolul,closing_odds
+UEL_2014723,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Čukarički Stankom,SV Grödig,HT et score concordants
+UEL_2014723,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783613,Cukaricki,Grodig,closing_odds
+UEL_2014763,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SV Grödig,Čukarički Stankom,HT et score concordants
+UEL_2014763,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784664,Grodig,Cukaricki,closing_odds
+UEL_2014724,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CFR Cluj,FK Jagodina,HT et score concordants
+UEL_2014724,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783595,CFR Cluj,Jagodina,closing_odds
+UEL_2014764,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Jagodina,CFR Cluj,HT et score concordants
+UEL_2014764,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784682,Jagodina,CFR Cluj,closing_odds
+UEL_2014725,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Motherwell,Stjarnan,HT et score concordants
+UEL_2014725,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783611,Motherwell,Stjarnan,closing_odds
+UEL_2014765,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Stjarnan,Motherwell,HT et score concordants
+UEL_2014765,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784690,Stjarnan,Motherwell,closing_odds
+UEL_2014726,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zestafoni,Spartak Trnava,HT et score concordants
+UEL_2014726,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783588,Zestafoni,Trnava,closing_odds
+UEL_2014766,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Spartak Trnava,Zestafoni,HT et score concordants
+UEL_2014766,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784673,Trnava,Zestafoni,closing_odds
+UEL_2014727,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IF Brommapojkarna,Crusaders,HT et score concordants
+UEL_2014727,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783591,Brommapojkarna,Crusaders,closing_odds
+UEL_2014767,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Crusaders,IF Brommapojkarna,HT et score concordants
+UEL_2014767,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784686,Crusaders,Brommapojkarna,closing_odds
+UEL_2014728,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aberdeen,Groningen,HT et score concordants
+UEL_2014728,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783607,Aberdeen,Groningen,closing_odds
+UEL_2014768,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Groningen,Aberdeen,HT et score concordants
+UEL_2014768,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784671,Groningen,Aberdeen,closing_odds
+UEL_2014729,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bursaspor,FC Chikhura,HT et score concordants
+UEL_2014729,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783602,Bursaspor,Chikhura,closing_odds
+UEL_2014769,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784660,Chikhura,Bursaspor,closing_odds
+UEL_2014730,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Neftçi Baku,FC Koper,HT et score concordants
+UEL_2014730,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783579,Neftci Baku,Koper,closing_odds
+UEL_2014770,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Koper,Neftçi Baku,HT et score concordants
+UEL_2014770,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784683,Koper,Neftci Baku,closing_odds
+UEL_2014731,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Linfield,AIK Stockholm,HT et score concordants
+UEL_2014731,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783610,Linfield,AIK,closing_odds
+UEL_2014771,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AIK Stockholm,Linfield,HT et score concordants
+UEL_2014771,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784659,AIK,Linfield,closing_odds
+UEL_2014732,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rijeka,Ferencváros,HT et score concordants
+UEL_2014732,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783605,Rijeka,Ferencvaros,closing_odds
+UEL_2014772,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ferencváros,Rijeka,HT et score concordants
+UEL_2014772,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784681,Ferencvaros,Rijeka,closing_odds
+UEL_2014733,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Budućnost Podgorica,Omonia,HT et score concordants
+UEL_2014733,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783580,Buducnost,Omonia,closing_odds
+UEL_2014773,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Omonia,Budućnost Podgorica,HT et score concordants
+UEL_2014773,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784658,Omonia,Buducnost,closing_odds
+UEL_2014734,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Mlada Boleslav,Široki Brijeg,HT et score concordants
+UEL_2014734,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783592,Mlada Boleslav,Siroki Brijeg,closing_odds
+UEL_2014774,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Široki Brijeg,Mlada Boleslav,HT et score concordants
+UEL_2014774,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784685,Siroki Brijeg,Mlada Boleslav,closing_odds
+UEL_2014735,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Luzern,St. Johnstone,HT et score concordants
+UEL_2014735,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783597,Luzern,St Johnstone,closing_odds
+UEL_2014775,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784687,St Johnstone,Luzern,closing_odds
+UEL_2014736,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KF Laçi,Zorya Luhansk,HT et score concordants
+UEL_2014736,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783578,Laci,Zorya,closing_odds
+UEL_2014776,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zorya Luhansk,KF Laçi,HT et score concordants
+UEL_2014776,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784674,Zorya,Laci,closing_odds
+UEL_2014737,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rosenborg BK,Sligo Rovers,HT et score concordants
+UEL_2014737,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783594,Rosenborg,Sligo Rovers,closing_odds
+UEL_2014777,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sligo Rovers,Rosenborg BK,HT et score concordants
+UEL_2014777,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784676,Sligo Rovers,Rosenborg,closing_odds
+UEL_2014738,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Atlantas Klaipėda,Shakhter Karagandy,HT et score concordants
+UEL_2014738,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783583,Atlantas,Shakhtar Karagandy,closing_odds
+UEL_2014778,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shakhter Karagandy,Atlantas Klaipėda,HT et score concordants
+UEL_2014778,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784653,Shakhtar Karagandy,Atlantas,closing_odds
+UEL_2014739,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Sarajevo,FK Haugesund,HT et score concordants
+UEL_2014739,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783612,FK Sarajevo,Haugesund,closing_odds
+UEL_2014779,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Haugesund,FK Sarajevo,HT et score concordants
+UEL_2014779,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784656,Haugesund,FK Sarajevo,closing_odds
+UEL_2014740,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zulte Waregem,Zawisza Bydgoszcz,HT et score concordants
+UEL_2014740,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783601,Waregem,Zawisza,closing_odds
+UEL_2014780,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zawisza Bydgoszcz,Zulte Waregem,HT et score concordants
+UEL_2014780,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784678,Zawisza,Waregem,closing_odds
+UEL_2014741,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sillamäe Kalev,FK Krasnodar,HT et score concordants
+UEL_2014741,https://tipsterarea.com/matches/date-17-07-2014,338490,Sillamae Kalev,FK Krasnodar,https://tipsterarea.com/match/sillamae-kalev-fk-krasnodar-europa-league-qualification-338490
+UEL_2014781,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Krasnodar,Sillamäe Kalev,HT et score concordants
+UEL_2014781,https://tipsterarea.com/matches/date-24-07-2014,339149,FK Krasnodar,Sillamae Kalev,https://tipsterarea.com/match/fk-krasnodar-sillamae-kalev-europa-league-qualification-339149
+UEL_2014742,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Sofia,Zimbru Chișinău,HT et score concordants
+UEL_2014742,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783596,CSKA Sofia,Zimbru Chisinau,closing_odds
+UEL_2014782,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zimbru Chișinău,CSKA Sofia,HT et score concordants
+UEL_2014782,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784670,Zimbru Chisinau,CSKA Sofia,closing_odds
+UEL_2014743,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Derry City,Shakhtyor Soligorsk,HT et score concordants
+UEL_2014743,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783608,Derry City,Shakhtyor Soligorsk,closing_odds
+UEL_2014783,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shakhtyor Soligorsk,Derry City,HT et score concordants
+UEL_2014783,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784667,Shakhtyor Soligorsk,Derry City,closing_odds
+UEL_2014744,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ruch Chorzów,Vaduz,HT et score concordants
+UEL_2014744,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783587,Ruch,Vaduz,closing_odds
+UEL_2014784,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Vaduz,Ruch Chorzów,HT et score concordants
+UEL_2014784,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784669,Vaduz,Ruch,closing_odds
+UEL_2014745,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Astana,Hapoel Tel Aviv,HT et score concordants
+UEL_2014745,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783575,FC Astana,Hapoel Tel Aviv,closing_odds
+UEL_2014785,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hapoel Tel Aviv,Astana,HT et score concordants
+UEL_2014785,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784672,Hapoel Tel Aviv,FC Astana,closing_odds
+UEL_2014746,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AS Trenčín,Vojvodina Novi Sad,HT et score concordants
+UEL_2014746,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783582,Trencin,Vojvodina,closing_odds
+UEL_2014786,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Vojvodina Novi Sad,AS Trenčín,HT et score concordants
+UEL_2014786,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784677,Vojvodina,Trencin,closing_odds
+UEL_2014747,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Litex Lovech,Diósgyőri VTK,HT et score concordants
+UEL_2014747,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783598,Litex Lovech,DVTK,closing_odds
+UEL_2014787,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Diósgyőri VTK,Litex Lovech,HT et score concordants
+UEL_2014787,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784680,DVTK,Litex Lovech,closing_odds
+UEL_2014748,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Botev Plovdiv,VSE Sankt Pölten,HT et score concordants
+UEL_2014748,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783590,Botev Plovdiv,St. Polten,closing_odds
+UEL_2014788,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VSE Sankt Pölten,Botev Plovdiv,HT et score concordants
+UEL_2014788,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784688,St. Polten,Botev Plovdiv,closing_odds
+UEL_2014749,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,RoPS Rovaniemi,Asteras Tripolis,HT et score concordants
+UEL_2014749,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783586,Rovaniemi,Asteras Tripolis,closing_odds
+UEL_2014789,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Asteras Tripolis,RoPS Rovaniemi,HT et score concordants
+UEL_2014789,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784675,Asteras Tripolis,Rovaniemi,closing_odds
+UEL_2014750,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dundalk,Hajduk Split,HT et score concordants
+UEL_2014750,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783609,Dundalk,Hajduk Split,closing_odds
+UEL_2014790,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hajduk Split,Dundalk,HT et score concordants
+UEL_2014790,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784679,Hajduk Split,Dundalk,closing_odds
+UEL_2014751,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Kairat Almaty,Esbjerg fB,HT et score concordants
+UEL_2014751,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783576,K. Almaty,Esbjerg,closing_odds
+UEL_2014791,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Esbjerg fB,Kairat Almaty,HT et score concordants
+UEL_2014791,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784661,Esbjerg,K. Almaty,closing_odds
+UEL_2014752,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IF Elfsborg,Şamaxı FK,HT et score concordants
+UEL_2014752,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783584,Elfsborg,Inter Baku,closing_odds
+UEL_2014792,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784657,Inter Baku,Elfsborg,closing_odds
+UEL_2014947,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Kardemir Karabükspor,Rosenborg BK,HT et score concordants
+UEL_2014947,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786053,Kardemir Karabuk,Rosenborg,closing_odds
+UEL_2014976,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rosenborg BK,Kardemir Karabükspor,HT et score concordants
+UEL_2014976,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787530,Rosenborg,Kardemir Karabuk,closing_odds
+UEL_2014948,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,RNK Split,Chernomorets Odesa,HT et score concordants
+UEL_2014948,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786060,RNK Split,Ch. Odessa,closing_odds
+UEL_2014977,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Chernomorets Odesa,RNK Split,HT et score concordants
+UEL_2014977,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787522,Ch. Odessa,RNK Split,closing_odds
+UEL_2014949,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,St. Johnstone,Spartak Trnava,HT et score concordants
+UEL_2014949,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786069,St Johnstone,Trnava,closing_odds
+UEL_2014978,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Spartak Trnava,St. Johnstone,HT et score concordants
+UEL_2014978,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787536,Trnava,St Johnstone,closing_odds
+UEL_2014950,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,1. FSV Mainz 05,Asteras Tripolis,HT et score concordants
+UEL_2014950,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786066,Mainz,Asteras Tripolis,closing_odds
+UEL_2014979,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Asteras Tripolis,1. FSV Mainz 05,HT et score concordants
+UEL_2014979,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787540,Asteras Tripolis,Mainz,closing_odds
+UEL_2014951,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Diósgyőri VTK,FK Krasnodar,HT et score concordants
+UEL_2014951,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786064,DVTK,Krasnodar,closing_odds
+UEL_2014980,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Krasnodar,Diósgyőri VTK,HT et score concordants
+UEL_2014980,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787524,Krasnodar,DVTK,closing_odds
+UEL_2014952,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Mlada Boleslav,Olympique Lyon,HT et score concordants
+UEL_2014952,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786054,Mlada Boleslav,Lyon,closing_odds
+UEL_2014981,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympique Lyon,Mlada Boleslav,HT et score concordants
+UEL_2014981,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787543,Lyon,Mlada Boleslav,closing_odds
+UEL_2014953,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AS Trenčín,Hull City,HT et score concordants
+UEL_2014953,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786056,Trencin,Hull City,closing_odds
+UEL_2014982,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hull City,AS Trenčín,HT et score concordants
+UEL_2014982,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787542,Hull City,Trencin,closing_odds
+UEL_2014954,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Omonia,Metalurg Skopje,HT et score concordants
+UEL_2014954,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786048,Omonia,Met. Skopje,closing_odds
+UEL_2014983,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalurg Skopje,Omonia,HT et score concordants
+UEL_2014983,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787546,Met. Skopje,Omonia,closing_odds
+UEL_2014955,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IF Brommapojkarna,Torino,HT et score concordants
+UEL_2014955,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786050,Brommapojkarna,Torino,closing_odds
+UEL_2014984,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Torino,IF Brommapojkarna,HT et score concordants
+UEL_2014984,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787544,Torino,Brommapojkarna,closing_odds
+UEL_2014956,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,VSE Sankt Pölten,HT et score concordants
+UEL_2014956,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786055,PSV,St. Polten,closing_odds
+UEL_2014985,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VSE Sankt Pölten,PSV Eindhoven,HT et score concordants
+UEL_2014985,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787533,St. Polten,PSV,closing_odds
+UEL_2014957,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Stjarnan,Lech Poznań,HT et score concordants
+UEL_2014957,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786068,Stjarnan,Lech Poznan,closing_odds
+UEL_2014986,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lech Poznań,Stjarnan,HT et score concordants
+UEL_2014986,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787529,Lech Poznan,Stjarnan,closing_odds
+UEL_2014958,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zorya Luhansk,Molde,HT et score concordants
+UEL_2014958,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786058,Zorya,Molde,closing_odds
+UEL_2014987,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Molde,Zorya Luhansk,HT et score concordants
+UEL_2014987,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787526,Molde,Zorya,closing_odds
+UEL_2014959,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Sarajevo,Atromitos,HT et score concordants
+UEL_2014959,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786065,FK Sarajevo,Atromitos,closing_odds
+UEL_2014988,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Atromitos,FK Sarajevo,HT et score concordants
+UEL_2014988,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787537,Atromitos,FK Sarajevo,closing_odds
+UEL_2014960,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Sociedad,Aberdeen,HT et score concordants
+UEL_2014960,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786067,Real Sociedad,Aberdeen,closing_odds
+UEL_2014989,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aberdeen,Real Sociedad,HT et score concordants
+UEL_2014989,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787545,Aberdeen,Real Sociedad,closing_odds
+UEL_2014961,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Astana,AIK Stockholm,HT et score concordants
+UEL_2014961,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786043,FC Astana,AIK,closing_odds
+UEL_2014990,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AIK Stockholm,Astana,HT et score concordants
+UEL_2014990,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787527,AIK,FC Astana,closing_odds
+UEL_2014962,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zulte Waregem,Shakhtyor Soligorsk,HT et score concordants
+UEL_2014962,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786062,Waregem,Shakhtyor Soligorsk,closing_odds
+UEL_2014991,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shakhtyor Soligorsk,Zulte Waregem,HT et score concordants
+UEL_2014991,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787531,Shakhtyor Soligorsk,Waregem,closing_odds
+UEL_2014963,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SV Grödig,Zimbru Chișinău,HT et score concordants
+UEL_2014963,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786070,Grodig,Zimbru Chisinau,closing_odds
+UEL_2014992,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zimbru Chișinău,SV Grödig,HT et score concordants
+UEL_2014992,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787548,Zimbru Chisinau,Grodig,closing_odds
+UEL_2014964,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Astra Giurgiu,Slovan Liberec,HT et score concordants
+UEL_2014964,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786045,Astra,Liberec,closing_odds
+UEL_2014993,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Slovan Liberec,Astra Giurgiu,HT et score concordants
+UEL_2014993,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787525,Liberec,Astra,closing_odds
+UEL_2014965,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ruch Chorzów,Esbjerg fB,HT et score concordants
+UEL_2014965,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786049,Ruch,Esbjerg,closing_odds
+UEL_2014994,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Esbjerg fB,Ruch Chorzów,HT et score concordants
+UEL_2014994,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787523,Esbjerg,Ruch,closing_odds
+UEL_2014966,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Moskva,Hapoel Ironi Kiryat Shmona,HT et score concordants
+UEL_2014966,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786046,Dynamo Moscow,Shmona,closing_odds
+UEL_2014995,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hapoel Ironi Kiryat Shmona,Dynamo Moskva,HT et score concordants
+UEL_2014995,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787532,Shmona,Dynamo Moscow,closing_odds
+UEL_2014967,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,Ermis Aradippou,HT et score concordants
+UEL_2014967,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786057,Young Boys,Ermis,closing_odds
+UEL_2014996,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ermis Aradippou,Young Boys,HT et score concordants
+UEL_2014996,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787521,Ermis,Young Boys,closing_odds
+UEL_2014968,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IF Elfsborg,FH Hafnarfjörður,HT et score concordants
+UEL_2014968,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786047,Elfsborg,Hafnarfjordur,closing_odds
+UEL_2014997,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FH Hafnarfjörður,IF Elfsborg,HT et score concordants
+UEL_2014997,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787541,Hafnarfjordur,Elfsborg,closing_odds
+UEL_2014969,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Petrolul Ploiești,Viktoria Plzeň,HT et score concordants
+UEL_2014969,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786059,Petrolul,Plzen,closing_odds
+UEL_2014998,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Viktoria Plzeň,Petrolul Ploiești,HT et score concordants
+UEL_2014998,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787539,Plzen,Petrolul,closing_odds
+UEL_2014970,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Víkingur Gøta,Rijeka,HT et score concordants
+UEL_2014970,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786061,Vikingur,Rijeka,closing_odds
+UEL_2014999,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rijeka,Víkingur Gøta,HT et score concordants
+UEL_2014999,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787549,Rijeka,Vikingur,closing_odds
+UEL_2014971,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Minsk,CFR Cluj,HT et score concordants
+UEL_2014971,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786051,Din. Minsk,CFR Cluj,closing_odds
+UEL_2015000,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CFR Cluj,Dinamo Minsk,HT et score concordants
+UEL_2015000,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787534,CFR Cluj,Din. Minsk,closing_odds
+UEL_2014972,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Neftçi Baku,FC Chikhura,HT et score concordants
+UEL_2014972,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786044,Neftci Baku,Chikhura,closing_odds
+UEL_2015001,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Chikhura,Neftçi Baku,HT et score concordants
+UEL_2015001,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787528,Chikhura,Neftci Baku,closing_odds
+UEL_2014973,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IFK Göteborg,Rio Ave,HT et score concordants
+UEL_2014973,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786052,Goteborg,Rio Ave,closing_odds
+UEL_2015002,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rio Ave,IFK Göteborg,HT et score concordants
+UEL_2015002,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787547,Rio Ave,Goteborg,closing_odds
+UEL_2014974,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,Brøndby IF,HT et score concordants
+UEL_2014974,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786063,Club Brugge,Brondby,closing_odds
+UEL_2015003,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Brøndby IF,Club Brugge,HT et score concordants
+UEL_2015003,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787538,Brondby,Club Brugge,closing_odds
+UEL_2014975,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shakhter Karagandy,Hajduk Split,HT et score concordants
+UEL_2014975,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,786042,Shakhtar Karagandy,Hajduk Split,closing_odds
+UEL_2015004,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hajduk Split,Shakhter Karagandy,HT et score concordants
+UEL_2015004,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787535,Hajduk Split,Shakhtar Karagandy,closing_odds
+UEL_2015115,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Sarajevo,Borussia Mönchengladbach,HT et score concordants
+UEL_2015115,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792134,FK Sarajevo,B. Monchengladbach,closing_odds
+UEL_2015146,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borussia Mönchengladbach,FK Sarajevo,HT et score concordants
+UEL_2015146,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794531,B. Monchengladbach,FK Sarajevo,closing_odds
+UEL_2015116,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Apollon Limassol,Lokomotiv Moskva,HT et score concordants
+UEL_2015116,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792119,Apollon,Lokomotiv Moscow,closing_odds
+UEL_2015147,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lokomotiv Moskva,Apollon Limassol,HT et score concordants
+UEL_2015147,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794510,Lokomotiv Moscow,Apollon,closing_odds
+UEL_2015117,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Astana,Villarreal,HT et score concordants
+UEL_2015117,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792108,FC Astana,Villarreal,closing_odds
+UEL_2015148,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Astana,HT et score concordants
+UEL_2015148,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794536,Villarreal,FC Astana,closing_odds
+UEL_2015118,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,Debreceni VSC,HT et score concordants
+UEL_2015118,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792120,Young Boys,Debrecen,closing_odds
+UEL_2015149,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Debreceni VSC,Young Boys,HT et score concordants
+UEL_2015149,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794525,Debrecen,Young Boys,closing_odds
+UEL_2015119,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PEC Zwolle,Sparta Praha,HT et score concordants
+UEL_2015119,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792124,Zwolle,Sparta Prague,closing_odds
+UEL_2015150,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sparta Praha,PEC Zwolle,HT et score concordants
+UEL_2015150,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794527,Sparta Prague,Zwolle,closing_odds
+UEL_2015120,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Spartak Trnava,FC Zürich,HT et score concordants
+UEL_2015120,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792129,Trnava,Zurich,closing_odds
+UEL_2015151,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Zürich,Spartak Trnava,HT et score concordants
+UEL_2015151,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794530,Zurich,Trnava,closing_odds
+UEL_2015121,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Asteras Tripolis,Maccabi Tel Aviv,HT et score concordants
+UEL_2015121,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792126,Asteras Tripolis,Maccabi Tel Aviv,closing_odds
+UEL_2015152,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Maccabi Tel Aviv,Asteras Tripolis,HT et score concordants
+UEL_2015152,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794521,Maccabi Tel Aviv,Asteras Tripolis,closing_odds
+UEL_2015122,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEL Limassol,Tottenham Hotspur,HT et score concordants
+UEL_2015122,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792110,AEL Limassol,Tottenham,closing_odds
+UEL_2015153,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Tottenham Hotspur,AEL Limassol,HT et score concordants
+UEL_2015153,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794535,Tottenham,AEL Limassol,closing_odds
+UEL_2015123,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Hajduk Split,HT et score concordants
+UEL_2015123,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791907,Dnipro,Hajduk Split,closing_odds
+UEL_2015154,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hajduk Split,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2015154,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794518,Hajduk Split,Dnipro,closing_odds
+UEL_2015124,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Minsk,CD Nacional,HT et score concordants
+UEL_2015124,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792115,Din. Minsk,Nacional,closing_odds
+UEL_2015155,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CD Nacional,Dinamo Minsk,HT et score concordants
+UEL_2015155,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794534,Nacional,Din. Minsk,closing_odds
+UEL_2015125,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Twente,HT et score concordants
+UEL_2015125,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792112,Qarabag,Twente,closing_odds
+UEL_2015156,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Twente,Qarabağ Ağdam,HT et score concordants
+UEL_2015156,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794522,Twente,Qarabag,closing_odds
+UEL_2015126,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Petrolul Ploiești,Dinamo Zagreb,HT et score concordants
+UEL_2015126,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792118,Petrolul,D. Zagreb,closing_odds
+UEL_2015157,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Zagreb,Petrolul Ploiești,HT et score concordants
+UEL_2015157,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794538,D. Zagreb,Petrolul,closing_odds
+UEL_2015127,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HJK Helsinki,Rapid Wien,HT et score concordants
+UEL_2015127,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792111,HJK,Rapid Vienna,closing_odds
+UEL_2015158,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rapid Wien,HJK Helsinki,HT et score concordants
+UEL_2015158,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794526,Rapid Vienna,HJK,closing_odds
+UEL_2015128,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Trabzonspor,FK Rostov,HT et score concordants
+UEL_2015128,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792123,Trabzonspor,FK Rostov,closing_odds
+UEL_2015159,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Rostov,Trabzonspor,HT et score concordants
+UEL_2015159,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794517,FK Rostov,Trabzonspor,closing_odds
+UEL_2015129,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zimbru Chișinău,PAOK,HT et score concordants
+UEL_2015129,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792125,Zimbru Chisinau,PAOK,closing_odds
+UEL_2015160,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PAOK,Zimbru Chișinău,HT et score concordants
+UEL_2015160,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794515,PAOK,Zimbru Chisinau,closing_odds
+UEL_2015130,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,RNK Split,Torino,HT et score concordants
+UEL_2015130,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792133,RNK Split,Torino,closing_odds
+UEL_2015161,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Torino,RNK Split,HT et score concordants
+UEL_2015161,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794529,Torino,RNK Split,closing_odds
+UEL_2015131,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Moskva,Omonia,HT et score concordants
+UEL_2015131,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792109,Dynamo Moscow,Omonia,closing_odds
+UEL_2015162,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Omonia,Dynamo Moskva,HT et score concordants
+UEL_2015162,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794514,Omonia,Dynamo Moscow,closing_odds
+UEL_2015132,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aktobe,Legia Warszawa,HT et score concordants
+UEL_2015132,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792107,Aktobe,Legia,closing_odds
+UEL_2015163,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Legia Warszawa,Aktobe,HT et score concordants
+UEL_2015163,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794539,Legia,Aktobe,closing_odds
+UEL_2015133,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympique Lyon,Astra Giurgiu,HT et score concordants
+UEL_2015133,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792131,Lyon,Astra,closing_odds
+UEL_2015164,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Astra Giurgiu,Olympique Lyon,HT et score concordants
+UEL_2015164,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794516,Astra,Lyon,closing_odds
+UEL_2015134,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KSC Lokeren,Hull City,HT et score concordants
+UEL_2015134,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792130,Lokeren,Hull City,closing_odds
+UEL_2015165,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hull City,KSC Lokeren,HT et score concordants
+UEL_2015165,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794532,Hull City,Lokeren,closing_odds
+UEL_2015135,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Partizan Beograd,Neftçi Baku,HT et score concordants
+UEL_2015135,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792128,Partizan,Neftci Baku,closing_odds
+UEL_2015166,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Neftçi Baku,Partizan Beograd,HT et score concordants
+UEL_2015166,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794513,Neftci Baku,Partizan,closing_odds
+UEL_2015136,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ruch Chorzów,Metalist Kharkiv,HT et score concordants
+UEL_2015136,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792113,Ruch,Metalist Kharkiv,closing_odds
+UEL_2015167,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalist Kharkiv,Ruch Chorzów,HT et score concordants
+UEL_2015167,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794512,Metalist Kharkiv,Ruch,closing_odds
+UEL_2015137,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IF Elfsborg,Rio Ave,HT et score concordants
+UEL_2015137,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792116,Elfsborg,Rio Ave,closing_odds
+UEL_2015168,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rio Ave,IF Elfsborg,HT et score concordants
+UEL_2015168,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794540,Rio Ave,Elfsborg,closing_odds
+UEL_2015138,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Shakhtyor Soligorsk,HT et score concordants
+UEL_2015138,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792114,PSV,Shakhtyor Soligorsk,closing_odds
+UEL_2015169,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shakhtyor Soligorsk,PSV Eindhoven,HT et score concordants
+UEL_2015169,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794519,Shakhtyor Soligorsk,PSV,closing_odds
+UEL_2015139,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Kardemir Karabükspor,Saint-Étienne,HT et score concordants
+UEL_2015139,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792117,Kardemir Karabuk,St Etienne,closing_odds
+UEL_2015170,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794528,St Etienne,Kardemir Karabuk,closing_odds
+UEL_2015140,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Stjarnan,Inter Milan,HT et score concordants
+UEL_2015140,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791908,Stjarnan,Inter,closing_odds
+UEL_2015171,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Inter Milan,Stjarnan,HT et score concordants
+UEL_2015171,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794533,Inter,Stjarnan,closing_odds
+UEL_2015141,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Panathinaikos,Midtjylland,HT et score concordants
+UEL_2015141,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792122,Panathinaikos,Midtjylland,closing_odds
+UEL_2015172,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Midtjylland,Panathinaikos,HT et score concordants
+UEL_2015172,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794524,Midtjylland,Panathinaikos,closing_odds
+UEL_2015142,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zorya Luhansk,Feyenoord,HT et score concordants
+UEL_2015142,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792121,Zorya,Feyenoord,closing_odds
+UEL_2015173,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Zorya Luhansk,HT et score concordants
+UEL_2015173,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794523,Feyenoord,Zorya,closing_odds
+UEL_2015143,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Grasshopper,Club Brugge,HT et score concordants
+UEL_2015143,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792127,Grasshoppers,Club Brugge,closing_odds
+UEL_2015174,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,Grasshopper,HT et score concordants
+UEL_2015174,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794537,Club Brugge,Grasshoppers,closing_odds
+UEL_2015144,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Sociedad,FK Krasnodar,HT et score concordants
+UEL_2015144,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792132,Real Sociedad,Krasnodar,closing_odds
+UEL_2015175,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Krasnodar,Real Sociedad,HT et score concordants
+UEL_2015175,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794511,Krasnodar,Real Sociedad,closing_odds
+UEL_2015145,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rijeka,Sheriff Tiraspol,HT et score concordants
+UEL_2015145,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,792135,Rijeka,Sheriff Tiraspol,closing_odds
+UEL_2015176,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sheriff Tiraspol,Rijeka,HT et score concordants
+UEL_2015176,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794520,Sheriff Tiraspol,Rijeka,closing_odds
+UEL_2014431,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19591,M'Gladbach,Villarreal,https://fbref.com/en/matches/7c362152/Monchengladbach-Villarreal-September-18-2014-Europa-League
+UEL_2014431,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borussia Mönchengladbach,Villarreal,HT et score concordants
+UEL_2014431,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801416,B. Monchengladbach,Villarreal,closing_odds
+UEL_2014432,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19595,Apollon Limassol cy,Zürich ch,https://fbref.com/en/matches/b15a315b/Apollon-Limassol-Zurich-September-18-2014-Europa-League
+UEL_2014432,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Apollon Limassol,FC Zürich,HT et score concordants
+UEL_2014432,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801414,Apollon,Zurich,closing_odds
+UEL_2014455,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19632,Zürich ch,M'Gladbach,https://fbref.com/en/matches/f0aa5ec7/Zurich-Monchengladbach-October-2-2014-Europa-League
+UEL_2014455,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Zürich,Borussia Mönchengladbach,HT et score concordants
+UEL_2014455,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806738,Zurich,B. Monchengladbach,closing_odds
+UEL_2014456,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19631,Villarreal,Apollon Limassol cy,https://fbref.com/en/matches/81d16f80/Villarreal-Apollon-Limassol-October-2-2014-Europa-League
+UEL_2014456,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Apollon Limassol,HT et score concordants
+UEL_2014456,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806737,Villarreal,Apollon,closing_odds
+UEL_2014479,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19657,Villarreal,Zürich ch,https://fbref.com/en/matches/f461bf90/Villarreal-Zurich-October-23-2014-Europa-League
+UEL_2014479,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,FC Zürich,HT et score concordants
+UEL_2014479,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813446,Villarreal,Zurich,closing_odds
+UEL_2014480,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19652,M'Gladbach,Apollon Limassol cy,https://fbref.com/en/matches/f7a20489/Monchengladbach-Apollon-Limassol-October-23-2014-Europa-League
+UEL_2014480,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borussia Mönchengladbach,Apollon Limassol,HT et score concordants
+UEL_2014480,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813435,B. Monchengladbach,Apollon,closing_odds
+UEL_2014503,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19663,Zürich ch,Villarreal,https://fbref.com/en/matches/c9b4ba78/Zurich-Villarreal-November-6-2014-Europa-League
+UEL_2014503,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Zürich,Villarreal,HT et score concordants
+UEL_2014503,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818202,Zurich,Villarreal,closing_odds
+UEL_2014504,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19664,Apollon Limassol cy,M'Gladbach,https://fbref.com/en/matches/0ce86216/Apollon-Limassol-Monchengladbach-November-6-2014-Europa-League
+UEL_2014504,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Apollon Limassol,Borussia Mönchengladbach,HT et score concordants
+UEL_2014504,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818193,Apollon,B. Monchengladbach,closing_odds
+UEL_2014527,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19703,Villarreal,M'Gladbach,https://fbref.com/en/matches/850f032e/Villarreal-Monchengladbach-November-27-2014-Europa-League
+UEL_2014527,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Borussia Mönchengladbach,HT et score concordants
+UEL_2014527,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823599,Villarreal,B. Monchengladbach,closing_odds
+UEL_2014528,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19704,Zürich ch,Apollon Limassol cy,https://fbref.com/en/matches/0104a367/Zurich-Apollon-Limassol-November-27-2014-Europa-League
+UEL_2014528,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Zürich,Apollon Limassol,HT et score concordants
+UEL_2014528,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823600,Zurich,Apollon,closing_odds
+UEL_2014551,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19712,M'Gladbach,Zürich ch,https://fbref.com/en/matches/99bd6e75/Monchengladbach-Zurich-December-11-2014-Europa-League
+UEL_2014551,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borussia Mönchengladbach,FC Zürich,HT et score concordants
+UEL_2014551,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827032,B. Monchengladbach,Zurich,closing_odds
+UEL_2014552,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19716,Apollon Limassol cy,Villarreal,https://fbref.com/en/matches/e760dd80/Apollon-Limassol-Villarreal-December-11-2014-Europa-League
+UEL_2014552,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Apollon Limassol,Villarreal,HT et score concordants
+UEL_2014552,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827030,Apollon,Villarreal,closing_odds
+UEL_2014433,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19588,Club Brugge be,Torino,https://fbref.com/en/matches/d19fc918/Club-Brugge-Torino-September-18-2014-Europa-League
+UEL_2014433,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,Torino,HT et score concordants
+UEL_2014433,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801417,Club Brugge,Torino,closing_odds
+UEL_2014434,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19590,FC Copenhagen dk,HJK fi,https://fbref.com/en/matches/92ee88be/FC-Copenhagen-HJK-Helsinki-September-18-2014-Europa-League
+UEL_2014434,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801420,FC Copenhagen,HJK,closing_odds
+UEL_2014457,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19635,HJK fi,Club Brugge be,https://fbref.com/en/matches/b0e062a0/HJK-Helsinki-Club-Brugge-October-2-2014-Europa-League
+UEL_2014457,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HJK Helsinki,Club Brugge,HT et score concordants
+UEL_2014457,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806732,HJK,Club Brugge,closing_odds
+UEL_2014458,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19630,Torino,FC Copenhagen dk,https://fbref.com/en/matches/46f50d28/Torino-FC-Copenhagen-October-2-2014-Europa-League
+UEL_2014458,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Torino,København,HT et score concordants
+UEL_2014458,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806735,Torino,FC Copenhagen,closing_odds
+UEL_2014481,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19656,Torino,HJK fi,https://fbref.com/en/matches/6936d1bf/Torino-HJK-Helsinki-October-23-2014-Europa-League
+UEL_2014481,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Torino,HJK Helsinki,HT et score concordants
+UEL_2014481,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813444,Torino,HJK,closing_odds
+UEL_2014482,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19650,Club Brugge be,FC Copenhagen dk,https://fbref.com/en/matches/8d831380/Club-Brugge-FC-Copenhagen-October-23-2014-Europa-League
+UEL_2014482,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,København,HT et score concordants
+UEL_2014482,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813437,Club Brugge,FC Copenhagen,closing_odds
+UEL_2014505,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19669,HJK fi,Torino,https://fbref.com/en/matches/b67e8221/HJK-Helsinki-Torino-November-6-2014-Europa-League
+UEL_2014505,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HJK Helsinki,Torino,HT et score concordants
+UEL_2014505,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818199,HJK,Torino,closing_odds
+UEL_2014506,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19661,FC Copenhagen dk,Club Brugge be,https://fbref.com/en/matches/3083facc/FC-Copenhagen-Club-Brugge-November-6-2014-Europa-League
+UEL_2014506,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,København,Club Brugge,HT et score concordants
+UEL_2014506,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818198,FC Copenhagen,Club Brugge,closing_odds
+UEL_2014529,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19702,Torino,Club Brugge be,https://fbref.com/en/matches/384d23fb/Torino-Club-Brugge-November-27-2014-Europa-League
+UEL_2014529,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Torino,Club Brugge,HT et score concordants
+UEL_2014529,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823597,Torino,Club Brugge,closing_odds
+UEL_2014530,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19707,HJK fi,FC Copenhagen dk,https://fbref.com/en/matches/a60a9478/HJK-Helsinki-FC-Copenhagen-November-27-2014-Europa-League
+UEL_2014530,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823594,HJK,FC Copenhagen,closing_odds
+UEL_2014553,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19708,Club Brugge be,HJK fi,https://fbref.com/en/matches/fda9961b/Club-Brugge-HJK-Helsinki-December-11-2014-Europa-League
+UEL_2014553,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,HJK Helsinki,HT et score concordants
+UEL_2014553,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827033,Club Brugge,HJK,closing_odds
+UEL_2014554,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19711,FC Copenhagen dk,Torino,https://fbref.com/en/matches/3ba39730/FC-Copenhagen-Torino-December-11-2014-Europa-League
+UEL_2014554,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,København,Torino,HT et score concordants
+UEL_2014554,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827035,FC Copenhagen,Torino,closing_odds
+UEL_2014435,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19592,Partizan rs,Tottenham,https://fbref.com/en/matches/61194870/Partizan-Tottenham-Hotspur-September-18-2014-Europa-League
+UEL_2014435,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Partizan Beograd,Tottenham Hotspur,HT et score concordants
+UEL_2014435,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801422,Partizan,Tottenham,closing_odds
+UEL_2014436,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19596,Beşiktaş tr,Asteras Tripoli gr,https://fbref.com/en/matches/d9664271/Besiktas-Asteras-Tripoli-September-18-2014-Europa-League
+UEL_2014436,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,Asteras Tripolis,HT et score concordants
+UEL_2014436,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801415,Besiktas,Asteras Tripolis,closing_odds
+UEL_2014459,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19633,Asteras Tripoli gr,Partizan rs,https://fbref.com/en/matches/dea2b1ed/Asteras-Tripoli-Partizan-October-2-2014-Europa-League
+UEL_2014459,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Asteras Tripolis,Partizan Beograd,HT et score concordants
+UEL_2014459,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806728,Asteras Tripolis,Partizan,closing_odds
+UEL_2014460,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19627,Tottenham,Beşiktaş tr,https://fbref.com/en/matches/69f05fd0/Tottenham-Hotspur-Besiktas-October-2-2014-Europa-League
+UEL_2014460,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Tottenham Hotspur,Beşiktaş,HT et score concordants
+UEL_2014460,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806736,Tottenham,Besiktas,closing_odds
+UEL_2014483,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19649,Tottenham,Asteras Tripoli gr,https://fbref.com/en/matches/3694874f/Tottenham-Hotspur-Asteras-Tripoli-October-23-2014-Europa-League
+UEL_2014483,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Tottenham Hotspur,Asteras Tripolis,HT et score concordants
+UEL_2014483,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813445,Tottenham,Asteras Tripolis,closing_odds
+UEL_2014484,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19653,Partizan rs,Beşiktaş tr,https://fbref.com/en/matches/074ec13a/Partizan-Besiktas-October-23-2014-Europa-League
+UEL_2014484,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Partizan Beograd,Beşiktaş,HT et score concordants
+UEL_2014484,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813441,Partizan,Besiktas,closing_odds
+UEL_2014507,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19665,Asteras Tripoli gr,Tottenham,https://fbref.com/en/matches/f57eaf5c/Asteras-Tripoli-Tottenham-Hotspur-November-6-2014-Europa-League
+UEL_2014507,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Asteras Tripolis,Tottenham Hotspur,HT et score concordants
+UEL_2014507,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818194,Asteras Tripolis,Tottenham,closing_odds
+UEL_2014508,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19667,Beşiktaş tr,Partizan rs,https://fbref.com/en/matches/00336c93/Besiktas-Partizan-November-6-2014-Europa-League
+UEL_2014508,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,Partizan Beograd,HT et score concordants
+UEL_2014508,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818196,Besiktas,Partizan,closing_odds
+UEL_2014531,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19698,Tottenham,Partizan rs,https://fbref.com/en/matches/4c8cee5a/Tottenham-Hotspur-Partizan-November-27-2014-Europa-League
+UEL_2014531,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Tottenham Hotspur,Partizan Beograd,HT et score concordants
+UEL_2014531,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823598,Tottenham,Partizan,closing_odds
+UEL_2014532,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19705,Asteras Tripoli gr,Beşiktaş tr,https://fbref.com/en/matches/46a1fa8b/Asteras-Tripoli-Besiktas-November-27-2014-Europa-League
+UEL_2014532,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Asteras Tripolis,Beşiktaş,HT et score concordants
+UEL_2014532,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823591,Asteras Tripolis,Besiktas,closing_odds
+UEL_2014555,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19713,Partizan rs,Asteras Tripoli gr,https://fbref.com/en/matches/6087a0e0/Partizan-Asteras-Tripoli-December-11-2014-Europa-League
+UEL_2014555,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Partizan Beograd,Asteras Tripolis,HT et score concordants
+UEL_2014555,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827037,Partizan,Asteras Tripolis,closing_odds
+UEL_2014556,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19717,Beşiktaş tr,Tottenham,https://fbref.com/en/matches/c89cfaa2/Besiktas-Tottenham-Hotspur-December-11-2014-Europa-League
+UEL_2014556,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,Tottenham Hotspur,HT et score concordants
+UEL_2014556,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827031,Besiktas,Tottenham,closing_odds
+UEL_2014437,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19594,RB Salzburg at,Celtic sct,https://fbref.com/en/matches/a6877ea5/Red-Bull-Salzburg-Celtic-September-18-2014-Europa-League
+UEL_2014437,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Red Bull Salzburg,Celtic,HT et score concordants
+UEL_2014437,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801424,Salzburg,Celtic,closing_odds
+UEL_2014438,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19589,Dinamo Zagreb hr,Astra Giurgiu ro,https://fbref.com/en/matches/92a9a680/Dinamo-Zagreb-Astra-Giurgiu-September-18-2014-Europa-League
+UEL_2014438,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Zagreb,Astra Giurgiu,HT et score concordants
+UEL_2014438,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801419,D. Zagreb,Astra,closing_odds
+UEL_2014461,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19634,Astra Giurgiu ro,RB Salzburg at,https://fbref.com/en/matches/6a720485/Astra-Giurgiu-Red-Bull-Salzburg-October-2-2014-Europa-League
+UEL_2014461,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Astra Giurgiu,Red Bull Salzburg,HT et score concordants
+UEL_2014461,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806729,Astra,Salzburg,closing_odds
+UEL_2014462,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19625,Celtic sct,Dinamo Zagreb hr,https://fbref.com/en/matches/b3466484/Celtic-Dinamo-Zagreb-October-2-2014-Europa-League
+UEL_2014462,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Celtic,Dinamo Zagreb,HT et score concordants
+UEL_2014462,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806730,Celtic,D. Zagreb,closing_odds
+UEL_2014485,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19647,Celtic sct,Astra Giurgiu ro,https://fbref.com/en/matches/5cc224e2/Celtic-Astra-Giurgiu-October-23-2014-Europa-League
+UEL_2014485,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Celtic,Astra Giurgiu,HT et score concordants
+UEL_2014485,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813436,Celtic,Astra,closing_odds
+UEL_2014486,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19655,RB Salzburg at,Dinamo Zagreb hr,https://fbref.com/en/matches/697c7902/Red-Bull-Salzburg-Dinamo-Zagreb-October-23-2014-Europa-League
+UEL_2014486,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Red Bull Salzburg,Dinamo Zagreb,HT et score concordants
+UEL_2014486,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813443,Salzburg,D. Zagreb,closing_odds
+UEL_2014509,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19666,Astra Giurgiu ro,Celtic sct,https://fbref.com/en/matches/482d497a/Astra-Giurgiu-Celtic-November-6-2014-Europa-League
+UEL_2014509,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Astra Giurgiu,Celtic,HT et score concordants
+UEL_2014509,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818195,Astra,Celtic,closing_odds
+UEL_2014510,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19660,Dinamo Zagreb hr,RB Salzburg at,https://fbref.com/en/matches/621df2cc/Dinamo-Zagreb-Red-Bull-Salzburg-November-6-2014-Europa-League
+UEL_2014510,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Zagreb,Red Bull Salzburg,HT et score concordants
+UEL_2014510,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818197,D. Zagreb,Salzburg,closing_odds
+UEL_2014533,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19697,Celtic sct,RB Salzburg at,https://fbref.com/en/matches/e4e40197/Celtic-Red-Bull-Salzburg-November-27-2014-Europa-League
+UEL_2014533,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Celtic,Red Bull Salzburg,HT et score concordants
+UEL_2014533,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823593,Celtic,Salzburg,closing_odds
+UEL_2014534,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19706,Astra Giurgiu ro,Dinamo Zagreb hr,https://fbref.com/en/matches/0e6b0232/Astra-Giurgiu-Dinamo-Zagreb-November-27-2014-Europa-League
+UEL_2014534,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Astra Giurgiu,Dinamo Zagreb,HT et score concordants
+UEL_2014534,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823592,Astra,D. Zagreb,closing_odds
+UEL_2014557,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19715,RB Salzburg at,Astra Giurgiu ro,https://fbref.com/en/matches/90dffa0f/Red-Bull-Salzburg-Astra-Giurgiu-December-11-2014-Europa-League
+UEL_2014557,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Red Bull Salzburg,Astra Giurgiu,HT et score concordants
+UEL_2014557,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827039,Salzburg,Astra,closing_odds
+UEL_2014558,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19709,Dinamo Zagreb hr,Celtic sct,https://fbref.com/en/matches/4bec017b/Dinamo-Zagreb-Celtic-December-11-2014-Europa-League
+UEL_2014558,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Zagreb,Celtic,HT et score concordants
+UEL_2014558,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827034,D. Zagreb,Celtic,closing_odds
+UEL_2014439,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19593,PSV Eindhoven nl,Estoril pt,https://fbref.com/en/matches/90508d98/PSV-Eindhoven-Estoril-September-18-2014-Europa-League
+UEL_2014439,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,GD Estoril-Praia,HT et score concordants
+UEL_2014439,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801423,PSV,Estoril,closing_odds
+UEL_2014440,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19598,Panathinaikos gr,Dynamo Mosc ru,https://fbref.com/en/matches/4e8c70e2/Panathinaikos-Dynamo-Moscow-September-18-2014-Europa-League
+UEL_2014440,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Panathinaikos,Dynamo Moskva,HT et score concordants
+UEL_2014440,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801421,Panathinaikos,Dynamo Moscow,closing_odds
+UEL_2014463,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19613,Dynamo Mosc ru,PSV Eindhoven nl,https://fbref.com/en/matches/55d5c1cb/Dynamo-Moscow-PSV-Eindhoven-October-2-2014-Europa-League
+UEL_2014463,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Moskva,PSV Eindhoven,HT et score concordants
+UEL_2014463,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806715,Dynamo Moscow,PSV,closing_odds
+UEL_2014464,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19626,Estoril pt,Panathinaikos gr,https://fbref.com/en/matches/012e3830/Estoril-Panathinaikos-October-2-2014-Europa-League
+UEL_2014464,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,GD Estoril-Praia,Panathinaikos,HT et score concordants
+UEL_2014464,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806731,Estoril,Panathinaikos,closing_odds
+UEL_2014487,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19648,Estoril pt,Dynamo Mosc ru,https://fbref.com/en/matches/ec900cb3/Estoril-Dynamo-Moscow-October-23-2014-Europa-League
+UEL_2014487,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,GD Estoril-Praia,Dynamo Moskva,HT et score concordants
+UEL_2014487,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813439,Estoril,Dynamo Moscow,closing_odds
+UEL_2014488,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19654,PSV Eindhoven nl,Panathinaikos gr,https://fbref.com/en/matches/d9675f0e/PSV-Eindhoven-Panathinaikos-October-23-2014-Europa-League
+UEL_2014488,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Panathinaikos,HT et score concordants
+UEL_2014488,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813442,PSV,Panathinaikos,closing_odds
+UEL_2014511,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19668,Dynamo Mosc ru,Estoril pt,https://fbref.com/en/matches/f333ef38/Dynamo-Moscow-Estoril-November-6-2014-Europa-League
+UEL_2014511,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Moskva,GD Estoril-Praia,HT et score concordants
+UEL_2014511,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818191,Dynamo Moscow,Estoril,closing_odds
+UEL_2014512,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19670,Panathinaikos gr,PSV Eindhoven nl,https://fbref.com/en/matches/b4617f30/Panathinaikos-PSV-Eindhoven-November-6-2014-Europa-League
+UEL_2014512,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Panathinaikos,PSV Eindhoven,HT et score concordants
+UEL_2014512,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818200,Panathinaikos,PSV,closing_odds
+UEL_2014536,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19686,Dynamo Mosc ru,Panathinaikos gr,https://fbref.com/en/matches/78d118d4/Dynamo-Moscow-Panathinaikos-November-27-2014-Europa-League
+UEL_2014536,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Moskva,Panathinaikos,HT et score concordants
+UEL_2014536,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823578,Dynamo Moscow,Panathinaikos,closing_odds
+UEL_2014535,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19684,Estoril pt,PSV Eindhoven nl,https://fbref.com/en/matches/cd49f6d8/Estoril-PSV-Eindhoven-November-28-2014-Europa-League
+UEL_2014535,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823656,Estoril,PSV,closing_odds
+UEL_2014559,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19714,PSV Eindhoven nl,Dynamo Mosc ru,https://fbref.com/en/matches/25031702/PSV-Eindhoven-Dynamo-Moscow-December-11-2014-Europa-League
+UEL_2014559,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Dynamo Moskva,HT et score concordants
+UEL_2014559,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827038,PSV,Dynamo Moscow,closing_odds
+UEL_2014560,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19718,Panathinaikos gr,Estoril pt,https://fbref.com/en/matches/12676fb1/Panathinaikos-Estoril-December-11-2014-Europa-League
+UEL_2014560,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Panathinaikos,GD Estoril-Praia,HT et score concordants
+UEL_2014560,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827036,Panathinaikos,Estoril,closing_odds
+UEL_2014442,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19601,Qarabağ FK az,Saint-Étienne,https://fbref.com/en/matches/2f6ee451/Qarabag-FK-Saint-Etienne-September-18-2014-Europa-League
+UEL_2014442,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Saint-Étienne,HT et score concordants
+UEL_2014442,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801413,Qarabag,St Etienne,closing_odds
+UEL_2014441,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19597,Dnipro ua,Inter,https://fbref.com/en/matches/aa56e074/Dnipro-Dnipropetrovsk-Internazionale-September-18-2014-Europa-League
+UEL_2014441,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Inter Milan,HT et score concordants
+UEL_2014441,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801418,Dnipro,Inter,closing_odds
+UEL_2014465,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19629,Saint-Étienne,Dnipro ua,https://fbref.com/en/matches/8e8d2f06/Saint-Etienne-Dnipro-Dnipropetrovsk-October-2-2014-Europa-League
+UEL_2014465,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Saint-Étienne,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2014465,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806734,St Etienne,Dnipro,closing_odds
+UEL_2014466,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19628,Inter,Qarabağ FK az,https://fbref.com/en/matches/8bcfa892/Internazionale-Qarabag-FK-October-2-2014-Europa-League
+UEL_2014466,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Inter Milan,Qarabağ Ağdam,HT et score concordants
+UEL_2014466,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806733,Inter,Qarabag,closing_odds
+UEL_2014489,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19651,Inter,Saint-Étienne,https://fbref.com/en/matches/04862f6b/Internazionale-Saint-Etienne-October-23-2014-Europa-League
+UEL_2014489,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Inter Milan,Saint-Étienne,HT et score concordants
+UEL_2014489,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813440,Inter,St Etienne,closing_odds
+UEL_2014490,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19658,Dnipro ua,Qarabağ FK az,https://fbref.com/en/matches/05364818/Dnipro-Dnipropetrovsk-Qarabag-FK-October-23-2014-Europa-League
+UEL_2014490,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Qarabağ Ağdam,HT et score concordants
+UEL_2014490,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813438,Dnipro,Qarabag,closing_odds
+UEL_2014514,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19673,Qarabağ FK az,Dnipro ua,https://fbref.com/en/matches/5a076565/Qarabag-FK-Dnipro-Dnipropetrovsk-November-6-2014-Europa-League
+UEL_2014514,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2014514,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818192,Qarabag,Dnipro,closing_odds
+UEL_2014513,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19662,Saint-Étienne,Inter,https://fbref.com/en/matches/9c83ce48/Saint-Etienne-Internazionale-November-6-2014-Europa-League
+UEL_2014513,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Saint-Étienne,Inter Milan,HT et score concordants
+UEL_2014513,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818201,St Etienne,Inter,closing_odds
+UEL_2014537,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19700,Inter,Dnipro ua,https://fbref.com/en/matches/c9ab5023/Internazionale-Dnipro-Dnipropetrovsk-November-27-2014-Europa-League
+UEL_2014537,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Inter Milan,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2014537,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823595,Inter,Dnipro,closing_odds
+UEL_2014538,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19701,Saint-Étienne,Qarabağ FK az,https://fbref.com/en/matches/c69e4a1a/Saint-Etienne-Qarabag-FK-November-27-2014-Europa-League
+UEL_2014538,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Saint-Étienne,Qarabağ Ağdam,HT et score concordants
+UEL_2014538,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823596,St Etienne,Qarabag,closing_odds
+UEL_2014561,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19710,Dnipro ua,Saint-Étienne,https://fbref.com/en/matches/004151c2/Dnipro-Dnipropetrovsk-Saint-Etienne-December-11-2014-Europa-League
+UEL_2014561,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Saint-Étienne,HT et score concordants
+UEL_2014561,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827028,Dnipro,St Etienne,closing_odds
+UEL_2014562,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19721,Qarabağ FK az,Inter,https://fbref.com/en/matches/764f51ae/Qarabag-FK-Internazionale-December-11-2014-Europa-League
+UEL_2014562,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Inter Milan,HT et score concordants
+UEL_2014562,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827029,Qarabag,Inter,closing_odds
+UEL_2014443,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19607,Standard Liège be,Rijeka hr,https://fbref.com/en/matches/7086117b/Standard-Liege-Rijeka-September-18-2014-Europa-League
+UEL_2014443,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Standard Liège,Rijeka,HT et score concordants
+UEL_2014443,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801435,St. Liege,Rijeka,closing_odds
+UEL_2014444,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19606,Sevilla,Feyenoord nl,https://fbref.com/en/matches/f4e6ebf0/Sevilla-Feyenoord-September-18-2014-Europa-League
+UEL_2014444,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Feyenoord,HT et score concordants
+UEL_2014444,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801433,Sevilla,Feyenoord,closing_odds
+UEL_2014467,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19614,Feyenoord nl,Standard Liège be,https://fbref.com/en/matches/ae96f94d/Feyenoord-Standard-Liege-October-2-2014-Europa-League
+UEL_2014467,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Standard Liège,HT et score concordants
+UEL_2014467,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806720,Feyenoord,St. Liege,closing_odds
+UEL_2014468,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19617,Rijeka hr,Sevilla,https://fbref.com/en/matches/3d067d1f/Rijeka-Sevilla-October-2-2014-Europa-League
+UEL_2014468,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rijeka,Sevilla,HT et score concordants
+UEL_2014468,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806723,Rijeka,Sevilla,closing_odds
+UEL_2014491,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19638,Rijeka hr,Feyenoord nl,https://fbref.com/en/matches/f7218e37/Rijeka-Feyenoord-October-23-2014-Europa-League
+UEL_2014491,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rijeka,Feyenoord,HT et score concordants
+UEL_2014491,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813429,Rijeka,Feyenoord,closing_odds
+UEL_2014492,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19640,Standard Liège be,Sevilla,https://fbref.com/en/matches/efa1d7a0/Standard-Liege-Sevilla-October-23-2014-Europa-League
+UEL_2014492,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Standard Liège,Sevilla,HT et score concordants
+UEL_2014492,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813432,St. Liege,Sevilla,closing_odds
+UEL_2014515,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19674,Feyenoord nl,Rijeka hr,https://fbref.com/en/matches/46b8a7bf/Feyenoord-Rijeka-November-6-2014-Europa-League
+UEL_2014515,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Rijeka,HT et score concordants
+UEL_2014515,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818205,Feyenoord,Rijeka,closing_odds
+UEL_2014516,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19680,Sevilla,Standard Liège be,https://fbref.com/en/matches/16185ab4/Sevilla-Standard-Liege-November-6-2014-Europa-League
+UEL_2014516,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Standard Liège,HT et score concordants
+UEL_2014516,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818212,Sevilla,St. Liege,closing_odds
+UEL_2014539,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19690,Rijeka hr,Standard Liège be,https://fbref.com/en/matches/f5538d7e/Rijeka-Standard-Liege-November-27-2014-Europa-League
+UEL_2014539,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rijeka,Standard Liège,HT et score concordants
+UEL_2014539,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823586,Rijeka,St. Liege,closing_odds
+UEL_2014540,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19687,Feyenoord nl,Sevilla,https://fbref.com/en/matches/2e7737e1/Feyenoord-Sevilla-November-27-2014-Europa-League
+UEL_2014540,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Sevilla,HT et score concordants
+UEL_2014540,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823583,Feyenoord,Sevilla,closing_odds
+UEL_2014563,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19727,Standard Liège be,Feyenoord nl,https://fbref.com/en/matches/ba1f1a9c/Standard-Liege-Feyenoord-December-11-2014-Europa-League
+UEL_2014563,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Standard Liège,Feyenoord,HT et score concordants
+UEL_2014563,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827050,St. Liege,Feyenoord,closing_odds
+UEL_2014564,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19726,Sevilla,Rijeka hr,https://fbref.com/en/matches/e8a7aa97/Sevilla-Rijeka-December-11-2014-Europa-League
+UEL_2014564,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Rijeka,HT et score concordants
+UEL_2014564,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827048,Sevilla,Rijeka,closing_odds
+UEL_2014445,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19604,Lille,Krasnodar ru,https://fbref.com/en/matches/43852375/Lille-Krasnodar-September-18-2014-Europa-League
+UEL_2014445,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lille,FK Krasnodar,HT et score concordants
+UEL_2014445,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801428,Lille,Krasnodar,closing_odds
+UEL_2014446,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19599,Everton,Wolfsburg,https://fbref.com/en/matches/51d0afaa/Everton-Wolfsburg-September-18-2014-Europa-League
+UEL_2014446,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Everton,VfL Wolfsburg,HT et score concordants
+UEL_2014446,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801425,Everton,Wolfsburg,closing_odds
+UEL_2014470,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19623,Krasnodar ru,Everton,https://fbref.com/en/matches/48a303e3/Krasnodar-Everton-October-2-2014-Europa-League
+UEL_2014470,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Krasnodar,Everton,HT et score concordants
+UEL_2014470,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806716,Krasnodar,Everton,closing_odds
+UEL_2014469,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19620,Wolfsburg,Lille,https://fbref.com/en/matches/5d390a9a/Wolfsburg-Lille-October-2-2014-Europa-League
+UEL_2014469,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfL Wolfsburg,Lille,HT et score concordants
+UEL_2014469,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806727,Wolfsburg,Lille,closing_odds
+UEL_2014493,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19643,Krasnodar ru,Wolfsburg,https://fbref.com/en/matches/c1e9e875/Krasnodar-Wolfsburg-October-23-2014-Europa-League
+UEL_2014493,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Krasnodar,VfL Wolfsburg,HT et score concordants
+UEL_2014493,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813424,Krasnodar,Wolfsburg,closing_odds
+UEL_2014494,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19637,Lille,Everton,https://fbref.com/en/matches/f7e40660/Lille-Everton-October-23-2014-Europa-League
+UEL_2014494,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lille,Everton,HT et score concordants
+UEL_2014494,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813427,Lille,Everton,closing_odds
+UEL_2014517,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19682,Wolfsburg,Krasnodar ru,https://fbref.com/en/matches/14d60ad9/Wolfsburg-Krasnodar-November-6-2014-Europa-League
+UEL_2014517,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfL Wolfsburg,FK Krasnodar,HT et score concordants
+UEL_2014517,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818214,Wolfsburg,Krasnodar,closing_odds
+UEL_2014518,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19671,Everton,Lille,https://fbref.com/en/matches/663aea87/Everton-Lille-November-6-2014-Europa-League
+UEL_2014518,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Everton,Lille,HT et score concordants
+UEL_2014518,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818204,Everton,Lille,closing_odds
+UEL_2014541,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19695,Krasnodar ru,Lille,https://fbref.com/en/matches/dad61e99/Krasnodar-Lille-November-27-2014-Europa-League
+UEL_2014541,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Krasnodar,Lille,HT et score concordants
+UEL_2014541,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823579,Krasnodar,Lille,closing_odds
+UEL_2014542,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19693,Wolfsburg,Everton,https://fbref.com/en/matches/1e27d612/Wolfsburg-Everton-November-27-2014-Europa-League
+UEL_2014542,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfL Wolfsburg,Everton,HT et score concordants
+UEL_2014542,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823590,Wolfsburg,Everton,closing_odds
+UEL_2014565,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19724,Lille,Wolfsburg,https://fbref.com/en/matches/a303eb0a/Lille-Wolfsburg-December-11-2014-Europa-League
+UEL_2014565,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lille,VfL Wolfsburg,HT et score concordants
+UEL_2014565,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827043,Lille,Wolfsburg,closing_odds
+UEL_2014566,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19719,Everton,Krasnodar ru,https://fbref.com/en/matches/8f3b29e6/Everton-Krasnodar-December-11-2014-Europa-League
+UEL_2014566,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Everton,FK Krasnodar,HT et score concordants
+UEL_2014566,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827040,Everton,Krasnodar,closing_odds
+UEL_2014447,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19608,Young Boys ch,ŠK Slovan Bratislava sk,https://fbref.com/en/matches/1499e008/Young-Boys-SK-Slovan-Bratislava-September-18-2014-Europa-League
+UEL_2014447,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,Slovan Bratislava,HT et score concordants
+UEL_2014447,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801436,Young Boys,Slovan Bratislava,closing_odds
+UEL_2014448,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19605,Napoli,Sparta Prague cz,https://fbref.com/en/matches/1e7034c2/Napoli-Sparta-Prague-September-18-2014-Europa-League
+UEL_2014448,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Sparta Praha,HT et score concordants
+UEL_2014448,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801430,Napoli,Sparta Prague,closing_odds
+UEL_2014471,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19619,Sparta Prague cz,Young Boys ch,https://fbref.com/en/matches/dee4b45e/Sparta-Prague-Young-Boys-October-2-2014-Europa-League
+UEL_2014471,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sparta Praha,Young Boys,HT et score concordants
+UEL_2014471,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806725,Sparta Prague,Young Boys,closing_odds
+UEL_2014472,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19618,ŠK Slovan Bratislava sk,Napoli,https://fbref.com/en/matches/0c5655ab/SK-Slovan-Bratislava-Napoli-October-2-2014-Europa-League
+UEL_2014472,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Slovan Bratislava,Napoli,HT et score concordants
+UEL_2014472,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806724,Slovan Bratislava,Napoli,closing_odds
+UEL_2014495,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19639,ŠK Slovan Bratislava sk,Sparta Prague cz,https://fbref.com/en/matches/1e50ac95/SK-Slovan-Bratislava-Sparta-Prague-October-23-2014-Europa-League
+UEL_2014495,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Slovan Bratislava,Sparta Praha,HT et score concordants
+UEL_2014495,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813430,Slovan Bratislava,Sparta Prague,closing_odds
+UEL_2014496,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19641,Young Boys ch,Napoli,https://fbref.com/en/matches/b3c6c0da/Young-Boys-Napoli-October-23-2014-Europa-League
+UEL_2014496,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,Napoli,HT et score concordants
+UEL_2014496,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813434,Young Boys,Napoli,closing_odds
+UEL_2014519,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19681,Sparta Prague cz,ŠK Slovan Bratislava sk,https://fbref.com/en/matches/ca3d12c6/Sparta-Prague-SK-Slovan-Bratislava-November-6-2014-Europa-League
+UEL_2014519,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sparta Praha,Slovan Bratislava,HT et score concordants
+UEL_2014519,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818213,Sparta Prague,Slovan Bratislava,closing_odds
+UEL_2014520,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19679,Napoli,Young Boys ch,https://fbref.com/en/matches/79dc7bcd/Napoli-Young-Boys-November-6-2014-Europa-League
+UEL_2014520,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Young Boys,HT et score concordants
+UEL_2014520,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818210,Napoli,Young Boys,closing_odds
+UEL_2014543,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19691,ŠK Slovan Bratislava sk,Young Boys ch,https://fbref.com/en/matches/dd9947b1/SK-Slovan-Bratislava-Young-Boys-November-27-2014-Europa-League
+UEL_2014543,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Slovan Bratislava,Young Boys,HT et score concordants
+UEL_2014543,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823587,Slovan Bratislava,Young Boys,closing_odds
+UEL_2014544,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19692,Sparta Prague cz,Napoli,https://fbref.com/en/matches/eda878ab/Sparta-Prague-Napoli-November-27-2014-Europa-League
+UEL_2014544,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sparta Praha,Napoli,HT et score concordants
+UEL_2014544,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823588,Sparta Prague,Napoli,closing_odds
+UEL_2014567,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19728,Young Boys ch,Sparta Prague cz,https://fbref.com/en/matches/9c58d514/Young-Boys-Sparta-Prague-December-11-2014-Europa-League
+UEL_2014567,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,Sparta Praha,HT et score concordants
+UEL_2014567,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827051,Young Boys,Sparta Prague,closing_odds
+UEL_2014568,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19725,Napoli,ŠK Slovan Bratislava sk,https://fbref.com/en/matches/f7e86664/Napoli-SK-Slovan-Bratislava-December-11-2014-Europa-League
+UEL_2014568,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Slovan Bratislava,HT et score concordants
+UEL_2014568,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827045,Napoli,Slovan Bratislava,closing_odds
+UEL_2014449,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19611,Steaua ro,Aalborg dk,https://fbref.com/en/matches/3a428158/Steaua-Bucuresti-Aalborg-September-18-2014-Europa-League
+UEL_2014449,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Steaua București,Aalborg BK,HT et score concordants
+UEL_2014449,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801434,Steaua Bucuresti,Aalborg,closing_odds
+UEL_2014450,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19600,Rio Ave pt,Dynamo Kyiv ua,https://fbref.com/en/matches/6a7c2308/Rio-Ave-Dynamo-Kyiv-September-18-2014-Europa-League
+UEL_2014450,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rio Ave,Dynamo Kyiv,HT et score concordants
+UEL_2014450,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801432,Rio Ave,Dyn. Kiev,closing_odds
+UEL_2014473,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19622,Dynamo Kyiv ua,Steaua ro,https://fbref.com/en/matches/d902b559/Dynamo-Kyiv-Steaua-Bucuresti-October-2-2014-Europa-League
+UEL_2014473,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Steaua București,HT et score concordants
+UEL_2014473,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806719,Dyn. Kiev,Steaua Bucuresti,closing_odds
+UEL_2014474,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19612,Aalborg dk,Rio Ave pt,https://fbref.com/en/matches/db7c71ee/Aalborg-Rio-Ave-October-2-2014-Europa-League
+UEL_2014474,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aalborg BK,Rio Ave,HT et score concordants
+UEL_2014474,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806717,Aalborg,Rio Ave,closing_odds
+UEL_2014497,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19636,Aalborg dk,Dynamo Kyiv ua,https://fbref.com/en/matches/5089497e/Aalborg-Dynamo-Kyiv-October-23-2014-Europa-League
+UEL_2014497,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aalborg BK,Dynamo Kyiv,HT et score concordants
+UEL_2014497,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813425,Aalborg,Dyn. Kiev,closing_odds
+UEL_2014498,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19645,Steaua ro,Rio Ave pt,https://fbref.com/en/matches/b4de756f/Steaua-Bucuresti-Rio-Ave-October-23-2014-Europa-League
+UEL_2014498,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Steaua București,Rio Ave,HT et score concordants
+UEL_2014498,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813431,Steaua Bucuresti,Rio Ave,closing_odds
+UEL_2014521,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19683,Dynamo Kyiv ua,Aalborg dk,https://fbref.com/en/matches/61e6e124/Dynamo-Kyiv-Aalborg-November-6-2014-Europa-League
+UEL_2014521,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Aalborg BK,HT et score concordants
+UEL_2014521,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818203,Dyn. Kiev,Aalborg,closing_odds
+UEL_2014522,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19672,Rio Ave pt,Steaua ro,https://fbref.com/en/matches/954386dd/Rio-Ave-Steaua-Bucuresti-November-6-2014-Europa-League
+UEL_2014522,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rio Ave,Steaua București,HT et score concordants
+UEL_2014522,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818211,Rio Ave,Steaua Bucuresti,closing_odds
+UEL_2014545,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19685,Aalborg dk,Steaua ro,https://fbref.com/en/matches/2c0b1a03/Aalborg-Steaua-Bucuresti-November-27-2014-Europa-League
+UEL_2014545,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aalborg BK,Steaua București,HT et score concordants
+UEL_2014545,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823580,Aalborg,Steaua Bucuresti,closing_odds
+UEL_2014546,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19694,Dynamo Kyiv ua,Rio Ave pt,https://fbref.com/en/matches/4382116e/Dynamo-Kyiv-Rio-Ave-November-27-2014-Europa-League
+UEL_2014546,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Rio Ave,HT et score concordants
+UEL_2014546,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823582,Dyn. Kiev,Rio Ave,closing_odds
+UEL_2014569,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19731,Steaua ro,Dynamo Kyiv ua,https://fbref.com/en/matches/8e05b0ff/Steaua-Bucuresti-Dynamo-Kyiv-December-11-2014-Europa-League
+UEL_2014569,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Steaua București,Dynamo Kyiv,HT et score concordants
+UEL_2014569,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827049,Steaua Bucuresti,Dyn. Kiev,closing_odds
+UEL_2014570,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19720,Rio Ave pt,Aalborg dk,https://fbref.com/en/matches/d9b0ede5/Rio-Ave-Aalborg-December-11-2014-Europa-League
+UEL_2014570,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rio Ave,Aalborg BK,HT et score concordants
+UEL_2014570,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827047,Rio Ave,Aalborg,closing_odds
+UEL_2014451,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19610,PAOK gr,Dinamo Minsk by,https://fbref.com/en/matches/e7b47234/PAOK-Dinamo-Minsk-September-18-2014-Europa-League
+UEL_2014451,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PAOK,Dinamo Minsk,HT et score concordants
+UEL_2014451,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801431,PAOK,Din. Minsk,closing_odds
+UEL_2014452,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19602,Fiorentina,Guingamp,https://fbref.com/en/matches/be588187/Fiorentina-Guingamp-September-18-2014-Europa-League
+UEL_2014452,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fiorentina,Guingamp,HT et score concordants
+UEL_2014452,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801426,Fiorentina,Guingamp,closing_odds
+UEL_2014475,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19615,Guingamp,PAOK gr,https://fbref.com/en/matches/3882d7de/Guingamp-PAOK-October-2-2014-Europa-League
+UEL_2014475,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Guingamp,PAOK,HT et score concordants
+UEL_2014475,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806721,Guingamp,PAOK,closing_odds
+UEL_2014476,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19621,Dinamo Minsk by,Fiorentina,https://fbref.com/en/matches/62c9ebf1/Dinamo-Minsk-Fiorentina-October-2-2014-Europa-League
+UEL_2014476,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Minsk,Fiorentina,HT et score concordants
+UEL_2014476,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806718,Din. Minsk,Fiorentina,closing_odds
+UEL_2014499,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19642,Dinamo Minsk by,Guingamp,https://fbref.com/en/matches/616546bd/Dinamo-Minsk-Guingamp-October-23-2014-Europa-League
+UEL_2014499,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Minsk,Guingamp,HT et score concordants
+UEL_2014499,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813426,Din. Minsk,Guingamp,closing_odds
+UEL_2014500,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19644,PAOK gr,Fiorentina,https://fbref.com/en/matches/143b31e1/PAOK-Fiorentina-October-23-2014-Europa-League
+UEL_2014500,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PAOK,Fiorentina,HT et score concordants
+UEL_2014500,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813428,PAOK,Fiorentina,closing_odds
+UEL_2014523,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19676,Guingamp,Dinamo Minsk by,https://fbref.com/en/matches/f7dd98ce/Guingamp-Dinamo-Minsk-November-6-2014-Europa-League
+UEL_2014523,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Guingamp,Dinamo Minsk,HT et score concordants
+UEL_2014523,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818207,Guingamp,Din. Minsk,closing_odds
+UEL_2014524,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19675,Fiorentina,PAOK gr,https://fbref.com/en/matches/719a2fd4/Fiorentina-PAOK-November-6-2014-Europa-League
+UEL_2014524,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fiorentina,PAOK,HT et score concordants
+UEL_2014524,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818206,Fiorentina,PAOK,closing_odds
+UEL_2014547,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19699,Dinamo Minsk by,PAOK gr,https://fbref.com/en/matches/a7eb432d/Dinamo-Minsk-PAOK-November-27-2014-Europa-League
+UEL_2014547,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Minsk,PAOK,HT et score concordants
+UEL_2014547,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823581,Din. Minsk,PAOK,closing_odds
+UEL_2014548,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19688,Guingamp,Fiorentina,https://fbref.com/en/matches/3a7053bf/Guingamp-Fiorentina-November-27-2014-Europa-League
+UEL_2014548,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Guingamp,Fiorentina,HT et score concordants
+UEL_2014548,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823584,Guingamp,Fiorentina,closing_odds
+UEL_2014571,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19730,PAOK gr,Guingamp,https://fbref.com/en/matches/d6033d9d/PAOK-Guingamp-December-11-2014-Europa-League
+UEL_2014571,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PAOK,Guingamp,HT et score concordants
+UEL_2014571,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827046,PAOK,Guingamp,closing_odds
+UEL_2014572,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19722,Fiorentina,Dinamo Minsk by,https://fbref.com/en/matches/4571778a/Fiorentina-Dinamo-Minsk-December-11-2014-Europa-League
+UEL_2014572,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fiorentina,Dinamo Minsk,HT et score concordants
+UEL_2014572,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827041,Fiorentina,Din. Minsk,closing_odds
+UEL_2014453,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19609,Metalist Kharkiv ua,Trabzonspor tr,https://fbref.com/en/matches/e14bf580/Metalist-Kharkiv-Trabzonspor-September-18-2014-Europa-League
+UEL_2014453,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalist Kharkiv,Trabzonspor,HT et score concordants
+UEL_2014453,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801429,Metalist Kharkiv,Trabzonspor,closing_odds
+UEL_2014454,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19603,Legia Warsaw pl,Lokeren be,https://fbref.com/en/matches/350fe24c/Legia-Warsaw-Lokeren-September-18-2014-Europa-League
+UEL_2014454,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Legia Warszawa,KSC Lokeren,HT et score concordants
+UEL_2014454,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801427,Legia,Lokeren,closing_odds
+UEL_2014477,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19616,Lokeren be,Metalist Kharkiv ua,https://fbref.com/en/matches/64f3ccbb/Lokeren-Metalist-Kharkiv-October-2-2014-Europa-League
+UEL_2014477,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KSC Lokeren,Metalist Kharkiv,HT et score concordants
+UEL_2014477,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806722,Lokeren,Metalist Kharkiv,closing_odds
+UEL_2014478,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19624,Trabzonspor tr,Legia Warsaw pl,https://fbref.com/en/matches/b3f89daa/Trabzonspor-Legia-Warsaw-October-2-2014-Europa-League
+UEL_2014478,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Trabzonspor,Legia Warszawa,HT et score concordants
+UEL_2014478,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806726,Trabzonspor,Legia,closing_odds
+UEL_2014502,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19659,Metalist Kharkiv ua,Legia Warsaw pl,https://fbref.com/en/matches/b8dbdc62/Metalist-Kharkiv-Legia-Warsaw-October-22-2014-Europa-League
+UEL_2014502,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalist Kharkiv,Legia Warszawa,HT et score concordants
+UEL_2014502,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813218,Metalist Kharkiv,Legia,closing_odds
+UEL_2014501,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19646,Trabzonspor tr,Lokeren be,https://fbref.com/en/matches/678bf9ba/Trabzonspor-Lokeren-October-23-2014-Europa-League
+UEL_2014501,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Trabzonspor,KSC Lokeren,HT et score concordants
+UEL_2014501,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813433,Trabzonspor,Lokeren,closing_odds
+UEL_2014525,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19678,Lokeren be,Trabzonspor tr,https://fbref.com/en/matches/35ba8423/Lokeren-Trabzonspor-November-6-2014-Europa-League
+UEL_2014525,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KSC Lokeren,Trabzonspor,HT et score concordants
+UEL_2014525,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818209,Lokeren,Trabzonspor,closing_odds
+UEL_2014526,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19677,Legia Warsaw pl,Metalist Kharkiv ua,https://fbref.com/en/matches/c813f7d8/Legia-Warsaw-Metalist-Kharkiv-November-6-2014-Europa-League
+UEL_2014526,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Legia Warszawa,Metalist Kharkiv,HT et score concordants
+UEL_2014526,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818208,Legia,Metalist Kharkiv,closing_odds
+UEL_2014549,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19696,Trabzonspor tr,Metalist Kharkiv ua,https://fbref.com/en/matches/12d82077/Trabzonspor-Metalist-Kharkiv-November-27-2014-Europa-League
+UEL_2014549,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Trabzonspor,Metalist Kharkiv,HT et score concordants
+UEL_2014549,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823589,Trabzonspor,Metalist Kharkiv,closing_odds
+UEL_2014550,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19689,Lokeren be,Legia Warsaw pl,https://fbref.com/en/matches/6e03b8ca/Lokeren-Legia-Warsaw-November-27-2014-Europa-League
+UEL_2014550,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KSC Lokeren,Legia Warszawa,HT et score concordants
+UEL_2014550,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823585,Lokeren,Legia,closing_odds
+UEL_2014573,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19729,Metalist Kharkiv ua,Lokeren be,https://fbref.com/en/matches/68a11fc9/Metalist-Kharkiv-Lokeren-December-11-2014-Europa-League
+UEL_2014573,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalist Kharkiv,KSC Lokeren,HT et score concordants
+UEL_2014573,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827044,Metalist Kharkiv,Lokeren,closing_odds
+UEL_2014574,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19723,Legia Warsaw pl,Trabzonspor tr,https://fbref.com/en/matches/e7ea7470/Legia-Warsaw-Trabzonspor-December-11-2014-Europa-League
+UEL_2014574,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Legia Warszawa,Trabzonspor,HT et score concordants
+UEL_2014574,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,827042,Legia,Trabzonspor,closing_odds
+UEL_2014575,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19761,Young Boys ch,Everton,https://fbref.com/en/matches/9e255250/Young-Boys-Everton-February-19-2015-Europa-League
+UEL_2014575,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,Everton,HT et score concordants
+UEL_2014575,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839301,Young Boys,Everton,closing_odds
+UEL_2014591,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19781,Everton,Young Boys ch,https://fbref.com/en/matches/30ce2486/Everton-Young-Boys-February-26-2015-Europa-League
+UEL_2014591,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Everton,Young Boys,HT et score concordants
+UEL_2014591,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841186,Everton,Young Boys,closing_odds
+UEL_2014576,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19759,Torino,Athletic Club,https://fbref.com/en/matches/88669a9c/Torino-Athletic-Club-February-19-2015-Europa-League
+UEL_2014576,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Torino,Athletic Bilbao,HT et score concordants
+UEL_2014576,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839298,Torino,Ath Bilbao,closing_odds
+UEL_2014592,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19783,Athletic Club,Torino,https://fbref.com/en/matches/79c958fc/Athletic-Club-Torino-February-26-2015-Europa-League
+UEL_2014592,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Athletic Bilbao,Torino,HT et score concordants
+UEL_2014592,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841184,Ath Bilbao,Torino,closing_odds
+UEL_2014577,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19770,Sevilla,M'Gladbach,https://fbref.com/en/matches/9c3b2dd1/Sevilla-Monchengladbach-February-19-2015-Europa-League
+UEL_2014577,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Borussia Mönchengladbach,HT et score concordants
+UEL_2014577,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839307,Sevilla,B. Monchengladbach,closing_odds
+UEL_2014593,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19775,M'Gladbach,Sevilla,https://fbref.com/en/matches/94b1f6cb/Monchengladbach-Sevilla-February-26-2015-Europa-League
+UEL_2014593,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borussia Mönchengladbach,Sevilla,HT et score concordants
+UEL_2014593,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841178,B. Monchengladbach,Sevilla,closing_odds
+UEL_2014578,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19760,Wolfsburg,Sporting CP pt,https://fbref.com/en/matches/159e43d7/Wolfsburg-Sporting-CP-February-19-2015-Europa-League
+UEL_2014578,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfL Wolfsburg,Sporting CP,HT et score concordants
+UEL_2014578,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839300,Wolfsburg,Sporting,closing_odds
+UEL_2014594,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19782,Sporting CP pt,Wolfsburg,https://fbref.com/en/matches/d25d0cf7/Sporting-CP-Wolfsburg-February-26-2015-Europa-League
+UEL_2014594,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,VfL Wolfsburg,HT et score concordants
+UEL_2014594,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841190,Sporting,Wolfsburg,closing_odds
+UEL_2014579,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19767,Ajax nl,Legia Warsaw pl,https://fbref.com/en/matches/a5efe99a/Ajax-Legia-Warsaw-February-19-2015-Europa-League
+UEL_2014579,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ajax,Legia Warszawa,HT et score concordants
+UEL_2014579,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839302,Ajax,Legia,closing_odds
+UEL_2014595,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19774,Legia Warsaw pl,Ajax nl,https://fbref.com/en/matches/5c9bd36a/Legia-Warsaw-Ajax-February-26-2015-Europa-League
+UEL_2014595,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Legia Warszawa,Ajax,HT et score concordants
+UEL_2014595,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841182,Legia,Ajax,closing_odds
+UEL_2014580,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19756,Aalborg dk,Club Brugge be,https://fbref.com/en/matches/683c9eb1/Aalborg-Club-Brugge-February-19-2015-Europa-League
+UEL_2014580,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aalborg BK,Club Brugge,HT et score concordants
+UEL_2014580,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839294,Aalborg,Club Brugge,closing_odds
+UEL_2014596,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19784,Club Brugge be,Aalborg dk,https://fbref.com/en/matches/ac609d0d/Club-Brugge-Aalborg-February-26-2015-Europa-League
+UEL_2014596,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,Aalborg BK,HT et score concordants
+UEL_2014596,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841185,Club Brugge,Aalborg,closing_odds
+UEL_2014581,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19768,Anderlecht be,Dynamo Mosc ru,https://fbref.com/en/matches/97463eac/Anderlecht-Dynamo-Moscow-February-19-2015-Europa-League
+UEL_2014581,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Anderlecht,Dynamo Moskva,HT et score concordants
+UEL_2014581,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839303,Anderlecht,Dynamo Moscow,closing_odds
+UEL_2014597,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19779,Dynamo Mosc ru,Anderlecht be,https://fbref.com/en/matches/494dc765/Dynamo-Moscow-Anderlecht-February-26-2015-Europa-League
+UEL_2014597,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Moskva,Anderlecht,HT et score concordants
+UEL_2014597,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841175,Dynamo Moscow,Anderlecht,closing_odds
+UEL_2014582,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19762,Dnipro ua,Olympiacos gr,https://fbref.com/en/matches/56675ba8/Dnipro-Dnipropetrovsk-Olympiacos-February-19-2015-Europa-League
+UEL_2014582,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Olympiacos,HT et score concordants
+UEL_2014582,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839296,Dnipro,Olympiakos Piraeus,closing_odds
+UEL_2014598,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19787,Olympiacos gr,Dnipro ua,https://fbref.com/en/matches/c01b70f1/Olympiacos-Dnipro-Dnipropetrovsk-February-26-2015-Europa-League
+UEL_2014598,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympiacos,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2014598,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841189,Olympiakos Piraeus,Dnipro,closing_odds
+UEL_2014583,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19763,Trabzonspor tr,Napoli,https://fbref.com/en/matches/140fe4d5/Trabzonspor-Napoli-February-19-2015-Europa-League
+UEL_2014583,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Trabzonspor,Napoli,HT et score concordants
+UEL_2014583,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839299,Trabzonspor,Napoli,closing_odds
+UEL_2014599,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19786,Napoli,Trabzonspor tr,https://fbref.com/en/matches/fb78db8f/Napoli-Trabzonspor-February-26-2015-Europa-League
+UEL_2014599,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Trabzonspor,HT et score concordants
+UEL_2014599,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841188,Napoli,Trabzonspor,closing_odds
+UEL_2014584,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19769,Guingamp,Dynamo Kyiv ua,https://fbref.com/en/matches/86bd448d/Guingamp-Dynamo-Kyiv-February-19-2015-Europa-League
+UEL_2014584,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Guingamp,Dynamo Kyiv,HT et score concordants
+UEL_2014584,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839305,Guingamp,Dyn. Kiev,closing_odds
+UEL_2014600,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19778,Dynamo Kyiv ua,Guingamp,https://fbref.com/en/matches/03af488d/Dynamo-Kyiv-Guingamp-February-26-2015-Europa-League
+UEL_2014600,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Guingamp,HT et score concordants
+UEL_2014600,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841179,Dyn. Kiev,Guingamp,closing_odds
+UEL_2014585,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19771,Villarreal,RB Salzburg at,https://fbref.com/en/matches/ea8a6ec2/Villarreal-Red-Bull-Salzburg-February-19-2015-Europa-League
+UEL_2014585,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Red Bull Salzburg,HT et score concordants
+UEL_2014585,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839309,Villarreal,Salzburg,closing_odds
+UEL_2014601,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19776,RB Salzburg at,Villarreal,https://fbref.com/en/matches/9eb1030e/Red-Bull-Salzburg-Villarreal-February-26-2015-Europa-League
+UEL_2014601,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Red Bull Salzburg,Villarreal,HT et score concordants
+UEL_2014601,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841183,Salzburg,Villarreal,closing_odds
+UEL_2014586,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19758,Roma,Feyenoord nl,https://fbref.com/en/matches/4d28f737/Roma-Feyenoord-February-19-2015-Europa-League
+UEL_2014586,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Roma,Feyenoord,HT et score concordants
+UEL_2014586,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839295,AS Roma,Feyenoord,closing_odds
+UEL_2014602,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19785,Feyenoord nl,Roma,https://fbref.com/en/matches/1aaeab82/Feyenoord-Roma-February-26-2015-Europa-League
+UEL_2014602,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Roma,HT et score concordants
+UEL_2014602,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841187,Feyenoord,AS Roma,closing_odds
+UEL_2014587,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19757,PSV Eindhoven nl,Zenit ru,https://fbref.com/en/matches/73a69871/PSV-Eindhoven-Zenit-February-19-2015-Europa-League
+UEL_2014587,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Zenit Sankt Petersburg,HT et score concordants
+UEL_2014587,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839297,PSV,Zenit Petersburg,closing_odds
+UEL_2014603,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19780,Zenit ru,PSV Eindhoven nl,https://fbref.com/en/matches/298634aa/Zenit-PSV-Eindhoven-February-26-2015-Europa-League
+UEL_2014603,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zenit Sankt Petersburg,PSV Eindhoven,HT et score concordants
+UEL_2014603,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841176,Zenit Petersburg,PSV,closing_odds
+UEL_2014588,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19765,Liverpool,Beşiktaş tr,https://fbref.com/en/matches/16398069/Liverpool-Besiktas-February-19-2015-Europa-League
+UEL_2014588,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Liverpool,Beşiktaş,HT et score concordants
+UEL_2014588,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839306,Liverpool,Besiktas,closing_odds
+UEL_2014604,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19777,Beşiktaş tr,Liverpool,https://fbref.com/en/matches/0cb67839/Besiktas-Liverpool-February-26-2015-Europa-League
+UEL_2014604,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841177,Besiktas,Liverpool,closing_odds
+UEL_2014589,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19766,Tottenham,Fiorentina,https://fbref.com/en/matches/908292e5/Tottenham-Hotspur-Fiorentina-February-19-2015-Europa-League
+UEL_2014589,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Tottenham Hotspur,Fiorentina,HT et score concordants
+UEL_2014589,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839308,Tottenham,Fiorentina,closing_odds
+UEL_2014605,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19772,Fiorentina,Tottenham,https://fbref.com/en/matches/dd1d1660/Fiorentina-Tottenham-Hotspur-February-26-2015-Europa-League
+UEL_2014605,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fiorentina,Tottenham Hotspur,HT et score concordants
+UEL_2014605,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841180,Fiorentina,Tottenham,closing_odds
+UEL_2014590,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19764,Celtic sct,Inter,https://fbref.com/en/matches/f51da210/Celtic-Internazionale-February-19-2015-Europa-League
+UEL_2014590,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Celtic,Inter Milan,HT et score concordants
+UEL_2014590,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839304,Celtic,Inter,closing_odds
+UEL_2014606,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19773,Inter,Celtic sct,https://fbref.com/en/matches/f2348047/Internazionale-Celtic-February-26-2015-Europa-League
+UEL_2014606,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Inter Milan,Celtic,HT et score concordants
+UEL_2014606,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841181,Inter,Celtic,closing_odds
+UEL_2014607,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19744,Everton,Dynamo Kyiv ua,https://fbref.com/en/matches/d1501313/Everton-Dynamo-Kyiv-March-12-2015-Europa-League
+UEL_2014607,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Everton,Dynamo Kyiv,HT et score concordants
+UEL_2014607,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845585,Everton,Dyn. Kiev,closing_odds
+UEL_2014615,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19749,Dynamo Kyiv ua,Everton,https://fbref.com/en/matches/3122eea0/Dynamo-Kyiv-Everton-March-19-2015-Europa-League
+UEL_2014615,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Everton,HT et score concordants
+UEL_2014615,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,848037,Dyn. Kiev,Everton,closing_odds
+UEL_2014608,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19742,Dnipro ua,Ajax nl,https://fbref.com/en/matches/661f9c2f/Dnipro-Dnipropetrovsk-Ajax-March-12-2015-Europa-League
+UEL_2014608,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Ajax,HT et score concordants
+UEL_2014608,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845583,Dnipro,Ajax,closing_odds
+UEL_2014616,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19751,Ajax nl,Dnipro ua,https://fbref.com/en/matches/b32d5b99/Ajax-Dnipro-Dnipropetrovsk-March-19-2015-Europa-League
+UEL_2014616,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ajax,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2014616,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,848038,Ajax,Dnipro,closing_odds
+UEL_2014609,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19743,Zenit ru,Torino,https://fbref.com/en/matches/53671545/Zenit-Torino-March-12-2015-Europa-League
+UEL_2014609,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zenit Sankt Petersburg,Torino,HT et score concordants
+UEL_2014609,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845581,Zenit Petersburg,Torino,closing_odds
+UEL_2014617,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19754,Torino,Zenit ru,https://fbref.com/en/matches/8e22e014/Torino-Zenit-March-19-2015-Europa-League
+UEL_2014617,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Torino,Zenit Sankt Petersburg,HT et score concordants
+UEL_2014617,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,848042,Torino,Zenit Petersburg,closing_odds
+UEL_2014610,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19741,Wolfsburg,Inter,https://fbref.com/en/matches/f6967b51/Wolfsburg-Internazionale-March-12-2015-Europa-League
+UEL_2014610,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfL Wolfsburg,Inter Milan,HT et score concordants
+UEL_2014610,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845584,Wolfsburg,Inter,closing_odds
+UEL_2014618,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19752,Inter,Wolfsburg,https://fbref.com/en/matches/97229a13/Internazionale-Wolfsburg-March-19-2015-Europa-League
+UEL_2014618,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Inter Milan,VfL Wolfsburg,HT et score concordants
+UEL_2014618,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,848040,Inter,Wolfsburg,closing_odds
+UEL_2014611,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19747,Villarreal,Sevilla,https://fbref.com/en/matches/2079e0f9/Villarreal-Sevilla-March-12-2015-Europa-League
+UEL_2014611,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Sevilla,HT et score concordants
+UEL_2014611,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845588,Villarreal,Sevilla,closing_odds
+UEL_2014619,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19753,Sevilla,Villarreal,https://fbref.com/en/matches/4a870b8e/Sevilla-Villarreal-March-19-2015-Europa-League
+UEL_2014619,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Villarreal,HT et score concordants
+UEL_2014619,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,848041,Sevilla,Villarreal,closing_odds
+UEL_2014612,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19746,Napoli,Dynamo Mosc ru,https://fbref.com/en/matches/e5da8dc5/Napoli-Dynamo-Moscow-March-12-2015-Europa-League
+UEL_2014612,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Dynamo Moskva,HT et score concordants
+UEL_2014612,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845587,Napoli,Dynamo Moscow,closing_odds
+UEL_2014620,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19750,Dynamo Mosc ru,Napoli,https://fbref.com/en/matches/36efe36b/Dynamo-Moscow-Napoli-March-19-2015-Europa-League
+UEL_2014620,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Moskva,Napoli,HT et score concordants
+UEL_2014620,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,848035,Dynamo Moscow,Napoli,closing_odds
+UEL_2014613,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19740,Club Brugge be,Beşiktaş tr,https://fbref.com/en/matches/1d2600ad/Club-Brugge-Besiktas-March-12-2015-Europa-League
+UEL_2014613,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,Beşiktaş,HT et score concordants
+UEL_2014613,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845582,Club Brugge,Besiktas,closing_odds
+UEL_2014621,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19755,Beşiktaş tr,Club Brugge be,https://fbref.com/en/matches/edc78197/Besiktas-Club-Brugge-March-19-2015-Europa-League
+UEL_2014621,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,Club Brugge,HT et score concordants
+UEL_2014621,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,848039,Besiktas,Club Brugge,closing_odds
+UEL_2014614,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19745,Fiorentina,Roma,https://fbref.com/en/matches/fbeadd6a/Fiorentina-Roma-March-12-2015-Europa-League
+UEL_2014614,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fiorentina,Roma,HT et score concordants
+UEL_2014614,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845586,Fiorentina,AS Roma,closing_odds
+UEL_2014622,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19748,Roma,Fiorentina,https://fbref.com/en/matches/433247dd/Roma-Fiorentina-March-19-2015-Europa-League
+UEL_2014622,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Roma,Fiorentina,HT et score concordants
+UEL_2014622,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,848036,AS Roma,Fiorentina,closing_odds
+UEL_2014623,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19733,Sevilla,Zenit ru,https://fbref.com/en/matches/8b52deab/Sevilla-Zenit-April-16-2015-Europa-League
+UEL_2014623,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Zenit Sankt Petersburg,HT et score concordants
+UEL_2014623,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,857248,Sevilla,Zenit Petersburg,closing_odds
+UEL_2014627,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19739,Zenit ru,Sevilla,https://fbref.com/en/matches/f1e57068/Zenit-Sevilla-April-23-2015-Europa-League
+UEL_2014627,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zenit Sankt Petersburg,Sevilla,HT et score concordants
+UEL_2014627,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,859857,Zenit Petersburg,Sevilla,closing_odds
+UEL_2014624,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19732,Club Brugge be,Dnipro ua,https://fbref.com/en/matches/b360ac98/Club-Brugge-Dnipro-Dnipropetrovsk-April-16-2015-Europa-League
+UEL_2014624,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2014624,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,857246,Club Brugge,Dnipro,closing_odds
+UEL_2014628,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19738,Dnipro ua,Club Brugge be,https://fbref.com/en/matches/82a2bf8a/Dnipro-Dnipropetrovsk-Club-Brugge-April-23-2015-Europa-League
+UEL_2014628,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Club Brugge,HT et score concordants
+UEL_2014628,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,859854,Dnipro,Club Brugge,closing_odds
+UEL_2014625,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19735,Dynamo Kyiv ua,Fiorentina,https://fbref.com/en/matches/944ba6b8/Dynamo-Kyiv-Fiorentina-April-16-2015-Europa-League
+UEL_2014625,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Fiorentina,HT et score concordants
+UEL_2014625,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,857247,Dyn. Kiev,Fiorentina,closing_odds
+UEL_2014629,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19736,Fiorentina,Dynamo Kyiv ua,https://fbref.com/en/matches/4db566e0/Fiorentina-Dynamo-Kyiv-April-23-2015-Europa-League
+UEL_2014629,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fiorentina,Dynamo Kyiv,HT et score concordants
+UEL_2014629,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,859855,Fiorentina,Dyn. Kiev,closing_odds
+UEL_2014626,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19734,Wolfsburg,Napoli,https://fbref.com/en/matches/f78326b7/Wolfsburg-Napoli-April-16-2015-Europa-League
+UEL_2014626,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfL Wolfsburg,Napoli,HT et score concordants
+UEL_2014626,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,857249,Wolfsburg,Napoli,closing_odds
+UEL_2014630,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19737,Napoli,Wolfsburg,https://fbref.com/en/matches/cbd87c41/Napoli-Wolfsburg-April-23-2015-Europa-League
+UEL_2014630,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,VfL Wolfsburg,HT et score concordants
+UEL_2014630,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,859856,Napoli,Wolfsburg,closing_odds
+UEL_2014631,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19788,Napoli,Dnipro ua,https://fbref.com/en/matches/819b7ef7/Napoli-Dnipro-Dnipropetrovsk-May-7-2015-Europa-League
+UEL_2014631,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2014631,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,865018,Napoli,Dnipro,closing_odds
+UEL_2014633,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19791,Dnipro ua,Napoli,https://fbref.com/en/matches/c253569f/Dnipro-Dnipropetrovsk-Napoli-May-14-2015-Europa-League
+UEL_2014633,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Napoli,HT et score concordants
+UEL_2014633,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,867364,Dnipro,Napoli,closing_odds
+UEL_2014632,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19789,Sevilla,Fiorentina,https://fbref.com/en/matches/7864b9a2/Sevilla-Fiorentina-May-7-2015-Europa-League
+UEL_2014632,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Fiorentina,HT et score concordants
+UEL_2014632,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,865019,Sevilla,Fiorentina,closing_odds
+UEL_2014634,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19790,Fiorentina,Sevilla,https://fbref.com/en/matches/5bc42fc1/Fiorentina-Sevilla-May-14-2015-Europa-League
+UEL_2014634,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fiorentina,Sevilla,HT et score concordants
+UEL_2014634,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,867365,Fiorentina,Sevilla,closing_odds
+UEL_2015228,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19587,Dnipro ua,Sevilla,https://fbref.com/en/matches/42b74d2f/Dnipro-Dnipropetrovsk-Sevilla-May-27-2015-Europa-League
+UEL_2015228,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Sevilla,HT et score concordants
+UEL_2015228,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,871442,Dnipro,Sevilla,closing_odds
+UEL_2015228,https://tipsterarea.com/matches/date-27-05-2015,381126,Dnipro Dnipropetrovsk,Sevilla,https://tipsterarea.com/match/dnipro-dnipropetrovsk-sevilla-europa-league-final-stage-381126

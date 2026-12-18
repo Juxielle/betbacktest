@@ -1,0 +1,2 @@
+match_id,match_date,berlin_json,london_football_data,retained_utc,source
+DEU_BL1_2016_DEU_FC_KOLN__DEU_RB_LEIPZIG,2016-09-25,17:45,,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json

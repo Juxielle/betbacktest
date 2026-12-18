@@ -1,0 +1,5 @@
+match_id,match_date,paris_json,london_football_data,retained_paris,retained_utc,source
+FRA_L1_2023_AS_MONACO__RC_STRASBOURG_ALSACE,2023-08-20,19:00,16:05,19:00,17:00:00,https://www.asmonaco.com/fr/news/le-planning-des-rouge-et-blanc-avant-daccueillir-strasbourg
+FRA_L1_2023_STADE_RENNAIS_FC__PARIS_SAINT_GERMAIN,2023-10-08,21:00,19:45,20:45,18:45:00,https://www.staderennais.com/actualites/equipe-pro/le-groupe-pour-la-reception-du-psg-0
+FRA_L1_2023_LOSC_LILLE__STADE_RENNAIS_FC,2024-03-10,17:00,16:05,17:05,16:05:00,https://losc.fr/match/2023-2024/ligue-1-uber-eats/lille-vs-rennes
+FRA_L1_2023_TOULOUSE_FC__OLYMPIQUE_DE_MARSEILLE,2024-04-21,19:15,18:00,19:15,17:15:00,https://www.lequipe.fr/Football/Actualites/Le-coup-d-envoi-de-toulouse-om-en-ligue-1-retarde-a-19h15/1462551

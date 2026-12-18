@@ -1,0 +1,53 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+CAN_2021_20220109_CAMEROON__BURKINA_FASO,Cameroon,Burkina Faso,2,1,Yaoundé,Cameroon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220109_ETHIOPIA__CAPE_VERDE,Ethiopia,Cape Verde,0,1,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220113_CAMEROON__ETHIOPIA,Cameroon,Ethiopia,4,1,Yaoundé,Cameroon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220113_CAPE_VERDE__BURKINA_FASO,Cape Verde,Burkina Faso,0,1,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220117_CAPE_VERDE__CAMEROON,Cameroon,Cape Verde,1,1,Yaoundé,Cameroon,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220117_BURKINA_FASO__ETHIOPIA,Burkina Faso,Ethiopia,1,1,Bafoussam,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220110_SENEGAL__ZIMBABWE,Senegal,Zimbabwe,1,0,Bafoussam,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220110_GUINEA__MALAWI,Guinea,Malawi,1,0,Bafoussam,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220114_SENEGAL__GUINEA,Senegal,Guinea,0,0,Bafoussam,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220114_MALAWI__ZIMBABWE,Malawi,Zimbabwe,2,1,Bafoussam,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220118_MALAWI__SENEGAL,Malawi,Senegal,0,0,Bafoussam,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220118_ZIMBABWE__GUINEA,Zimbabwe,Guinea,2,1,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220110_MOROCCO__GHANA,Morocco,Ghana,1,0,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220110_COMOROS__GABON,Comoros,Gabon,0,1,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220114_MOROCCO__COMOROS,Morocco,Comoros,2,0,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220114_GABON__GHANA,Gabon,Ghana,1,1,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220118_GABON__MOROCCO,Gabon,Morocco,2,2,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220118_GHANA__COMOROS,Ghana,Comoros,2,3,Garoua,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220111_NIGERIA__EGYPT,Nigeria,Egypt,1,0,Garoua,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220111_SUDAN__GUINEA_BISSAU,Sudan,Guinea-Bissau,0,0,Garoua,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220115_NIGERIA__SUDAN,Nigeria,Sudan,3,1,Garoua,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220115_GUINEA_BISSAU__EGYPT,Guinea-Bissau,Egypt,0,1,Garoua,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220119_GUINEA_BISSAU__NIGERIA,Guinea-Bissau,Nigeria,0,2,Garoua,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220119_EGYPT__SUDAN,Egypt,Sudan,1,0,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220111_ALGERIA__SIERRA_LEONE,Algeria,Sierra Leone,0,0,Douala,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220112_EQUATORIAL_GUINEA__IVORY_COAST,Equatorial Guinea,Ivory Coast,0,1,Douala,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220116_IVORY_COAST__SIERRA_LEONE,Ivory Coast,Sierra Leone,2,2,Douala,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220116_ALGERIA__EQUATORIAL_GUINEA,Algeria,Equatorial Guinea,0,1,Douala,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220120_IVORY_COAST__ALGERIA,Ivory Coast,Algeria,3,1,Douala,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220120_SIERRA_LEONE__EQUATORIAL_GUINEA,Sierra Leone,Equatorial Guinea,0,1,Limbé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220112_TUNISIA__MALI,Tunisia,Mali,0,1,Limbé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220112_MAURITANIA__GAMBIA,Mauritania,Gambia,0,1,Limbé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220116_GAMBIA__MALI,Gambia,Mali,1,1,Limbé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220116_TUNISIA__MAURITANIA,Tunisia,Mauritania,4,0,Limbé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220120_GAMBIA__TUNISIA,Gambia,Tunisia,1,0,Limbé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220120_MALI__MAURITANIA,Mali,Mauritania,2,0,Douala,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220123_BURKINA_FASO__GABON,Burkina Faso,Gabon,1,1,Limbé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220123_NIGERIA__TUNISIA,Nigeria,Tunisia,0,1,Garoua,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220124_GUINEA__GAMBIA,Guinea,Gambia,0,1,Bafoussam,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220124_CAMEROON__COMOROS,Cameroon,Comoros,2,1,Yaoundé,Cameroon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220125_SENEGAL__CAPE_VERDE,Senegal,Cape Verde,2,0,Bafoussam,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220125_MOROCCO__MALAWI,Morocco,Malawi,2,1,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220126_IVORY_COAST__EGYPT,Ivory Coast,Egypt,0,0,Douala,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220126_MALI__EQUATORIAL_GUINEA,Mali,Equatorial Guinea,0,0,Limbé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220129_GAMBIA__CAMEROON,Cameroon,Gambia,2,0,Douala,Cameroon,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220129_BURKINA_FASO__TUNISIA,Burkina Faso,Tunisia,1,0,Garoua,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220130_EGYPT__MOROCCO,Egypt,Morocco,2,1,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220130_SENEGAL__EQUATORIAL_GUINEA,Senegal,Equatorial Guinea,3,1,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220202_BURKINA_FASO__SENEGAL,Burkina Faso,Senegal,1,3,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220203_CAMEROON__EGYPT,Cameroon,Egypt,0,0,Yaoundé,Cameroon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220205_BURKINA_FASO__CAMEROON,Cameroon,Burkina Faso,3,3,Yaoundé,Cameroon,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2021_20220206_SENEGAL__EGYPT,Senegal,Egypt,0,0,Yaoundé,Cameroon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

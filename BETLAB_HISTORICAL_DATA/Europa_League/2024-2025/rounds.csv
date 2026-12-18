@@ -1,0 +1,26 @@
+round_id,season_id,stage,group_name,round_name,round_number
+UEFA_EL_2024_FIRSTQUALIFYINGROUNDFIRSTLEG,UEFA_EL_2024,First qualifying round,,First qualifying round · First leg,
+UEFA_EL_2024_FIRSTQUALIFYINGROUNDSECONDLEG,UEFA_EL_2024,First qualifying round,,First qualifying round · Second leg,
+UEFA_EL_2024_SECONDQUALIFYINGROUNDFIRSTLEG,UEFA_EL_2024,Second qualifying round,,Second qualifying round · First leg,
+UEFA_EL_2024_SECONDQUALIFYINGROUNDSECONDLEG,UEFA_EL_2024,Second qualifying round,,Second qualifying round · Second leg,
+UEFA_EL_2024_THIRDQUALIFYINGROUNDFIRSTLEG,UEFA_EL_2024,Third qualifying round,,Third qualifying round · First leg,
+UEFA_EL_2024_THIRDQUALIFYINGROUNDSECONDLEG,UEFA_EL_2024,Third qualifying round,,Third qualifying round · Second leg,
+UEFA_EL_2024_PLAYOFFROUNDFIRSTLEG,UEFA_EL_2024,Play-off round,,Play-off round · First leg,
+UEFA_EL_2024_PLAYOFFROUNDSECONDLEG,UEFA_EL_2024,Play-off round,,Play-off round · Second leg,
+UEFA_EL_2024_MATCHDAY1,UEFA_EL_2024,League phase,,Matchday 1,1
+UEFA_EL_2024_MATCHDAY2,UEFA_EL_2024,League phase,,Matchday 2,2
+UEFA_EL_2024_MATCHDAY3,UEFA_EL_2024,League phase,,Matchday 3,3
+UEFA_EL_2024_MATCHDAY4,UEFA_EL_2024,League phase,,Matchday 4,4
+UEFA_EL_2024_MATCHDAY5,UEFA_EL_2024,League phase,,Matchday 5,5
+UEFA_EL_2024_MATCHDAY6,UEFA_EL_2024,League phase,,Matchday 6,6
+UEFA_EL_2024_MATCHDAY7,UEFA_EL_2024,League phase,,Matchday 7,7
+UEFA_EL_2024_MATCHDAY8,UEFA_EL_2024,League phase,,Matchday 8,8
+UEFA_EL_2024_KNOCKOUTPHASEPLAYOFFSFIRSTLEG,UEFA_EL_2024,Knockout phase play-offs,,Knockout phase play-offs · First leg,
+UEFA_EL_2024_KNOCKOUTPHASEPLAYOFFSSECONDLEG,UEFA_EL_2024,Knockout phase play-offs,,Knockout phase play-offs · Second leg,
+UEFA_EL_2024_ROUNDOF16FIRSTLEG,UEFA_EL_2024,Round of 16,,Round of 16 · First leg,
+UEFA_EL_2024_ROUNDOF16SECONDLEG,UEFA_EL_2024,Round of 16,,Round of 16 · Second leg,
+UEFA_EL_2024_QUARTERFINALSFIRSTLEG,UEFA_EL_2024,Quarter-finals,,Quarter-finals · First leg,
+UEFA_EL_2024_QUARTERFINALSSECONDLEG,UEFA_EL_2024,Quarter-finals,,Quarter-finals · Second leg,
+UEFA_EL_2024_SEMIFINALSFIRSTLEG,UEFA_EL_2024,Semi-finals,,Semi-finals · First leg,
+UEFA_EL_2024_SEMIFINALSSECONDLEG,UEFA_EL_2024,Semi-finals,,Semi-finals · Second leg,
+UEFA_EL_2024_FINAL,UEFA_EL_2024,Final,,Final,

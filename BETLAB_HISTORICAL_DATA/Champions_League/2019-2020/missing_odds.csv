@@ -1,0 +1,13 @@
+match_id,bookmaker,market,selection,odds_type,raw_value
+UCL_2026972,Pinnacle,1X2,1,opening,
+UCL_2026972,Pinnacle,1X2,X,opening,
+UCL_2026972,Pinnacle,1X2,2,opening,
+UCL_2026972,Pinnacle,1X2,1,closing,
+UCL_2026972,Pinnacle,1X2,X,closing,
+UCL_2026972,Pinnacle,1X2,2,closing,
+UCL_2026972,SBOBET,1X2,1,opening,
+UCL_2026972,SBOBET,1X2,X,opening,
+UCL_2026972,SBOBET,1X2,2,opening,
+UCL_2026972,SBOBET,1X2,1,closing,
+UCL_2026972,SBOBET,1X2,X,closing,
+UCL_2026972,SBOBET,1X2,2,closing,

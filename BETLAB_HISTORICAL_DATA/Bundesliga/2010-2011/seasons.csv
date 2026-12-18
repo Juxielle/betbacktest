@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+DEU_BL1_2010,DEU_BL1,2010-2011,2010-08-20,2011-05-14,https://raw.githubusercontent.com/openfootball/football.json/master/2010-11/de.1.json

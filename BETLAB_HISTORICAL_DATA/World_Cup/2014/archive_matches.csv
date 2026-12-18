@@ -1,0 +1,65 @@
+match_id,inverted,provider_id,tournament,stage,group,kickoff_utc,home_team,away_team,home_ht,home_ft,home_aet,home_pens,away_ht,away_ft,away_aet,away_pens,venue,venue_city,venue_country,attendance,has_prematch_odds,has_inplay_odds,has_match_stats
+WC_2014_300186456,0,129,2014,Group stage,A,2014-06-12T20:00:00Z,Brazil,Croatia,1,3,,,1,1,,,Neo Química Arena,Sao Paulo,Brazil,62103,True,True,True
+WC_2014_300186492,0,130,2014,Group stage,A,2014-06-13T16:00:00Z,Mexico,Cameroon,0,1,,,0,0,,,Arena das Dunas,Natal,Brazil,39216,True,True,True
+WC_2014_300186509,0,144,2014,Group stage,A,2014-06-17T19:00:00Z,Brazil,Mexico,0,0,,,0,0,,,Castelão,Fortaleza,Brazil,60342,True,True,True
+WC_2014_300186453,0,148,2014,Group stage,A,2014-06-18T22:00:00Z,Cameroon,Croatia,0,0,,,1,4,,,Arena Amazonia,Manaus,Brazil,,True,True,True
+WC_2014_300186472,1,163,2014,Group stage,A,2014-06-23T20:00:00Z,Brazil,Cameroon,2,4,,,1,1,,,Arena BRB Mané Garrincha,Brasília,Brazil,69112,True,True,True
+WC_2014_300186452,0,164,2014,Group stage,A,2014-06-23T20:00:00Z,Croatia,Mexico,0,1,,,0,3,,,Arena Pernambuco,Recife,Brazil,41212,True,True,True
+WC_2014_300186510,0,131,2014,Group stage,B,2014-06-13T19:00:00Z,Spain,Netherlands,1,1,,,1,5,,,Casa de Apostas Arena Fonte Nova,Salvador,Brazil,,True,True,True
+WC_2014_300186473,0,132,2014,Group stage,B,2014-06-13T22:00:00Z,Chile,Australia,2,3,,,1,1,,,Arena Pantanal,Cuiabá,Brazil,40275,True,True,True
+WC_2014_300186478,0,146,2014,Group stage,B,2014-06-18T16:00:00Z,Australia,Netherlands,1,2,,,1,3,,,Estadio Beira-Rio,Porto Alegre,Brazil,42877,True,True,True
+WC_2014_300186498,0,147,2014,Group stage,B,2014-06-18T19:00:00Z,Spain,Chile,0,0,,,2,2,,,Estadio do Maracana,Rio de Janeiro,Brazil,74101,True,True,True
+WC_2014_300186467,0,161,2014,Group stage,B,2014-06-23T16:00:00Z,Australia,Spain,0,0,,,1,3,,,Estádio Mário Celso Petraglia,Curitiba,Brazil,39375,True,True,True
+WC_2014_300186470,0,162,2014,Group stage,B,2014-06-23T16:00:00Z,Netherlands,Chile,0,2,,,0,0,,,Neo Química Arena,Sao Paulo,Brazil,62996,True,True,True
+WC_2014_300186471,0,133,2014,Group stage,C,2014-06-14T16:00:00Z,Colombia,Greece,1,3,,,0,0,,,Estadio Mineirão,Belo Horizonte,Brazil,57174,True,True,True
+WC_2014_300186507,0,136,2014,Group stage,C,2014-06-15T01:00:00Z,Ivory Coast,Japan,0,2,,,1,1,,,Arena Pernambuco,Recife,Brazil,40267,True,True,True
+WC_2014_300186468,0,149,2014,Group stage,C,2014-06-19T16:00:00Z,Colombia,Ivory Coast,0,2,,,0,1,,,Arena BRB Mané Garrincha,Brasília,Brazil,68748,True,True,True
+WC_2014_300186454,0,151,2014,Group stage,C,2014-06-19T22:00:00Z,Japan,Greece,0,0,,,0,0,,,Arena das Dunas,Natal,Brazil,39485,True,True,True
+WC_2014_300186457,0,168,2014,Group stage,C,2014-06-24T20:00:00Z,Japan,Colombia,1,1,,,1,4,,,Arena Pantanal,Cuiabá,Brazil,40340,True,True,True
+WC_2014_300186455,0,167,2014,Group stage,C,2014-06-24T20:00:00Z,Greece,Ivory Coast,1,2,,,0,1,,,Castelão,Fortaleza,Brazil,59095,True,True,True
+WC_2014_300186489,0,134,2014,Group stage,D,2014-06-14T19:00:00Z,Uruguay,Costa Rica,1,1,,,0,3,,,Castelão,Fortaleza,Brazil,58679,True,True,True
+WC_2014_300186513,0,135,2014,Group stage,D,2014-06-14T22:00:00Z,England,Italy,1,1,,,1,2,,,Arena Amazonia,Manaus,Brazil,39800,True,True,True
+WC_2014_300186486,0,150,2014,Group stage,D,2014-06-19T19:00:00Z,Uruguay,England,1,2,,,0,1,,,Neo Química Arena,Sao Paulo,Brazil,62575,True,True,True
+WC_2014_300186500,0,152,2014,Group stage,D,2014-06-20T16:00:00Z,Italy,Costa Rica,0,0,,,1,1,,,Arena Pernambuco,Recife,Brazil,40285,True,True,True
+WC_2014_300186465,0,166,2014,Group stage,D,2014-06-24T16:00:00Z,Italy,Uruguay,0,0,,,0,1,,,Arena das Dunas,Natal,Brazil,39706,True,True,True
+WC_2014_300186484,0,165,2014,Group stage,D,2014-06-24T16:00:00Z,Costa Rica,England,0,0,,,0,0,,,Estadio Mineirão,Belo Horizonte,Brazil,57823,True,True,True
+WC_2014_300186494,0,137,2014,Group stage,E,2014-06-15T16:00:00Z,Switzerland,Ecuador,0,2,,,1,1,,,Arena BRB Mané Garrincha,Brasília,Brazil,68351,True,True,True
+WC_2014_300186496,0,138,2014,Group stage,E,2014-06-15T19:00:00Z,France,Honduras,1,3,,,0,0,,,Estadio Beira-Rio,Porto Alegre,Brazil,43012,True,True,True
+WC_2014_300186514,0,153,2014,Group stage,E,2014-06-20T19:00:00Z,Switzerland,France,0,2,,,3,5,,,Casa de Apostas Arena Fonte Nova,Salvador,Brazil,51003,True,True,True
+WC_2014_300186463,0,154,2014,Group stage,E,2014-06-20T22:00:00Z,Honduras,Ecuador,1,1,,,1,2,,,Estádio Mário Celso Petraglia,Curitiba,Brazil,39224,True,True,True
+WC_2014_300186482,0,172,2014,Group stage,E,2014-06-25T20:00:00Z,Honduras,Switzerland,0,0,,,2,3,,,Arena Amazonia,Manaus,Brazil,40322,True,True,True
+WC_2014_300186515,0,171,2014,Group stage,E,2014-06-25T20:00:00Z,Ecuador,France,0,0,,,0,0,,,Estadio do Maracana,Rio de Janeiro,Brazil,73749,True,True,True
+WC_2014_300186477,0,139,2014,Group stage,F,2014-06-15T22:00:00Z,Argentina,Bosnia and Herzegovina,1,2,,,0,1,,,Estadio do Maracana,Rio de Janeiro,Brazil,74738,True,True,True
+WC_2014_300186505,0,141,2014,Group stage,F,2014-06-16T19:00:00Z,Iran,Nigeria,0,0,,,0,0,,,Estádio Mário Celso Petraglia,Curitiba,Brazil,38081,True,True,True
+WC_2014_300186466,0,155,2014,Group stage,F,2014-06-21T16:00:00Z,Argentina,Iran,0,1,,,0,0,,,Estadio Mineirão,Belo Horizonte,Brazil,57698,True,True,True
+WC_2014_300186511,0,157,2014,Group stage,F,2014-06-21T22:00:00Z,Nigeria,Bosnia and Herzegovina,1,1,,,0,0,,,Arena Pantanal,Cuiabá,Brazil,40499,True,True,True
+WC_2014_300186458,0,170,2014,Group stage,F,2014-06-25T16:00:00Z,Nigeria,Argentina,1,2,,,2,3,,,Estadio Beira-Rio,Porto Alegre,Brazil,43285,True,True,True
+WC_2014_300186464,0,169,2014,Group stage,F,2014-06-25T16:00:00Z,Bosnia and Herzegovina,Iran,1,3,,,0,1,,,Casa de Apostas Arena Fonte Nova,Salvador,Brazil,48011,True,True,True
+WC_2014_300186475,0,140,2014,Group stage,G,2014-06-16T16:00:00Z,Germany,Portugal,3,4,,,0,0,,,Casa de Apostas Arena Fonte Nova,Salvador,Brazil,51081,True,True,True
+WC_2014_300186512,0,142,2014,Group stage,G,2014-06-16T22:00:00Z,Ghana,USA,0,1,,,1,2,,,Arena das Dunas,Natal,Brazil,39760,True,True,True
+WC_2014_300186493,0,156,2014,Group stage,G,2014-06-21T19:00:00Z,Germany,Ghana,0,2,,,0,2,,,Castelão,Fortaleza,Brazil,59621,True,True,True
+WC_2014_300186483,0,160,2014,Group stage,G,2014-06-22T22:00:00Z,USA,Portugal,0,2,,,1,2,,,Arena Amazonia,Manaus,Brazil,40123,True,True,True
+WC_2014_300186469,0,174,2014,Group stage,G,2014-06-26T16:00:00Z,USA,Germany,0,0,,,0,1,,,Arena Pernambuco,Recife,Brazil,41876,True,True,True
+WC_2014_300186476,0,173,2014,Group stage,G,2014-06-26T16:00:00Z,Portugal,Ghana,1,2,,,0,1,,,Arena BRB Mané Garrincha,Brasília,Brazil,67540,True,True,True
+WC_2014_300186479,0,143,2014,Group stage,H,2014-06-17T16:00:00Z,Belgium,Algeria,0,2,,,1,1,,,Estadio Mineirão,Belo Horizonte,Brazil,56800,True,True,True
+WC_2014_300186499,0,145,2014,Group stage,H,2014-06-17T22:00:00Z,Russia,South Korea,0,1,,,0,1,,,Arena Pantanal,Cuiabá,Brazil,37603,True,True,True
+WC_2014_300186481,0,158,2014,Group stage,H,2014-06-22T16:00:00Z,Belgium,Russia,0,1,,,0,0,,,Estadio do Maracana,Rio de Janeiro,Brazil,73819,True,True,True
+WC_2014_300186495,0,159,2014,Group stage,H,2014-06-22T19:00:00Z,South Korea,Algeria,0,2,,,3,4,,,Estadio Beira-Rio,Porto Alegre,Brazil,42732,True,True,True
+WC_2014_300186480,0,176,2014,Group stage,H,2014-06-26T20:00:00Z,South Korea,Belgium,0,0,,,0,1,,,Neo Química Arena,Sao Paulo,Brazil,61397,True,True,True
+WC_2014_300186506,0,175,2014,Group stage,H,2014-06-26T20:00:00Z,Algeria,Russia,0,1,,,1,1,,,Estádio Mário Celso Petraglia,Curitiba,Brazil,39311,True,True,True
+WC_2014_300186487,0,177,2014,Round of 16,,2014-06-28T16:00:00Z,Brazil,Chile,1,1,1,3,1,1,1,2,Estadio Mineirão,Belo Horizonte,Brazil,57714,True,True,True
+WC_2014_300186491,0,178,2014,Round of 16,,2014-06-28T20:00:00Z,Colombia,Uruguay,1,2,,,0,0,,,Estadio do Maracana,Rio de Janeiro,Brazil,73804,True,True,True
+WC_2014_300186508,0,179,2014,Round of 16,,2014-06-29T16:00:00Z,Netherlands,Mexico,0,2,,,0,1,,,Castelão,Fortaleza,Brazil,58817,True,True,True
+WC_2014_300186459,0,180,2014,Round of 16,,2014-06-29T20:00:00Z,Costa Rica,Greece,0,1,1,5,0,1,1,3,Arena Pernambuco,Recife,Brazil,41242,True,True,True
+WC_2014_300186462,0,181,2014,Round of 16,,2014-06-30T16:00:00Z,France,Nigeria,0,2,,,0,0,,,Arena BRB Mané Garrincha,Brasília,Brazil,67882,True,True,True
+WC_2014_300186460,0,182,2014,Round of 16,,2014-06-30T20:00:00Z,Germany,Algeria,0,0,2,,0,0,1,,Estadio Beira-Rio,Porto Alegre,Brazil,43063,True,True,True
+WC_2014_300186503,0,183,2014,Round of 16,,2014-07-01T16:00:00Z,Argentina,Switzerland,0,0,1,,0,0,0,,Neo Química Arena,Sao Paulo,Brazil,63255,True,True,True
+WC_2014_300186497,0,184,2014,Round of 16,,2014-07-01T20:00:00Z,Belgium,USA,0,0,2,,0,0,1,,Casa de Apostas Arena Fonte Nova,Salvador,Brazil,51227,True,True,True
+WC_2014_300186485,1,185,2014,Quarter-final,,2014-07-04T16:00:00Z,Germany,France,1,1,,,0,0,,,Estadio do Maracana,Rio de Janeiro,Brazil,74240,True,True,True
+WC_2014_300186461,0,186,2014,Quarter-final,,2014-07-04T20:00:00Z,Brazil,Colombia,1,2,,,0,1,,,Castelão,Fortaleza,Brazil,60342,True,True,True
+WC_2014_300186504,0,187,2014,Quarter-final,,2014-07-05T16:00:00Z,Argentina,Belgium,1,1,,,0,0,,,Arena BRB Mané Garrincha,Brasília,Brazil,68551,True,True,True
+WC_2014_300186488,0,188,2014,Quarter-final,,2014-07-05T20:00:00Z,Netherlands,Costa Rica,0,0,0,4,0,0,0,3,Casa de Apostas Arena Fonte Nova,Salvador,Brazil,51179,True,True,True
+WC_2014_300186474,0,189,2014,Semi-final,,2014-07-08T20:00:00Z,Brazil,Germany,0,1,,,5,7,,,Estadio Mineirão,Belo Horizonte,Brazil,58141,True,True,True
+WC_2014_300186490,1,190,2014,Semi-final,,2014-07-09T20:00:00Z,Argentina,Netherlands,0,0,0,4,0,0,0,2,Neo Química Arena,Sao Paulo,Brazil,63267,True,True,True
+WC_2014_300186502,0,191,2014,Third place,,2014-07-12T20:00:00Z,Brazil,Netherlands,0,0,,,2,3,,,Arena BRB Mané Garrincha,Brasília,Brazil,68034,True,True,True
+WC_2014_300186501,0,192,2014,Final,,2014-07-13T19:00:00Z,Germany,Argentina,0,0,1,,0,0,0,,Estadio do Maracana,Rio de Janeiro,Brazil,74738,True,True,True

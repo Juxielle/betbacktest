@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+FRA_L1_2025,FRA_L1,2025-2026,2025-08-15,2026-05-17,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/fr.1.json

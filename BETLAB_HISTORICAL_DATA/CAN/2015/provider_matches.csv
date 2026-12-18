@@ -1,0 +1,94 @@
+match_id,source,external_id,provider_home,provider_away,provider_date
+CAN_2015_20150117_EQUATORIAL_GUINEA__CONGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152455,Equatorial Guinea,Congo,2015-01-17 16:00:00 UTC
+CAN_2015_20150117_EQUATORIAL_GUINEA__CONGO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,832070,Equatorial Guinea,Congo,2015-01-17
+CAN_2015_20150117_EQUATORIAL_GUINEA__CONGO,https://tipsterarea.com/match/equatorial-guinea-congo-africa-cup-of-nations-group-stage-362788,362788,Equatorial Guinea,Congo,2015-01-17
+CAN_2015_20150117_BURKINA_FASO__GABON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152456,Burkina Faso,Gabon,2015-01-17 19:00:00 UTC
+CAN_2015_20150117_BURKINA_FASO__GABON,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,832071,Burkina Faso,Gabon,2015-01-17
+CAN_2015_20150117_BURKINA_FASO__GABON,https://tipsterarea.com/match/burkina-faso-gabon-africa-cup-of-nations-group-stage-362789,362789,Burkina Faso,Gabon,2015-01-17
+CAN_2015_20150121_EQUATORIAL_GUINEA__BURKINA_FASO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152463,Equatorial Guinea,Burkina Faso,2015-01-21 16:00:00 UTC
+CAN_2015_20150121_EQUATORIAL_GUINEA__BURKINA_FASO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833060,Equatorial Guinea,Burkina Faso,2015-01-21
+CAN_2015_20150121_EQUATORIAL_GUINEA__BURKINA_FASO,https://tipsterarea.com/match/equatorial-guinea-burkina-faso-africa-cup-of-nations-group-stage-362987,362987,Equatorial Guinea,Burkina Faso,2015-01-21
+CAN_2015_20150121_GABON__CONGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152464,Gabon,Congo,2015-01-21 19:00:00 UTC
+CAN_2015_20150121_GABON__CONGO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833061,Gabon,Congo,2015-01-21
+CAN_2015_20150121_GABON__CONGO,https://tipsterarea.com/match/gabon-congo-africa-cup-of-nations-group-stage-362988,362988,Gabon,Congo,2015-01-21
+CAN_2015_20150125_GABON__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152471,Gabon,Equatorial Guinea,2015-01-25 18:00:00 UTC
+CAN_2015_20150125_GABON__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833814,Gabon,Equatorial Guinea,2015-01-25
+CAN_2015_20150125_GABON__EQUATORIAL_GUINEA,https://tipsterarea.com/match/gabon-equatorial-guinea-africa-cup-of-nations-group-stage-363403,363403,Gabon,Equatorial Guinea,2015-01-25
+CAN_2015_20150125_CONGO__BURKINA_FASO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152472,Congo,Burkina Faso,2015-01-25 18:00:00 UTC
+CAN_2015_20150125_CONGO__BURKINA_FASO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833813,Congo,Burkina Faso,2015-01-25
+CAN_2015_20150125_CONGO__BURKINA_FASO,https://tipsterarea.com/match/congo-burkina-faso-africa-cup-of-nations-group-stage-363402,363402,Congo,Burkina Faso,2015-01-25
+CAN_2015_20150118_ZAMBIA__DR_CONGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152457,Zambia,Congo DR,2015-01-18 16:00:00 UTC
+CAN_2015_20150118_ZAMBIA__DR_CONGO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,832481,Zambia,D.R. Congo,2015-01-18
+CAN_2015_20150118_ZAMBIA__DR_CONGO,https://tipsterarea.com/match/zambia-congo-dr-africa-cup-of-nations-group-stage-362796,362796,Zambia,Congo DR,2015-01-18
+CAN_2015_20150118_TUNISIA__CAPE_VERDE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152458,Tunisia,Cape Verde Islands,2015-01-18 19:00:00 UTC
+CAN_2015_20150118_TUNISIA__CAPE_VERDE,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,832482,Tunisia,Cape Verde,2015-01-18
+CAN_2015_20150118_TUNISIA__CAPE_VERDE,https://tipsterarea.com/match/tunisia-cape-verde-africa-cup-of-nations-group-stage-362797,362797,Tunisia,Cape Verde,2015-01-18
+CAN_2015_20150122_ZAMBIA__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152465,Zambia,Tunisia,2015-01-22 16:00:00 UTC
+CAN_2015_20150122_ZAMBIA__TUNISIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833228,Zambia,Tunisia,2015-01-22
+CAN_2015_20150122_ZAMBIA__TUNISIA,https://tipsterarea.com/match/zambia-tunisia-africa-cup-of-nations-group-stage-363023,363023,Zambia,Tunisia,2015-01-22
+CAN_2015_20150122_CAPE_VERDE__DR_CONGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152466,Cape Verde Islands,Congo DR,2015-01-22 19:00:00 UTC
+CAN_2015_20150122_CAPE_VERDE__DR_CONGO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833229,Cape Verde,D.R. Congo,2015-01-22
+CAN_2015_20150122_CAPE_VERDE__DR_CONGO,https://tipsterarea.com/match/cape-verde-congo-dr-africa-cup-of-nations-group-stage-363024,363024,Cape Verde,Congo DR,2015-01-22
+CAN_2015_20150126_CAPE_VERDE__ZAMBIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152473,Cape Verde Islands,Zambia,2015-01-26 18:00:00 UTC
+CAN_2015_20150126_CAPE_VERDE__ZAMBIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,834228,Cape Verde,Zambia,2015-01-26
+CAN_2015_20150126_CAPE_VERDE__ZAMBIA,https://tipsterarea.com/match/cape-verde-zambia-africa-cup-of-nations-group-stage-363475,363475,Cape Verde,Zambia,2015-01-26
+CAN_2015_20150126_DR_CONGO__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152474,Congo DR,Tunisia,2015-01-26 18:00:00 UTC
+CAN_2015_20150126_DR_CONGO__TUNISIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,834229,D.R. Congo,Tunisia,2015-01-26
+CAN_2015_20150126_DR_CONGO__TUNISIA,https://tipsterarea.com/match/congo-dr-tunisia-africa-cup-of-nations-group-stage-363476,363476,Congo DR,Tunisia,2015-01-26
+CAN_2015_20150119_GHANA__SENEGAL,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152459,Ghana,Senegal,2015-01-19 16:00:00 UTC
+CAN_2015_20150119_GHANA__SENEGAL,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,832910,Ghana,Senegal,2015-01-19
+CAN_2015_20150119_GHANA__SENEGAL,https://tipsterarea.com/match/ghana-senegal-africa-cup-of-nations-group-stage-362871,362871,Ghana,Senegal,2015-01-19
+CAN_2015_20150119_ALGERIA__SOUTH_AFRICA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152460,Algeria,South Africa,2015-01-19 19:00:00 UTC
+CAN_2015_20150119_ALGERIA__SOUTH_AFRICA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,832911,Algeria,South Africa,2015-01-19
+CAN_2015_20150119_ALGERIA__SOUTH_AFRICA,https://tipsterarea.com/match/algeria-south-africa-africa-cup-of-nations-group-stage-362872,362872,Algeria,South Africa,2015-01-19
+CAN_2015_20150123_GHANA__ALGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152467,Ghana,Algeria,2015-01-23 16:00:00 UTC
+CAN_2015_20150123_GHANA__ALGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833282,Ghana,Algeria,2015-01-23
+CAN_2015_20150123_GHANA__ALGERIA,https://tipsterarea.com/match/ghana-algeria-africa-cup-of-nations-group-stage-363061,363061,Ghana,Algeria,2015-01-23
+CAN_2015_20150123_SOUTH_AFRICA__SENEGAL,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152468,South Africa,Senegal,2015-01-23 19:00:00 UTC
+CAN_2015_20150123_SOUTH_AFRICA__SENEGAL,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833283,South Africa,Senegal,2015-01-23
+CAN_2015_20150123_SOUTH_AFRICA__SENEGAL,https://tipsterarea.com/match/south-africa-senegal-africa-cup-of-nations-group-stage-363062,363062,South Africa,Senegal,2015-01-23
+CAN_2015_20150127_SOUTH_AFRICA__GHANA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152475,South Africa,Ghana,2015-01-27 18:00:00 UTC
+CAN_2015_20150127_SOUTH_AFRICA__GHANA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,834286,South Africa,Ghana,2015-01-27
+CAN_2015_20150127_SOUTH_AFRICA__GHANA,https://tipsterarea.com/match/south-africa-ghana-africa-cup-of-nations-group-stage-363599,363599,South Africa,Ghana,2015-01-27
+CAN_2015_20150127_SENEGAL__ALGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152476,Senegal,Algeria,2015-01-27 18:00:00 UTC
+CAN_2015_20150127_SENEGAL__ALGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,834285,Senegal,Algeria,2015-01-27
+CAN_2015_20150127_SENEGAL__ALGERIA,https://tipsterarea.com/match/senegal-algeria-africa-cup-of-nations-group-stage-363598,363598,Senegal,Algeria,2015-01-27
+CAN_2015_20150120_IVORY_COAST__GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152461,Ivory Coast,Guinea,2015-01-20 16:00:00 UTC
+CAN_2015_20150120_IVORY_COAST__GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,832965,Ivory Coast,Guinea,2015-01-20
+CAN_2015_20150120_IVORY_COAST__GUINEA,https://tipsterarea.com/match/cote-d-ivoire-guinea-africa-cup-of-nations-group-stage-362946,362946,Cote d'Ivoire,Guinea,2015-01-20
+CAN_2015_20150120_MALI__CAMEROON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152462,Mali,Cameroon,2015-01-20 19:00:00 UTC
+CAN_2015_20150120_MALI__CAMEROON,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,832966,Mali,Cameroon,2015-01-20
+CAN_2015_20150120_MALI__CAMEROON,https://tipsterarea.com/match/mali-cameroon-africa-cup-of-nations-group-stage-362947,362947,Mali,Cameroon,2015-01-20
+CAN_2015_20150124_IVORY_COAST__MALI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152469,Ivory Coast,Mali,2015-01-24 16:00:00 UTC
+CAN_2015_20150124_IVORY_COAST__MALI,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833385,Ivory Coast,Mali,2015-01-24
+CAN_2015_20150124_IVORY_COAST__MALI,https://tipsterarea.com/match/cote-d-ivoire-mali-africa-cup-of-nations-group-stage-363238,363238,Cote d'Ivoire,Mali,2015-01-24
+CAN_2015_20150124_CAMEROON__GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152470,Cameroon,Guinea,2015-01-24 19:00:00 UTC
+CAN_2015_20150124_CAMEROON__GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,833386,Cameroon,Guinea,2015-01-24
+CAN_2015_20150124_CAMEROON__GUINEA,https://tipsterarea.com/match/cameroon-guinea-africa-cup-of-nations-group-stage-363239,363239,Cameroon,Guinea,2015-01-24
+CAN_2015_20150128_CAMEROON__IVORY_COAST,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152477,Cameroon,Ivory Coast,2015-01-28 18:00:00 UTC
+CAN_2015_20150128_CAMEROON__IVORY_COAST,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,834387,Cameroon,Ivory Coast,2015-01-28
+CAN_2015_20150128_CAMEROON__IVORY_COAST,https://tipsterarea.com/match/cameroon-cote-d-ivoire-africa-cup-of-nations-group-stage-363640,363640,Cameroon,Cote d'Ivoire,2015-01-28
+CAN_2015_20150128_GUINEA__MALI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152478,Guinea,Mali,2015-01-28 18:00:00 UTC
+CAN_2015_20150128_GUINEA__MALI,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,834388,Guinea,Mali,2015-01-28
+CAN_2015_20150128_GUINEA__MALI,https://tipsterarea.com/match/guinea-mali-africa-cup-of-nations-group-stage-363641,363641,Guinea,Mali,2015-01-28
+CAN_2015_20150131_CONGO__DR_CONGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152447,Congo,Congo DR,2015-01-31 16:00:00 UTC
+CAN_2015_20150131_CONGO__DR_CONGO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,834739,Congo,D.R. Congo,2015-01-31
+CAN_2015_20150131_CONGO__DR_CONGO,https://tipsterarea.com/match/congo-congo-dr-africa-cup-of-nations-final-stage-364026,364026,Congo,Congo DR,2015-01-31
+CAN_2015_20150131_TUNISIA__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,834740,Tunisia,Equatorial Guinea,2015-01-31
+CAN_2015_20150131_TUNISIA__EQUATORIAL_GUINEA,https://tipsterarea.com/match/tunisia-equatorial-guinea-africa-cup-of-nations-final-stage-364027,364027,Tunisia,Equatorial Guinea,2015-01-31
+CAN_2015_20150201_GHANA__GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152449,Ghana,Guinea,2015-02-01 16:00:00 UTC
+CAN_2015_20150201_GHANA__GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,835224,Ghana,Guinea,2015-02-01
+CAN_2015_20150201_GHANA__GUINEA,https://tipsterarea.com/match/ghana-guinea-africa-cup-of-nations-final-stage-364198,364198,Ghana,Guinea,2015-02-01
+CAN_2015_20150201_IVORY_COAST__ALGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152450,Ivory Coast,Algeria,2015-02-01 19:30:00 UTC
+CAN_2015_20150201_IVORY_COAST__ALGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,835225,Ivory Coast,Algeria,2015-02-01
+CAN_2015_20150201_IVORY_COAST__ALGERIA,https://tipsterarea.com/match/cote-d-ivoire-algeria-africa-cup-of-nations-final-stage-364107,364107,Cote d'Ivoire,Algeria,2015-02-01
+CAN_2015_20150204_DR_CONGO__IVORY_COAST,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152451,Congo DR,Ivory Coast,2015-02-04 19:00:00 UTC
+CAN_2015_20150204_DR_CONGO__IVORY_COAST,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,835785,D.R. Congo,Ivory Coast,2015-02-04
+CAN_2015_20150204_DR_CONGO__IVORY_COAST,https://tipsterarea.com/match/congo-dr-cote-d-ivoire-africa-cup-of-nations-final-stage-364563,364563,Congo DR,Cote d'Ivoire,2015-02-04
+CAN_2015_20150205_GHANA__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152452,Ghana,Equatorial Guinea,2015-02-05 19:00:00 UTC
+CAN_2015_20150205_GHANA__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,835957,Ghana,Equatorial Guinea,2015-02-05
+CAN_2015_20150205_GHANA__EQUATORIAL_GUINEA,https://tipsterarea.com/match/ghana-equatorial-guinea-africa-cup-of-nations-final-stage-364567,364567,Ghana,Equatorial Guinea,2015-02-05
+CAN_2015_20150207_DR_CONGO__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,836189,D.R. Congo,Equatorial Guinea,2015-02-07
+CAN_2015_20150207_DR_CONGO__EQUATORIAL_GUINEA,https://tipsterarea.com/match/congo-dr-equatorial-guinea-africa-cup-of-nations-final-stage-365093,365093,Congo DR,Equatorial Guinea,2015-02-07
+CAN_2015_20150208_IVORY_COAST__GHANA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,836700,Ivory Coast,Ghana,2015-02-08
+CAN_2015_20150208_IVORY_COAST__GHANA,https://tipsterarea.com/match/cote-d-ivoire-ghana-africa-cup-of-nations-final-stage-365094,365094,Cote d'Ivoire,Ghana,2015-02-08

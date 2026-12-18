@@ -1,0 +1,65 @@
+match_id,source,external_id,provider_home,provider_away,provider_date
+CAN_2012_20120121_EQUATORIAL_GUINEA__LIBYA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,569886,Equatorial Guinea,Libya,2012-01-21
+CAN_2012_20120121_EQUATORIAL_GUINEA__LIBYA,https://tipsterarea.com/match/equatorial-guinea-libya-africa-cup-of-nations-227942,227942,Equatorial Guinea,Libya,2012-01-21
+CAN_2012_20120121_SENEGAL__ZAMBIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,569887,Senegal,Zambia,2012-01-21
+CAN_2012_20120121_SENEGAL__ZAMBIA,https://tipsterarea.com/match/senegal-zambia-africa-cup-of-nations-227943,227943,Senegal,Zambia,2012-01-21
+CAN_2012_20120125_LIBYA__ZAMBIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,570854,Libya,Zambia,2012-01-25
+CAN_2012_20120125_LIBYA__ZAMBIA,https://tipsterarea.com/match/libya-zambia-africa-cup-of-nations-228188,228188,Libya,Zambia,2012-01-25
+CAN_2012_20120125_EQUATORIAL_GUINEA__SENEGAL,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,570855,Equatorial Guinea,Senegal,2012-01-25
+CAN_2012_20120125_EQUATORIAL_GUINEA__SENEGAL,https://tipsterarea.com/match/equatorial-guinea-senegal-africa-cup-of-nations-228189,228189,Equatorial Guinea,Senegal,2012-01-25
+CAN_2012_20120129_EQUATORIAL_GUINEA__ZAMBIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,571664,Equatorial Guinea,Zambia,2012-01-29
+CAN_2012_20120129_EQUATORIAL_GUINEA__ZAMBIA,https://tipsterarea.com/match/equatorial-guinea-zambia-africa-cup-of-nations-228547,228547,Equatorial Guinea,Zambia,2012-01-29
+CAN_2012_20120129_LIBYA__SENEGAL,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,571665,Libya,Senegal,2012-01-29
+CAN_2012_20120129_LIBYA__SENEGAL,https://tipsterarea.com/match/libya-senegal-africa-cup-of-nations-228548,228548,Libya,Senegal,2012-01-29
+CAN_2012_20120122_IVORY_COAST__SUDAN,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,570309,Ivory Coast,Sudan,2012-01-22
+CAN_2012_20120122_IVORY_COAST__SUDAN,https://tipsterarea.com/match/cote-d-ivoire-sudan-africa-cup-of-nations-228068,228068,Cote d'Ivoire,Sudan,2012-01-22
+CAN_2012_20120122_BURKINA_FASO__ANGOLA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,570310,Burkina Faso,Angola,2012-01-22
+CAN_2012_20120122_BURKINA_FASO__ANGOLA,https://tipsterarea.com/match/burkina-faso-angola-africa-cup-of-nations-228069,228069,Burkina Faso,Angola,2012-01-22
+CAN_2012_20120126_SUDAN__ANGOLA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,571000,Sudan,Angola,2012-01-26
+CAN_2012_20120126_SUDAN__ANGOLA,https://tipsterarea.com/match/sudan-angola-africa-cup-of-nations-228254,228254,Sudan,Angola,2012-01-26
+CAN_2012_20120126_IVORY_COAST__BURKINA_FASO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,571001,Ivory Coast,Burkina Faso,2012-01-26
+CAN_2012_20120126_IVORY_COAST__BURKINA_FASO,https://tipsterarea.com/match/cote-d-ivoire-burkina-faso-africa-cup-of-nations-228255,228255,Cote d'Ivoire,Burkina Faso,2012-01-26
+CAN_2012_20120130_SUDAN__BURKINA_FASO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572067,Sudan,Burkina Faso,2012-01-30
+CAN_2012_20120130_SUDAN__BURKINA_FASO,https://tipsterarea.com/match/sudan-burkina-faso-africa-cup-of-nations-228702,228702,Sudan,Burkina Faso,2012-01-30
+CAN_2012_20120130_IVORY_COAST__ANGOLA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572066,Ivory Coast,Angola,2012-01-30
+CAN_2012_20120130_IVORY_COAST__ANGOLA,https://tipsterarea.com/match/cote-d-ivoire-angola-africa-cup-of-nations-228701,228701,Cote d'Ivoire,Angola,2012-01-30
+CAN_2012_20120123_GABON__NIGER,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,570693,Gabon,Niger,2012-01-23
+CAN_2012_20120123_GABON__NIGER,https://tipsterarea.com/match/gabon-niger-africa-cup-of-nations-228112,228112,Gabon,Niger,2012-01-23
+CAN_2012_20120123_MOROCCO__TUNISIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,570694,Morocco,Tunisia,2012-01-23
+CAN_2012_20120123_MOROCCO__TUNISIA,https://tipsterarea.com/match/morocco-tunisia-africa-cup-of-nations-228113,228113,Morocco,Tunisia,2012-01-23
+CAN_2012_20120127_NIGER__TUNISIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,571067,Niger,Tunisia,2012-01-27
+CAN_2012_20120127_NIGER__TUNISIA,https://tipsterarea.com/match/niger-tunisia-africa-cup-of-nations-228291,228291,Niger,Tunisia,2012-01-27
+CAN_2012_20120127_GABON__MOROCCO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,571068,Gabon,Morocco,2012-01-27
+CAN_2012_20120127_GABON__MOROCCO,https://tipsterarea.com/match/gabon-morocco-africa-cup-of-nations-228292,228292,Gabon,Morocco,2012-01-27
+CAN_2012_20120131_GABON__TUNISIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572109,Gabon,Tunisia,2012-01-31
+CAN_2012_20120131_GABON__TUNISIA,https://tipsterarea.com/match/gabon-tunisia-africa-cup-of-nations-228742,228742,Gabon,Tunisia,2012-01-31
+CAN_2012_20120131_NIGER__MOROCCO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572110,Niger,Morocco,2012-01-31
+CAN_2012_20120131_NIGER__MOROCCO,https://tipsterarea.com/match/niger-morocco-africa-cup-of-nations-228741,228741,Niger,Morocco,2012-01-31
+CAN_2012_20120124_GHANA__BOTSWANA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,570762,Ghana,Botswana,2012-01-24
+CAN_2012_20120124_GHANA__BOTSWANA,https://tipsterarea.com/match/ghana-botswana-africa-cup-of-nations-228172,228172,Ghana,Botswana,2012-01-24
+CAN_2012_20120124_MALI__GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,570763,Mali,Guinea,2012-01-24
+CAN_2012_20120124_MALI__GUINEA,https://tipsterarea.com/match/mali-guinea-africa-cup-of-nations-228173,228173,Mali,Guinea,2012-01-24
+CAN_2012_20120128_BOTSWANA__GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,571204,Botswana,Guinea,2012-01-28
+CAN_2012_20120128_BOTSWANA__GUINEA,https://tipsterarea.com/match/botswana-guinea-africa-cup-of-nations-228362,228362,Botswana,Guinea,2012-01-28
+CAN_2012_20120128_GHANA__MALI,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,571205,Ghana,Mali,2012-01-28
+CAN_2012_20120128_GHANA__MALI,https://tipsterarea.com/match/ghana-mali-africa-cup-of-nations-228363,228363,Ghana,Mali,2012-01-28
+CAN_2012_20120201_BOTSWANA__MALI,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572213,Botswana,Mali,2012-02-01
+CAN_2012_20120201_BOTSWANA__MALI,https://tipsterarea.com/match/botswana-mali-africa-cup-of-nations-228818,228818,Botswana,Mali,2012-02-01
+CAN_2012_20120201_GHANA__GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572214,Ghana,Guinea,2012-02-01
+CAN_2012_20120201_GHANA__GUINEA,https://tipsterarea.com/match/ghana-guinea-africa-cup-of-nations-228819,228819,Ghana,Guinea,2012-02-01
+CAN_2012_20120204_ZAMBIA__SUDAN,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572564,Zambia,Sudan,2012-02-04
+CAN_2012_20120204_ZAMBIA__SUDAN,https://tipsterarea.com/match/zambia-sudan-africa-cup-of-nations-229169,229169,Zambia,Sudan,2012-02-04
+CAN_2012_20120204_IVORY_COAST__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572565,Ivory Coast,Equatorial Guinea,2012-02-04
+CAN_2012_20120204_IVORY_COAST__EQUATORIAL_GUINEA,https://tipsterarea.com/match/cote-d-ivoire-equatorial-guinea-africa-cup-of-nations-229170,229170,Cote d'Ivoire,Equatorial Guinea,2012-02-04
+CAN_2012_20120205_GABON__MALI,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572873,Gabon,Mali,2012-02-05
+CAN_2012_20120205_GABON__MALI,https://tipsterarea.com/match/gabon-mali-africa-cup-of-nations-229360,229360,Gabon,Mali,2012-02-05
+CAN_2012_20120205_GHANA__TUNISIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,572874,Ghana,Tunisia,2012-02-05
+CAN_2012_20120205_GHANA__TUNISIA,https://tipsterarea.com/match/ghana-tunisia-africa-cup-of-nations-229361,229361,Ghana,Tunisia,2012-02-05
+CAN_2012_20120208_ZAMBIA__GHANA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,573374,Zambia,Ghana,2012-02-08
+CAN_2012_20120208_ZAMBIA__GHANA,https://tipsterarea.com/match/zambia-ghana-africa-cup-of-nations-229507,229507,Zambia,Ghana,2012-02-08
+CAN_2012_20120208_MALI__IVORY_COAST,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,573375,Mali,Ivory Coast,2012-02-08
+CAN_2012_20120208_MALI__IVORY_COAST,https://tipsterarea.com/match/mali-cote-d-ivoire-africa-cup-of-nations-229508,229508,Mali,Cote d'Ivoire,2012-02-08
+CAN_2012_20120211_GHANA__MALI,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,573748,Ghana,Mali,2012-02-11
+CAN_2012_20120211_GHANA__MALI,https://tipsterarea.com/match/ghana-mali-africa-cup-of-nations-229844,229844,Ghana,Mali,2012-02-11
+CAN_2012_20120212_ZAMBIA__IVORY_COAST,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,574079,Zambia,Ivory Coast,2012-02-12
+CAN_2012_20120212_ZAMBIA__IVORY_COAST,https://tipsterarea.com/match/zambia-cote-d-ivoire-africa-cup-of-nations-230027,230027,Zambia,Cote d'Ivoire,2012-02-12

@@ -1,0 +1,3 @@
+match_id,field,original,retained_value,verification_url
+DEU_BL1_2017_DEU_AUGSBURG__DEU_HAMBURG,HT,"[0, 0]","[1, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/de.1.json
+DEU_BL1_2017_DEU_HOFFENHEIM__DEU_FREIBURG,HT,"[1, 0]","[0, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/de.1.json

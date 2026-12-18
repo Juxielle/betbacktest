@@ -1,0 +1,351 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UCL_2014127,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781743,FC Santa Coloma,Banants Yerevan,closing_odds
+UCL_2014130,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782455,Banants Yerevan,FC Santa Coloma,closing_odds
+UCL_2014128,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781806,Lincoln Red Imps,HB Torshavn,closing_odds
+UCL_2014131,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782457,HB Torshavn,Lincoln Red Imps,closing_odds
+UCL_2014129,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,781744,La Fiorita,Levadia,closing_odds
+UCL_2014132,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,782456,Levadia,La Fiorita,closing_odds
+UCL_2014133,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783332,BATE,Skenderbeu,closing_odds
+UCL_2014150,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784438,Skenderbeu,BATE,closing_odds
+UCL_2014134,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783335,FC Santa Coloma,Maccabi Tel Aviv,closing_odds
+UCL_2014151,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784435,Maccabi Tel Aviv,FC Santa Coloma,closing_odds
+UCL_2014135,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783438,Dinamo Tbilisi,Aktobe,closing_odds
+UCL_2014152,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784538,Aktobe,Dinamo Tbilisi,closing_odds
+UCL_2014136,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783334,Zrinjski,Maribor,closing_odds
+UCL_2014153,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784542,Maribor,Zrinjski,closing_odds
+UCL_2014137,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783333,Sheriff Tiraspol,Sutjeska,closing_odds
+UCL_2014154,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784431,Sutjeska,Sheriff Tiraspol,closing_odds
+UCL_2014138,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783340,Sparta Prague,Levadia,closing_odds
+UCL_2014155,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784433,Levadia,Sparta Prague,closing_odds
+UCL_2014139,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783440,Malmo FF,Ventspils,closing_odds
+UCL_2014156,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784540,Ventspils,Malmo FF,closing_odds
+UCL_2014140,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783331,Slovan Bratislava,TNS,closing_odds
+UCL_2014157,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784436,TNS,Slovan Bratislava,closing_odds
+UCL_2014141,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783341,KR Reykjavik,Celtic,closing_odds
+UCL_2014158,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784441,Celtic,KR Reykjavik,closing_odds
+UCL_2014142,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783337,Cliftonville,Debrecen,closing_odds
+UCL_2014159,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784440,Debrecen,Cliftonville,closing_odds
+UCL_2014143,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783339,Partizan,HB Torshavn,closing_odds
+UCL_2014160,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784437,HB Torshavn,Partizan,closing_odds
+UCL_2014144,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783442,Legia,St. Patricks,closing_odds
+UCL_2014161,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784543,St. Patricks,Legia,closing_odds
+UCL_2014145,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783336,Rabotnicki,HJK,closing_odds
+UCL_2014162,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784539,HJK,Rabotnicki,closing_odds
+UCL_2014146,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783338,D. Zagreb,Zalgiris,closing_odds
+UCL_2014163,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784439,Zalgiris,D. Zagreb,closing_odds
+UCL_2014147,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783439,Ludogorets,Dudelange,closing_odds
+UCL_2014164,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784432,Dudelange,Ludogorets,closing_odds
+UCL_2014148,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783330,Valletta,Qarabag,closing_odds
+UCL_2014165,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784434,Qarabag,Valletta,closing_odds
+UCL_2014149,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,783441,Stromsgodset,Steaua Bucuresti,closing_odds
+UCL_2014166,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,784541,Steaua Bucuresti,Stromsgodset,closing_odds
+UCL_2014167,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785863,Qarabag,Salzburg,closing_odds
+UCL_2014182,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787347,Salzburg,Qarabag,closing_odds
+UCL_2014182,https://tipsterarea.com/matches/date-06-08-2014,340690,Red Bull Salzburg,Qarabag Agdam,https://tipsterarea.com/match/red-bull-salzburg-qarabag-agdam-champions-league-qualification-340690
+UCL_2014168,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785754,Debrecen,BATE,closing_odds
+UCL_2014183,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787263,BATE,Debrecen,closing_odds
+UCL_2014169,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785753,Slovan Bratislava,Sheriff Tiraspol,closing_odds
+UCL_2014184,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787343,Sheriff Tiraspol,Slovan Bratislava,closing_odds
+UCL_2014184,https://tipsterarea.com/matches/date-06-08-2014,340685,Sheriff Tiraspol,Slovan Bratislava,https://tipsterarea.com/match/sheriff-tiraspol-slovan-bratislava-champions-league-qualification-340685
+UCL_2014170,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785871,Aalborg,D. Zagreb,closing_odds
+UCL_2014185,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787349,D. Zagreb,Aalborg,closing_odds
+UCL_2014185,https://tipsterarea.com/matches/date-06-08-2014,340692,Dinamo Zagreb,AAB Aalborg,https://tipsterarea.com/match/dinamo-zagreb-aab-aalborg-champions-league-qualification-340692
+UCL_2014171,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785873,Legia,Celtic,closing_odds
+UCL_2014186,https://tipsterarea.com/matches/date-06-08-2014,340691,Celtic,Legia Warszawa,https://tipsterarea.com/match/celtic-legia-warszawa-champions-league-qualification-340691
+UCL_2014172,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785862,Aktobe,Steaua Bucuresti,closing_odds
+UCL_2014187,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787345,Steaua Bucuresti,Aktobe,closing_odds
+UCL_2014187,https://tipsterarea.com/matches/date-06-08-2014,340688,FC FCSB,Aktobe,https://tipsterarea.com/match/fc-fcsb-aktobe-champions-league-qualification-340688
+UCL_2014173,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785872,Maribor,Maccabi Tel Aviv,closing_odds
+UCL_2014188,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787264,Maccabi Tel Aviv,Maribor,closing_odds
+UCL_2014174,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785866,HJK,APOEL,closing_odds
+UCL_2014189,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787341,APOEL,HJK,closing_odds
+UCL_2014189,https://tipsterarea.com/matches/date-06-08-2014,340684,APOEL Nicosia,HJK Helsinki,https://tipsterarea.com/match/apoel-nicosia-hjk-helsinki-champions-league-qualification-340684
+UCL_2014175,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785752,Sparta Prague,Malmo FF,closing_odds
+UCL_2014190,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787342,Malmo FF,Sparta Prague,closing_odds
+UCL_2014190,https://tipsterarea.com/matches/date-06-08-2014,340686,Malmo,Sparta Prague,https://tipsterarea.com/match/malmo-sparta-prague-champions-league-qualification-340686
+UCL_2014176,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785869,Ludogorets,Partizan,closing_odds
+UCL_2014191,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787350,Partizan,Ludogorets,closing_odds
+UCL_2014191,https://tipsterarea.com/matches/date-06-08-2014,340693,Partizan Belgrade,Ludogorets Razgrad,https://tipsterarea.com/match/partizan-belgrade-ludogorets-razgrad-champions-league-qualification-340693
+UCL_2014177,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785864,AEL Limassol,Zenit Petersburg,closing_odds
+UCL_2014192,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787340,Zenit Petersburg,AEL Limassol,closing_odds
+UCL_2014192,https://tipsterarea.com/matches/date-06-08-2014,340683,Zenit Sankt Peterburg,AEL Limassol,https://tipsterarea.com/match/zenit-sankt-peterburg-ael-limassol-champions-league-qualification-340683
+UCL_2014178,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785865,Dnipro,FC Copenhagen,closing_odds
+UCL_2014193,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787346,FC Copenhagen,Dnipro,closing_odds
+UCL_2014193,https://tipsterarea.com/matches/date-06-08-2014,340689,FC Copenhagen,Dnipro Dnipropetrovsk,https://tipsterarea.com/match/fc-copenhagen-dnipro-dnipropetrovsk-champions-league-qualification-340689
+UCL_2014179,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785868,Feyenoord,Besiktas,closing_odds
+UCL_2014194,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787344,Besiktas,Feyenoord,closing_odds
+UCL_2014194,https://tipsterarea.com/matches/date-06-08-2014,340687,Besiktas,Feyenoord,https://tipsterarea.com/match/besiktas-feyenoord-champions-league-qualification-340687
+UCL_2014180,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785867,Grasshoppers,Lille,closing_odds
+UCL_2014195,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787266,Lille,Grasshoppers,closing_odds
+UCL_2014181,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,785870,St. Liege,Panathinaikos,closing_odds
+UCL_2014196,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,787265,Panathinaikos,St. Liege,closing_odds
+UCL_2014197,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791904,Maribor,Celtic,closing_odds
+UCL_2014207,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794123,Celtic,Maribor,closing_odds
+UCL_2014198,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791768,Salzburg,Malmo FF,closing_odds
+UCL_2014208,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794295,Malmo FF,Salzburg,closing_odds
+UCL_2014199,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791902,Aalborg,APOEL,closing_odds
+UCL_2014209,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794121,APOEL,Aalborg,closing_odds
+UCL_2014200,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791769,Steaua Bucuresti,Ludogorets,closing_odds
+UCL_2014210,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794294,Ludogorets,Steaua Bucuresti,closing_odds
+UCL_2014201,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791905,Slovan Bratislava,BATE,closing_odds
+UCL_2014211,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794122,BATE,Slovan Bratislava,closing_odds
+UCL_2014202,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791765,Besiktas,Arsenal,closing_odds
+UCL_2014212,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794291,Arsenal,Besiktas,closing_odds
+UCL_2014203,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791906,St. Liege,Zenit Petersburg,closing_odds
+UCL_2014213,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794120,Zenit Petersburg,St. Liege,closing_odds
+UCL_2014204,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791766,FC Copenhagen,Bayer Leverkusen,closing_odds
+UCL_2014214,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794293,Bayer Leverkusen,FC Copenhagen,closing_odds
+UCL_2014205,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791903,Lille,FC Porto,closing_odds
+UCL_2014215,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794124,FC Porto,Lille,closing_odds
+UCL_2014206,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,791767,Napoli,Ath Bilbao,closing_odds
+UCL_2014216,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,794292,Ath Bilbao,Napoli,closing_odds
+UCL_2014315,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18195,Olympiacos gr,Atlético Madrid,https://fbref.com/en/matches/8b190a93/Olympiacos-Atletico-Madrid-September-16-2014-Champions-League
+UCL_2014315,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801047,Olympiakos Piraeus,Atl. Madrid,closing_odds
+UCL_2014316,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18191,Juventus,Malmö se,https://fbref.com/en/matches/976d359b/Juventus-Malmo-September-16-2014-Champions-League
+UCL_2014316,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801044,Juventus,Malmo FF,closing_odds
+UCL_2014323,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18218,Malmö se,Olympiacos gr,https://fbref.com/en/matches/38b901c6/Malmo-Olympiacos-October-1-2014-Champions-League
+UCL_2014323,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806545,Malmo FF,Olympiakos Piraeus,closing_odds
+UCL_2014324,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18215,Atlético Madrid,Juventus,https://fbref.com/en/matches/779d26b9/Atletico-Madrid-Juventus-October-1-2014-Champions-League
+UCL_2014324,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806541,Atl. Madrid,Juventus,closing_odds
+UCL_2014339,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18230,Atlético Madrid,Malmö se,https://fbref.com/en/matches/6f582e97/Atletico-Madrid-Malmo-October-22-2014-Champions-League
+UCL_2014339,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813211,Atl. Madrid,Malmo FF,closing_odds
+UCL_2014340,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18235,Olympiacos gr,Juventus,https://fbref.com/en/matches/15a5cf35/Olympiacos-Juventus-October-22-2014-Champions-League
+UCL_2014340,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813217,Olympiakos Piraeus,Juventus,closing_odds
+UCL_2014363,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18242,Malmö se,Atlético Madrid,https://fbref.com/en/matches/a39cf39b/Malmo-Atletico-Madrid-November-4-2014-Champions-League
+UCL_2014363,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,817978,Malmo FF,Atl. Madrid,closing_odds
+UCL_2014364,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18241,Juventus,Olympiacos gr,https://fbref.com/en/matches/a5308b2d/Juventus-Olympiacos-November-4-2014-Champions-League
+UCL_2014364,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,817977,Juventus,Olympiakos Piraeus,closing_odds
+UCL_2014371,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18263,Atlético Madrid,Olympiacos gr,https://fbref.com/en/matches/879eb7fd/Atletico-Madrid-Olympiacos-November-26-2014-Champions-League
+UCL_2014371,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823500,Atl. Madrid,Olympiakos Piraeus,closing_odds
+UCL_2014372,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18266,Malmö se,Juventus,https://fbref.com/en/matches/73616f51/Malmo-Juventus-November-26-2014-Champions-League
+UCL_2014372,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823504,Malmo FF,Juventus,closing_odds
+UCL_2014395,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18275,Olympiacos gr,Malmö se,https://fbref.com/en/matches/1922b1c2/Olympiacos-Malmo-December-9-2014-Champions-League
+UCL_2014395,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826876,Olympiakos Piraeus,Malmo FF,closing_odds
+UCL_2014396,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18271,Juventus,Atlético Madrid,https://fbref.com/en/matches/451627fd/Juventus-Atletico-Madrid-December-9-2014-Champions-League
+UCL_2014396,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826873,Juventus,Atl. Madrid,closing_odds
+UCL_2014317,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18189,Liverpool,Ludogorets bg,https://fbref.com/en/matches/50260c5c/Liverpool-Ludogorets-Razgrad-September-16-2014-Champions-League
+UCL_2014317,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801045,Liverpool,Ludogorets,closing_odds
+UCL_2014318,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18193,Real Madrid,Basel ch,https://fbref.com/en/matches/8045ae98/Real-Madrid-Basel-September-16-2014-Champions-League
+UCL_2014318,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801048,Real Madrid,Basel,closing_odds
+UCL_2014325,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18216,Basel ch,Liverpool,https://fbref.com/en/matches/8100dad4/Basel-Liverpool-October-1-2014-Champions-League
+UCL_2014325,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806542,Basel,Liverpool,closing_odds
+UCL_2014326,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18219,Ludogorets bg,Real Madrid,https://fbref.com/en/matches/c861f243/Ludogorets-Razgrad-Real-Madrid-October-1-2014-Champions-League
+UCL_2014326,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806544,Ludogorets,Real Madrid,closing_odds
+UCL_2014341,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18234,Ludogorets bg,Basel ch,https://fbref.com/en/matches/60bd87ec/Ludogorets-Razgrad-Basel-October-22-2014-Champions-League
+UCL_2014341,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813215,Ludogorets,Basel,closing_odds
+UCL_2014342,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18228,Liverpool,Real Madrid,https://fbref.com/en/matches/c091954e/Liverpool-Real-Madrid-October-22-2014-Champions-League
+UCL_2014342,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813214,Liverpool,Real Madrid,closing_odds
+UCL_2014365,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18239,Basel ch,Ludogorets bg,https://fbref.com/en/matches/7e335a54/Basel-Ludogorets-Razgrad-November-4-2014-Champions-League
+UCL_2014365,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,817974,Basel,Ludogorets,closing_odds
+UCL_2014366,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18243,Real Madrid,Liverpool,https://fbref.com/en/matches/a2433148/Real-Madrid-Liverpool-November-4-2014-Champions-League
+UCL_2014366,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,817979,Real Madrid,Liverpool,closing_odds
+UCL_2014373,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18267,Ludogorets bg,Liverpool,https://fbref.com/en/matches/76d71646/Ludogorets-Razgrad-Liverpool-November-26-2014-Champions-League
+UCL_2014373,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823503,Ludogorets,Liverpool,closing_odds
+UCL_2014374,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18264,Basel ch,Real Madrid,https://fbref.com/en/matches/b2fa3b90/Basel-Real-Madrid-November-26-2014-Champions-League
+UCL_2014374,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823501,Basel,Real Madrid,closing_odds
+UCL_2014397,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18269,Liverpool,Basel ch,https://fbref.com/en/matches/7c38ecf9/Liverpool-Basel-December-9-2014-Champions-League
+UCL_2014397,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826874,Liverpool,Basel,closing_odds
+UCL_2014398,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18273,Real Madrid,Ludogorets bg,https://fbref.com/en/matches/d1c8f67d/Real-Madrid-Ludogorets-Razgrad-December-9-2014-Champions-League
+UCL_2014398,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826877,Real Madrid,Ludogorets,closing_odds
+UCL_2014319,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18192,Monaco,Leverkusen,https://fbref.com/en/matches/7a289c66/Monaco-Bayer-Leverkusen-September-16-2014-Champions-League
+UCL_2014319,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801046,Monaco,Bayer Leverkusen,closing_odds
+UCL_2014320,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18188,Benfica pt,Zenit ru,https://fbref.com/en/matches/3fc09886/Benfica-Zenit-September-16-2014-Champions-League
+UCL_2014320,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801041,Benfica,Zenit Petersburg,closing_odds
+UCL_2014327,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18213,Zenit ru,Monaco,https://fbref.com/en/matches/963f197e/Zenit-Monaco-October-1-2014-Champions-League
+UCL_2014327,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806538,Zenit Petersburg,Monaco,closing_odds
+UCL_2014328,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18217,Leverkusen,Benfica pt,https://fbref.com/en/matches/2336b445/Bayer-Leverkusen-Benfica-October-1-2014-Champions-League
+UCL_2014328,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806543,Bayer Leverkusen,Benfica,closing_odds
+UCL_2014343,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18231,Leverkusen,Zenit ru,https://fbref.com/en/matches/e7c46c48/Bayer-Leverkusen-Zenit-October-22-2014-Champions-League
+UCL_2014343,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813212,Bayer Leverkusen,Zenit Petersburg,closing_odds
+UCL_2014344,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18232,Monaco,Benfica pt,https://fbref.com/en/matches/4193389c/Monaco-Benfica-October-22-2014-Champions-League
+UCL_2014344,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813216,Monaco,Benfica,closing_odds
+UCL_2014367,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18238,Zenit ru,Leverkusen,https://fbref.com/en/matches/10064ab0/Zenit-Bayer-Leverkusen-November-4-2014-Champions-League
+UCL_2014367,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,817972,Zenit Petersburg,Bayer Leverkusen,closing_odds
+UCL_2014368,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18237,Benfica pt,Monaco,https://fbref.com/en/matches/bcb83933/Benfica-Monaco-November-4-2014-Champions-League
+UCL_2014368,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,817975,Benfica,Monaco,closing_odds
+UCL_2014376,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18261,Zenit ru,Benfica pt,https://fbref.com/en/matches/a22d709e/Zenit-Benfica-November-26-2014-Champions-League
+UCL_2014376,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823497,Zenit Petersburg,Benfica,closing_odds
+UCL_2014375,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18265,Leverkusen,Monaco,https://fbref.com/en/matches/32f2604e/Bayer-Leverkusen-Monaco-November-26-2014-Champions-League
+UCL_2014375,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823502,Bayer Leverkusen,Monaco,closing_odds
+UCL_2014399,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18272,Monaco,Zenit ru,https://fbref.com/en/matches/d404f224/Monaco-Zenit-December-9-2014-Champions-League
+UCL_2014399,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826875,Monaco,Zenit Petersburg,closing_odds
+UCL_2014400,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18268,Benfica pt,Leverkusen,https://fbref.com/en/matches/b78b2954/Benfica-Bayer-Leverkusen-December-9-2014-Champions-League
+UCL_2014400,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826870,Benfica,Bayer Leverkusen,closing_odds
+UCL_2014321,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18194,Galatasaray tr,Anderlecht be,https://fbref.com/en/matches/77bfcb5f/Galatasaray-Anderlecht-September-16-2014-Champions-League
+UCL_2014321,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801043,Galatasaray,Anderlecht,closing_odds
+UCL_2014322,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18190,Dortmund,Arsenal,https://fbref.com/en/matches/3a0bf257/Dortmund-Arsenal-September-16-2014-Champions-League
+UCL_2014322,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801042,Dortmund,Arsenal,closing_odds
+UCL_2014329,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18212,Arsenal,Galatasaray tr,https://fbref.com/en/matches/4d889883/Arsenal-Galatasaray-October-1-2014-Champions-League
+UCL_2014329,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806540,Arsenal,Galatasaray,closing_odds
+UCL_2014330,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18214,Anderlecht be,Dortmund,https://fbref.com/en/matches/e6e21f00/Anderlecht-Dortmund-October-1-2014-Champions-League
+UCL_2014330,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806539,Anderlecht,Dortmund,closing_odds
+UCL_2014345,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18229,Anderlecht be,Arsenal,https://fbref.com/en/matches/f7e2072a/Anderlecht-Arsenal-October-22-2014-Champions-League
+UCL_2014345,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813210,Anderlecht,Arsenal,closing_odds
+UCL_2014346,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18233,Galatasaray tr,Dortmund,https://fbref.com/en/matches/ceaef719/Galatasaray-Dortmund-October-22-2014-Champions-League
+UCL_2014346,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813213,Galatasaray,Dortmund,closing_odds
+UCL_2014369,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18236,Arsenal,Anderlecht be,https://fbref.com/en/matches/6bdcd873/Arsenal-Anderlecht-November-4-2014-Champions-League
+UCL_2014369,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,817973,Arsenal,Anderlecht,closing_odds
+UCL_2014370,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18240,Dortmund,Galatasaray tr,https://fbref.com/en/matches/1eed4c73/Dortmund-Galatasaray-November-4-2014-Champions-League
+UCL_2014370,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,817976,Dortmund,Galatasaray,closing_odds
+UCL_2014377,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18262,Anderlecht be,Galatasaray tr,https://fbref.com/en/matches/b41268d6/Anderlecht-Galatasaray-November-26-2014-Champions-League
+UCL_2014377,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823498,Anderlecht,Galatasaray,closing_odds
+UCL_2014378,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18260,Arsenal,Dortmund,https://fbref.com/en/matches/dab6e32b/Arsenal-Dortmund-November-26-2014-Champions-League
+UCL_2014378,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823499,Arsenal,Dortmund,closing_odds
+UCL_2014401,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18274,Galatasaray tr,Arsenal,https://fbref.com/en/matches/97c9f759/Galatasaray-Arsenal-December-9-2014-Champions-League
+UCL_2014401,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826872,Galatasaray,Arsenal,closing_odds
+UCL_2014402,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18270,Dortmund,Anderlecht be,https://fbref.com/en/matches/6ee1a38b/Dortmund-Anderlecht-December-9-2014-Champions-League
+UCL_2014402,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826871,Dortmund,Anderlecht,closing_odds
+UCL_2014307,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18203,Roma,CSKA Moscow ru,https://fbref.com/en/matches/0ff82520/Roma-CSKA-Moscow-September-17-2014-Champions-League
+UCL_2014307,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801175,AS Roma,CSKA Moscow,closing_odds
+UCL_2014308,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18201,Bayern Munich,Manchester City,https://fbref.com/en/matches/fb2b4472/Bayern-Munich-Manchester-City-September-17-2014-Champions-League
+UCL_2014308,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801178,Bayern Munich,Manchester City,closing_odds
+UCL_2014332,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18206,CSKA Moscow ru,Bayern Munich,https://fbref.com/en/matches/aabe2dd3/CSKA-Moscow-Bayern-Munich-September-30-2014-Champions-League
+UCL_2014332,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806385,CSKA Moscow,Bayern Munich,closing_odds
+UCL_2014331,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18204,Manchester City,Roma,https://fbref.com/en/matches/a4e6c21a/Manchester-City-Roma-September-30-2014-Champions-League
+UCL_2014331,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806388,Manchester City,AS Roma,closing_odds
+UCL_2014347,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18222,CSKA Moscow ru,Manchester City,https://fbref.com/en/matches/c2752ef3/CSKA-Moscow-Manchester-City-October-21-2014-Champions-League
+UCL_2014347,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813099,CSKA Moscow,Manchester City,closing_odds
+UCL_2014348,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18224,Roma,Bayern Munich,https://fbref.com/en/matches/5ee7715c/Roma-Bayern-Munich-October-21-2014-Champions-League
+UCL_2014348,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813101,AS Roma,Bayern Munich,closing_odds
+UCL_2014355,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18244,Manchester City,CSKA Moscow ru,https://fbref.com/en/matches/e45c07a1/Manchester-City-CSKA-Moscow-November-5-2014-Champions-League
+UCL_2014355,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818081,Manchester City,CSKA Moscow,closing_odds
+UCL_2014356,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18248,Bayern Munich,Roma,https://fbref.com/en/matches/b507f277/Bayern-Munich-Roma-November-5-2014-Champions-League
+UCL_2014356,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818080,Bayern Munich,AS Roma,closing_odds
+UCL_2014379,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18255,CSKA Moscow ru,Roma,https://fbref.com/en/matches/e2638a41/CSKA-Moscow-Roma-November-25-2014-Champions-League
+UCL_2014379,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823411,CSKA Moscow,AS Roma,closing_odds
+UCL_2014380,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18252,Manchester City,Bayern Munich,https://fbref.com/en/matches/d0433243/Manchester-City-Bayern-Munich-November-25-2014-Champions-League
+UCL_2014380,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823413,Manchester City,Bayern Munich,closing_odds
+UCL_2014387,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18283,Roma,Manchester City,https://fbref.com/en/matches/7ce8a33a/Roma-Manchester-City-December-10-2014-Champions-League
+UCL_2014387,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826948,AS Roma,Manchester City,closing_odds
+UCL_2014388,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18281,Bayern Munich,CSKA Moscow ru,https://fbref.com/en/matches/184c65fc/Bayern-Munich-CSKA-Moscow-December-10-2014-Champions-League
+UCL_2014388,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826951,Bayern Munich,CSKA Moscow,closing_odds
+UCL_2014309,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18200,Barcelona,APOEL FC cy,https://fbref.com/en/matches/48c78545/Barcelona-APOEL-FC-September-17-2014-Champions-League
+UCL_2014309,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801177,Barcelona,APOEL,closing_odds
+UCL_2014310,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18198,Ajax nl,Paris S-G,https://fbref.com/en/matches/878aa89c/Ajax-Paris-Saint-Germain-September-17-2014-Champions-League
+UCL_2014310,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801174,Ajax,Paris SG,closing_odds
+UCL_2014333,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18207,Paris S-G,Barcelona,https://fbref.com/en/matches/d911c6f1/Paris-Saint-Germain-Barcelona-September-30-2014-Champions-League
+UCL_2014333,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806389,Paris SG,Barcelona,closing_odds
+UCL_2014334,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18209,APOEL FC cy,Ajax nl,https://fbref.com/en/matches/e8ecdc7b/APOEL-FC-Ajax-September-30-2014-Champions-League
+UCL_2014334,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806386,APOEL,Ajax,closing_odds
+UCL_2014349,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18226,APOEL FC cy,Paris S-G,https://fbref.com/en/matches/6b2f4749/APOEL-FC-Paris-Saint-Germain-October-21-2014-Champions-League
+UCL_2014349,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813100,APOEL,Paris SG,closing_odds
+UCL_2014350,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18223,Barcelona,Ajax nl,https://fbref.com/en/matches/babfbded/Barcelona-Ajax-October-21-2014-Champions-League
+UCL_2014350,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813102,Barcelona,Ajax,closing_odds
+UCL_2014357,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18250,Paris S-G,APOEL FC cy,https://fbref.com/en/matches/940a0cd8/Paris-Saint-Germain-APOEL-FC-November-5-2014-Champions-League
+UCL_2014357,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818083,Paris SG,APOEL,closing_odds
+UCL_2014358,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18246,Ajax nl,Barcelona,https://fbref.com/en/matches/e3ce3955/Ajax-Barcelona-November-5-2014-Champions-League
+UCL_2014358,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818078,Ajax,Barcelona,closing_odds
+UCL_2014381,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18258,APOEL FC cy,Barcelona,https://fbref.com/en/matches/6cb28c8e/APOEL-FC-Barcelona-November-25-2014-Champions-League
+UCL_2014381,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823412,APOEL,Barcelona,closing_odds
+UCL_2014382,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18256,Paris S-G,Ajax nl,https://fbref.com/en/matches/6eb6795b/Paris-Saint-Germain-Ajax-November-25-2014-Champions-League
+UCL_2014382,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823414,Paris SG,Ajax,closing_odds
+UCL_2014389,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18280,Barcelona,Paris S-G,https://fbref.com/en/matches/44e53f28/Barcelona-Paris-Saint-Germain-December-10-2014-Champions-League
+UCL_2014389,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826950,Barcelona,Paris SG,closing_odds
+UCL_2014390,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18278,Ajax nl,APOEL FC cy,https://fbref.com/en/matches/bf6729f5/Ajax-APOEL-FC-December-10-2014-Champions-League
+UCL_2014390,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826947,Ajax,APOEL,closing_odds
+UCL_2014311,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18196,Chelsea,Schalke 04,https://fbref.com/en/matches/c6f02eef/Chelsea-Schalke-04-September-17-2014-Champions-League
+UCL_2014311,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801179,Chelsea,Schalke,closing_odds
+UCL_2014312,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18202,NK Maribor si,Sporting CP pt,https://fbref.com/en/matches/d3bc5a4f/NK-Maribor-Sporting-CP-September-17-2014-Champions-League
+UCL_2014312,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801181,Maribor,Sporting,closing_odds
+UCL_2014335,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18205,Sporting CP pt,Chelsea,https://fbref.com/en/matches/20044e56/Sporting-CP-Chelsea-September-30-2014-Champions-League
+UCL_2014335,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806392,Sporting,Chelsea,closing_odds
+UCL_2014336,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18208,Schalke 04,NK Maribor si,https://fbref.com/en/matches/b39f8fa2/Schalke-04-NK-Maribor-September-30-2014-Champions-League
+UCL_2014336,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806390,Schalke,Maribor,closing_odds
+UCL_2014351,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18225,Schalke 04,Sporting CP pt,https://fbref.com/en/matches/a264192d/Schalke-04-Sporting-CP-October-21-2014-Champions-League
+UCL_2014351,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813106,Schalke,Sporting,closing_odds
+UCL_2014352,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18220,Chelsea,NK Maribor si,https://fbref.com/en/matches/295ad7d1/Chelsea-NK-Maribor-October-21-2014-Champions-League
+UCL_2014352,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813104,Chelsea,Maribor,closing_odds
+UCL_2014359,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18245,Sporting CP pt,Schalke 04,https://fbref.com/en/matches/d4e4f41d/Sporting-CP-Schalke-04-November-5-2014-Champions-League
+UCL_2014359,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818085,Sporting,Schalke,closing_odds
+UCL_2014360,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18249,NK Maribor si,Chelsea,https://fbref.com/en/matches/cd661b0b/NK-Maribor-Chelsea-November-5-2014-Champions-League
+UCL_2014360,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818082,Maribor,Chelsea,closing_odds
+UCL_2014383,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18257,Schalke 04,Chelsea,https://fbref.com/en/matches/3ed64e44/Schalke-04-Chelsea-November-25-2014-Champions-League
+UCL_2014383,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823415,Schalke,Chelsea,closing_odds
+UCL_2014384,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18253,Sporting CP pt,NK Maribor si,https://fbref.com/en/matches/f9603c5f/Sporting-CP-NK-Maribor-November-25-2014-Champions-League
+UCL_2014384,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823417,Sporting,Maribor,closing_odds
+UCL_2014391,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18276,Chelsea,Sporting CP pt,https://fbref.com/en/matches/40797cd7/Chelsea-Sporting-CP-December-10-2014-Champions-League
+UCL_2014391,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826952,Chelsea,Sporting,closing_odds
+UCL_2014392,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18282,NK Maribor si,Schalke 04,https://fbref.com/en/matches/636b988a/NK-Maribor-Schalke-04-December-10-2014-Champions-League
+UCL_2014392,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826954,Maribor,Schalke,closing_odds
+UCL_2014313,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18197,Porto pt,BATE Borisov by,https://fbref.com/en/matches/f54140b1/Porto-BATE-Borisov-September-17-2014-Champions-League
+UCL_2014313,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801180,FC Porto,BATE,closing_odds
+UCL_2014314,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18199,Athletic Club,Shakhtar ua,https://fbref.com/en/matches/df483983/Athletic-Club-Shakhtar-Donetsk-September-17-2014-Champions-League
+UCL_2014314,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,801176,Ath Bilbao,Shakhtar,closing_odds
+UCL_2014337,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18211,Shakhtar ua,Porto pt,https://fbref.com/en/matches/68c06823/Shakhtar-Donetsk-Porto-September-30-2014-Champions-League
+UCL_2014337,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806391,Shakhtar,FC Porto,closing_odds
+UCL_2014338,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18210,BATE Borisov by,Athletic Club,https://fbref.com/en/matches/fe71b442/BATE-Borisov-Athletic-Club-September-30-2014-Champions-League
+UCL_2014338,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,806387,BATE,Ath Bilbao,closing_odds
+UCL_2014353,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18227,BATE Borisov by,Shakhtar ua,https://fbref.com/en/matches/a5532e47/BATE-Borisov-Shakhtar-Donetsk-October-21-2014-Champions-League
+UCL_2014353,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813103,BATE,Shakhtar,closing_odds
+UCL_2014354,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18221,Porto pt,Athletic Club,https://fbref.com/en/matches/b7749ad8/Porto-Athletic-Club-October-21-2014-Champions-League
+UCL_2014354,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,813105,FC Porto,Ath Bilbao,closing_odds
+UCL_2014361,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18251,Shakhtar ua,BATE Borisov by,https://fbref.com/en/matches/187dffad/Shakhtar-Donetsk-BATE-Borisov-November-5-2014-Champions-League
+UCL_2014361,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818084,Shakhtar,BATE,closing_odds
+UCL_2014362,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18247,Athletic Club,Porto pt,https://fbref.com/en/matches/62d71c6c/Athletic-Club-Porto-November-5-2014-Champions-League
+UCL_2014362,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,818079,Ath Bilbao,FC Porto,closing_odds
+UCL_2014385,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18254,BATE Borisov by,Porto pt,https://fbref.com/en/matches/43f847b5/BATE-Borisov-Porto-November-25-2014-Champions-League
+UCL_2014385,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823410,BATE,FC Porto,closing_odds
+UCL_2014386,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18259,Shakhtar ua,Athletic Club,https://fbref.com/en/matches/92d37f59/Shakhtar-Donetsk-Athletic-Club-November-25-2014-Champions-League
+UCL_2014386,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,823416,Shakhtar,Ath Bilbao,closing_odds
+UCL_2014393,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18277,Porto pt,Shakhtar ua,https://fbref.com/en/matches/cba6039f/Porto-Shakhtar-Donetsk-December-10-2014-Champions-League
+UCL_2014393,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826953,FC Porto,Shakhtar,closing_odds
+UCL_2014394,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18279,Athletic Club,BATE Borisov by,https://fbref.com/en/matches/b401f30c/Athletic-Club-BATE-Borisov-December-10-2014-Champions-League
+UCL_2014394,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,826949,Ath Bilbao,BATE,closing_odds
+UCL_2014403,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18292,Paris S-G,Chelsea,https://fbref.com/en/matches/92f02d19/Paris-Saint-Germain-Chelsea-February-17-2015-Champions-League
+UCL_2014403,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839028,Paris SG,Chelsea,closing_odds
+UCL_2014413,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18304,Chelsea,Paris S-G,https://fbref.com/en/matches/c8301a0a/Chelsea-Paris-Saint-Germain-March-11-2015-Champions-League
+UCL_2014413,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845374,Chelsea,Paris SG,closing_odds
+UCL_2014404,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18294,Manchester City,Barcelona,https://fbref.com/en/matches/c04b5aba/Manchester-City-Barcelona-February-24-2015-Champions-League
+UCL_2014404,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,840946,Manchester City,Barcelona,closing_odds
+UCL_2014414,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18306,Barcelona,Manchester City,https://fbref.com/en/matches/061cc7ed/Barcelona-Manchester-City-March-18-2015-Champions-League
+UCL_2014414,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,847834,Barcelona,Manchester City,closing_odds
+UCL_2014407,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18303,Leverkusen,Atlético Madrid,https://fbref.com/en/matches/97a12604/Bayer-Leverkusen-Atletico-Madrid-February-25-2015-Champions-League
+UCL_2014407,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841032,Bayer Leverkusen,Atl. Madrid,closing_odds
+UCL_2014417,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,847678,Atl. Madrid,Bayer Leverkusen,closing_odds
+UCL_2014408,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18295,Juventus,Dortmund,https://fbref.com/en/matches/7def7f40/Juventus-Dortmund-February-24-2015-Champions-League
+UCL_2014408,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,840945,Juventus,Dortmund,closing_odds
+UCL_2014418,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18307,Dortmund,Juventus,https://fbref.com/en/matches/4c993c0d/Dortmund-Juventus-March-18-2015-Champions-League
+UCL_2014418,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,847835,Dortmund,Juventus,closing_odds
+UCL_2014409,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18301,Schalke 04,Real Madrid,https://fbref.com/en/matches/e2c8e9dd/Schalke-04-Real-Madrid-February-18-2015-Champions-League
+UCL_2014409,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839132,Schalke,Real Madrid,closing_odds
+UCL_2014415,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18297,Real Madrid,Schalke 04,https://fbref.com/en/matches/a3278079/Real-Madrid-Schalke-04-March-10-2015-Champions-League
+UCL_2014415,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845269,Real Madrid,Schalke,closing_odds
+UCL_2014410,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18293,Shakhtar ua,Bayern Munich,https://fbref.com/en/matches/c28f1b7f/Shakhtar-Donetsk-Bayern-Munich-February-17-2015-Champions-League
+UCL_2014410,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839029,Shakhtar,Bayern Munich,closing_odds
+UCL_2014416,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18305,Bayern Munich,Shakhtar ua,https://fbref.com/en/matches/181cfe0e/Bayern-Munich-Shakhtar-Donetsk-March-11-2015-Champions-League
+UCL_2014416,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845373,Bayern Munich,Shakhtar,closing_odds
+UCL_2014405,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18302,Arsenal,Monaco,https://fbref.com/en/matches/1b45b91b/Arsenal-Monaco-February-25-2015-Champions-League
+UCL_2014405,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,841031,Arsenal,Monaco,closing_odds
+UCL_2014411,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18299,Monaco,Arsenal,https://fbref.com/en/matches/604a18b8/Monaco-Arsenal-March-17-2015-Champions-League
+UCL_2014411,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,847679,Monaco,Arsenal,closing_odds
+UCL_2014406,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18300,Basel ch,Porto pt,https://fbref.com/en/matches/deeb593a/Basel-Porto-February-18-2015-Champions-League
+UCL_2014406,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,839131,Basel,FC Porto,closing_odds
+UCL_2014412,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18296,Porto pt,Basel ch,https://fbref.com/en/matches/0a62a31f/Porto-Basel-March-10-2015-Champions-League
+UCL_2014412,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,845268,FC Porto,Basel,closing_odds
+UCL_2014419,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18289,Paris S-G,Barcelona,https://fbref.com/en/matches/28d52ca8/Paris-Saint-Germain-Barcelona-April-15-2015-Champions-League
+UCL_2014419,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,857074,Paris SG,Barcelona,closing_odds
+UCL_2014425,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18286,Barcelona,Paris S-G,https://fbref.com/en/matches/05882dd8/Barcelona-Paris-Saint-Germain-April-21-2015-Champions-League
+UCL_2014425,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,859543,Barcelona,Paris SG,closing_odds
+UCL_2014420,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18284,Atlético Madrid,Real Madrid,https://fbref.com/en/matches/0227ab0b/El-Derbi-Madrileno-Atletico-Madrid-Real-Madrid-April-14-2015-Champions-League
+UCL_2014420,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,856941,Atl. Madrid,Real Madrid,closing_odds
+UCL_2014426,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18291,Real Madrid,Atlético Madrid,https://fbref.com/en/matches/a37e0123/El-Derbi-Madrileno-Real-Madrid-Atletico-Madrid-April-22-2015-Champions-League
+UCL_2014426,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,859670,Real Madrid,Atl. Madrid,closing_odds
+UCL_2014421,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18288,Porto pt,Bayern Munich,https://fbref.com/en/matches/7445e40d/Porto-Bayern-Munich-April-15-2015-Champions-League
+UCL_2014421,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,857073,FC Porto,Bayern Munich,closing_odds
+UCL_2014423,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18287,Bayern Munich,Porto pt,https://fbref.com/en/matches/7b39c578/Bayern-Munich-Porto-April-21-2015-Champions-League
+UCL_2014423,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,859544,Bayern Munich,FC Porto,closing_odds
+UCL_2014422,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18285,Juventus,Monaco,https://fbref.com/en/matches/fb87dc35/Juventus-Monaco-April-14-2015-Champions-League
+UCL_2014422,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,856942,Juventus,Monaco,closing_odds
+UCL_2014424,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18290,Monaco,Juventus,https://fbref.com/en/matches/bb13464c/Monaco-Juventus-April-22-2015-Champions-League
+UCL_2014424,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,859669,Monaco,Juventus,closing_odds
+UCL_2014428,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18310,Barcelona,Bayern Munich,https://fbref.com/en/matches/4897e3d6/Barcelona-Bayern-Munich-May-6-2015-Champions-League
+UCL_2014428,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,864778,Barcelona,Bayern Munich,closing_odds
+UCL_2014429,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18309,Bayern Munich,Barcelona,https://fbref.com/en/matches/a3c30d27/Bayern-Munich-Barcelona-May-12-2015-Champions-League
+UCL_2014429,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,867027,Bayern Munich,Barcelona,closing_odds
+UCL_2014427,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18308,Juventus,Real Madrid,https://fbref.com/en/matches/8d926545/Juventus-Real-Madrid-May-5-2015-Champions-League
+UCL_2014427,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,864661,Juventus,Real Madrid,closing_odds
+UCL_2014430,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18311,Real Madrid,Juventus,https://fbref.com/en/matches/afc65e5c/Real-Madrid-Juventus-May-13-2015-Champions-League
+UCL_2014430,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,867196,Real Madrid,Juventus,closing_odds
+UCL_2015227,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18187,Juventus,Barcelona,https://fbref.com/en/matches/e6ef9f4b/Juventus-Barcelona-June-6-2015-Champions-League
+UCL_2015227,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,873454,Juventus,Barcelona,closing_odds
+UCL_2015227,https://tipsterarea.com/matches/date-06-06-2015,381986,Juventus,Barcelona,https://tipsterarea.com/match/juventus-barcelona-champions-league-final-stage-381986

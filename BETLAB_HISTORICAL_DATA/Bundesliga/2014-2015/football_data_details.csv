@@ -1,0 +1,307 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_WOLFSBURG,2,Bayern Munich,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_LEVERKUSEN,3,Dortmund,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_FREIBURG,4,Ein Frankfurt,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_HAMBURG,5,FC Koln,Hamburg,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_SCHALKE_04,6,Hannover,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,0,0
+DEU_BL1_2014_DEU_HERTHA__DEU_WERDER_BREMEN,7,Hertha,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_AUGSBURG,8,Hoffenheim,Augsburg,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,2,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_STUTTGART,9,M'gladbach,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_MAINZ,10,Paderborn,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,1
+DEU_BL1_2014_DEU_AUGSBURG__DEU_DORTMUND,11,Augsburg,Dortmund,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,3,0,2
+DEU_BL1_2014_DEU_HAMBURG__DEU_PADERBORN,12,Hamburg,Paderborn,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,3,0,1
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_HERTHA,13,Leverkusen,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,2,0,1
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_BAYERN_MUNICH,14,Schalke 04,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,1
+DEU_BL1_2014_DEU_STUTTGART__DEU_FC_KOLN,15,Stuttgart,FC Koln,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,2
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_HOFFENHEIM,16,Werder Bremen,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,1
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_EIN_FRANKFURT,17,Wolfsburg,Ein Frankfurt,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,1
+DEU_BL1_2014_DEU_FREIBURG__DEU_MGLADBACH,18,Freiburg,M'gladbach,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_MAINZ__DEU_HANNOVER,19,Mainz,Hannover,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_WERDER_BREMEN,20,Leverkusen,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,3,1,1
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_STUTTGART,21,Bayern Munich,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_FREIBURG,22,Dortmund,Freiburg,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,2,0
+DEU_BL1_2014_DEU_HERTHA__DEU_MAINZ,23,Hertha,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,3,0,1
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_WOLFSBURG,24,Hoffenheim,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_SCHALKE_04,25,M'gladbach,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,1,1,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_FC_KOLN,26,Paderborn,FC Koln,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_AUGSBURG,27,Ein Frankfurt,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_HAMBURG,28,Hannover,Hamburg,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,2,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_HERTHA,29,Freiburg,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,1
+DEU_BL1_2014_DEU_AUGSBURG__DEU_WERDER_BREMEN,30,Augsburg,Werder Bremen,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,2,2,1
+DEU_BL1_2014_DEU_HAMBURG__DEU_BAYERN_MUNICH,31,Hamburg,Bayern Munich,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_MAINZ__DEU_DORTMUND,32,Mainz,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_HANNOVER,33,Paderborn,Hannover,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_EIN_FRANKFURT,34,Schalke 04,Ein Frankfurt,,1,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,2
+DEU_BL1_2014_DEU_STUTTGART__DEU_HOFFENHEIM,35,Stuttgart,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_FC_KOLN__DEU_MGLADBACH,36,FC Koln,M'gladbach,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_LEVERKUSEN,37,Wolfsburg,Leverkusen,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,1,2,1
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_PADERBORN,38,Bayern Munich,Paderborn,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,0,2,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_MAINZ,39,Ein Frankfurt,Mainz,,1,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,2
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_FREIBURG,40,Hoffenheim,Freiburg,,1,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,3,1,2
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_SCHALKE_04,41,Werder Bremen,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,3,0,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_STUTTGART,42,Dortmund,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,0,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_FC_KOLN,43,Hannover,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_HERTHA__DEU_WOLFSBURG,44,Hertha,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_AUGSBURG,45,Leverkusen,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_HAMBURG,46,M'gladbach,Hamburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_MAINZ__DEU_HOFFENHEIM,47,Mainz,Hoffenheim,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_BAYERN_MUNICH,48,FC Koln,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_FREIBURG__DEU_LEVERKUSEN,49,Freiburg,Leverkusen,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_MGLADBACH,50,Paderborn,M'gladbach,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,0,2
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_DORTMUND,51,Schalke 04,Dortmund,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,2,1
+DEU_BL1_2014_DEU_STUTTGART__DEU_HANNOVER,52,Stuttgart,Hannover,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_WERDER_BREMEN,53,Wolfsburg,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,1
+DEU_BL1_2014_DEU_AUGSBURG__DEU_HERTHA,54,Augsburg,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_HAMBURG__DEU_EIN_FRANKFURT,55,Hamburg,Ein Frankfurt,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,0,1
+DEU_BL1_2014_DEU_HERTHA__DEU_STUTTGART,56,Hertha,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,1,1
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_HANNOVER,57,Bayern Munich,Hannover,,3,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,0,3,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_HAMBURG,58,Dortmund,Hamburg,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,1
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_FC_KOLN,59,Ein Frankfurt,FC Koln,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,1,1
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_SCHALKE_04,60,Hoffenheim,Schalke 04,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,2,0
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_PADERBORN,61,Leverkusen,Paderborn,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,1
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_FREIBURG,62,Werder Bremen,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,1
+DEU_BL1_2014_DEU_MGLADBACH__DEU_MAINZ,63,M'gladbach,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,1
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_AUGSBURG,64,Wolfsburg,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_WERDER_BREMEN,65,Bayern Munich,Werder Bremen,,4,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,6,0,4,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_DORTMUND,66,FC Koln,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_WOLFSBURG,67,Freiburg,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,0,1
+DEU_BL1_2014_DEU_HANNOVER__DEU_MGLADBACH,68,Hannover,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,3,0,1
+DEU_BL1_2014_DEU_MAINZ__DEU_AUGSBURG,69,Mainz,Augsburg,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,2,0
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_HERTHA,70,Schalke 04,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_STUTTGART__DEU_LEVERKUSEN,71,Stuttgart,Leverkusen,,0,3,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,3,0,3
+DEU_BL1_2014_DEU_HAMBURG__DEU_HOFFENHEIM,72,Hamburg,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,1
+DEU_BL1_2014_DEU_PADERBORN__DEU_EIN_FRANKFURT,73,Paderborn,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,0,0
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_FC_KOLN,74,Werder Bremen,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_AUGSBURG__DEU_FREIBURG,75,Augsburg,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_HANNOVER,76,Dortmund,Hannover,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_STUTTGART,77,Ein Frankfurt,Stuttgart,,1,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,5,1,2
+DEU_BL1_2014_DEU_HERTHA__DEU_HAMBURG,78,Hertha,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,0,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_PADERBORN,79,Hoffenheim,Paderborn,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_SCHALKE_04,80,Leverkusen,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_BAYERN_MUNICH,81,M'gladbach,Bayern Munich,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_MAINZ,82,Wolfsburg,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,1,0
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_AUGSBURG,83,Schalke 04,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_DORTMUND,84,Bayern Munich,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,0,1
+DEU_BL1_2014_DEU_HAMBURG__DEU_LEVERKUSEN,85,Hamburg,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_EIN_FRANKFURT,86,Hannover,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_MAINZ__DEU_WERDER_BREMEN,87,Mainz,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,1
+DEU_BL1_2014_DEU_STUTTGART__DEU_WOLFSBURG,88,Stuttgart,Wolfsburg,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,4,0,2
+DEU_BL1_2014_DEU_FC_KOLN__DEU_FREIBURG,89,FC Koln,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_HOFFENHEIM,90,M'gladbach,Hoffenheim,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,2,1
+DEU_BL1_2014_DEU_PADERBORN__DEU_HERTHA,91,Paderborn,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,1,1
+DEU_BL1_2014_DEU_HERTHA__DEU_HANNOVER,92,Hertha,Hannover,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_AUGSBURG__DEU_PADERBORN,93,Augsburg,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,1,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_BAYERN_MUNICH,94,Ein Frankfurt,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,4,0,1
+DEU_BL1_2014_DEU_FREIBURG__DEU_SCHALKE_04,95,Freiburg,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_FC_KOLN,96,Hoffenheim,FC Koln,,3,3,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,4,3,3
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_MAINZ,97,Leverkusen,Mainz,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_STUTTGART,98,Werder Bremen,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_MGLADBACH,99,Dortmund,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_HAMBURG,100,Wolfsburg,Hamburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_HOFFENHEIM,101,Bayern Munich,Hoffenheim,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,0,2,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_HERTHA,102,FC Koln,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,0,1
+DEU_BL1_2014_DEU_HANNOVER__DEU_LEVERKUSEN,103,Hannover,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,3,0,0
+DEU_BL1_2014_DEU_MAINZ__DEU_FREIBURG,104,Mainz,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,1
+DEU_BL1_2014_DEU_MGLADBACH__DEU_EIN_FRANKFURT,105,M'gladbach,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,3,1,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_DORTMUND,106,Paderborn,Dortmund,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,0,2
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_WOLFSBURG,107,Schalke 04,Wolfsburg,,3,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,3,1
+DEU_BL1_2014_DEU_HAMBURG__DEU_WERDER_BREMEN,108,Hamburg,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_STUTTGART__DEU_AUGSBURG,109,Stuttgart,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_STUTTGART,110,Freiburg,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,4,1,1
+DEU_BL1_2014_DEU_AUGSBURG__DEU_HAMBURG,111,Augsburg,Hamburg,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,0,1
+DEU_BL1_2014_DEU_HERTHA__DEU_BAYERN_MUNICH,112,Hertha,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,1
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_HANNOVER,113,Hoffenheim,Hannover,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,3,2,1
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_FC_KOLN,114,Leverkusen,FC Koln,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,5,1,1,1
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_MAINZ,115,Schalke 04,Mainz,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,1,2,1
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_PADERBORN,116,Werder Bremen,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,0,1,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_DORTMUND,117,Ein Frankfurt,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_MGLADBACH,118,Wolfsburg,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_HOFFENHEIM,119,Dortmund,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,120,Bayern Munich,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_AUGSBURG,121,FC Koln,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_WOLFSBURG,122,Hannover,Wolfsburg,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,3,1,1
+DEU_BL1_2014_DEU_MGLADBACH__DEU_HERTHA,123,M'gladbach,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,1,1
+DEU_BL1_2014_DEU_PADERBORN__DEU_FREIBURG,124,Paderborn,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,1
+DEU_BL1_2014_DEU_STUTTGART__DEU_SCHALKE_04,125,Stuttgart,Schalke 04,,0,3,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,4,0,3
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_WERDER_BREMEN,126,Ein Frankfurt,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,5,2,1,1
+DEU_BL1_2014_DEU_HAMBURG__DEU_MAINZ,127,Hamburg,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_EIN_FRANKFURT,128,Hoffenheim,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,1,0
+DEU_BL1_2014_DEU_AUGSBURG__DEU_BAYERN_MUNICH,129,Augsburg,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,4,0,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_HAMBURG,130,Freiburg,Hamburg,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_HERTHA__DEU_DORTMUND,131,Hertha,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_MAINZ__DEU_STUTTGART,132,Mainz,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,0
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_FC_KOLN,133,Schalke 04,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,0,0
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_HANNOVER,134,Werder Bremen,Hannover,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,3,1,1
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_MGLADBACH,135,Leverkusen,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,1
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_PADERBORN,136,Wolfsburg,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,0
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_FREIBURG,137,Bayern Munich,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_MAINZ,138,FC Koln,Mainz,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_HAMBURG__DEU_STUTTGART,139,Hamburg,Stuttgart,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,1
+DEU_BL1_2014_DEU_HANNOVER__DEU_AUGSBURG,140,Hannover,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_WOLFSBURG,141,Dortmund,Wolfsburg,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,1
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_HERTHA,142,Ein Frankfurt,Hertha,,1,3,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,4,1,3
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_LEVERKUSEN,143,Hoffenheim,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_WERDER_BREMEN,144,M'gladbach,Werder Bremen,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,1,2,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_SCHALKE_04,145,Paderborn,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,1
+DEU_BL1_2014_DEU_MAINZ__DEU_BAYERN_MUNICH,146,Mainz,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,1
+DEU_BL1_2014_DEU_AUGSBURG__DEU_MGLADBACH,147,Augsburg,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,1
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_EIN_FRANKFURT,148,Leverkusen,Ein Frankfurt,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,1
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_HAMBURG,149,Schalke 04,Hamburg,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_STUTTGART__DEU_PADERBORN,150,Stuttgart,Paderborn,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_DORTMUND,151,Werder Bremen,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_FC_KOLN,152,Wolfsburg,FC Koln,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,1
+DEU_BL1_2014_DEU_FREIBURG__DEU_HANNOVER,153,Freiburg,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,0
+DEU_BL1_2014_DEU_HERTHA__DEU_HOFFENHEIM,154,Hertha,Hoffenheim,,0,3,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,5,0,3
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_BAYERN_MUNICH,155,Wolfsburg,Bayern Munich,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,1,2,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_EIN_FRANKFURT,156,Freiburg,Ein Frankfurt,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,1,0,1
+DEU_BL1_2014_DEU_HAMBURG__DEU_FC_KOLN,157,Hamburg,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,0
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_DORTMUND,158,Leverkusen,Dortmund,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_MAINZ__DEU_PADERBORN,159,Mainz,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,5,0,1,0
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_HANNOVER,160,Schalke 04,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_STUTTGART__DEU_MGLADBACH,161,Stuttgart,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_AUGSBURG__DEU_HOFFENHEIM,162,Augsburg,Hoffenheim,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,2,1
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_HERTHA,163,Werder Bremen,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_SCHALKE_04,164,Bayern Munich,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_WOLFSBURG,165,Ein Frankfurt,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_MAINZ,166,Hannover,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_FREIBURG,167,M'gladbach,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_AUGSBURG,168,Dortmund,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_STUTTGART,169,FC Koln,Stuttgart,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_HERTHA__DEU_LEVERKUSEN,170,Hertha,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_WERDER_BREMEN,171,Hoffenheim,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,1
+DEU_BL1_2014_DEU_PADERBORN__DEU_HAMBURG,172,Paderborn,Hamburg,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,3,0,1
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_MGLADBACH,173,Schalke 04,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_PADERBORN,174,FC Koln,Paderborn,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_DORTMUND,175,Freiburg,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,3,0,1
+DEU_BL1_2014_DEU_HAMBURG__DEU_HANNOVER,176,Hamburg,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,0
+DEU_BL1_2014_DEU_MAINZ__DEU_HERTHA,177,Mainz,Hertha,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,2
+DEU_BL1_2014_DEU_STUTTGART__DEU_BAYERN_MUNICH,178,Stuttgart,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_HOFFENHEIM,179,Wolfsburg,Hoffenheim,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,2,0
+DEU_BL1_2014_DEU_AUGSBURG__DEU_EIN_FRANKFURT,180,Augsburg,Ein Frankfurt,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,2,1
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_LEVERKUSEN,181,Werder Bremen,Leverkusen,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,2,1
+DEU_BL1_2014_DEU_DORTMUND__DEU_MAINZ,182,Dortmund,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,2,0,1
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_HAMBURG,183,Bayern Munich,Hamburg,,3,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,8,0,3,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_SCHALKE_04,184,Ein Frankfurt,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_STUTTGART,185,Hoffenheim,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,1
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_WOLFSBURG,186,Leverkusen,Wolfsburg,,0,3,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,5,0,3
+DEU_BL1_2014_DEU_MGLADBACH__DEU_FC_KOLN,187,M'gladbach,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_AUGSBURG,188,Werder Bremen,Augsburg,,3,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,3,1
+DEU_BL1_2014_DEU_HANNOVER__DEU_PADERBORN,189,Hannover,Paderborn,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,0,0
+DEU_BL1_2014_DEU_HERTHA__DEU_FREIBURG,190,Hertha,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_STUTTGART__DEU_DORTMUND,191,Stuttgart,Dortmund,,1,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,3,1,2
+DEU_BL1_2014_DEU_AUGSBURG__DEU_LEVERKUSEN,192,Augsburg,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,0,1
+DEU_BL1_2014_DEU_FC_KOLN__DEU_HANNOVER,193,FC Koln,Hannover,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,1
+DEU_BL1_2014_DEU_FREIBURG__DEU_HOFFENHEIM,194,Freiburg,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,1
+DEU_BL1_2014_DEU_MAINZ__DEU_EIN_FRANKFURT,195,Mainz,Ein Frankfurt,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,1,1
+DEU_BL1_2014_DEU_PADERBORN__DEU_BAYERN_MUNICH,196,Paderborn,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,6,0,2
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_WERDER_BREMEN,197,Schalke 04,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_HAMBURG__DEU_MGLADBACH,198,Hamburg,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_HERTHA,199,Wolfsburg,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,1
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_FC_KOLN,200,Bayern Munich,FC Koln,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,1,2,1
+DEU_BL1_2014_DEU_DORTMUND__DEU_SCHALKE_04,201,Dortmund,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,0,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_HAMBURG,202,Ein Frankfurt,Hamburg,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,1
+DEU_BL1_2014_DEU_HANNOVER__DEU_STUTTGART,203,Hannover,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_HERTHA__DEU_AUGSBURG,204,Hertha,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_MAINZ,205,Hoffenheim,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_FREIBURG,206,Leverkusen,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_PADERBORN,207,M'gladbach,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_WOLFSBURG,208,Werder Bremen,Wolfsburg,,3,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,5,3,2
+DEU_BL1_2014_DEU_STUTTGART__DEU_HERTHA,209,Stuttgart,Hertha,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_AUGSBURG__DEU_WOLFSBURG,210,Augsburg,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_WERDER_BREMEN,211,Freiburg,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,1
+DEU_BL1_2014_DEU_HAMBURG__DEU_DORTMUND,212,Hamburg,Dortmund,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_BAYERN_MUNICH,213,Hannover,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,3,1,1
+DEU_BL1_2014_DEU_MAINZ__DEU_MGLADBACH,214,Mainz,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,0,1
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_HOFFENHEIM,215,Schalke 04,Hoffenheim,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,2,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_EIN_FRANKFURT,216,FC Koln,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,2,1,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_LEVERKUSEN,217,Paderborn,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,3,0,0
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_STUTTGART,218,Leverkusen,Stuttgart,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,0,2,0
+DEU_BL1_2014_DEU_AUGSBURG__DEU_MAINZ,219,Augsburg,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_DORTMUND__DEU_FC_KOLN,220,Dortmund,FC Koln,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_PADERBORN,221,Ein Frankfurt,Paderborn,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,0,2,0
+DEU_BL1_2014_DEU_HERTHA__DEU_SCHALKE_04,222,Hertha,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,1
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_HAMBURG,223,Hoffenheim,Hamburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,1,0
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_BAYERN_MUNICH,224,Werder Bremen,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,4,0,2
+DEU_BL1_2014_DEU_MGLADBACH__DEU_HANNOVER,225,M'gladbach,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_FREIBURG,226,Wolfsburg,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,1,0
+DEU_BL1_2014_DEU_HAMBURG__DEU_HERTHA,227,Hamburg,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_WERDER_BREMEN,228,FC Koln,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,1
+DEU_BL1_2014_DEU_FREIBURG__DEU_AUGSBURG,229,Freiburg,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_DORTMUND,230,Hannover,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,3,1,1
+DEU_BL1_2014_DEU_PADERBORN__DEU_HOFFENHEIM,231,Paderborn,Hoffenheim,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_LEVERKUSEN,232,Schalke 04,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,1
+DEU_BL1_2014_DEU_STUTTGART__DEU_EIN_FRANKFURT,233,Stuttgart,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,0,0
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_MGLADBACH,234,Bayern Munich,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_MAINZ__DEU_WOLFSBURG,235,Mainz,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_BAYERN_MUNICH,236,Dortmund,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,1
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_HANNOVER,237,Ein Frankfurt,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_FC_KOLN,238,Freiburg,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,1,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_MGLADBACH,239,Hoffenheim,M'gladbach,,1,3,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,4,1,3
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_HAMBURG,240,Leverkusen,Hamburg,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,0,2,0
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_MAINZ,241,Werder Bremen,Mainz,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_STUTTGART,242,Wolfsburg,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,1,1
+DEU_BL1_2014_DEU_AUGSBURG__DEU_SCHALKE_04,243,Augsburg,Schalke 04,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_HERTHA__DEU_PADERBORN,244,Hertha,Paderborn,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_HERTHA,245,Hannover,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_EIN_FRANKFURT,246,Bayern Munich,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,1,0
+DEU_BL1_2014_DEU_HAMBURG__DEU_WOLFSBURG,247,Hamburg,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_MAINZ__DEU_LEVERKUSEN,248,Mainz,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,3,0,1
+DEU_BL1_2014_DEU_MGLADBACH__DEU_DORTMUND,249,M'gladbach,Dortmund,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,2,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_AUGSBURG,250,Paderborn,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,0,0
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_FREIBURG,251,Schalke 04,Freiburg,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_HOFFENHEIM,252,FC Koln,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,1,0
+DEU_BL1_2014_DEU_STUTTGART__DEU_WERDER_BREMEN,253,Stuttgart,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,1,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_MGLADBACH,254,Ein Frankfurt,M'gladbach,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_AUGSBURG__DEU_STUTTGART,255,Augsburg,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,1
+DEU_BL1_2014_DEU_DORTMUND__DEU_PADERBORN,256,Dortmund,Paderborn,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,0,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_MAINZ,257,Freiburg,Mainz,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,3,0,2
+DEU_BL1_2014_DEU_HERTHA__DEU_FC_KOLN,258,Hertha,FC Koln,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_BAYERN_MUNICH,259,Hoffenheim,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,1
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_HANNOVER,260,Leverkusen,Hannover,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,4,0,2,0
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_HAMBURG,261,Werder Bremen,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_SCHALKE_04,262,Wolfsburg,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_MAINZ__DEU_SCHALKE_04,263,Mainz,Schalke 04,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,2,0
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_HERTHA,264,Bayern Munich,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_EIN_FRANKFURT,265,Dortmund,Ein Frankfurt,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,2,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_LEVERKUSEN,266,FC Koln,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,0
+DEU_BL1_2014_DEU_HAMBURG__DEU_AUGSBURG,267,Hamburg,Augsburg,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,2,1
+DEU_BL1_2014_DEU_HANNOVER__DEU_HOFFENHEIM,268,Hannover,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,1
+DEU_BL1_2014_DEU_STUTTGART__DEU_FREIBURG,269,Stuttgart,Freiburg,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,2,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_WOLFSBURG,270,M'gladbach,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_WERDER_BREMEN,271,Paderborn,Werder Bremen,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,2,1
+DEU_BL1_2014_DEU_AUGSBURG__DEU_FC_KOLN,272,Augsburg,FC Koln,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_FREIBURG__DEU_PADERBORN,273,Freiburg,Paderborn,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_DORTMUND,274,Hoffenheim,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,1
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_BAYERN_MUNICH,275,Leverkusen,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_STUTTGART,276,Schalke 04,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,1,1
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_EIN_FRANKFURT,277,Werder Bremen,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_HANNOVER,278,Wolfsburg,Hannover,,2,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,2,0
+DEU_BL1_2014_DEU_HERTHA__DEU_MGLADBACH,279,Hertha,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,1
+DEU_BL1_2014_DEU_MAINZ__DEU_HAMBURG,280,Mainz,Hamburg,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,0,1
+DEU_BL1_2014_DEU_HAMBURG__DEU_FREIBURG,281,Hamburg,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,0,1
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_AUGSBURG,282,Bayern Munich,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,1,0,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_HERTHA,283,Dortmund,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_HOFFENHEIM,284,Ein Frankfurt,Hoffenheim,,3,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,1,3,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_WERDER_BREMEN,285,Hannover,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,1,1,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_LEVERKUSEN,286,M'gladbach,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,0,0,0
+DEU_BL1_2014_DEU_STUTTGART__DEU_MAINZ,287,Stuttgart,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_FC_KOLN__DEU_SCHALKE_04,288,FC Koln,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_WOLFSBURG,289,Paderborn,Wolfsburg,,0,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,3,0,2
+DEU_BL1_2014_DEU_AUGSBURG__DEU_HANNOVER,290,Augsburg,Hannover,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,1
+DEU_BL1_2014_DEU_FREIBURG__DEU_BAYERN_MUNICH,291,Freiburg,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,1
+DEU_BL1_2014_DEU_HERTHA__DEU_EIN_FRANKFURT,292,Hertha,Ein Frankfurt,,0,0,1,https://football-data.co.uk/mmz4281/1415/D1.csv,0,0,0,0
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_HOFFENHEIM,293,Leverkusen,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_MAINZ__DEU_FC_KOLN,294,Mainz,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_PADERBORN,295,Schalke 04,Paderborn,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,0,0,0
+DEU_BL1_2014_DEU_STUTTGART__DEU_HAMBURG,296,Stuttgart,Hamburg,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,2,1
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_MGLADBACH,297,Werder Bremen,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,0,2,0,0
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_DORTMUND,298,Wolfsburg,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,1
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_MAINZ,299,Bayern Munich,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,1,0
+DEU_BL1_2014_DEU_DORTMUND__DEU_WERDER_BREMEN,300,Dortmund,Werder Bremen,,3,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,3,2,3,1
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_LEVERKUSEN,301,Ein Frankfurt,Leverkusen,,2,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,2,1
+DEU_BL1_2014_DEU_FC_KOLN__DEU_WOLFSBURG,302,FC Koln,Wolfsburg,,1,2,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,2,1,2
+DEU_BL1_2014_DEU_HAMBURG__DEU_SCHALKE_04,303,Hamburg,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,0,0,0
+DEU_BL1_2014_DEU_HANNOVER__DEU_FREIBURG,304,Hannover,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,0
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_HERTHA,305,Hoffenheim,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,2,1,1,0
+DEU_BL1_2014_DEU_MGLADBACH__DEU_AUGSBURG,306,M'gladbach,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,3,1,0
+DEU_BL1_2014_DEU_PADERBORN__DEU_STUTTGART,307,Paderborn,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1415/D1.csv,1,2,1,1

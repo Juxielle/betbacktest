@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__FC_NANTES,2,Bordeaux,Nantes,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_DIJON_FCO__ANGERS_SCO,3,Dijon,Angers,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_LOSC_LILLE__STADE_RENNAIS_FC,4,Lille,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_AS_MONACO__STADE_DE_REIMS,5,Monaco,Reims,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,1,2
+FRA_L1_2020_FC_LORIENT__RC_STRASBOURG_ALSACE,6,Lorient,Strasbourg,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,0,1
+FRA_L1_2020_NIMES_OLYMPIQUE__STADE_BRESTOIS_29,7,Nimes,Brest,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,0,2,0
+FRA_L1_2020_OGC_NICE__RC_LENS,8,Nice,Lens,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,1
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__DIJON_FCO,9,Lyon,Dijon,,3,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,1,3,1
+FRA_L1_2020_STADE_RENNAIS_FC__MONTPELLIER_HSC,10,Rennes,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__OGC_NICE,11,Strasbourg,Nice,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_STADE_DE_REIMS__LOSC_LILLE,12,Reims,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_ANGERS_SCO__GIRONDINS_DE_BORDEAUX,13,Angers,Bordeaux,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,2
+FRA_L1_2020_FC_METZ__AS_MONACO,14,Metz,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_FC_NANTES__NIMES_OLYMPIQUE,15,Nantes,Nimes,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,0
+FRA_L1_2020_AS_SAINT_ETIENNE__FC_LORIENT,16,St Etienne,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_STADE_BRESTOIS_29__OLYMPIQUE_DE_MARSEILLE,17,Brest,Marseille,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,1,2
+FRA_L1_2020_RC_LENS__PARIS_SAINT_GERMAIN,18,Lens,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__OLYMPIQUE_LYONNAIS,19,Bordeaux,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_MONTPELLIER_HSC__OGC_NICE,20,Montpellier,Nice,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,1,0
+FRA_L1_2020_AS_SAINT_ETIENNE__RC_STRASBOURG_ALSACE,21,St Etienne,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,0,0
+FRA_L1_2020_LOSC_LILLE__FC_METZ,22,Lille,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_ANGERS_SCO__STADE_DE_REIMS,23,Angers,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_DIJON_FCO__STADE_BRESTOIS_29,24,Dijon,Brest,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_FC_LORIENT__RC_LENS,25,Lorient,Lens,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,1,2
+FRA_L1_2020_NIMES_OLYMPIQUE__STADE_RENNAIS_FC,26,Nimes,Rennes,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,4,1,2
+FRA_L1_2020_AS_MONACO__FC_NANTES,27,Monaco,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__OLYMPIQUE_DE_MARSEILLE,28,Paris SG,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_MONTPELLIER_HSC__OLYMPIQUE_LYONNAIS,29,Montpellier,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__FC_METZ,30,Paris SG,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__AS_SAINT_ETIENNE,31,Marseille,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__NIMES_OLYMPIQUE,32,Lyon,Nimes,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_RC_LENS__GIRONDINS_DE_BORDEAUX,33,Lens,Bordeaux,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,0,0
+FRA_L1_2020_STADE_RENNAIS_FC__AS_MONACO,34,Rennes,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,0,1
+FRA_L1_2020_OGC_NICE__PARIS_SAINT_GERMAIN,35,Nice,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,2
+FRA_L1_2020_STADE_BRESTOIS_29__FC_LORIENT,36,Brest,Lorient,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,2,1
+FRA_L1_2020_FC_METZ__STADE_DE_REIMS,37,Metz,Reims,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,1
+FRA_L1_2020_MONTPELLIER_HSC__ANGERS_SCO,38,Montpellier,Angers,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,1,2,1
+FRA_L1_2020_RC_STRASBOURG_ALSACE__DIJON_FCO,39,Strasbourg,Dijon,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_FC_NANTES__AS_SAINT_ETIENNE,40,Nantes,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,0,1
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__LOSC_LILLE,41,Marseille,Lille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_LOSC_LILLE__FC_NANTES,42,Lille,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_AS_SAINT_ETIENNE__STADE_RENNAIS_FC,43,St Etienne,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,1
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__FC_METZ,44,Marseille,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__OGC_NICE,45,Bordeaux,Nice,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_ANGERS_SCO__STADE_BRESTOIS_29,46,Angers,Brest,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,1,2
+FRA_L1_2020_DIJON_FCO__MONTPELLIER_HSC,47,Dijon,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,1,0
+FRA_L1_2020_AS_MONACO__RC_STRASBOURG_ALSACE,48,Monaco,Strasbourg,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,2,0
+FRA_L1_2020_NIMES_OLYMPIQUE__RC_LENS,49,Nimes,Lens,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,1
+FRA_L1_2020_FC_LORIENT__OLYMPIQUE_LYONNAIS,50,Lorient,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_STADE_DE_REIMS__PARIS_SAINT_GERMAIN,51,Reims,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_PARIS_SAINT_GERMAIN__ANGERS_SCO,52,Paris SG,Angers,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,6,1,2,0
+FRA_L1_2020_RC_LENS__AS_SAINT_ETIENNE,53,Lens,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_OGC_NICE__FC_NANTES,54,Nice,Nantes,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,1
+FRA_L1_2020_MONTPELLIER_HSC__NIMES_OLYMPIQUE,55,Montpellier,Nimes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__DIJON_FCO,56,Bordeaux,Dijon,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,2,0
+FRA_L1_2020_STADE_BRESTOIS_29__AS_MONACO,57,Brest,Monaco,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,1,0
+FRA_L1_2020_FC_METZ__FC_LORIENT,58,Metz,Lorient,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,1,1
+FRA_L1_2020_RC_STRASBOURG_ALSACE__LOSC_LILLE,59,Strasbourg,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,1
+FRA_L1_2020_STADE_RENNAIS_FC__STADE_DE_REIMS,60,Rennes,Reims,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,2,1
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__OLYMPIQUE_DE_MARSEILLE,61,Lyon,Marseille,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_DIJON_FCO__STADE_RENNAIS_FC,62,Dijon,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,1
+FRA_L1_2020_NIMES_OLYMPIQUE__PARIS_SAINT_GERMAIN,63,Nimes,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,4,0,1
+FRA_L1_2020_STADE_DE_REIMS__FC_LORIENT,64,Reims,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,1,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__GIRONDINS_DE_BORDEAUX,65,Marseille,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,1,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__OLYMPIQUE_LYONNAIS,66,Strasbourg,Lyon,,1,3,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,1,3
+FRA_L1_2020_ANGERS_SCO__FC_METZ,67,Angers,Metz,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_AS_MONACO__MONTPELLIER_HSC,68,Monaco,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_FC_NANTES__STADE_BRESTOIS_29,69,Nantes,Brest,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,2,0
+FRA_L1_2020_AS_SAINT_ETIENNE__OGC_NICE,70,St Etienne,Nice,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,0,2
+FRA_L1_2020_LOSC_LILLE__RC_LENS,71,Lille,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,0,1,0
+FRA_L1_2020_STADE_RENNAIS_FC__ANGERS_SCO,72,Rennes,Angers,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_FC_LORIENT__OLYMPIQUE_DE_MARSEILLE,73,Lorient,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__DIJON_FCO,74,Paris SG,Dijon,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,0,2,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__NIMES_OLYMPIQUE,75,Bordeaux,Nimes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,0,0
+FRA_L1_2020_STADE_BRESTOIS_29__RC_STRASBOURG_ALSACE,76,Brest,Strasbourg,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,2
+FRA_L1_2020_FC_METZ__AS_SAINT_ETIENNE,77,Metz,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_MONTPELLIER_HSC__STADE_DE_REIMS,78,Montpellier,Reims,,0,3,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,4,0,3
+FRA_L1_2020_OGC_NICE__LOSC_LILLE,79,Nice,Lille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__AS_MONACO,80,Lyon,Monaco,,4,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,1,4,0
+FRA_L1_2020_STADE_RENNAIS_FC__STADE_BRESTOIS_29,81,Rennes,Brest,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,0,0
+FRA_L1_2020_FC_NANTES__PARIS_SAINT_GERMAIN,82,Nantes,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,0
+FRA_L1_2020_AS_SAINT_ETIENNE__MONTPELLIER_HSC,83,St Etienne,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_ANGERS_SCO__OGC_NICE,84,Angers,Nice,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,2
+FRA_L1_2020_DIJON_FCO__FC_LORIENT,85,Dijon,Lorient,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_NIMES_OLYMPIQUE__FC_METZ,86,Nimes,Metz,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_STADE_DE_REIMS__RC_STRASBOURG_ALSACE,87,Reims,Strasbourg,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,1
+FRA_L1_2020_AS_MONACO__GIRONDINS_DE_BORDEAUX,88,Monaco,Bordeaux,,3,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,0,3,0
+FRA_L1_2020_LOSC_LILLE__OLYMPIQUE_LYONNAIS,89,Lille,Lyon,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_RC_STRASBOURG_ALSACE__OLYMPIQUE_DE_MARSEILLE,90,Strasbourg,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__MONTPELLIER_HSC,91,Bordeaux,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__STADE_RENNAIS_FC,92,Paris SG,Rennes,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,2,0
+FRA_L1_2020_STADE_BRESTOIS_29__LOSC_LILLE,93,Brest,Lille,,3,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,3,1
+FRA_L1_2020_RC_LENS__STADE_DE_REIMS,94,Lens,Reims,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,4,1,0
+FRA_L1_2020_FC_LORIENT__FC_NANTES,95,Lorient,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,0
+FRA_L1_2020_FC_METZ__DIJON_FCO,96,Metz,Dijon,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_NIMES_OLYMPIQUE__ANGERS_SCO,97,Nimes,Angers,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,5,0,2
+FRA_L1_2020_OGC_NICE__AS_MONACO,98,Nice,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,0,1
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__AS_SAINT_ETIENNE,99,Lyon,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,0,1
+FRA_L1_2020_STADE_RENNAIS_FC__GIRONDINS_DE_BORDEAUX,100,Rennes,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_AS_MONACO__PARIS_SAINT_GERMAIN,101,Monaco,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,0,2
+FRA_L1_2020_STADE_BRESTOIS_29__AS_SAINT_ETIENNE,102,Brest,St Etienne,,4,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,1,4,1
+FRA_L1_2020_FC_NANTES__FC_METZ,103,Nantes,Metz,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_DIJON_FCO__RC_LENS,104,Dijon,Lens,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_MONTPELLIER_HSC__RC_STRASBOURG_ALSACE,105,Montpellier,Strasbourg,,3,3,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,3,3,3
+FRA_L1_2020_STADE_DE_REIMS__NIMES_OLYMPIQUE,106,Reims,Nimes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_ANGERS_SCO__OLYMPIQUE_LYONNAIS,107,Angers,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_LOSC_LILLE__FC_LORIENT,108,Lille,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,0,1,0
+FRA_L1_2020_RC_LENS__FC_NANTES,109,Lens,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__STADE_RENNAIS_FC,110,Strasbourg,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__FC_NANTES,111,Marseille,Nantes,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,2,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__GIRONDINS_DE_BORDEAUX,112,Paris SG,Bordeaux,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,2,1
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__STADE_DE_REIMS,113,Lyon,Reims,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,1,0
+FRA_L1_2020_RC_LENS__ANGERS_SCO,114,Lens,Angers,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,1,1
+FRA_L1_2020_FC_LORIENT__MONTPELLIER_HSC,115,Lorient,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_FC_METZ__STADE_BRESTOIS_29,116,Metz,Brest,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_AS_MONACO__NIMES_OLYMPIQUE,117,Monaco,Nimes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,1,0
+FRA_L1_2020_OGC_NICE__DIJON_FCO,118,Nice,Dijon,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,0,2
+FRA_L1_2020_AS_SAINT_ETIENNE__LOSC_LILLE,119,St Etienne,Lille,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_NIMES_OLYMPIQUE__OLYMPIQUE_DE_MARSEILLE,120,Nimes,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,0
+FRA_L1_2020_STADE_RENNAIS_FC__RC_LENS,121,Rennes,Lens,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_MONTPELLIER_HSC__PARIS_SAINT_GERMAIN,122,Montpellier,Paris SG,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,1,1
+FRA_L1_2020_LOSC_LILLE__AS_MONACO,123,Lille,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,0,0
+FRA_L1_2020_ANGERS_SCO__FC_LORIENT,124,Angers,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__STADE_BRESTOIS_29,125,Bordeaux,Brest,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_DIJON_FCO__AS_SAINT_ETIENNE,126,Dijon,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_FC_NANTES__RC_STRASBOURG_ALSACE,127,Nantes,Strasbourg,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,4,0,2
+FRA_L1_2020_STADE_DE_REIMS__OGC_NICE,128,Reims,Nice,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_FC_METZ__OLYMPIQUE_LYONNAIS,129,Metz,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,0,1
+FRA_L1_2020_AS_SAINT_ETIENNE__ANGERS_SCO,130,St Etienne,Angers,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__AS_MONACO,131,Marseille,Monaco,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,0
+FRA_L1_2020_RC_LENS__MONTPELLIER_HSC,132,Lens,Montpellier,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,1,2
+FRA_L1_2020_OGC_NICE__STADE_RENNAIS_FC,133,Nice,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_STADE_BRESTOIS_29__STADE_DE_REIMS,134,Brest,Reims,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_FC_LORIENT__NIMES_OLYMPIQUE,135,Lorient,Nimes,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,2,0
+FRA_L1_2020_FC_NANTES__DIJON_FCO,136,Nantes,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__FC_METZ,137,Strasbourg,Metz,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,0,1
+FRA_L1_2020_LOSC_LILLE__GIRONDINS_DE_BORDEAUX,138,Lille,Bordeaux,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,1
+FRA_L1_2020_PARIS_SAINT_GERMAIN__OLYMPIQUE_LYONNAIS,139,Paris SG,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_ANGERS_SCO__RC_STRASBOURG_ALSACE,140,Angers,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,0
+FRA_L1_2020_DIJON_FCO__LOSC_LILLE,141,Dijon,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_MONTPELLIER_HSC__FC_METZ,142,Montpellier,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,0
+FRA_L1_2020_NIMES_OLYMPIQUE__OGC_NICE,143,Nimes,Nice,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,0
+FRA_L1_2020_STADE_DE_REIMS__FC_NANTES,144,Reims,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,0,1
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__AS_SAINT_ETIENNE,145,Bordeaux,St Etienne,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__STADE_BRESTOIS_29,146,Lyon,Brest,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,0,1
+FRA_L1_2020_AS_MONACO__RC_LENS,147,Monaco,Lens,,0,3,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,3
+FRA_L1_2020_PARIS_SAINT_GERMAIN__FC_LORIENT,148,Paris SG,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,0,0
+FRA_L1_2020_STADE_RENNAIS_FC__OLYMPIQUE_DE_MARSEILLE,149,Rennes,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,0,1
+FRA_L1_2020_FC_METZ__RC_LENS,150,Metz,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__STADE_DE_REIMS,151,Marseille,Reims,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_OGC_NICE__OLYMPIQUE_LYONNAIS,152,Nice,Lyon,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,4,1,2
+FRA_L1_2020_STADE_BRESTOIS_29__MONTPELLIER_HSC,153,Brest,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,0,1
+FRA_L1_2020_DIJON_FCO__AS_MONACO,154,Dijon,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_FC_NANTES__ANGERS_SCO,155,Nantes,Angers,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,1
+FRA_L1_2020_AS_SAINT_ETIENNE__NIMES_OLYMPIQUE,156,St Etienne,Nimes,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,1,1
+FRA_L1_2020_RC_STRASBOURG_ALSACE__GIRONDINS_DE_BORDEAUX,157,Strasbourg,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_FC_LORIENT__STADE_RENNAIS_FC,158,Lorient,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,1
+FRA_L1_2020_LOSC_LILLE__PARIS_SAINT_GERMAIN,159,Lille,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__STADE_DE_REIMS,160,Bordeaux,Reims,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,0,2
+FRA_L1_2020_RC_LENS__STADE_BRESTOIS_29,161,Lens,Brest,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,0
+FRA_L1_2020_OGC_NICE__FC_LORIENT,162,Nice,Lorient,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,2,0
+FRA_L1_2020_NIMES_OLYMPIQUE__DIJON_FCO,163,Nimes,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,1,0
+FRA_L1_2020_STADE_RENNAIS_FC__FC_METZ,164,Rennes,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_ANGERS_SCO__OLYMPIQUE_DE_MARSEILLE,165,Angers,Marseille,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,0
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__FC_NANTES,166,Lyon,Nantes,,3,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,3,0
+FRA_L1_2020_AS_MONACO__AS_SAINT_ETIENNE,167,Monaco,St Etienne,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,1,2
+FRA_L1_2020_MONTPELLIER_HSC__LOSC_LILLE,168,Montpellier,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,0,1
+FRA_L1_2020_PARIS_SAINT_GERMAIN__RC_STRASBOURG_ALSACE,169,Paris SG,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,0,1,0
+FRA_L1_2020_STADE_BRESTOIS_29__OGC_NICE,170,Brest,Nice,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,2,0
+FRA_L1_2020_FC_LORIENT__AS_MONACO,171,Lorient,Monaco,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,5,1,1
+FRA_L1_2020_FC_METZ__GIRONDINS_DE_BORDEAUX,172,Metz,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_FC_NANTES__STADE_RENNAIS_FC,173,Nantes,Rennes,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__NIMES_OLYMPIQUE,174,Strasbourg,Nimes,,3,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,5,0,3,0
+FRA_L1_2020_LOSC_LILLE__ANGERS_SCO,175,Lille,Angers,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,2
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__RC_LENS,176,Lyon,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,1,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__MONTPELLIER_HSC,177,Marseille,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,1,0
+FRA_L1_2020_STADE_DE_REIMS__DIJON_FCO,178,Reims,Dijon,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_AS_SAINT_ETIENNE__PARIS_SAINT_GERMAIN,179,St Etienne,Paris SG,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__FC_LORIENT,180,Bordeaux,Lorient,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,1
+FRA_L1_2020_DIJON_FCO__OLYMPIQUE_DE_MARSEILLE,181,Dijon,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_RC_LENS__RC_STRASBOURG_ALSACE,182,Lens,Strasbourg,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_FC_METZ__OGC_NICE,183,Metz,Nice,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,1
+FRA_L1_2020_AS_MONACO__ANGERS_SCO,184,Monaco,Angers,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,1,0
+FRA_L1_2020_MONTPELLIER_HSC__FC_NANTES,185,Montpellier,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_NIMES_OLYMPIQUE__LOSC_LILLE,186,Nimes,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_PARIS_SAINT_GERMAIN__STADE_BRESTOIS_29,187,Paris SG,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,1,0
+FRA_L1_2020_STADE_DE_REIMS__AS_SAINT_ETIENNE,188,Reims,St Etienne,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,2,0
+FRA_L1_2020_STADE_RENNAIS_FC__OLYMPIQUE_LYONNAIS,189,Rennes,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,1,0
+FRA_L1_2020_MONTPELLIER_HSC__AS_MONACO,190,Montpellier,Monaco,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,0,2
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__NIMES_OLYMPIQUE,191,Marseille,Nimes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,0,0
+FRA_L1_2020_ANGERS_SCO__PARIS_SAINT_GERMAIN,192,Angers,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_STADE_BRESTOIS_29__STADE_RENNAIS_FC,193,Brest,Rennes,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_FC_NANTES__RC_LENS,194,Nantes,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_OGC_NICE__GIRONDINS_DE_BORDEAUX,195,Nice,Bordeaux,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__AS_SAINT_ETIENNE,196,Strasbourg,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,1,0
+FRA_L1_2020_LOSC_LILLE__STADE_DE_REIMS,197,Lille,Reims,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,0,1
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__FC_METZ,198,Lyon,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__RC_LENS,199,Marseille,Lens,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__MONTPELLIER_HSC,200,Paris SG,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,0,1,0
+FRA_L1_2020_RC_LENS__OGC_NICE,201,Lens,Nice,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_AS_MONACO__OLYMPIQUE_DE_MARSEILLE,202,Monaco,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,0,1
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__ANGERS_SCO,203,Bordeaux,Angers,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,1
+FRA_L1_2020_DIJON_FCO__RC_STRASBOURG_ALSACE,204,Dijon,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_FC_METZ__FC_NANTES,205,Metz,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_STADE_DE_REIMS__STADE_BRESTOIS_29,206,Reims,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,1,0
+FRA_L1_2020_STADE_RENNAIS_FC__LOSC_LILLE,207,Rennes,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_AS_SAINT_ETIENNE__OLYMPIQUE_LYONNAIS,208,St Etienne,Lyon,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,5,0,2
+FRA_L1_2020_FC_LORIENT__DIJON_FCO,209,Lorient,Dijon,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,1,2
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__GIRONDINS_DE_BORDEAUX,210,Lyon,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_MONTPELLIER_HSC__RC_LENS,211,Montpellier,Lens,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,0,1
+FRA_L1_2020_OGC_NICE__AS_SAINT_ETIENNE,212,Nice,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_ANGERS_SCO__NIMES_OLYMPIQUE,213,Angers,Nimes,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,2,1
+FRA_L1_2020_STADE_BRESTOIS_29__FC_METZ,214,Brest,Metz,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,4,1,1
+FRA_L1_2020_FC_LORIENT__PARIS_SAINT_GERMAIN,215,Lorient,Paris SG,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,1,1
+FRA_L1_2020_RC_STRASBOURG_ALSACE__STADE_DE_REIMS,216,Strasbourg,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_LOSC_LILLE__DIJON_FCO,217,Lille,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,1,0
+FRA_L1_2020_FC_NANTES__AS_MONACO,218,Nantes,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,0,1
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__LOSC_LILLE,219,Bordeaux,Lille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,0
+FRA_L1_2020_FC_METZ__MONTPELLIER_HSC,220,Metz,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_STADE_DE_REIMS__ANGERS_SCO,221,Reims,Angers,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_STADE_RENNAIS_FC__FC_LORIENT,222,Rennes,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__STADE_BRESTOIS_29,223,Strasbourg,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,1,0
+FRA_L1_2020_DIJON_FCO__OLYMPIQUE_LYONNAIS,224,Dijon,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_RC_LENS__OLYMPIQUE_DE_MARSEILLE,225,Lens,Marseille,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,0,2
+FRA_L1_2020_AS_MONACO__OGC_NICE,226,Monaco,Nice,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__NIMES_OLYMPIQUE,227,Paris SG,Nimes,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,2,0
+FRA_L1_2020_AS_SAINT_ETIENNE__FC_NANTES,228,St Etienne,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,1
+FRA_L1_2020_FC_LORIENT__STADE_DE_REIMS,229,Lorient,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__RC_STRASBOURG_ALSACE,230,Lyon,Strasbourg,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,2,0
+FRA_L1_2020_RC_LENS__STADE_RENNAIS_FC,231,Lens,Rennes,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_STADE_BRESTOIS_29__GIRONDINS_DE_BORDEAUX,232,Brest,Bordeaux,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,0,0
+FRA_L1_2020_MONTPELLIER_HSC__DIJON_FCO,233,Montpellier,Dijon,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,2,0,1
+FRA_L1_2020_OGC_NICE__ANGERS_SCO,234,Nice,Angers,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,2,0
+FRA_L1_2020_NIMES_OLYMPIQUE__AS_MONACO,235,Nimes,Monaco,,2,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,4,2,2
+FRA_L1_2020_AS_SAINT_ETIENNE__FC_METZ,236,St Etienne,Metz,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,1,0
+FRA_L1_2020_FC_NANTES__LOSC_LILLE,237,Nantes,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__PARIS_SAINT_GERMAIN,238,Marseille,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,2
+FRA_L1_2020_PARIS_SAINT_GERMAIN__OGC_NICE,239,Paris SG,Nice,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_STADE_DE_REIMS__RC_LENS,240,Reims,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__MONTPELLIER_HSC,241,Lyon,Montpellier,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_AS_MONACO__FC_LORIENT,242,Monaco,Lorient,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,0,1
+FRA_L1_2020_ANGERS_SCO__FC_NANTES,243,Angers,Nantes,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,1,2
+FRA_L1_2020_DIJON_FCO__NIMES_OLYMPIQUE,244,Dijon,Nimes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,0
+FRA_L1_2020_FC_METZ__RC_STRASBOURG_ALSACE,245,Metz,Strasbourg,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_STADE_RENNAIS_FC__AS_SAINT_ETIENNE,246,Rennes,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_LOSC_LILLE__STADE_BRESTOIS_29,247,Lille,Brest,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__OLYMPIQUE_DE_MARSEILLE,248,Bordeaux,Marseille,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__OGC_NICE,249,Marseille,Nice,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,2,0
+FRA_L1_2020_STADE_BRESTOIS_29__OLYMPIQUE_LYONNAIS,250,Brest,Lyon,,0,3,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,0,3
+FRA_L1_2020_AS_SAINT_ETIENNE__STADE_DE_REIMS,251,St Etienne,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_FC_NANTES__OLYMPIQUE_DE_MARSEILLE,252,Nantes,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_MONTPELLIER_HSC__STADE_RENNAIS_FC,253,Montpellier,Rennes,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,0
+FRA_L1_2020_RC_LENS__DIJON_FCO,254,Lens,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_OGC_NICE__FC_METZ,255,Nice,Metz,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,0,2
+FRA_L1_2020_NIMES_OLYMPIQUE__GIRONDINS_DE_BORDEAUX,256,Nimes,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__ANGERS_SCO,257,Strasbourg,Angers,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_FC_LORIENT__LOSC_LILLE,258,Lorient,Lille,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,4,1,2
+FRA_L1_2020_PARIS_SAINT_GERMAIN__AS_MONACO,259,Paris SG,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_NIMES_OLYMPIQUE__FC_LORIENT,260,Nimes,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_STADE_RENNAIS_FC__OGC_NICE,261,Rennes,Nice,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__FC_METZ,262,Bordeaux,Metz,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,0
+FRA_L1_2020_DIJON_FCO__PARIS_SAINT_GERMAIN,263,Dijon,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,4,0,2
+FRA_L1_2020_AS_MONACO__STADE_BRESTOIS_29,264,Monaco,Brest,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,0,0
+FRA_L1_2020_ANGERS_SCO__RC_LENS,265,Angers,Lens,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,2,1
+FRA_L1_2020_FC_LORIENT__AS_SAINT_ETIENNE,266,Lorient,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,0,1
+FRA_L1_2020_NIMES_OLYMPIQUE__FC_NANTES,267,Nimes,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,1
+FRA_L1_2020_STADE_DE_REIMS__MONTPELLIER_HSC,268,Reims,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_LOSC_LILLE__RC_STRASBOURG_ALSACE,269,Lille,Strasbourg,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,1
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__OLYMPIQUE_LYONNAIS,270,Marseille,Lyon,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_STADE_BRESTOIS_29__DIJON_FCO,271,Brest,Dijon,,3,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,3,1
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__STADE_RENNAIS_FC,272,Lyon,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_FC_METZ__ANGERS_SCO,273,Metz,Angers,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_OGC_NICE__NIMES_OLYMPIQUE,274,Nice,Nimes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_AS_SAINT_ETIENNE__RC_LENS,275,St Etienne,Lens,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,1,2
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__PARIS_SAINT_GERMAIN,276,Bordeaux,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_LOSC_LILLE__OLYMPIQUE_DE_MARSEILLE,277,Lille,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,0,0
+FRA_L1_2020_MONTPELLIER_HSC__FC_LORIENT,278,Montpellier,Lorient,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_FC_NANTES__STADE_DE_REIMS,279,Nantes,Reims,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_RC_STRASBOURG_ALSACE__AS_MONACO,280,Strasbourg,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__STADE_RENNAIS_FC,281,Marseille,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_STADE_DE_REIMS__OLYMPIQUE_LYONNAIS,282,Reims,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_ANGERS_SCO__AS_SAINT_ETIENNE,283,Angers,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__STADE_BRESTOIS_29,284,Marseille,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,1,0
+FRA_L1_2020_NIMES_OLYMPIQUE__MONTPELLIER_HSC,285,Nimes,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_DIJON_FCO__GIRONDINS_DE_BORDEAUX,286,Dijon,Bordeaux,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,0,2
+FRA_L1_2020_RC_LENS__FC_METZ,287,Lens,Metz,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,2,1
+FRA_L1_2020_FC_LORIENT__OGC_NICE,288,Lorient,Nice,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_STADE_RENNAIS_FC__RC_STRASBOURG_ALSACE,289,Rennes,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,1,0
+FRA_L1_2020_AS_MONACO__LOSC_LILLE,290,Monaco,Lille,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__FC_NANTES,291,Paris SG,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,0
+FRA_L1_2020_AS_SAINT_ETIENNE__AS_MONACO,292,St Etienne,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,4,0,1
+FRA_L1_2020_FC_METZ__STADE_RENNAIS_FC,293,Metz,Rennes,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,0,2
+FRA_L1_2020_OGC_NICE__OLYMPIQUE_DE_MARSEILLE,294,Nice,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,1,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__RC_LENS,295,Strasbourg,Lens,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,2
+FRA_L1_2020_STADE_BRESTOIS_29__ANGERS_SCO,296,Brest,Angers,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_DIJON_FCO__STADE_DE_REIMS,297,Dijon,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_MONTPELLIER_HSC__GIRONDINS_DE_BORDEAUX,298,Montpellier,Bordeaux,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,1,1
+FRA_L1_2020_FC_NANTES__FC_LORIENT,299,Nantes,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_LOSC_LILLE__NIMES_OLYMPIQUE,300,Lille,Nimes,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,2
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__PARIS_SAINT_GERMAIN,301,Lyon,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,4,0,2
+FRA_L1_2020_AS_MONACO__FC_METZ,302,Monaco,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,0,0,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__LOSC_LILLE,303,Paris SG,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_RC_LENS__OLYMPIQUE_LYONNAIS,304,Lens,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_ANGERS_SCO__MONTPELLIER_HSC,305,Angers,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__RC_STRASBOURG_ALSACE,306,Bordeaux,Strasbourg,,2,3,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,2,3
+FRA_L1_2020_FC_LORIENT__STADE_BRESTOIS_29,307,Lorient,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,1,0
+FRA_L1_2020_FC_NANTES__OGC_NICE,308,Nantes,Nice,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,2
+FRA_L1_2020_STADE_DE_REIMS__STADE_RENNAIS_FC,309,Reims,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,0,0
+FRA_L1_2020_NIMES_OLYMPIQUE__AS_SAINT_ETIENNE,310,Nimes,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__DIJON_FCO,311,Marseille,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_FC_METZ__LOSC_LILLE,312,Metz,Lille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,0
+FRA_L1_2020_RC_STRASBOURG_ALSACE__PARIS_SAINT_GERMAIN,313,Strasbourg,Paris SG,,0,3,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,4,0,3
+FRA_L1_2020_MONTPELLIER_HSC__OLYMPIQUE_DE_MARSEILLE,314,Montpellier,Marseille,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,3,1,2
+FRA_L1_2020_STADE_RENNAIS_FC__FC_NANTES,315,Rennes,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,0,0
+FRA_L1_2020_STADE_BRESTOIS_29__NIMES_OLYMPIQUE,316,Brest,Nimes,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,1
+FRA_L1_2020_RC_LENS__FC_LORIENT,317,Lens,Lorient,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,1,2,1
+FRA_L1_2020_OGC_NICE__STADE_DE_REIMS,318,Nice,Reims,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_AS_SAINT_ETIENNE__GIRONDINS_DE_BORDEAUX,319,St Etienne,Bordeaux,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,1,2,1
+FRA_L1_2020_AS_MONACO__DIJON_FCO,320,Monaco,Dijon,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,0,0
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__ANGERS_SCO,321,Lyon,Angers,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,2,0
+FRA_L1_2020_LOSC_LILLE__MONTPELLIER_HSC,322,Lille,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,1
+FRA_L1_2020_ANGERS_SCO__STADE_RENNAIS_FC,323,Angers,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,1
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__FC_LORIENT,324,Marseille,Lorient,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,0,1
+FRA_L1_2020_PARIS_SAINT_GERMAIN__AS_SAINT_ETIENNE,325,Paris SG,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,0,0
+FRA_L1_2020_STADE_BRESTOIS_29__RC_LENS,326,Brest,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0
+FRA_L1_2020_DIJON_FCO__OGC_NICE,327,Dijon,Nice,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,0,0
+FRA_L1_2020_NIMES_OLYMPIQUE__RC_STRASBOURG_ALSACE,328,Nimes,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_STADE_DE_REIMS__FC_METZ,329,Reims,Metz,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__AS_MONACO,330,Bordeaux,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,1
+FRA_L1_2020_FC_NANTES__OLYMPIQUE_LYONNAIS,331,Nantes,Lyon,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,0,2
+FRA_L1_2020_STADE_DE_REIMS__OLYMPIQUE_DE_MARSEILLE,332,Reims,Marseille,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,1,2
+FRA_L1_2020_AS_SAINT_ETIENNE__STADE_BRESTOIS_29,333,St Etienne,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,0
+FRA_L1_2020_FC_METZ__PARIS_SAINT_GERMAIN,334,Metz,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,3,0,1
+FRA_L1_2020_OGC_NICE__MONTPELLIER_HSC,335,Nice,Montpellier,,3,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,1,3,1
+FRA_L1_2020_RC_LENS__NIMES_OLYMPIQUE,336,Lens,Nimes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_FC_LORIENT__GIRONDINS_DE_BORDEAUX,337,Lorient,Bordeaux,,3,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,1,3,0
+FRA_L1_2020_STADE_RENNAIS_FC__DIJON_FCO,338,Rennes,Dijon,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,5,1,1,1
+FRA_L1_2020_RC_STRASBOURG_ALSACE__FC_NANTES,339,Strasbourg,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,0
+FRA_L1_2020_ANGERS_SCO__AS_MONACO,340,Angers,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,0
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__LOSC_LILLE,341,Lyon,Lille,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,2,1
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__RC_STRASBOURG_ALSACE,342,Marseille,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_PARIS_SAINT_GERMAIN__RC_LENS,343,Paris SG,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_LOSC_LILLE__OGC_NICE,344,Lille,Nice,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__STADE_RENNAIS_FC,345,Bordeaux,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,1,0
+FRA_L1_2020_STADE_BRESTOIS_29__FC_NANTES,346,Brest,Nantes,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,4,0,2
+FRA_L1_2020_DIJON_FCO__FC_METZ,347,Dijon,Metz,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,5,0,2
+FRA_L1_2020_FC_LORIENT__ANGERS_SCO,348,Lorient,Angers,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_NIMES_OLYMPIQUE__STADE_DE_REIMS,349,Nimes,Reims,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,2,0,1
+FRA_L1_2020_MONTPELLIER_HSC__AS_SAINT_ETIENNE,350,Montpellier,St Etienne,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_AS_MONACO__OLYMPIQUE_LYONNAIS,351,Monaco,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,1,0
+FRA_L1_2020_RC_LENS__LOSC_LILLE,352,Lens,Lille,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,2
+FRA_L1_2020_FC_NANTES__GIRONDINS_DE_BORDEAUX,353,Nantes,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,1,0
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__FC_LORIENT,354,Lyon,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,1,0,0
+FRA_L1_2020_AS_SAINT_ETIENNE__OLYMPIQUE_DE_MARSEILLE,355,St Etienne,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,0,1,0
+FRA_L1_2020_ANGERS_SCO__DIJON_FCO,356,Angers,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,1,0
+FRA_L1_2020_FC_METZ__NIMES_OLYMPIQUE,357,Metz,Nimes,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,3,0,0
+FRA_L1_2020_OGC_NICE__STADE_BRESTOIS_29,358,Nice,Brest,,1,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,1,2
+FRA_L1_2020_RC_STRASBOURG_ALSACE__MONTPELLIER_HSC,359,Strasbourg,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,0,1
+FRA_L1_2020_STADE_DE_REIMS__AS_MONACO,360,Reims,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_STADE_RENNAIS_FC__PARIS_SAINT_GERMAIN,361,Rennes,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,1
+FRA_L1_2020_GIRONDINS_DE_BORDEAUX__RC_LENS,362,Bordeaux,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,0,1,0
+FRA_L1_2020_DIJON_FCO__FC_NANTES,363,Dijon,Nantes,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,4,0,2
+FRA_L1_2020_LOSC_LILLE__AS_SAINT_ETIENNE,364,Lille,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_FC_LORIENT__FC_METZ,365,Lorient,Metz,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,1,0
+FRA_L1_2020_OLYMPIQUE_DE_MARSEILLE__ANGERS_SCO,366,Marseille,Angers,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,3,2,1,0
+FRA_L1_2020_AS_MONACO__STADE_RENNAIS_FC,367,Monaco,Rennes,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,1,2,0
+FRA_L1_2020_MONTPELLIER_HSC__STADE_BRESTOIS_29,368,Montpellier,Brest,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_OGC_NICE__RC_STRASBOURG_ALSACE,369,Nice,Strasbourg,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_NIMES_OLYMPIQUE__OLYMPIQUE_LYONNAIS,370,Nimes,Lyon,,1,3,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,5,1,3
+FRA_L1_2020_PARIS_SAINT_GERMAIN__STADE_DE_REIMS,371,Paris SG,Reims,,2,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,4,0,2,0
+FRA_L1_2020_ANGERS_SCO__LOSC_LILLE,372,Angers,Lille,,0,2,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,0,2
+FRA_L1_2020_STADE_BRESTOIS_29__PARIS_SAINT_GERMAIN,373,Brest,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,2,0,1
+FRA_L1_2020_RC_LENS__AS_MONACO,374,Lens,Monaco,,0,0,1,https://football-data.co.uk/mmz4281/2021/F1.csv,0,0,0,0
+FRA_L1_2020_OLYMPIQUE_LYONNAIS__OGC_NICE,375,Lyon,Nice,,2,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,3,2,1
+FRA_L1_2020_FC_METZ__OLYMPIQUE_DE_MARSEILLE,376,Metz,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,0,0
+FRA_L1_2020_FC_NANTES__MONTPELLIER_HSC,377,Nantes,Montpellier,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_STADE_DE_REIMS__GIRONDINS_DE_BORDEAUX,378,Reims,Bordeaux,,1,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,2,1,1
+FRA_L1_2020_STADE_RENNAIS_FC__NIMES_OLYMPIQUE,379,Rennes,Nimes,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,2,0,1,0
+FRA_L1_2020_AS_SAINT_ETIENNE__DIJON_FCO,380,St Etienne,Dijon,,0,1,0,https://football-data.co.uk/mmz4281/2021/F1.csv,0,1,0,1
+FRA_L1_2020_RC_STRASBOURG_ALSACE__FC_LORIENT,381,Strasbourg,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/2021/F1.csv,1,1,1,0

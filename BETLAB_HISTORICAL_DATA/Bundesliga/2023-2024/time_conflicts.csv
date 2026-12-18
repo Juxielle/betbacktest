@@ -1,0 +1,2 @@
+match_id,match_date,berlin_json,london_football_data,retained_utc,source
+DEU_BL1_2023_DEU_MGLADBACH__DEU_BOCHUM,2024-02-24,15:40,14:30,14:30:00,https://raw.githubusercontent.com/openfootball/football.json/master/2023-24/de.1.json

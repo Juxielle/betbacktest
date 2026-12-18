@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+ITA_A_2019,ITA_A,2019-2020,2019-08-24,2020-08-02,https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/it.1.json

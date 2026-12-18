@@ -1,0 +1,2 @@
+competition_id,country,competition_name,competition_type,source,external_id
+FRA_L1,France,Ligue 1,league,https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/fr.1.json,

@@ -1,0 +1,4 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ITA_A_2013_JUVENTUS__SASSUOLO,PSH,Pinnacle,1X2,1,pre_closing,
+ITA_A_2013_JUVENTUS__SASSUOLO,PSD,Pinnacle,1X2,X,pre_closing,
+ITA_A_2013_JUVENTUS__SASSUOLO,PSA,Pinnacle,1X2,2,pre_closing,

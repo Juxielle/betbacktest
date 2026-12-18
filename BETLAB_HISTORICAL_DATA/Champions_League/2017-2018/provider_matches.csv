@@ -1,0 +1,345 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UCL_2021493,https://tipsterarea.com/matches/date-27-06-2017,475027,Vikingur Gota,Trepca 89 Mitrovica,https://tipsterarea.com/match/vikingur-gota-trepca-89-mitrovica-champions-league-qualification-475027
+UCL_2021498,https://tipsterarea.com/matches/date-04-07-2017,475329,Trepca 89 Mitrovica,Vikingur Gota,https://tipsterarea.com/match/trepca-89-mitrovica-vikingur-gota-champions-league-qualification-475329
+UCL_2021494,https://tipsterarea.com/matches/date-27-06-2017,474844,Hibernians,FCI Tallinn,https://tipsterarea.com/match/hibernians-fci-tallinn-champions-league-qualification-474844
+UCL_2021499,https://tipsterarea.com/matches/date-04-07-2017,475328,FCI Tallinn,Hibernians,https://tipsterarea.com/match/fci-tallinn-hibernians-champions-league-qualification-475328
+UCL_2021495,https://tipsterarea.com/matches/date-27-06-2017,474843,Alashkert,FC Santa Coloma,https://tipsterarea.com/match/alashkert-fc-santa-coloma-champions-league-qualification-474843
+UCL_2021500,https://tipsterarea.com/matches/date-04-07-2017,475331,FC Santa Coloma,Alashkert,https://tipsterarea.com/match/fc-santa-coloma-alashkert-champions-league-qualification-475331
+UCL_2021496,https://tipsterarea.com/matches/date-27-06-2017,474845,The New Saints,Europa FC,https://tipsterarea.com/match/the-new-saints-europa-fc-champions-league-qualification-474845
+UCL_2021501,https://tipsterarea.com/matches/date-04-07-2017,475330,Europa FC,The New Saints,https://tipsterarea.com/match/europa-fc-the-new-saints-champions-league-qualification-475330
+UCL_2021497,https://tipsterarea.com/matches/date-28-06-2017,474875,Linfield,SP La Fiorita,https://tipsterarea.com/match/linfield-sp-la-fiorita-champions-league-qualification-474875
+UCL_2021502,https://tipsterarea.com/matches/date-04-07-2017,475332,SP La Fiorita,Linfield,https://tipsterarea.com/match/sp-la-fiorita-linfield-champions-league-qualification-475332
+UCL_2021503,https://tipsterarea.com/matches/date-12-07-2017,475931,APOEL Nicosia,F91 Dudelange,https://tipsterarea.com/match/apoel-nicosia-f91-dudelange-champions-league-qualification-475931
+UCL_2021520,https://tipsterarea.com/matches/date-19-07-2017,476614,F91 Dudelange,APOEL Nicosia,https://tipsterarea.com/match/f91-dudelange-apoel-nicosia-champions-league-qualification-476614
+UCL_2021504,https://tipsterarea.com/matches/date-12-07-2017,475938,Zalgiris Vilnius,Ludogorets Razgrad,https://tipsterarea.com/match/zalgiris-vilnius-ludogorets-razgrad-champions-league-qualification-475938
+UCL_2021521,https://tipsterarea.com/matches/date-19-07-2017,476618,Ludogorets Razgrad,Zalgiris Vilnius,https://tipsterarea.com/match/ludogorets-razgrad-zalgiris-vilnius-champions-league-qualification-476618
+UCL_2021505,https://tipsterarea.com/matches/date-11-07-2017,475848,Qarabag Agdam,Samtredia,https://tipsterarea.com/match/qarabag-agdam-samtredia-champions-league-qualification-475848
+UCL_2021522,https://tipsterarea.com/matches/date-18-07-2017,476526,Samtredia,Qarabag Agdam,https://tipsterarea.com/match/samtredia-qarabag-agdam-champions-league-qualification-476526
+UCL_2021506,https://tipsterarea.com/matches/date-11-07-2017,475850,Partizan Belgrade,Buducnost Podgorica,https://tipsterarea.com/match/partizan-belgrade-buducnost-podgorica-champions-league-qualification-475850
+UCL_2021523,https://tipsterarea.com/matches/date-18-07-2017,476529,Buducnost Podgorica,Partizan Belgrade,https://tipsterarea.com/match/buducnost-podgorica-partizan-belgrade-champions-league-qualification-476529
+UCL_2021507,https://tipsterarea.com/matches/date-11-07-2017,475849,Hibernians,Red Bull Salzburg,https://tipsterarea.com/match/hibernians-red-bull-salzburg-champions-league-qualification-475849
+UCL_2021524,https://tipsterarea.com/matches/date-19-07-2017,476620,Red Bull Salzburg,Hibernians,https://tipsterarea.com/match/red-bull-salzburg-hibernians-champions-league-qualification-476620
+UCL_2021508,https://tipsterarea.com/matches/date-12-07-2017,475932,Sheriff Tiraspol,Kukesi,https://tipsterarea.com/match/sheriff-tiraspol-kukesi-champions-league-qualification-475932
+UCL_2021525,https://tipsterarea.com/matches/date-19-07-2017,476617,Kukesi,Sheriff Tiraspol,https://tipsterarea.com/match/kukesi-sheriff-tiraspol-champions-league-qualification-476617
+UCL_2021509,https://tipsterarea.com/matches/date-12-07-2017,475930,Spartaks Jurmala,Astana,https://tipsterarea.com/match/spartaks-jurmala-astana-champions-league-qualification-475930
+UCL_2021526,https://tipsterarea.com/matches/date-18-07-2017,476523,Astana,Spartaks Jurmala,https://tipsterarea.com/match/astana-spartaks-jurmala-champions-league-qualification-476523
+UCL_2021510,https://tipsterarea.com/matches/date-12-07-2017,475936,BATE Borisov,Alashkert,https://tipsterarea.com/match/bate-borisov-alashkert-champions-league-qualification-475936
+UCL_2021527,https://tipsterarea.com/matches/date-18-07-2017,476524,Alashkert,BATE Borisov,https://tipsterarea.com/match/alashkert-bate-borisov-champions-league-qualification-476524
+UCL_2021511,https://tipsterarea.com/matches/date-12-07-2017,475939,MSK Zilina,FC Copenhagen,https://tipsterarea.com/match/msk-zilina-fc-copenhagen-champions-league-qualification-475939
+UCL_2021528,https://tipsterarea.com/matches/date-19-07-2017,476616,FC Copenhagen,MSK Zilina,https://tipsterarea.com/match/fc-copenhagen-msk-zilina-champions-league-qualification-476616
+UCL_2021512,https://tipsterarea.com/matches/date-12-07-2017,475933,Hapoel Beer Sheva,Kispest Honved,https://tipsterarea.com/match/hapoel-beer-sheva-kispest-honved-champions-league-qualification-475933
+UCL_2021529,https://tipsterarea.com/matches/date-19-07-2017,476623,Kispest Honved,Hapoel Beer Sheva,https://tipsterarea.com/match/kispest-honved-hapoel-beer-sheva-champions-league-qualification-476623
+UCL_2021513,https://tipsterarea.com/matches/date-11-07-2017,475851,HNK Rijeka,The New Saints,https://tipsterarea.com/match/hnk-rijeka-the-new-saints-champions-league-qualification-475851
+UCL_2021530,https://tipsterarea.com/matches/date-18-07-2017,476527,The New Saints,HNK Rijeka,https://tipsterarea.com/match/the-new-saints-hnk-rijeka-champions-league-qualification-476527
+UCL_2021514,https://tipsterarea.com/matches/date-12-07-2017,475934,Malmo,Vardar Skopje,https://tipsterarea.com/match/malmo-vardar-skopje-champions-league-qualification-475934
+UCL_2021531,https://tipsterarea.com/matches/date-18-07-2017,476525,Vardar Skopje,Malmo,https://tipsterarea.com/match/vardar-skopje-malmo-champions-league-qualification-476525
+UCL_2021515,https://tipsterarea.com/matches/date-12-07-2017,475935,Zrinjski Mostar,NK Maribor,https://tipsterarea.com/match/zrinjski-mostar-nk-maribor-champions-league-qualification-475935
+UCL_2021532,https://tipsterarea.com/matches/date-19-07-2017,476619,NK Maribor,Zrinjski Mostar,https://tipsterarea.com/match/nk-maribor-zrinjski-mostar-champions-league-qualification-476619
+UCL_2021516,https://tipsterarea.com/matches/date-12-07-2017,475940,Dundalk,Rosenborg,https://tipsterarea.com/match/dundalk-rosenborg-champions-league-qualification-475940
+UCL_2021533,https://tipsterarea.com/matches/date-19-07-2017,476615,Rosenborg,Dundalk,https://tipsterarea.com/match/rosenborg-dundalk-champions-league-qualification-476615
+UCL_2021517,https://tipsterarea.com/matches/date-12-07-2017,475941,FH Hafnarfjordur,Vikingur Gota,https://tipsterarea.com/match/fh-hafnarfjordur-vikingur-gota-champions-league-qualification-475941
+UCL_2021534,https://tipsterarea.com/matches/date-18-07-2017,476528,Vikingur Gota,FH Hafnarfjordur,https://tipsterarea.com/match/vikingur-gota-fh-hafnarfjordur-champions-league-qualification-476528
+UCL_2021518,https://tipsterarea.com/matches/date-14-07-2017,476077,Linfield,Celtic,https://tipsterarea.com/match/linfield-celtic-champions-league-qualification-476077
+UCL_2021535,https://tipsterarea.com/matches/date-19-07-2017,476621,Celtic,Linfield,https://tipsterarea.com/match/celtic-linfield-champions-league-qualification-476621
+UCL_2021519,https://tipsterarea.com/matches/date-12-07-2017,475937,IFK Mariehamn,Legia Warszawa,https://tipsterarea.com/match/ifk-mariehamn-legia-warszawa-champions-league-qualification-475937
+UCL_2021536,https://tipsterarea.com/matches/date-19-07-2017,476622,Legia Warszawa,IFK Mariehamn,https://tipsterarea.com/match/legia-warszawa-ifk-mariehamn-champions-league-qualification-476622
+UCL_2021537,https://tipsterarea.com/matches/date-25-07-2017,477305,Slavia Prague,BATE Borisov,https://tipsterarea.com/match/slavia-prague-bate-borisov-champions-league-qualification-477305
+UCL_2021552,https://tipsterarea.com/matches/date-02-08-2017,478260,BATE Borisov,Slavia Prague,https://tipsterarea.com/match/bate-borisov-slavia-prague-champions-league-qualification-478260
+UCL_2021538,https://tipsterarea.com/matches/date-26-07-2017,477424,Astana,Legia Warszawa,https://tipsterarea.com/match/astana-legia-warszawa-champions-league-qualification-477424
+UCL_2021553,https://tipsterarea.com/matches/date-02-08-2017,478269,Legia Warszawa,Astana,https://tipsterarea.com/match/legia-warszawa-astana-champions-league-qualification-478269
+UCL_2021539,https://tipsterarea.com/matches/date-26-07-2017,477429,NK Maribor,FH Hafnarfjordur,https://tipsterarea.com/match/nk-maribor-fh-hafnarfjordur-champions-league-qualification-477429
+UCL_2021554,https://tipsterarea.com/matches/date-02-08-2017,478266,FH Hafnarfjordur,NK Maribor,https://tipsterarea.com/match/fh-hafnarfjordur-nk-maribor-champions-league-qualification-478266
+UCL_2021540,https://tipsterarea.com/matches/date-25-07-2017,477308,Vardar Skopje,FC Copenhagen,https://tipsterarea.com/match/vardar-skopje-fc-copenhagen-champions-league-qualification-477308
+UCL_2021555,https://tipsterarea.com/matches/date-02-08-2017,478263,FC Copenhagen,Vardar Skopje,https://tipsterarea.com/match/fc-copenhagen-vardar-skopje-champions-league-qualification-478263
+UCL_2021541,https://tipsterarea.com/matches/date-26-07-2017,477430,Celtic,Rosenborg,https://tipsterarea.com/match/celtic-rosenborg-champions-league-qualification-477430
+UCL_2021556,https://tipsterarea.com/matches/date-02-08-2017,478272,Rosenborg,Celtic,https://tipsterarea.com/match/rosenborg-celtic-champions-league-qualification-478272
+UCL_2021542,https://tipsterarea.com/matches/date-26-07-2017,477427,Hapoel Beer Sheva,Ludogorets Razgrad,https://tipsterarea.com/match/hapoel-beer-sheva-ludogorets-razgrad-champions-league-qualification-477427
+UCL_2021557,https://tipsterarea.com/matches/date-02-08-2017,478267,Ludogorets Razgrad,Hapoel Beer Sheva,https://tipsterarea.com/match/ludogorets-razgrad-hapoel-beer-sheva-champions-league-qualification-478267
+UCL_2021543,https://tipsterarea.com/matches/date-26-07-2017,477428,Viitorul Constanta,APOEL Nicosia,https://tipsterarea.com/match/viitorul-constanta-apoel-nicosia-champions-league-qualification-477428
+UCL_2021558,https://tipsterarea.com/matches/date-02-08-2017,478259,APOEL Nicosia,Viitorul Constanta,https://tipsterarea.com/match/apoel-nicosia-viitorul-constanta-champions-league-qualification-478259
+UCL_2021544,https://tipsterarea.com/matches/date-26-07-2017,477426,Red Bull Salzburg,HNK Rijeka,https://tipsterarea.com/match/red-bull-salzburg-hnk-rijeka-champions-league-qualification-477426
+UCL_2021559,https://tipsterarea.com/matches/date-02-08-2017,478271,HNK Rijeka,Red Bull Salzburg,https://tipsterarea.com/match/hnk-rijeka-red-bull-salzburg-champions-league-qualification-478271
+UCL_2021545,https://tipsterarea.com/matches/date-25-07-2017,477304,Qarabag Agdam,Sheriff Tiraspol,https://tipsterarea.com/match/qarabag-agdam-sheriff-tiraspol-champions-league-qualification-477304
+UCL_2021560,https://tipsterarea.com/matches/date-01-08-2017,478224,Sheriff Tiraspol,Qarabag Agdam,https://tipsterarea.com/match/sheriff-tiraspol-qarabag-agdam-champions-league-qualification-478224
+UCL_2021546,https://tipsterarea.com/matches/date-25-07-2017,477309,Partizan Belgrade,Olympiacos Piraeus,https://tipsterarea.com/match/partizan-belgrade-olympiacos-piraeus-champions-league-qualification-477309
+UCL_2021561,https://tipsterarea.com/matches/date-02-08-2017,478270,Olympiacos Piraeus,Partizan Belgrade,https://tipsterarea.com/match/olympiacos-piraeus-partizan-belgrade-champions-league-qualification-478270
+UCL_2021547,https://tipsterarea.com/matches/date-25-07-2017,477307,FC FCSB,Viktoria Plzen,https://tipsterarea.com/match/fc-fcsb-viktoria-plzen-champions-league-qualification-477307
+UCL_2021562,https://tipsterarea.com/matches/date-02-08-2017,478264,Viktoria Plzen,FC FCSB,https://tipsterarea.com/match/viktoria-plzen-fc-fcsb-champions-league-qualification-478264
+UCL_2021548,https://tipsterarea.com/matches/date-26-07-2017,477431,Nice,Ajax Amsterdam,https://tipsterarea.com/match/nice-ajax-amsterdam-champions-league-qualification-477431
+UCL_2021563,https://tipsterarea.com/matches/date-02-08-2017,478268,Ajax Amsterdam,Nice,https://tipsterarea.com/match/ajax-amsterdam-nice-champions-league-qualification-478268
+UCL_2021549,https://tipsterarea.com/matches/date-26-07-2017,477425,Dinamo Kiev,Young Boys,https://tipsterarea.com/match/dinamo-kiev-young-boys-champions-league-qualification-477425
+UCL_2021564,https://tipsterarea.com/matches/date-02-08-2017,478265,Young Boys,Dinamo Kiev,https://tipsterarea.com/match/young-boys-dinamo-kiev-champions-league-qualification-478265
+UCL_2021550,https://tipsterarea.com/matches/date-25-07-2017,477306,AEK Athens,CSKA Moskva,https://tipsterarea.com/match/aek-athens-cska-moskva-champions-league-qualification-477306
+UCL_2021565,https://tipsterarea.com/matches/date-02-08-2017,478261,CSKA Moskva,AEK Athens,https://tipsterarea.com/match/cska-moskva-aek-athens-champions-league-qualification-478261
+UCL_2021551,https://tipsterarea.com/matches/date-26-07-2017,477432,Club Brugge,Istanbul Basaksehir,https://tipsterarea.com/match/club-brugge-istanbul-basaksehir-champions-league-qualification-477432
+UCL_2021566,https://tipsterarea.com/matches/date-02-08-2017,478262,Istanbul Basaksehir,Club Brugge,https://tipsterarea.com/match/istanbul-basaksehir-club-brugge-champions-league-qualification-478262
+UCL_2021567,https://tipsterarea.com/matches/date-15-08-2017,480161,Qarabag Agdam,FC Copenhagen,https://tipsterarea.com/match/qarabag-agdam-fc-copenhagen-champions-league-qualification-480161
+UCL_2021582,https://tipsterarea.com/matches/date-23-08-2017,481451,FC Copenhagen,Qarabag Agdam,https://tipsterarea.com/match/fc-copenhagen-qarabag-agdam-champions-league-qualification-481451
+UCL_2021568,https://tipsterarea.com/matches/date-15-08-2017,480162,APOEL Nicosia,Slavia Prague,https://tipsterarea.com/match/apoel-nicosia-slavia-prague-champions-league-qualification-480162
+UCL_2021583,https://tipsterarea.com/matches/date-23-08-2017,481453,Slavia Prague,APOEL Nicosia,https://tipsterarea.com/match/slavia-prague-apoel-nicosia-champions-league-qualification-481453
+UCL_2021569,https://tipsterarea.com/matches/date-16-08-2017,480298,Olympiacos Piraeus,HNK Rijeka,https://tipsterarea.com/match/olympiacos-piraeus-hnk-rijeka-champions-league-qualification-480298
+UCL_2021584,https://tipsterarea.com/matches/date-22-08-2017,481316,HNK Rijeka,Olympiacos Piraeus,https://tipsterarea.com/match/hnk-rijeka-olympiacos-piraeus-champions-league-qualification-481316
+UCL_2021570,https://tipsterarea.com/matches/date-16-08-2017,480295,Celtic,Astana,https://tipsterarea.com/match/celtic-astana-champions-league-qualification-480295
+UCL_2021585,https://tipsterarea.com/matches/date-22-08-2017,481313,Astana,Celtic,https://tipsterarea.com/match/astana-celtic-champions-league-qualification-481313
+UCL_2021571,https://tipsterarea.com/matches/date-16-08-2017,480296,Hapoel Beer Sheva,NK Maribor,https://tipsterarea.com/match/hapoel-beer-sheva-nk-maribor-champions-league-qualification-480296
+UCL_2021586,https://tipsterarea.com/matches/date-22-08-2017,481314,NK Maribor,Hapoel Beer Sheva,https://tipsterarea.com/match/nk-maribor-hapoel-beer-sheva-champions-league-qualification-481314
+UCL_2021572,https://tipsterarea.com/matches/date-16-08-2017,480297,Istanbul Basaksehir,Sevilla,https://tipsterarea.com/match/istanbul-basaksehir-sevilla-champions-league-qualification-480297
+UCL_2021577,https://tipsterarea.com/matches/date-22-08-2017,481317,Sevilla,Istanbul Basaksehir,https://tipsterarea.com/match/sevilla-istanbul-basaksehir-champions-league-qualification-481317
+UCL_2021573,https://tipsterarea.com/matches/date-15-08-2017,480165,Young Boys,CSKA Moskva,https://tipsterarea.com/match/young-boys-cska-moskva-champions-league-qualification-480165
+UCL_2021578,https://tipsterarea.com/matches/date-23-08-2017,481449,CSKA Moskva,Young Boys,https://tipsterarea.com/match/cska-moskva-young-boys-champions-league-qualification-481449
+UCL_2021574,https://tipsterarea.com/matches/date-16-08-2017,480299,Napoli,Nice,https://tipsterarea.com/match/napoli-nice-champions-league-qualification-480299
+UCL_2021579,https://tipsterarea.com/matches/date-22-08-2017,481315,Nice,Napoli,https://tipsterarea.com/match/nice-napoli-champions-league-qualification-481315
+UCL_2021575,https://tipsterarea.com/matches/date-15-08-2017,480163,Hoffenheim,Liverpool,https://tipsterarea.com/match/hoffenheim-liverpool-champions-league-qualification-480163
+UCL_2021580,https://tipsterarea.com/matches/date-23-08-2017,481452,Liverpool,Hoffenheim,https://tipsterarea.com/match/liverpool-hoffenheim-champions-league-qualification-481452
+UCL_2021576,https://tipsterarea.com/matches/date-15-08-2017,480164,Sporting CP,FC FCSB,https://tipsterarea.com/match/sporting-cp-fc-fcsb-champions-league-qualification-480164
+UCL_2021581,https://tipsterarea.com/matches/date-23-08-2017,481450,FC FCSB,Sporting CP,https://tipsterarea.com/match/fc-fcsb-sporting-cp-champions-league-qualification-481450
+UCL_2021587,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18563,Benfica pt,CSKA Moscow ru,https://fbref.com/en/matches/cbbb5b20/Benfica-CSKA-Moscow-September-12-2017-Champions-League
+UCL_2021587,https://tipsterarea.com/matches/date-12-09-2017,484212,Benfica,CSKA Moskva,https://tipsterarea.com/match/benfica-cska-moskva-champions-league-group-stage-484212
+UCL_2021588,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18566,Manchester Utd,Basel ch,https://fbref.com/en/matches/a27a806e/Manchester-United-Basel-September-12-2017-Champions-League
+UCL_2021588,https://tipsterarea.com/matches/date-12-09-2017,484213,Manchester United,Basel,https://tipsterarea.com/match/manchester-united-basel-champions-league-group-stage-484213
+UCL_2021611,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18592,Basel ch,Benfica pt,https://fbref.com/en/matches/8985adaa/Basel-Benfica-September-27-2017-Champions-League
+UCL_2021611,https://tipsterarea.com/matches/date-27-09-2017,486901,Basel,Benfica,https://tipsterarea.com/match/basel-benfica-champions-league-group-stage-486901
+UCL_2021612,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18579,CSKA Moscow ru,Manchester Utd,https://fbref.com/en/matches/f6e20683/CSKA-Moscow-Manchester-United-September-28-2017-Champions-League
+UCL_2021612,https://tipsterarea.com/matches/date-27-09-2017,486902,CSKA Moskva,Manchester United,https://tipsterarea.com/match/cska-moskva-manchester-united-champions-league-group-stage-486902
+UCL_2021627,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18610,CSKA Moscow ru,Basel ch,https://fbref.com/en/matches/5222ac12/CSKA-Moscow-Basel-October-18-2017-Champions-League
+UCL_2021627,https://tipsterarea.com/matches/date-18-10-2017,489809,CSKA Moskva,Basel,https://tipsterarea.com/match/cska-moskva-basel-champions-league-group-stage-489809
+UCL_2021628,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18603,Benfica pt,Manchester Utd,https://fbref.com/en/matches/18d65101/Benfica-Manchester-United-October-18-2017-Champions-League
+UCL_2021628,https://tipsterarea.com/matches/date-18-10-2017,489808,Benfica,Manchester United,https://tipsterarea.com/match/benfica-manchester-united-champions-league-group-stage-489808
+UCL_2021635,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18615,Basel ch,CSKA Moscow ru,https://fbref.com/en/matches/924e877d/Basel-CSKA-Moscow-October-31-2017-Champions-League
+UCL_2021635,https://tipsterarea.com/matches/date-31-10-2017,492174,Basel,CSKA Moskva,https://tipsterarea.com/match/basel-cska-moskva-champions-league-group-stage-492174
+UCL_2021636,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18612,Manchester Utd,Benfica pt,https://fbref.com/en/matches/c810fb4b/Manchester-United-Benfica-October-31-2017-Champions-League
+UCL_2021636,https://tipsterarea.com/matches/date-31-10-2017,492175,Manchester United,Benfica,https://tipsterarea.com/match/manchester-united-benfica-champions-league-group-stage-492175
+UCL_2021659,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18636,CSKA Moscow ru,Benfica pt,https://fbref.com/en/matches/58d664dd/CSKA-Moscow-Benfica-November-22-2017-Champions-League
+UCL_2021659,https://tipsterarea.com/matches/date-22-11-2017,495001,CSKA Moskva,Benfica,https://tipsterarea.com/match/cska-moskva-benfica-champions-league-group-stage-495001
+UCL_2021660,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18639,Basel ch,Manchester Utd,https://fbref.com/en/matches/509fe222/Basel-Manchester-United-November-22-2017-Champions-League
+UCL_2021660,https://tipsterarea.com/matches/date-22-11-2017,495002,Basel,Manchester United,https://tipsterarea.com/match/basel-manchester-united-champions-league-group-stage-495002
+UCL_2021667,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18643,Benfica pt,Basel ch,https://fbref.com/en/matches/e4e1ffe5/Benfica-Basel-December-5-2017-Champions-League
+UCL_2021667,https://tipsterarea.com/matches/date-05-12-2017,496838,Benfica,Basel,https://tipsterarea.com/match/benfica-basel-champions-league-group-stage-496838
+UCL_2021668,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18646,Manchester Utd,CSKA Moscow ru,https://fbref.com/en/matches/66d0083b/Manchester-United-CSKA-Moscow-December-5-2017-Champions-League
+UCL_2021668,https://tipsterarea.com/matches/date-05-12-2017,496839,Manchester United,CSKA Moskva,https://tipsterarea.com/match/manchester-united-cska-moskva-champions-league-group-stage-496839
+UCL_2021589,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18568,Bayern Munich,Anderlecht be,https://fbref.com/en/matches/be4af035/Bayern-Munich-Anderlecht-September-12-2017-Champions-League
+UCL_2021589,https://tipsterarea.com/matches/date-12-09-2017,484214,Bayern Munchen,Anderlecht,https://tipsterarea.com/match/bayern-munchen-anderlecht-champions-league-group-stage-484214
+UCL_2021590,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18564,Celtic sct,Paris S-G,https://fbref.com/en/matches/855684cf/Celtic-Paris-Saint-Germain-September-12-2017-Champions-League
+UCL_2021590,https://tipsterarea.com/matches/date-12-09-2017,484215,Celtic,Paris Saint Germain,https://tipsterarea.com/match/celtic-paris-saint-germain-champions-league-group-stage-484215
+UCL_2021613,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18594,Paris S-G,Bayern Munich,https://fbref.com/en/matches/af194ea3/Paris-Saint-Germain-Bayern-Munich-September-27-2017-Champions-League
+UCL_2021613,https://tipsterarea.com/matches/date-27-09-2017,486904,Paris Saint Germain,Bayern Munchen,https://tipsterarea.com/match/paris-saint-germain-bayern-munchen-champions-league-group-stage-486904
+UCL_2021614,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18590,Anderlecht be,Celtic sct,https://fbref.com/en/matches/d4759e88/Anderlecht-Celtic-September-27-2017-Champions-League
+UCL_2021614,https://tipsterarea.com/matches/date-27-09-2017,486903,Anderlecht,Celtic,https://tipsterarea.com/match/anderlecht-celtic-champions-league-group-stage-486903
+UCL_2021629,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18606,Anderlecht be,Paris S-G,https://fbref.com/en/matches/47249c92/Anderlecht-Paris-Saint-Germain-October-18-2017-Champions-League
+UCL_2021629,https://tipsterarea.com/matches/date-18-10-2017,489810,Anderlecht,Paris Saint Germain,https://tipsterarea.com/match/anderlecht-paris-saint-germain-champions-league-group-stage-489810
+UCL_2021630,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18608,Bayern Munich,Celtic sct,https://fbref.com/en/matches/aae24353/Bayern-Munich-Celtic-October-18-2017-Champions-League
+UCL_2021630,https://tipsterarea.com/matches/date-18-10-2017,489811,Bayern Munchen,Celtic,https://tipsterarea.com/match/bayern-munchen-celtic-champions-league-group-stage-489811
+UCL_2021637,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18616,Paris S-G,Anderlecht be,https://fbref.com/en/matches/0cb548c7/Paris-Saint-Germain-Anderlecht-October-31-2017-Champions-League
+UCL_2021637,https://tipsterarea.com/matches/date-31-10-2017,492177,Paris Saint Germain,Anderlecht,https://tipsterarea.com/match/paris-saint-germain-anderlecht-champions-league-group-stage-492177
+UCL_2021638,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18611,Celtic sct,Bayern Munich,https://fbref.com/en/matches/2eb85b86/Celtic-Bayern-Munich-October-31-2017-Champions-League
+UCL_2021638,https://tipsterarea.com/matches/date-31-10-2017,492176,Celtic,Bayern Munchen,https://tipsterarea.com/match/celtic-bayern-munchen-champions-league-group-stage-492176
+UCL_2021661,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18637,Anderlecht be,Bayern Munich,https://fbref.com/en/matches/8082f4d0/Anderlecht-Bayern-Munich-November-22-2017-Champions-League
+UCL_2021661,https://tipsterarea.com/matches/date-22-11-2017,495003,Anderlecht,Bayern Munchen,https://tipsterarea.com/match/anderlecht-bayern-munchen-champions-league-group-stage-495003
+UCL_2021662,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18641,Paris S-G,Celtic sct,https://fbref.com/en/matches/cc6cbd90/Paris-Saint-Germain-Celtic-November-22-2017-Champions-League
+UCL_2021662,https://tipsterarea.com/matches/date-22-11-2017,495004,Paris Saint Germain,Celtic,https://tipsterarea.com/match/paris-saint-germain-celtic-champions-league-group-stage-495004
+UCL_2021669,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18648,Bayern Munich,Paris S-G,https://fbref.com/en/matches/a85a1960/Bayern-Munich-Paris-Saint-Germain-December-5-2017-Champions-League
+UCL_2021669,https://tipsterarea.com/matches/date-05-12-2017,496840,Bayern Munchen,Paris Saint Germain,https://tipsterarea.com/match/bayern-munchen-paris-saint-germain-champions-league-group-stage-496840
+UCL_2021670,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18644,Celtic sct,Anderlecht be,https://fbref.com/en/matches/379b4447/Celtic-Anderlecht-December-5-2017-Champions-League
+UCL_2021670,https://tipsterarea.com/matches/date-05-12-2017,496841,Celtic,Anderlecht,https://tipsterarea.com/match/celtic-anderlecht-champions-league-group-stage-496841
+UCL_2021591,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18565,Chelsea,Qarabağ FK az,https://fbref.com/en/matches/0f310e33/Chelsea-Qarabag-FK-September-12-2017-Champions-League
+UCL_2021591,https://tipsterarea.com/matches/date-12-09-2017,484216,Chelsea,Qarabag Agdam,https://tipsterarea.com/match/chelsea-qarabag-agdam-champions-league-group-stage-484216
+UCL_2021592,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18569,Roma,Atlético Madrid,https://fbref.com/en/matches/4414b952/Roma-Atletico-Madrid-September-12-2017-Champions-League
+UCL_2021592,https://tipsterarea.com/matches/date-12-09-2017,484217,Roma,Atletico Madrid,https://tipsterarea.com/match/roma-atletico-madrid-champions-league-group-stage-484217
+UCL_2021616,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18589,Qarabağ FK az,Roma,https://fbref.com/en/matches/e5d01fff/Qarabag-FK-Roma-September-27-2017-Champions-League
+UCL_2021616,https://tipsterarea.com/matches/date-27-09-2017,486905,Qarabag Agdam,Roma,https://tipsterarea.com/match/qarabag-agdam-roma-champions-league-group-stage-486905
+UCL_2021615,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18591,Atlético Madrid,Chelsea,https://fbref.com/en/matches/1df64d2e/Atletico-Madrid-Chelsea-September-27-2017-Champions-League
+UCL_2021615,https://tipsterarea.com/matches/date-27-09-2017,486906,Atletico Madrid,Chelsea,https://tipsterarea.com/match/atletico-madrid-chelsea-champions-league-group-stage-486906
+UCL_2021631,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18605,Qarabağ FK az,Atlético Madrid,https://fbref.com/en/matches/0787409b/Qarabag-FK-Atletico-Madrid-October-18-2017-Champions-League
+UCL_2021631,https://tipsterarea.com/matches/date-18-10-2017,489812,Qarabag Agdam,Atletico Madrid,https://tipsterarea.com/match/qarabag-agdam-atletico-madrid-champions-league-group-stage-489812
+UCL_2021632,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18604,Chelsea,Roma,https://fbref.com/en/matches/d2152a99/Chelsea-Roma-October-18-2017-Champions-League
+UCL_2021632,https://tipsterarea.com/matches/date-18-10-2017,489813,Chelsea,Roma,https://tipsterarea.com/match/chelsea-roma-champions-league-group-stage-489813
+UCL_2021639,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18614,Atlético Madrid,Qarabağ FK az,https://fbref.com/en/matches/0e2c3dc9/Atletico-Madrid-Qarabag-FK-October-31-2017-Champions-League
+UCL_2021639,https://tipsterarea.com/matches/date-31-10-2017,492178,Atletico Madrid,Qarabag Agdam,https://tipsterarea.com/match/atletico-madrid-qarabag-agdam-champions-league-group-stage-492178
+UCL_2021640,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18617,Roma,Chelsea,https://fbref.com/en/matches/2cb50eb1/Roma-Chelsea-October-31-2017-Champions-League
+UCL_2021640,https://tipsterarea.com/matches/date-31-10-2017,492179,Roma,Chelsea,https://tipsterarea.com/match/roma-chelsea-champions-league-group-stage-492179
+UCL_2021663,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18642,Qarabağ FK az,Chelsea,https://fbref.com/en/matches/c03452c3/Qarabag-FK-Chelsea-November-22-2017-Champions-League
+UCL_2021663,https://tipsterarea.com/matches/date-22-11-2017,495005,Qarabag Agdam,Chelsea,https://tipsterarea.com/match/qarabag-agdam-chelsea-champions-league-group-stage-495005
+UCL_2021664,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18638,Atlético Madrid,Roma,https://fbref.com/en/matches/f32e5d65/Atletico-Madrid-Roma-November-22-2017-Champions-League
+UCL_2021664,https://tipsterarea.com/matches/date-22-11-2017,495006,Atletico Madrid,Roma,https://tipsterarea.com/match/atletico-madrid-roma-champions-league-group-stage-495006
+UCL_2021671,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18645,Chelsea,Atlético Madrid,https://fbref.com/en/matches/1998dd31/Chelsea-Atletico-Madrid-December-5-2017-Champions-League
+UCL_2021671,https://tipsterarea.com/matches/date-05-12-2017,496842,Chelsea,Atletico Madrid,https://tipsterarea.com/match/chelsea-atletico-madrid-champions-league-group-stage-496842
+UCL_2021672,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18649,Roma,Qarabağ FK az,https://fbref.com/en/matches/650bd686/Roma-Qarabag-FK-December-5-2017-Champions-League
+UCL_2021672,https://tipsterarea.com/matches/date-05-12-2017,496843,Roma,Qarabag Agdam,https://tipsterarea.com/match/roma-qarabag-agdam-champions-league-group-stage-496843
+UCL_2021593,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18567,Barcelona,Juventus,https://fbref.com/en/matches/9badc434/Barcelona-Juventus-September-12-2017-Champions-League
+UCL_2021593,https://tipsterarea.com/matches/date-12-09-2017,484218,Barcelona,Juventus,https://tipsterarea.com/match/barcelona-juventus-champions-league-group-stage-484218
+UCL_2021594,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18570,Olympiacos gr,Sporting CP pt,https://fbref.com/en/matches/b5bad8aa/Olympiacos-Sporting-CP-September-12-2017-Champions-League
+UCL_2021594,https://tipsterarea.com/matches/date-12-09-2017,484219,Olympiacos Piraeus,Sporting CP,https://tipsterarea.com/match/olympiacos-piraeus-sporting-cp-champions-league-group-stage-484219
+UCL_2021617,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18588,Sporting CP pt,Barcelona,https://fbref.com/en/matches/14e9aad9/Sporting-CP-Barcelona-September-27-2017-Champions-League
+UCL_2021617,https://tipsterarea.com/matches/date-27-09-2017,486908,Sporting CP,Barcelona,https://tipsterarea.com/match/sporting-cp-barcelona-champions-league-group-stage-486908
+UCL_2021618,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18593,Juventus,Olympiacos gr,https://fbref.com/en/matches/2665036e/Juventus-Olympiacos-September-27-2017-Champions-League
+UCL_2021618,https://tipsterarea.com/matches/date-27-09-2017,486907,Juventus,Olympiacos Piraeus,https://tipsterarea.com/match/juventus-olympiacos-piraeus-champions-league-group-stage-486907
+UCL_2021633,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18609,Juventus,Sporting CP pt,https://fbref.com/en/matches/ba457cfb/Juventus-Sporting-CP-October-18-2017-Champions-League
+UCL_2021633,https://tipsterarea.com/matches/date-18-10-2017,489815,Juventus,Sporting CP,https://tipsterarea.com/match/juventus-sporting-cp-champions-league-group-stage-489815
+UCL_2021634,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18607,Barcelona,Olympiacos gr,https://fbref.com/en/matches/395e54ba/Barcelona-Olympiacos-October-18-2017-Champions-League
+UCL_2021634,https://tipsterarea.com/matches/date-18-10-2017,489814,Barcelona,Olympiacos Piraeus,https://tipsterarea.com/match/barcelona-olympiacos-piraeus-champions-league-group-stage-489814
+UCL_2021641,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18613,Sporting CP pt,Juventus,https://fbref.com/en/matches/a6b23984/Sporting-CP-Juventus-October-31-2017-Champions-League
+UCL_2021641,https://tipsterarea.com/matches/date-31-10-2017,492181,Sporting CP,Juventus,https://tipsterarea.com/match/sporting-cp-juventus-champions-league-group-stage-492181
+UCL_2021642,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18618,Olympiacos gr,Barcelona,https://fbref.com/en/matches/64b8250b/Olympiacos-Barcelona-October-31-2017-Champions-League
+UCL_2021642,https://tipsterarea.com/matches/date-31-10-2017,492180,Olympiacos Piraeus,Barcelona,https://tipsterarea.com/match/olympiacos-piraeus-barcelona-champions-league-group-stage-492180
+UCL_2021665,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18640,Juventus,Barcelona,https://fbref.com/en/matches/01d41d2e/Juventus-Barcelona-November-22-2017-Champions-League
+UCL_2021665,https://tipsterarea.com/matches/date-22-11-2017,495007,Juventus,Barcelona,https://tipsterarea.com/match/juventus-barcelona-champions-league-group-stage-495007
+UCL_2021666,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18635,Sporting CP pt,Olympiacos gr,https://fbref.com/en/matches/476e861f/Sporting-CP-Olympiacos-November-22-2017-Champions-League
+UCL_2021666,https://tipsterarea.com/matches/date-22-11-2017,495008,Sporting CP,Olympiacos Piraeus,https://tipsterarea.com/match/sporting-cp-olympiacos-piraeus-champions-league-group-stage-495008
+UCL_2021673,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18647,Barcelona,Sporting CP pt,https://fbref.com/en/matches/17adc8d4/Barcelona-Sporting-CP-December-5-2017-Champions-League
+UCL_2021673,https://tipsterarea.com/matches/date-05-12-2017,496844,Barcelona,Sporting CP,https://tipsterarea.com/match/barcelona-sporting-cp-champions-league-group-stage-496844
+UCL_2021674,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18650,Olympiacos gr,Juventus,https://fbref.com/en/matches/9d8cdd1c/Olympiacos-Juventus-December-5-2017-Champions-League
+UCL_2021674,https://tipsterarea.com/matches/date-05-12-2017,496845,Olympiacos Piraeus,Juventus,https://tipsterarea.com/match/olympiacos-piraeus-juventus-champions-league-group-stage-496845
+UCL_2021595,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18575,NK Maribor si,Spartak Moscow ru,https://fbref.com/en/matches/6f1c5701/NK-Maribor-Spartak-Moscow-September-13-2017-Champions-League
+UCL_2021595,https://tipsterarea.com/matches/date-13-09-2017,484296,NK Maribor,Spartak Moskva,https://tipsterarea.com/match/nk-maribor-spartak-moskva-champions-league-group-stage-484296
+UCL_2021596,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18571,Liverpool,Sevilla,https://fbref.com/en/matches/9528d840/Liverpool-Sevilla-September-13-2017-Champions-League
+UCL_2021596,https://tipsterarea.com/matches/date-13-09-2017,484295,Liverpool,Sevilla,https://tipsterarea.com/match/liverpool-sevilla-champions-league-group-stage-484295
+UCL_2021603,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18584,Sevilla,NK Maribor si,https://fbref.com/en/matches/27a54c3e/Sevilla-NK-Maribor-September-26-2017-Champions-League
+UCL_2021603,https://tipsterarea.com/matches/date-26-09-2017,486812,Sevilla,NK Maribor,https://tipsterarea.com/match/sevilla-nk-maribor-champions-league-group-stage-486812
+UCL_2021604,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18587,Spartak Moscow ru,Liverpool,https://fbref.com/en/matches/40930cdb/Spartak-Moscow-Liverpool-September-26-2017-Champions-League
+UCL_2021604,https://tipsterarea.com/matches/date-26-09-2017,486813,Spartak Moskva,Liverpool,https://tipsterarea.com/match/spartak-moskva-liverpool-champions-league-group-stage-486813
+UCL_2021619,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18602,Spartak Moscow ru,Sevilla,https://fbref.com/en/matches/7e9678c0/Spartak-Moscow-Sevilla-October-17-2017-Champions-League
+UCL_2021619,https://tipsterarea.com/matches/date-17-10-2017,489656,Spartak Moskva,Sevilla,https://tipsterarea.com/match/spartak-moskva-sevilla-champions-league-group-stage-489656
+UCL_2021620,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18598,NK Maribor si,Liverpool,https://fbref.com/en/matches/d40c6462/NK-Maribor-Liverpool-October-17-2017-Champions-League
+UCL_2021620,https://tipsterarea.com/matches/date-17-10-2017,489655,NK Maribor,Liverpool,https://tipsterarea.com/match/nk-maribor-liverpool-champions-league-group-stage-489655
+UCL_2021643,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18625,Sevilla,Spartak Moscow ru,https://fbref.com/en/matches/31775054/Sevilla-Spartak-Moscow-November-1-2017-Champions-League
+UCL_2021643,https://tipsterarea.com/matches/date-01-11-2017,492226,Sevilla,Spartak Moskva,https://tipsterarea.com/match/sevilla-spartak-moskva-champions-league-group-stage-492226
+UCL_2021644,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18619,Liverpool,NK Maribor si,https://fbref.com/en/matches/4fb0cded/Liverpool-NK-Maribor-November-1-2017-Champions-League
+UCL_2021644,https://tipsterarea.com/matches/date-01-11-2017,492225,Liverpool,NK Maribor,https://tipsterarea.com/match/liverpool-nk-maribor-champions-league-group-stage-492225
+UCL_2021651,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18629,Spartak Moscow ru,NK Maribor si,https://fbref.com/en/matches/bdfd629a/Spartak-Moscow-NK-Maribor-November-21-2017-Champions-League
+UCL_2021651,https://tipsterarea.com/matches/date-21-11-2017,494925,Spartak Moskva,NK Maribor,https://tipsterarea.com/match/spartak-moskva-nk-maribor-champions-league-group-stage-494925
+UCL_2021652,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18633,Sevilla,Liverpool,https://fbref.com/en/matches/06b7ba00/Sevilla-Liverpool-November-21-2017-Champions-League
+UCL_2021652,https://tipsterarea.com/matches/date-21-11-2017,494926,Sevilla,Liverpool,https://tipsterarea.com/match/sevilla-liverpool-champions-league-group-stage-494926
+UCL_2021675,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18655,NK Maribor si,Sevilla,https://fbref.com/en/matches/6c13565f/NK-Maribor-Sevilla-December-6-2017-Champions-League
+UCL_2021675,https://tipsterarea.com/matches/date-06-12-2017,496922,NK Maribor,Sevilla,https://tipsterarea.com/match/nk-maribor-sevilla-champions-league-group-stage-496922
+UCL_2021676,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18651,Liverpool,Spartak Moscow ru,https://fbref.com/en/matches/f29c456d/Liverpool-Spartak-Moscow-December-6-2017-Champions-League
+UCL_2021676,https://tipsterarea.com/matches/date-06-12-2017,496921,Liverpool,Spartak Moskva,https://tipsterarea.com/match/liverpool-spartak-moskva-champions-league-group-stage-496921
+UCL_2021597,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18574,Feyenoord nl,Manchester City,https://fbref.com/en/matches/7bff5ce6/Feyenoord-Manchester-City-September-13-2017-Champions-League
+UCL_2021597,https://tipsterarea.com/matches/date-13-09-2017,484297,Feyenoord,Manchester City,https://tipsterarea.com/match/feyenoord-manchester-city-champions-league-group-stage-484297
+UCL_2021598,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18578,Shakhtar ua,Napoli,https://fbref.com/en/matches/0159736c/Shakhtar-Donetsk-Napoli-September-13-2017-Champions-League
+UCL_2021598,https://tipsterarea.com/matches/date-13-09-2017,484298,Shakhtar Donetsk,Napoli,https://tipsterarea.com/match/shakhtar-donetsk-napoli-champions-league-group-stage-484298
+UCL_2021605,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18583,Napoli,Feyenoord nl,https://fbref.com/en/matches/68d31e1c/Napoli-Feyenoord-September-26-2017-Champions-League
+UCL_2021605,https://tipsterarea.com/matches/date-26-09-2017,486815,Napoli,Feyenoord,https://tipsterarea.com/match/napoli-feyenoord-champions-league-group-stage-486815
+UCL_2021606,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18580,Manchester City,Shakhtar ua,https://fbref.com/en/matches/a9d00ea8/Manchester-City-Shakhtar-Donetsk-September-26-2017-Champions-League
+UCL_2021606,https://tipsterarea.com/matches/date-26-09-2017,486814,Manchester City,Shakhtar Donetsk,https://tipsterarea.com/match/manchester-city-shakhtar-donetsk-champions-league-group-stage-486814
+UCL_2021621,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18595,Manchester City,Napoli,https://fbref.com/en/matches/81806683/Manchester-City-Napoli-October-17-2017-Champions-League
+UCL_2021621,https://tipsterarea.com/matches/date-17-10-2017,489658,Manchester City,Napoli,https://tipsterarea.com/match/manchester-city-napoli-champions-league-group-stage-489658
+UCL_2021622,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18596,Feyenoord nl,Shakhtar ua,https://fbref.com/en/matches/27bb60f5/Feyenoord-Shakhtar-Donetsk-October-17-2017-Champions-League
+UCL_2021622,https://tipsterarea.com/matches/date-17-10-2017,489657,Feyenoord,Shakhtar Donetsk,https://tipsterarea.com/match/feyenoord-shakhtar-donetsk-champions-league-group-stage-489657
+UCL_2021645,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18624,Napoli,Manchester City,https://fbref.com/en/matches/cdd83951/Napoli-Manchester-City-November-1-2017-Champions-League
+UCL_2021645,https://tipsterarea.com/matches/date-01-11-2017,492227,Napoli,Manchester City,https://tipsterarea.com/match/napoli-manchester-city-champions-league-group-stage-492227
+UCL_2021646,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18626,Shakhtar ua,Feyenoord nl,https://fbref.com/en/matches/aeb0dd2c/Shakhtar-Donetsk-Feyenoord-November-1-2017-Champions-League
+UCL_2021646,https://tipsterarea.com/matches/date-01-11-2017,492228,Shakhtar Donetsk,Feyenoord,https://tipsterarea.com/match/shakhtar-donetsk-feyenoord-champions-league-group-stage-492228
+UCL_2021653,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18627,Manchester City,Feyenoord nl,https://fbref.com/en/matches/7b0e879a/Manchester-City-Feyenoord-November-21-2017-Champions-League
+UCL_2021653,https://tipsterarea.com/matches/date-21-11-2017,494927,Manchester City,Feyenoord,https://tipsterarea.com/match/manchester-city-feyenoord-champions-league-group-stage-494927
+UCL_2021654,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18632,Napoli,Shakhtar ua,https://fbref.com/en/matches/0b2ff06a/Napoli-Shakhtar-Donetsk-November-21-2017-Champions-League
+UCL_2021654,https://tipsterarea.com/matches/date-21-11-2017,494928,Napoli,Shakhtar Donetsk,https://tipsterarea.com/match/napoli-shakhtar-donetsk-champions-league-group-stage-494928
+UCL_2021677,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18654,Feyenoord nl,Napoli,https://fbref.com/en/matches/6bc20ec5/Feyenoord-Napoli-December-6-2017-Champions-League
+UCL_2021677,https://tipsterarea.com/matches/date-06-12-2017,496923,Feyenoord,Napoli,https://tipsterarea.com/match/feyenoord-napoli-champions-league-group-stage-496923
+UCL_2021678,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18658,Shakhtar ua,Manchester City,https://fbref.com/en/matches/78553112/Shakhtar-Donetsk-Manchester-City-December-6-2017-Champions-League
+UCL_2021678,https://tipsterarea.com/matches/date-06-12-2017,496924,Shakhtar Donetsk,Manchester City,https://tipsterarea.com/match/shakhtar-donetsk-manchester-city-champions-league-group-stage-496924
+UCL_2021599,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18576,RB Leipzig,Monaco,https://fbref.com/en/matches/8b5cb1bc/RB-Leipzig-Monaco-September-13-2017-Champions-League
+UCL_2021599,https://tipsterarea.com/matches/date-13-09-2017,484300,RB Leipzig,Monaco,https://tipsterarea.com/match/rb-leipzig-monaco-champions-league-group-stage-484300
+UCL_2021600,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18572,Porto pt,Beşiktaş tr,https://fbref.com/en/matches/48b4bd06/Porto-Besiktas-September-13-2017-Champions-League
+UCL_2021600,https://tipsterarea.com/matches/date-13-09-2017,484299,Porto,Besiktas,https://tipsterarea.com/match/porto-besiktas-champions-league-group-stage-484299
+UCL_2021607,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18586,Beşiktaş tr,Leipzig RB,https://fbref.com/en/matches/99045b59/Besiktas-RB-Leipzig-September-26-2017-Champions-League
+UCL_2021607,https://tipsterarea.com/matches/date-26-09-2017,486816,Besiktas,RB Leipzig,https://tipsterarea.com/match/besiktas-rb-leipzig-champions-league-group-stage-486816
+UCL_2021608,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18582,Monaco,Porto pt,https://fbref.com/en/matches/47ab800e/Monaco-Porto-September-26-2017-Champions-League
+UCL_2021608,https://tipsterarea.com/matches/date-26-09-2017,486817,Monaco,Porto,https://tipsterarea.com/match/monaco-porto-champions-league-group-stage-486817
+UCL_2021623,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18597,Monaco,Beşiktaş tr,https://fbref.com/en/matches/2f23aaa2/Monaco-Besiktas-October-17-2017-Champions-League
+UCL_2021623,https://tipsterarea.com/matches/date-17-10-2017,489659,Monaco,Besiktas,https://tipsterarea.com/match/monaco-besiktas-champions-league-group-stage-489659
+UCL_2021624,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18599,RB Leipzig,Porto pt,https://fbref.com/en/matches/8ed0b9c6/RB-Leipzig-Porto-October-17-2017-Champions-League
+UCL_2021624,https://tipsterarea.com/matches/date-17-10-2017,489660,RB Leipzig,Porto,https://tipsterarea.com/match/rb-leipzig-porto-champions-league-group-stage-489660
+UCL_2021647,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18622,Beşiktaş tr,Monaco,https://fbref.com/en/matches/d1c24fd4/Besiktas-Monaco-November-1-2017-Champions-League
+UCL_2021647,https://tipsterarea.com/matches/date-01-11-2017,492229,Besiktas,Monaco,https://tipsterarea.com/match/besiktas-monaco-champions-league-group-stage-492229
+UCL_2021648,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18620,Porto pt,Leipzig RB,https://fbref.com/en/matches/224f1452/Porto-RB-Leipzig-November-1-2017-Champions-League
+UCL_2021648,https://tipsterarea.com/matches/date-01-11-2017,492230,Porto,RB Leipzig,https://tipsterarea.com/match/porto-rb-leipzig-champions-league-group-stage-492230
+UCL_2021656,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18628,Beşiktaş tr,Porto pt,https://fbref.com/en/matches/93dc4350/Besiktas-Porto-November-21-2017-Champions-League
+UCL_2021656,https://tipsterarea.com/matches/date-21-11-2017,494929,Besiktas,Porto,https://tipsterarea.com/match/besiktas-porto-champions-league-group-stage-494929
+UCL_2021655,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18631,Monaco,Leipzig RB,https://fbref.com/en/matches/f71119db/Monaco-RB-Leipzig-November-21-2017-Champions-League
+UCL_2021655,https://tipsterarea.com/matches/date-21-11-2017,494930,Monaco,RB Leipzig,https://tipsterarea.com/match/monaco-rb-leipzig-champions-league-group-stage-494930
+UCL_2021679,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18656,RB Leipzig,Beşiktaş tr,https://fbref.com/en/matches/5b3b51d4/RB-Leipzig-Besiktas-December-6-2017-Champions-League
+UCL_2021679,https://tipsterarea.com/matches/date-06-12-2017,496926,RB Leipzig,Besiktas,https://tipsterarea.com/match/rb-leipzig-besiktas-champions-league-group-stage-496926
+UCL_2021680,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18652,Porto pt,Monaco,https://fbref.com/en/matches/a061be65/Porto-Monaco-December-6-2017-Champions-League
+UCL_2021680,https://tipsterarea.com/matches/date-06-12-2017,496925,Porto,Monaco,https://tipsterarea.com/match/porto-monaco-champions-league-group-stage-496925
+UCL_2021601,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18577,Real Madrid,APOEL FC cy,https://fbref.com/en/matches/fd3ebb28/Real-Madrid-APOEL-FC-September-13-2017-Champions-League
+UCL_2021601,https://tipsterarea.com/matches/date-13-09-2017,484301,Real Madrid,APOEL Nicosia,https://tipsterarea.com/match/real-madrid-apoel-nicosia-champions-league-group-stage-484301
+UCL_2021602,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18573,Tottenham,Dortmund,https://fbref.com/en/matches/ab1ad65c/Tottenham-Hotspur-Dortmund-September-13-2017-Champions-League
+UCL_2021602,https://tipsterarea.com/matches/date-13-09-2017,484302,Tottenham,Borussia Dortmund,https://tipsterarea.com/match/tottenham-borussia-dortmund-champions-league-group-stage-484302
+UCL_2021609,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18581,Dortmund,Real Madrid,https://fbref.com/en/matches/2c58d390/Dortmund-Real-Madrid-September-26-2017-Champions-League
+UCL_2021609,https://tipsterarea.com/matches/date-26-09-2017,486819,Borussia Dortmund,Real Madrid,https://tipsterarea.com/match/borussia-dortmund-real-madrid-champions-league-group-stage-486819
+UCL_2021610,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18585,APOEL FC cy,Tottenham,https://fbref.com/en/matches/e0532f21/APOEL-FC-Tottenham-Hotspur-September-26-2017-Champions-League
+UCL_2021610,https://tipsterarea.com/matches/date-26-09-2017,486818,APOEL Nicosia,Tottenham,https://tipsterarea.com/match/apoel-nicosia-tottenham-champions-league-group-stage-486818
+UCL_2021625,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18601,APOEL FC cy,Dortmund,https://fbref.com/en/matches/d541dc1c/APOEL-FC-Dortmund-October-17-2017-Champions-League
+UCL_2021625,https://tipsterarea.com/matches/date-17-10-2017,489661,APOEL Nicosia,Borussia Dortmund,https://tipsterarea.com/match/apoel-nicosia-borussia-dortmund-champions-league-group-stage-489661
+UCL_2021626,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18600,Real Madrid,Tottenham,https://fbref.com/en/matches/971e1bcb/Real-Madrid-Tottenham-Hotspur-October-17-2017-Champions-League
+UCL_2021626,https://tipsterarea.com/matches/date-17-10-2017,489662,Real Madrid,Tottenham,https://tipsterarea.com/match/real-madrid-tottenham-champions-league-group-stage-489662
+UCL_2021649,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18623,Dortmund,APOEL FC cy,https://fbref.com/en/matches/35b4cf49/Dortmund-APOEL-FC-November-1-2017-Champions-League
+UCL_2021649,https://tipsterarea.com/matches/date-01-11-2017,492231,Borussia Dortmund,APOEL Nicosia,https://tipsterarea.com/match/borussia-dortmund-apoel-nicosia-champions-league-group-stage-492231
+UCL_2021650,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18621,Tottenham,Real Madrid,https://fbref.com/en/matches/21830d60/Tottenham-Hotspur-Real-Madrid-November-1-2017-Champions-League
+UCL_2021650,https://tipsterarea.com/matches/date-01-11-2017,492232,Tottenham,Real Madrid,https://tipsterarea.com/match/tottenham-real-madrid-champions-league-group-stage-492232
+UCL_2021657,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18634,APOEL FC cy,Real Madrid,https://fbref.com/en/matches/6da6de2c/APOEL-FC-Real-Madrid-November-21-2017-Champions-League
+UCL_2021657,https://tipsterarea.com/matches/date-21-11-2017,494931,APOEL Nicosia,Real Madrid,https://tipsterarea.com/match/apoel-nicosia-real-madrid-champions-league-group-stage-494931
+UCL_2021658,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18630,Dortmund,Tottenham,https://fbref.com/en/matches/9e4e2580/Dortmund-Tottenham-Hotspur-November-21-2017-Champions-League
+UCL_2021658,https://tipsterarea.com/matches/date-21-11-2017,494932,Borussia Dortmund,Tottenham,https://tipsterarea.com/match/borussia-dortmund-tottenham-champions-league-group-stage-494932
+UCL_2021681,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18657,Real Madrid,Dortmund,https://fbref.com/en/matches/d452d633/Real-Madrid-Dortmund-December-6-2017-Champions-League
+UCL_2021681,https://tipsterarea.com/matches/date-06-12-2017,496927,Real Madrid,Borussia Dortmund,https://tipsterarea.com/match/real-madrid-borussia-dortmund-champions-league-group-stage-496927
+UCL_2021682,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18653,Tottenham,APOEL FC cy,https://fbref.com/en/matches/24867db8/Tottenham-Hotspur-APOEL-FC-December-6-2017-Champions-League
+UCL_2021682,https://tipsterarea.com/matches/date-06-12-2017,496928,Tottenham,APOEL Nicosia,https://tipsterarea.com/match/tottenham-apoel-nicosia-champions-league-group-stage-496928
+UCL_2021683,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18668,Juventus,Tottenham,https://fbref.com/en/matches/defe3968/Juventus-Tottenham-Hotspur-February-13-2018-Champions-League
+UCL_2021683,https://tipsterarea.com/matches/date-13-02-2018,503422,Juventus,Tottenham,https://tipsterarea.com/match/juventus-tottenham-champions-league-final-stage-503422
+UCL_2021693,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18680,Tottenham,Juventus,https://fbref.com/en/matches/19a6e95f/Tottenham-Hotspur-Juventus-March-7-2018-Champions-League
+UCL_2021693,https://tipsterarea.com/matches/date-07-03-2018,506623,Tottenham,Juventus,https://tipsterarea.com/match/tottenham-juventus-champions-league-final-stage-506623
+UCL_2021684,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18667,Basel ch,Manchester City,https://fbref.com/en/matches/8d69f9ef/Basel-Manchester-City-February-13-2018-Champions-League
+UCL_2021684,https://tipsterarea.com/matches/date-13-02-2018,503421,Basel,Manchester City,https://tipsterarea.com/match/basel-manchester-city-champions-league-final-stage-503421
+UCL_2021694,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18679,Manchester City,Basel ch,https://fbref.com/en/matches/35540190/Manchester-City-Basel-March-7-2018-Champions-League
+UCL_2021694,https://tipsterarea.com/matches/date-07-03-2018,506622,Manchester City,Basel,https://tipsterarea.com/match/manchester-city-basel-champions-league-final-stage-506622
+UCL_2021687,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18675,Porto pt,Liverpool,https://fbref.com/en/matches/aa5247eb/Porto-Liverpool-February-14-2018-Champions-League
+UCL_2021687,https://tipsterarea.com/matches/date-14-02-2018,503477,Porto,Liverpool,https://tipsterarea.com/match/porto-liverpool-champions-league-final-stage-503477
+UCL_2021697,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18671,Liverpool,Porto pt,https://fbref.com/en/matches/a4c4c6cc/Liverpool-Porto-March-6-2018-Champions-League
+UCL_2021697,https://tipsterarea.com/matches/date-06-03-2018,506529,Liverpool,Porto,https://tipsterarea.com/match/liverpool-porto-champions-league-final-stage-506529
+UCL_2021688,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18677,Sevilla,Manchester Utd,https://fbref.com/en/matches/d3970c11/Sevilla-Manchester-United-February-21-2018-Champions-League
+UCL_2021688,https://tipsterarea.com/matches/date-21-02-2018,504434,Sevilla,Manchester United,https://tipsterarea.com/match/sevilla-manchester-united-champions-league-final-stage-504434
+UCL_2021698,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18673,Manchester Utd,Sevilla,https://fbref.com/en/matches/c794989a/Manchester-United-Sevilla-March-13-2018-Champions-League
+UCL_2021698,https://tipsterarea.com/matches/date-13-03-2018,507642,Manchester United,Sevilla,https://tipsterarea.com/match/manchester-united-sevilla-champions-league-final-stage-507642
+UCL_2021689,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18676,Real Madrid,Paris S-G,https://fbref.com/en/matches/9ec5ce7a/Real-Madrid-Paris-Saint-Germain-February-14-2018-Champions-League
+UCL_2021689,https://tipsterarea.com/matches/date-14-02-2018,503478,Real Madrid,Paris Saint Germain,https://tipsterarea.com/match/real-madrid-paris-saint-germain-champions-league-final-stage-503478
+UCL_2021695,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18672,Paris S-G,Real Madrid,https://fbref.com/en/matches/9bdff23e/Paris-Saint-Germain-Real-Madrid-March-6-2018-Champions-League
+UCL_2021695,https://tipsterarea.com/matches/date-06-03-2018,506530,Paris Saint Germain,Real Madrid,https://tipsterarea.com/match/paris-saint-germain-real-madrid-champions-league-final-stage-506530
+UCL_2021690,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18678,Shakhtar ua,Roma,https://fbref.com/en/matches/48f88082/Shakhtar-Donetsk-Roma-February-21-2018-Champions-League
+UCL_2021690,https://tipsterarea.com/matches/date-21-02-2018,504435,Shakhtar Donetsk,Roma,https://tipsterarea.com/match/shakhtar-donetsk-roma-champions-league-final-stage-504435
+UCL_2021696,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18674,Roma,Shakhtar ua,https://fbref.com/en/matches/7d227d55/Roma-Shakhtar-Donetsk-March-13-2018-Champions-League
+UCL_2021696,https://tipsterarea.com/matches/date-13-03-2018,507643,Roma,Shakhtar Donetsk,https://tipsterarea.com/match/roma-shakhtar-donetsk-champions-league-final-stage-507643
+UCL_2021685,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18669,Chelsea,Barcelona,https://fbref.com/en/matches/e29357ad/Chelsea-Barcelona-February-20-2018-Champions-League
+UCL_2021685,https://tipsterarea.com/matches/date-20-02-2018,504360,Chelsea,Barcelona,https://tipsterarea.com/match/chelsea-barcelona-champions-league-final-stage-504360
+UCL_2021691,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18682,Barcelona,Chelsea,https://fbref.com/en/matches/37029ff4/Barcelona-Chelsea-March-14-2018-Champions-League
+UCL_2021691,https://tipsterarea.com/matches/date-14-03-2018,507791,Barcelona,Chelsea,https://tipsterarea.com/match/barcelona-chelsea-champions-league-final-stage-507791
+UCL_2021686,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18670,Bayern Munich,Beşiktaş tr,https://fbref.com/en/matches/43d0aecf/Bayern-Munich-Besiktas-February-20-2018-Champions-League
+UCL_2021686,https://tipsterarea.com/matches/date-20-02-2018,504359,Bayern Munchen,Besiktas,https://tipsterarea.com/match/bayern-munchen-besiktas-champions-league-final-stage-504359
+UCL_2021692,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18681,Beşiktaş tr,Bayern Munich,https://fbref.com/en/matches/db080732/Besiktas-Bayern-Munich-March-14-2018-Champions-League
+UCL_2021692,https://tipsterarea.com/matches/date-14-03-2018,507790,Besiktas,Bayern Munchen,https://tipsterarea.com/match/besiktas-bayern-munchen-champions-league-final-stage-507790
+UCL_2021699,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18664,Barcelona,Roma,https://fbref.com/en/matches/ed570f1a/Barcelona-Roma-April-4-2018-Champions-League
+UCL_2021699,https://tipsterarea.com/matches/date-04-04-2018,510633,Barcelona,Roma,https://tipsterarea.com/match/barcelona-roma-champions-league-final-stage-510633
+UCL_2021705,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18662,Roma,Barcelona,https://fbref.com/en/matches/facc75fa/Roma-Barcelona-April-10-2018-Champions-League
+UCL_2021705,https://tipsterarea.com/matches/date-10-04-2018,511701,Roma,Barcelona,https://tipsterarea.com/match/roma-barcelona-champions-league-final-stage-511701
+UCL_2021700,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18660,Sevilla,Bayern Munich,https://fbref.com/en/matches/0c836452/Sevilla-Bayern-Munich-April-3-2018-Champions-League
+UCL_2021700,https://tipsterarea.com/matches/date-03-04-2018,510564,Sevilla,Bayern Munchen,https://tipsterarea.com/match/sevilla-bayern-munchen-champions-league-final-stage-510564
+UCL_2021706,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18665,Bayern Munich,Sevilla,https://fbref.com/en/matches/215e3753/Bayern-Munich-Sevilla-April-11-2018-Champions-League
+UCL_2021706,https://tipsterarea.com/matches/date-11-04-2018,511751,Bayern Munchen,Sevilla,https://tipsterarea.com/match/bayern-munchen-sevilla-champions-league-final-stage-511751
+UCL_2021701,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18659,Juventus,Real Madrid,https://fbref.com/en/matches/4f057387/Juventus-Real-Madrid-April-3-2018-Champions-League
+UCL_2021701,https://tipsterarea.com/matches/date-03-04-2018,510563,Juventus,Real Madrid,https://tipsterarea.com/match/juventus-real-madrid-champions-league-final-stage-510563
+UCL_2021703,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18666,Real Madrid,Juventus,https://fbref.com/en/matches/ef2140d3/Real-Madrid-Juventus-April-11-2018-Champions-League
+UCL_2021703,https://tipsterarea.com/matches/date-11-04-2018,511752,Real Madrid,Juventus,https://tipsterarea.com/match/real-madrid-juventus-champions-league-final-stage-511752
+UCL_2021702,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18663,Liverpool,Manchester City,https://fbref.com/en/matches/7f1b8f75/Liverpool-Manchester-City-April-4-2018-Champions-League
+UCL_2021702,https://tipsterarea.com/matches/date-04-04-2018,510634,Liverpool,Manchester City,https://tipsterarea.com/match/liverpool-manchester-city-champions-league-final-stage-510634
+UCL_2021704,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18661,Manchester City,Liverpool,https://fbref.com/en/matches/d838d566/Manchester-City-Liverpool-April-10-2018-Champions-League
+UCL_2021704,https://tipsterarea.com/matches/date-10-04-2018,511700,Manchester City,Liverpool,https://tipsterarea.com/match/manchester-city-liverpool-champions-league-final-stage-511700
+UCL_2021708,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18685,Bayern Munich,Real Madrid,https://fbref.com/en/matches/f5ca2565/Bayern-Munich-Real-Madrid-April-25-2018-Champions-League
+UCL_2021708,https://tipsterarea.com/matches/date-25-04-2018,514261,Bayern Munchen,Real Madrid,https://tipsterarea.com/match/bayern-munchen-real-madrid-champions-league-final-stage-514261
+UCL_2021709,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18684,Real Madrid,Bayern Munich,https://fbref.com/en/matches/38beee5e/Real-Madrid-Bayern-Munich-May-1-2018-Champions-League
+UCL_2021709,https://tipsterarea.com/matches/date-01-05-2018,515415,Real Madrid,Bayern Munchen,https://tipsterarea.com/match/real-madrid-bayern-munchen-champions-league-final-stage-515415
+UCL_2021707,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18683,Liverpool,Roma,https://fbref.com/en/matches/a2f4d0d5/Liverpool-Roma-April-24-2018-Champions-League
+UCL_2021707,https://tipsterarea.com/matches/date-24-04-2018,514185,Liverpool,Roma,https://tipsterarea.com/match/liverpool-roma-champions-league-final-stage-514185
+UCL_2021710,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18686,Roma,Liverpool,https://fbref.com/en/matches/089590e2/Roma-Liverpool-May-2-2018-Champions-League
+UCL_2021710,https://tipsterarea.com/matches/date-02-05-2018,515461,Roma,Liverpool,https://tipsterarea.com/match/roma-liverpool-champions-league-final-stage-515461
+UCL_2021711,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18562,Real Madrid,Liverpool,https://fbref.com/en/matches/8f71b212/Real-Madrid-Liverpool-May-26-2018-Champions-League
+UCL_2021711,https://tipsterarea.com/matches/date-26-05-2018,518612,Real Madrid,Liverpool,https://tipsterarea.com/match/real-madrid-liverpool-champions-league-final-stage-518612

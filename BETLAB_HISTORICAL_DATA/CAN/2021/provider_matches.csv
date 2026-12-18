@@ -1,0 +1,98 @@
+match_id,source,external_id,provider_home,provider_away,provider_date
+CAN_2021_20220109_CAMEROON__BURKINA_FASO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,818997,Cameroon,Burkina Faso,2022-01-09 16:00:00 UTC
+CAN_2021_20220109_CAMEROON__BURKINA_FASO,https://tipsterarea.com/match/cameroon-burkina-faso-africa-cup-of-nations-group-stage-690371,690371,Cameroon,Burkina Faso,2022-01-09
+CAN_2021_20220109_ETHIOPIA__CAPE_VERDE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,818998,Ethiopia,Cape Verde Islands,2022-01-09 19:00:00 UTC
+CAN_2021_20220109_ETHIOPIA__CAPE_VERDE,https://tipsterarea.com/match/ethiopia-cape-verde-africa-cup-of-nations-group-stage-690372,690372,Ethiopia,Cape Verde,2022-01-09
+CAN_2021_20220113_CAMEROON__ETHIOPIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819009,Cameroon,Ethiopia,2022-01-13 16:00:00 UTC
+CAN_2021_20220113_CAMEROON__ETHIOPIA,https://tipsterarea.com/match/cameroon-ethiopia-africa-cup-of-nations-group-stage-690681,690681,Cameroon,Ethiopia,2022-01-13
+CAN_2021_20220113_CAPE_VERDE__BURKINA_FASO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819010,Cape Verde Islands,Burkina Faso,2022-01-13 19:00:00 UTC
+CAN_2021_20220113_CAPE_VERDE__BURKINA_FASO,https://tipsterarea.com/match/cape-verde-burkina-faso-africa-cup-of-nations-group-stage-690682,690682,Cape Verde,Burkina Faso,2022-01-13
+CAN_2021_20220117_CAPE_VERDE__CAMEROON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819021,Cape Verde Islands,Cameroon,2022-01-17 16:00:00 UTC
+CAN_2021_20220117_CAPE_VERDE__CAMEROON,https://tipsterarea.com/match/cape-verde-cameroon-africa-cup-of-nations-group-stage-691197,691197,Cape Verde,Cameroon,2022-01-17
+CAN_2021_20220117_BURKINA_FASO__ETHIOPIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819022,Burkina Faso,Ethiopia,2022-01-17 16:00:00 UTC
+CAN_2021_20220117_BURKINA_FASO__ETHIOPIA,https://tipsterarea.com/match/burkina-faso-ethiopia-africa-cup-of-nations-group-stage-691196,691196,Burkina Faso,Ethiopia,2022-01-17
+CAN_2021_20220110_SENEGAL__ZIMBABWE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,818999,Senegal,Zimbabwe,2022-01-10 13:00:00 UTC
+CAN_2021_20220110_SENEGAL__ZIMBABWE,https://tipsterarea.com/match/senegal-zimbabwe-africa-cup-of-nations-group-stage-690504,690504,Senegal,Zimbabwe,2022-01-10
+CAN_2021_20220110_GUINEA__MALAWI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819000,Guinea,Malawi,2022-01-10 16:00:00 UTC
+CAN_2021_20220110_GUINEA__MALAWI,https://tipsterarea.com/match/guinea-malawi-africa-cup-of-nations-group-stage-690505,690505,Guinea,Malawi,2022-01-10
+CAN_2021_20220114_SENEGAL__GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819011,Senegal,Guinea,2022-01-14 13:00:00 UTC
+CAN_2021_20220114_SENEGAL__GUINEA,https://tipsterarea.com/match/senegal-guinea-africa-cup-of-nations-group-stage-690728,690728,Senegal,Guinea,2022-01-14
+CAN_2021_20220114_MALAWI__ZIMBABWE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819012,Malawi,Zimbabwe,2022-01-14 16:00:00 UTC
+CAN_2021_20220114_MALAWI__ZIMBABWE,https://tipsterarea.com/match/malawi-zimbabwe-africa-cup-of-nations-group-stage-690729,690729,Malawi,Zimbabwe,2022-01-14
+CAN_2021_20220118_MALAWI__SENEGAL,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819024,Malawi,Senegal,2022-01-18 16:00:00 UTC
+CAN_2021_20220118_MALAWI__SENEGAL,https://tipsterarea.com/match/malawi-senegal-africa-cup-of-nations-group-stage-691280,691280,Malawi,Senegal,2022-01-18
+CAN_2021_20220118_ZIMBABWE__GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819023,Zimbabwe,Guinea,2022-01-18 16:00:00 UTC
+CAN_2021_20220118_ZIMBABWE__GUINEA,https://tipsterarea.com/match/zimbabwe-guinea-africa-cup-of-nations-group-stage-691281,691281,Zimbabwe,Guinea,2022-01-18
+CAN_2021_20220110_MOROCCO__GHANA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819001,Morocco,Ghana,2022-01-10 16:00:00 UTC
+CAN_2021_20220110_MOROCCO__GHANA,https://tipsterarea.com/match/morocco-ghana-africa-cup-of-nations-group-stage-690506,690506,Morocco,Ghana,2022-01-10
+CAN_2021_20220110_COMOROS__GABON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819002,Comoros,Gabon,2022-01-10 19:00:00 UTC
+CAN_2021_20220110_COMOROS__GABON,https://tipsterarea.com/match/comoros-gabon-africa-cup-of-nations-group-stage-690507,690507,Comoros,Gabon,2022-01-10
+CAN_2021_20220114_MOROCCO__COMOROS,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819013,Morocco,Comoros,2022-01-14 16:00:00 UTC
+CAN_2021_20220114_MOROCCO__COMOROS,https://tipsterarea.com/match/morocco-comoros-africa-cup-of-nations-group-stage-690730,690730,Morocco,Comoros,2022-01-14
+CAN_2021_20220114_GABON__GHANA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819014,Gabon,Ghana,2022-01-14 19:00:00 UTC
+CAN_2021_20220114_GABON__GHANA,https://tipsterarea.com/match/gabon-ghana-africa-cup-of-nations-group-stage-690731,690731,Gabon,Ghana,2022-01-14
+CAN_2021_20220118_GABON__MOROCCO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819025,Gabon,Morocco,2022-01-18 19:00:00 UTC
+CAN_2021_20220118_GABON__MOROCCO,https://tipsterarea.com/match/gabon-morocco-africa-cup-of-nations-group-stage-691282,691282,Gabon,Morocco,2022-01-18
+CAN_2021_20220118_GHANA__COMOROS,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819026,Ghana,Comoros,2022-01-18 19:00:00 UTC
+CAN_2021_20220118_GHANA__COMOROS,https://tipsterarea.com/match/ghana-comoros-africa-cup-of-nations-group-stage-691283,691283,Ghana,Comoros,2022-01-18
+CAN_2021_20220111_NIGERIA__EGYPT,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819004,Nigeria,Egypt,2022-01-11 16:00:00 UTC
+CAN_2021_20220111_NIGERIA__EGYPT,https://tipsterarea.com/match/nigeria-egypt-africa-cup-of-nations-group-stage-690564,690564,Nigeria,Egypt,2022-01-11
+CAN_2021_20220111_SUDAN__GUINEA_BISSAU,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819005,Sudan,Guinea-Bissau,2022-01-11 19:00:00 UTC
+CAN_2021_20220111_SUDAN__GUINEA_BISSAU,https://tipsterarea.com/match/sudan-guinea-bissau-africa-cup-of-nations-group-stage-690565,690565,Sudan,Guinea-Bissau,2022-01-11
+CAN_2021_20220115_NIGERIA__SUDAN,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819015,Nigeria,Sudan,2022-01-15 16:00:00 UTC
+CAN_2021_20220115_NIGERIA__SUDAN,https://tipsterarea.com/match/nigeria-sudan-africa-cup-of-nations-group-stage-690857,690857,Nigeria,Sudan,2022-01-15
+CAN_2021_20220115_GUINEA_BISSAU__EGYPT,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819016,Guinea-Bissau,Egypt,2022-01-15 19:00:00 UTC
+CAN_2021_20220115_GUINEA_BISSAU__EGYPT,https://tipsterarea.com/match/guinea-bissau-egypt-africa-cup-of-nations-group-stage-690858,690858,Guinea-Bissau,Egypt,2022-01-15
+CAN_2021_20220119_GUINEA_BISSAU__NIGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819027,Guinea-Bissau,Nigeria,2022-01-19 19:00:00 UTC
+CAN_2021_20220119_GUINEA_BISSAU__NIGERIA,https://tipsterarea.com/match/guinea-bissau-nigeria-africa-cup-of-nations-group-stage-691394,691394,Guinea-Bissau,Nigeria,2022-01-19
+CAN_2021_20220119_EGYPT__SUDAN,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819028,Egypt,Sudan,2022-01-19 19:00:00 UTC
+CAN_2021_20220119_EGYPT__SUDAN,https://tipsterarea.com/match/egypt-sudan-africa-cup-of-nations-group-stage-691393,691393,Egypt,Sudan,2022-01-19
+CAN_2021_20220111_ALGERIA__SIERRA_LEONE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819003,Algeria,Sierra Leone,2022-01-11 13:00:00 UTC
+CAN_2021_20220111_ALGERIA__SIERRA_LEONE,https://tipsterarea.com/match/algeria-sierra-leone-africa-cup-of-nations-group-stage-690566,690566,Algeria,Sierra Leone,2022-01-11
+CAN_2021_20220112_EQUATORIAL_GUINEA__IVORY_COAST,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819008,Equatorial Guinea,Ivory Coast,2022-01-12 19:00:00 UTC
+CAN_2021_20220112_EQUATORIAL_GUINEA__IVORY_COAST,https://tipsterarea.com/match/equatorial-guinea-cote-d-ivoire-africa-cup-of-nations-group-stage-690622,690622,Equatorial Guinea,Cote d'Ivoire,2022-01-12
+CAN_2021_20220116_IVORY_COAST__SIERRA_LEONE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819018,Ivory Coast,Sierra Leone,2022-01-16 16:00:00 UTC
+CAN_2021_20220116_IVORY_COAST__SIERRA_LEONE,https://tipsterarea.com/match/cote-d-ivoire-sierra-leone-africa-cup-of-nations-group-stage-691058,691058,Cote d'Ivoire,Sierra Leone,2022-01-16
+CAN_2021_20220116_ALGERIA__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819020,Algeria,Equatorial Guinea,2022-01-16 19:00:00 UTC
+CAN_2021_20220116_ALGERIA__EQUATORIAL_GUINEA,https://tipsterarea.com/match/algeria-equatorial-guinea-africa-cup-of-nations-group-stage-691059,691059,Algeria,Equatorial Guinea,2022-01-16
+CAN_2021_20220120_IVORY_COAST__ALGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819029,Ivory Coast,Algeria,2022-01-20 16:00:00 UTC
+CAN_2021_20220120_IVORY_COAST__ALGERIA,https://tipsterarea.com/match/cote-d-ivoire-algeria-africa-cup-of-nations-group-stage-691501,691501,Cote d'Ivoire,Algeria,2022-01-20
+CAN_2021_20220120_SIERRA_LEONE__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819030,Sierra Leone,Equatorial Guinea,2022-01-20 16:00:00 UTC
+CAN_2021_20220120_SIERRA_LEONE__EQUATORIAL_GUINEA,https://tipsterarea.com/match/sierra-leone-equatorial-guinea-africa-cup-of-nations-group-stage-691502,691502,Sierra Leone,Equatorial Guinea,2022-01-20
+CAN_2021_20220112_TUNISIA__MALI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819006,Tunisia,Mali,2022-01-12 13:00:00 UTC
+CAN_2021_20220112_TUNISIA__MALI,https://tipsterarea.com/match/tunisia-mali-africa-cup-of-nations-group-stage-690623,690623,Tunisia,Mali,2022-01-12
+CAN_2021_20220112_MAURITANIA__GAMBIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819007,Mauritania,Gambia,2022-01-12 16:00:00 UTC
+CAN_2021_20220112_MAURITANIA__GAMBIA,https://tipsterarea.com/match/mauritania-gambia-africa-cup-of-nations-group-stage-690624,690624,Mauritania,Gambia,2022-01-12
+CAN_2021_20220116_GAMBIA__MALI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819017,Gambia,Mali,2022-01-16 13:00:00 UTC
+CAN_2021_20220116_GAMBIA__MALI,https://tipsterarea.com/match/gambia-mali-africa-cup-of-nations-group-stage-691060,691060,Gambia,Mali,2022-01-16
+CAN_2021_20220116_TUNISIA__MAURITANIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819019,Tunisia,Mauritania,2022-01-16 16:00:00 UTC
+CAN_2021_20220116_TUNISIA__MAURITANIA,https://tipsterarea.com/match/tunisia-mauritania-africa-cup-of-nations-group-stage-691061,691061,Tunisia,Mauritania,2022-01-16
+CAN_2021_20220120_GAMBIA__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819031,Gambia,Tunisia,2022-01-20 19:00:00 UTC
+CAN_2021_20220120_GAMBIA__TUNISIA,https://tipsterarea.com/match/gambia-tunisia-africa-cup-of-nations-group-stage-691503,691503,Gambia,Tunisia,2022-01-20
+CAN_2021_20220120_MALI__MAURITANIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,819032,Mali,Mauritania,2022-01-20 19:00:00 UTC
+CAN_2021_20220120_MALI__MAURITANIA,https://tipsterarea.com/match/mali-mauritania-africa-cup-of-nations-group-stage-691504,691504,Mali,Mauritania,2022-01-20
+CAN_2021_20220123_BURKINA_FASO__GABON,https://tipsterarea.com/match/burkina-faso-gabon-africa-cup-of-nations-final-stage-691992,691992,Burkina Faso,Gabon,2022-01-23
+CAN_2021_20220123_NIGERIA__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,827455,Nigeria,Tunisia,2022-01-23 19:00:00 UTC
+CAN_2021_20220123_NIGERIA__TUNISIA,https://tipsterarea.com/match/nigeria-tunisia-africa-cup-of-nations-final-stage-692195,692195,Nigeria,Tunisia,2022-01-23
+CAN_2021_20220124_GUINEA__GAMBIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,827456,Guinea,Gambia,2022-01-24 16:00:00 UTC
+CAN_2021_20220124_GUINEA__GAMBIA,https://tipsterarea.com/match/guinea-gambia-africa-cup-of-nations-final-stage-692200,692200,Guinea,Gambia,2022-01-24
+CAN_2021_20220124_CAMEROON__COMOROS,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,827457,Cameroon,Comoros,2022-01-24 19:00:00 UTC
+CAN_2021_20220124_CAMEROON__COMOROS,https://tipsterarea.com/match/cameroon-comoros-africa-cup-of-nations-final-stage-692201,692201,Cameroon,Comoros,2022-01-24
+CAN_2021_20220125_SENEGAL__CAPE_VERDE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,826690,Senegal,Cape Verde Islands,2022-01-25 16:00:00 UTC
+CAN_2021_20220125_SENEGAL__CAPE_VERDE,https://tipsterarea.com/match/senegal-cape-verde-africa-cup-of-nations-final-stage-692282,692282,Senegal,Cape Verde,2022-01-25
+CAN_2021_20220125_MOROCCO__MALAWI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,826691,Morocco,Malawi,2022-01-25 19:00:00 UTC
+CAN_2021_20220125_MOROCCO__MALAWI,https://tipsterarea.com/match/morocco-malawi-africa-cup-of-nations-final-stage-692283,692283,Morocco,Malawi,2022-01-25
+CAN_2021_20220126_IVORY_COAST__EGYPT,https://tipsterarea.com/match/cote-d-ivoire-egypt-africa-cup-of-nations-final-stage-692387,692387,Cote d'Ivoire,Egypt,2022-01-26
+CAN_2021_20220126_MALI__EQUATORIAL_GUINEA,https://tipsterarea.com/match/mali-equatorial-guinea-africa-cup-of-nations-final-stage-692388,692388,Mali,Equatorial Guinea,2022-01-26
+CAN_2021_20220129_GAMBIA__CAMEROON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,828047,Gambia,Cameroon,2022-01-29 16:00:00 UTC
+CAN_2021_20220129_GAMBIA__CAMEROON,https://tipsterarea.com/match/gambia-cameroon-africa-cup-of-nations-final-stage-692697,692697,Gambia,Cameroon,2022-01-29
+CAN_2021_20220129_BURKINA_FASO__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,828048,Burkina Faso,Tunisia,2022-01-29 19:00:00 UTC
+CAN_2021_20220129_BURKINA_FASO__TUNISIA,https://tipsterarea.com/match/burkina-faso-tunisia-africa-cup-of-nations-final-stage-692698,692698,Burkina Faso,Tunisia,2022-01-29
+CAN_2021_20220130_EGYPT__MOROCCO,https://tipsterarea.com/match/egypt-morocco-africa-cup-of-nations-final-stage-692923,692923,Egypt,Morocco,2022-01-30
+CAN_2021_20220130_SENEGAL__EQUATORIAL_GUINEA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,829109,Senegal,Equatorial Guinea,2022-01-30 19:00:00 UTC
+CAN_2021_20220130_SENEGAL__EQUATORIAL_GUINEA,https://tipsterarea.com/match/senegal-equatorial-guinea-africa-cup-of-nations-final-stage-692924,692924,Senegal,Equatorial Guinea,2022-01-30
+CAN_2021_20220202_BURKINA_FASO__SENEGAL,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,832023,Burkina Faso,Senegal,2022-02-02 19:00:00 UTC
+CAN_2021_20220202_BURKINA_FASO__SENEGAL,https://tipsterarea.com/match/burkina-faso-senegal-africa-cup-of-nations-final-stage-693467,693467,Burkina Faso,Senegal,2022-02-02
+CAN_2021_20220203_CAMEROON__EGYPT,https://tipsterarea.com/match/cameroon-egypt-africa-cup-of-nations-final-stage-693466,693466,Cameroon,Egypt,2022-02-03
+CAN_2021_20220205_BURKINA_FASO__CAMEROON,https://tipsterarea.com/match/burkina-faso-cameroon-africa-cup-of-nations-final-stage-694318,694318,Burkina Faso,Cameroon,2022-02-05
+CAN_2021_20220206_SENEGAL__EGYPT,https://tipsterarea.com/match/senegal-egypt-africa-cup-of-nations-final-stage-694317,694317,Senegal,Egypt,2022-02-06

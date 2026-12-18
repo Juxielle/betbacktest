@@ -1,0 +1,143 @@
+season_id,match_date,home_team,away_team,home_goals,away_goals,city,country,neutral,source
+CAN_2023,2022-03-23,Chad,Gambia,0,1,Yaoundé,Cameroon,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-03-23,Djibouti,South Sudan,2,4,Alexandria,Egypt,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-03-23,Seychelles,Lesotho,0,0,Saint Pierre,Mauritius,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-03-23,Somalia,Eswatini,0,3,Dar es Salaam,Tanzania,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-03-24,Mauritius,São Tomé and Príncipe,3,3,Saint Pierre,Mauritius,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-03-27,South Sudan,Djibouti,1,0,Entebbe,Uganda,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-03-27,Lesotho,Seychelles,3,1,Soweto,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-03-27,Eswatini,Somalia,2,1,Mbombela,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-03-27,Mauritius,São Tomé and Príncipe,3,3,Belle Vue Harel,Mauritius,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-03-29,Gambia,Chad,2,2,Agadir,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-01,Angola,Central African Republic,2,1,Luanda,Angola,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-01,Ghana,Madagascar,3,0,Cape Coast,Ghana,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-01,Libya,Botswana,1,0,Benghazi,Libya,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-02,Tunisia,Equatorial Guinea,4,0,Radès,Tunisia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-02,Mozambique,Rwanda,1,1,Johannesburg,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-03,Togo,Eswatini,2,2,Lomé,Togo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-03,Burkina Faso,Cape Verde,2,0,Marrakesh,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-03,Comoros,Lesotho,2,0,Moroni,Comoros,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-03,Ivory Coast,Zambia,3,1,Yamoussoukro,Ivory Coast,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-04,Namibia,Burundi,1,1,Johannesburg,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-04,Niger,Tanzania,1,1,Cotonou,Benin,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-04,Algeria,Uganda,2,0,Algiers,Algeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-04,Gambia,South Sudan,1,0,Thiès,Senegal,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-04,Mali,Congo,4,0,Bamako,Mali,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-04,Mauritania,Sudan,3,0,Nouakchott,Mauritania,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-04,DR Congo,Gabon,0,1,Kinshasa,DR Congo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-04,Senegal,Benin,3,1,Diamniadio,Senegal,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-05,Malawi,Ethiopia,2,1,Lilongwe,Malawi,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-05,Egypt,Guinea,1,0,Cairo,Egypt,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-05,Central African Republic,Ghana,1,1,Luanda,Angola,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-05,Madagascar,Angola,1,1,Antananarivo,Madagascar,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-05,Botswana,Tunisia,0,0,Francistown,Botswana,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-06,Equatorial Guinea,Libya,2,0,Malabo,Equatorial Guinea,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-07,Eswatini,Burkina Faso,1,3,Johannesburg,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-07,Cape Verde,Togo,2,0,Marrakesh,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-07,Zambia,Comoros,2,1,Lusaka,Zambia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-07,Senegal,Rwanda,1,0,Diamniadio,Senegal,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-08,Uganda,Niger,1,1,Entebbe,Uganda,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-08,Tanzania,Algeria,0,2,Dar es Salaam,Tanzania,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-08,Congo,Gambia,1,0,Brazzaville,Congo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-08,Gabon,Mauritania,0,0,Franceville,Gabon,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-08,Sudan,DR Congo,2,1,Omdurman,Sudan,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-08,Benin,Mozambique,0,1,Cotonou,Benin,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-09,Guinea-Bissau,São Tomé and Príncipe,5,1,Agadir,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-09,Nigeria,Sierra Leone,2,1,Abuja,Nigeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-09,Burundi,Cameroon,0,1,Dar es Salaam,Tanzania,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-09,Ethiopia,Egypt,2,0,Lilongwe,Malawi,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-09,Guinea,Malawi,1,0,Conakry,Guinea,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-09,South Sudan,Mali,1,3,Entebbe,Uganda,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-09,Lesotho,Ivory Coast,0,0,Soweto,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-09,Morocco,South Africa,2,1,Rabat,Morocco,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-13,São Tomé and Príncipe,Nigeria,0,10,Agadir,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-13,Sierra Leone,Guinea-Bissau,2,2,Conakry,Guinea,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2022-06-13,Morocco,Liberia,2,0,Casablanca,Morocco,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-22,Sierra Leone,São Tomé and Príncipe,2,2,Agadir,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-22,Benin,Rwanda,1,1,Cotonou,Benin,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-23,Madagascar,Central African Republic,0,3,Antananarivo,Madagascar,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-23,Ghana,Angola,1,0,Kumasi,Ghana,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-23,Algeria,Niger,2,1,Algiers,Algeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-23,Congo,South Sudan,1,2,Brazzaville,Congo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-23,Zambia,Lesotho,3,1,Ndola,Zambia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-23,Gabon,Sudan,1,0,Franceville,Gabon,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Nigeria,Guinea-Bissau,0,1,Abuja,Nigeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Cape Verde,Eswatini,0,0,Praia,Cape Verde,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Burkina Faso,Togo,1,0,Marrakesh,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Cameroon,Namibia,1,1,Yaoundé,Cameroon,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Guinea,Ethiopia,2,0,Casablanca,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Egypt,Malawi,2,0,Cairo,Egypt,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Uganda,Tanzania,0,1,Ismailia,Egypt,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Mali,Gambia,2,0,Bamako,Mali,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Ivory Coast,Comoros,3,1,Bouaké,Ivory Coast,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,DR Congo,Mauritania,3,1,Douala,Cameroon,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Equatorial Guinea,Botswana,2,0,Malabo,Equatorial Guinea,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Tunisia,Libya,3,0,Radès,Tunisia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,South Africa,Liberia,2,2,Johannesburg,South Africa,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-24,Senegal,Mozambique,5,1,Diamniadio,Senegal,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-26,São Tomé and Príncipe,Sierra Leone,0,2,Agadir,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-26,Lesotho,Zambia,0,2,Soweto,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-27,Guinea-Bissau,Nigeria,0,1,Bissau,Guinea-Bissau,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-27,Ethiopia,Guinea,2,3,Rabat,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-27,Central African Republic,Madagascar,2,0,Douala,Cameroon,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-27,Angola,Ghana,1,1,Luanda,Angola,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-27,Niger,Algeria,0,1,Radès,Tunisia,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-27,South Sudan,Congo,0,1,Dar es Salaam,Tanzania,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-27,Sudan,Gabon,1,0,Omdurman,Sudan,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Eswatini,Cape Verde,0,1,Mbombela,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Togo,Burkina Faso,1,1,Lomé,Togo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Namibia,Cameroon,2,1,Soweto,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Malawi,Egypt,0,4,Lilongwe,Malawi,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Tanzania,Uganda,0,1,Dar es Salaam,Tanzania,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Gambia,Mali,1,0,Casablanca,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Comoros,Ivory Coast,0,2,Moroni,Comoros,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Mauritania,DR Congo,0,3,Nouakchott,Mauritania,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Botswana,Equatorial Guinea,2,3,Francistown,Botswana,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Libya,Tunisia,0,1,Benghazi,Libya,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Liberia,South Africa,1,2,Monrovia,Liberia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-28,Mozambique,Senegal,0,1,Maputo,Mozambique,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-03-29,Rwanda,Benin,0,3,Kigali,Rwanda,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-14,Guinea-Bissau,São Tomé and Príncipe,1,0,Bissau,Guinea-Bissau,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-14,Guinea,Egypt,1,2,Marrakesh,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-14,South Sudan,Gambia,2,3,Ismailia,Egypt,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-17,Central African Republic,Angola,1,2,Douala,Cameroon,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-17,Zambia,Ivory Coast,3,0,Ndola,Zambia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-17,Lesotho,Comoros,0,1,Johannesburg,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-17,Equatorial Guinea,Tunisia,1,0,Malabo,Equatorial Guinea,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-17,Botswana,Libya,1,0,Francistown,Botswana,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-17,South Africa,Morocco,2,1,Johannesburg,South Africa,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-17,Benin,Senegal,1,1,Cotonou,Benin,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-18,Sierra Leone,Nigeria,2,3,Monrovia,Liberia,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-18,Cape Verde,Burkina Faso,3,1,Praia,Cape Verde,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-18,Eswatini,Togo,0,2,Mbombela,South Africa,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-18,Madagascar,Ghana,0,0,Antananarivo,Madagascar,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-18,Tanzania,Niger,1,0,Dar es Salaam,Tanzania,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-18,Uganda,Algeria,1,2,Douala,Cameroon,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-18,Congo,Mali,0,2,Brazzaville,Congo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-18,Gabon,DR Congo,0,2,Franceville,Gabon,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-18,Rwanda,Mozambique,0,2,Butare,Rwanda,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-20,Burundi,Namibia,3,2,Dar es Salaam,Tanzania,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-20,Ethiopia,Malawi,0,0,Maputo,Mozambique,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-06-20,Sudan,Mauritania,0,3,Agadir,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-04,Mozambique,Benin,3,2,Maputo,Mozambique,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-06,Libya,Equatorial Guinea,1,1,Benghazi,Libya,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-07,Ghana,Central African Republic,2,1,Kumasi,Ghana,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-07,Angola,Madagascar,0,0,Lubango,Angola,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-07,Algeria,Tanzania,0,0,Annaba,Algeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-07,Niger,Uganda,0,2,Marrakesh,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-07,Tunisia,Botswana,3,0,Radès,Tunisia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-08,Burkina Faso,Eswatini,0,0,Marrakesh,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-08,Egypt,Ethiopia,1,0,Cairo,Egypt,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-08,Mali,South Sudan,4,0,Bamako,Mali,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-09,Malawi,Guinea,2,2,Lilongwe,Malawi,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-09,Ivory Coast,Lesotho,1,0,San-Pédro,Ivory Coast,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-09,Comoros,Zambia,1,1,Moroni,Comoros,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-09,Mauritania,Gabon,2,1,Nouakchott,Mauritania,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-09,DR Congo,Sudan,2,0,Kinshasa,DR Congo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-09,Rwanda,Senegal,1,1,Butare,Rwanda,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-10,Nigeria,São Tomé and Príncipe,6,0,Uyo,Nigeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-10,Togo,Cape Verde,3,2,Lomé,Togo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-10,Gambia,Congo,2,2,Marrakesh,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-11,Guinea-Bissau,Sierra Leone,2,1,Bissau,Guinea-Bissau,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-09-12,Cameroon,Burundi,3,0,Garoua,Cameroon,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023,2023-10-17,Morocco,Liberia,3,0,Agadir,Morocco,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

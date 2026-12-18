@@ -1,0 +1,30 @@
+match_id,source,external_id,provider_home,provider_away,provider_date
+CAN_2010_20100110_ANGOLA__MALI,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425483,Angola,Mali,2010-01-10
+CAN_2010_20100111_MALAWI__ALGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425681,Malawi,Algeria,2010-01-11
+CAN_2010_20100114_MALI__ALGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425807,Mali,Algeria,2010-01-14
+CAN_2010_20100114_ANGOLA__MALAWI,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425808,Angola,Malawi,2010-01-14
+CAN_2010_20100118_ANGOLA__ALGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,426420,Angola,Algeria,2010-01-18
+CAN_2010_20100118_MALI__MALAWI,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,426421,Mali,Malawi,2010-01-18
+CAN_2010_20100111_IVORY_COAST__BURKINA_FASO,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425682,Ivory Coast,Burkina Faso,2010-01-11
+CAN_2010_20100115_IVORY_COAST__GHANA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425832,Ivory Coast,Ghana,2010-01-15
+CAN_2010_20100119_BURKINA_FASO__GHANA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,426459,Burkina Faso,Ghana,2010-01-19
+CAN_2010_20100112_EGYPT__NIGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425702,Egypt,Nigeria,2010-01-12
+CAN_2010_20100112_MOZAMBIQUE__BENIN,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425703,Mozambique,Benin,2010-01-12
+CAN_2010_20100116_NIGERIA__BENIN,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425897,Nigeria,Benin,2010-01-16
+CAN_2010_20100116_EGYPT__MOZAMBIQUE,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425898,Egypt,Mozambique,2010-01-16
+CAN_2010_20100120_EGYPT__BENIN,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,426571,Egypt,Benin,2010-01-20
+CAN_2010_20100120_NIGERIA__MOZAMBIQUE,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,426572,Nigeria,Mozambique,2010-01-20
+CAN_2010_20100113_CAMEROON__GABON,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425729,Cameroon,Gabon,2010-01-13
+CAN_2010_20100113_ZAMBIA__TUNISIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,425730,Zambia,Tunisia,2010-01-13
+CAN_2010_20100117_GABON__TUNISIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,426165,Gabon,Tunisia,2010-01-17
+CAN_2010_20100117_CAMEROON__ZAMBIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,426166,Cameroon,Zambia,2010-01-17
+CAN_2010_20100121_GABON__ZAMBIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,426683,Gabon,Zambia,2010-01-21
+CAN_2010_20100121_CAMEROON__TUNISIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,426682,Cameroon,Tunisia,2010-01-21
+CAN_2010_20100124_ANGOLA__GHANA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,427149,Angola,Ghana,2010-01-24
+CAN_2010_20100124_IVORY_COAST__ALGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,427150,Ivory Coast,Algeria,2010-01-24
+CAN_2010_20100125_EGYPT__CAMEROON,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,427457,Egypt,Cameroon,2010-01-25
+CAN_2010_20100125_ZAMBIA__NIGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,427458,Zambia,Nigeria,2010-01-25
+CAN_2010_20100128_GHANA__NIGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,427717,Ghana,Nigeria,2010-01-28
+CAN_2010_20100128_ALGERIA__EGYPT,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,427718,Algeria,Egypt,2010-01-28
+CAN_2010_20100130_NIGERIA__ALGERIA,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,427848,Nigeria,Algeria,2010-01-30
+CAN_2010_20100131_GHANA__EGYPT,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,428186,Ghana,Egypt,2010-01-31

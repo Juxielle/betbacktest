@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+ESP_L1_2023,ESP_L1,2023-2024,2023-08-11,2024-05-26,https://raw.githubusercontent.com/openfootball/football.json/master/2023-24/es.1.json

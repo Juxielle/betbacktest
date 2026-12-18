@@ -1,0 +1,26 @@
+round_id,season_id,stage,group_name,round_name,round_number
+UEFA_CL_2025_FIRSTQUALIFYINGROUNDFIRSTLEG,UEFA_CL_2025,First qualifying round,,First qualifying round · First leg,
+UEFA_CL_2025_FIRSTQUALIFYINGROUNDSECONDLEG,UEFA_CL_2025,First qualifying round,,First qualifying round · Second leg,
+UEFA_CL_2025_SECONDQUALIFYINGROUNDFIRSTLEG,UEFA_CL_2025,Second qualifying round,,Second qualifying round · First leg,
+UEFA_CL_2025_SECONDQUALIFYINGROUNDSECONDLEG,UEFA_CL_2025,Second qualifying round,,Second qualifying round · Second leg,
+UEFA_CL_2025_THIRDQUALIFYINGROUNDFIRSTLEG,UEFA_CL_2025,Third qualifying round,,Third qualifying round · First leg,
+UEFA_CL_2025_THIRDQUALIFYINGROUNDSECONDLEG,UEFA_CL_2025,Third qualifying round,,Third qualifying round · Second leg,
+UEFA_CL_2025_PLAYOFFROUNDFIRSTLEG,UEFA_CL_2025,Play-off round,,Play-off round · First leg,
+UEFA_CL_2025_PLAYOFFROUNDSECONDLEG,UEFA_CL_2025,Play-off round,,Play-off round · Second leg,
+UEFA_CL_2025_MATCHDAY1,UEFA_CL_2025,League phase,,Matchday 1,1
+UEFA_CL_2025_MATCHDAY2,UEFA_CL_2025,League phase,,Matchday 2,2
+UEFA_CL_2025_MATCHDAY3,UEFA_CL_2025,League phase,,Matchday 3,3
+UEFA_CL_2025_MATCHDAY4,UEFA_CL_2025,League phase,,Matchday 4,4
+UEFA_CL_2025_MATCHDAY5,UEFA_CL_2025,League phase,,Matchday 5,5
+UEFA_CL_2025_MATCHDAY6,UEFA_CL_2025,League phase,,Matchday 6,6
+UEFA_CL_2025_MATCHDAY7,UEFA_CL_2025,League phase,,Matchday 7,7
+UEFA_CL_2025_MATCHDAY8,UEFA_CL_2025,League phase,,Matchday 8,8
+UEFA_CL_2025_KNOCKOUTPHASEPLAYOFFSFIRSTLEG,UEFA_CL_2025,Knockout phase play-offs,,Knockout phase play-offs · First leg,
+UEFA_CL_2025_KNOCKOUTPHASEPLAYOFFSSECONDLEG,UEFA_CL_2025,Knockout phase play-offs,,Knockout phase play-offs · Second leg,
+UEFA_CL_2025_ROUNDOF16FIRSTLEG,UEFA_CL_2025,Round of 16,,Round of 16 · First leg,
+UEFA_CL_2025_ROUNDOF16SECONDLEG,UEFA_CL_2025,Round of 16,,Round of 16 · Second leg,
+UEFA_CL_2025_QUARTERFINALSFIRSTLEG,UEFA_CL_2025,Quarter-finals,,Quarter-finals · First leg,
+UEFA_CL_2025_QUARTERFINALSSECONDLEG,UEFA_CL_2025,Quarter-finals,,Quarter-finals · Second leg,
+UEFA_CL_2025_SEMIFINALSFIRSTLEG,UEFA_CL_2025,Semi-finals,,Semi-finals · First leg,
+UEFA_CL_2025_SEMIFINALSSECONDLEG,UEFA_CL_2025,Semi-finals,,Semi-finals · Second leg,
+UEFA_CL_2025_FINAL,UEFA_CL_2025,Final,,Final,

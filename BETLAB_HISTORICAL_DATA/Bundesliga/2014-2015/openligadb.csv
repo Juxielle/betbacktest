@@ -1,0 +1,307 @@
+match_id,external_id,league_id,group_id,home_id,away_id,kickoff_iso_utc,ht_home,ht_away,ft_home,ft_away,stadium,city,spectators,source
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_WOLFSBURG,27787,720,14563,40,131,2014-08-22T18:30:00Z,1,0,2,1,Allianz Arena,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_LEVERKUSEN,27788,720,14563,7,6,2014-08-23T16:30:00Z,0,1,0,2,Signal Iduna Park,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_FREIBURG,27793,720,14563,91,112,2014-08-23T13:30:00Z,1,0,1,0,Commerzbank Arena,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_HAMBURG,27794,720,14563,65,100,2014-08-23T13:30:00Z,0,0,0,0,Rhein Energie Stadion ,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_SCHALKE_04,27791,720,14563,55,9,2014-08-23T13:30:00Z,0,0,2,1,HDI-Arena,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_WERDER_BREMEN,27792,720,14563,54,134,2014-08-23T13:30:00Z,1,0,2,2,Olympiastadion,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_AUGSBURG,27790,720,14563,175,95,2014-08-23T13:30:00Z,2,0,2,0,Rhein-Neckar-Arena,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_STUTTGART,27789,720,14563,87,16,2014-08-24T15:30:00Z,0,0,1,1,Borussia Park,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_MAINZ,27795,720,14563,31,81,2014-08-24T13:30:00Z,1,1,2,2,Benteler-Arena,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_DORTMUND,27800,720,14564,95,7,2014-08-29T18:30:00Z,0,2,2,3,SGL Arena,Augsburg,40000,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_PADERBORN,27804,720,14564,100,31,2014-08-30T13:30:00Z,0,1,0,3,Imtech Arena,Hamburg ,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_HERTHA,27797,720,14564,6,54,2014-08-30T13:30:00Z,0,1,4,2,BayArena,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_BAYERN_MUNICH,27796,720,14564,9,40,2014-08-30T16:30:00Z,0,1,1,1, Veltins Arena,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_FC_KOLN,27803,720,14564,16,65,2014-08-30T13:30:00Z,0,2,0,2,Mercedes-Benz Arena,Stuttgart,55000,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_HOFFENHEIM,27801,720,14564,134,175,2014-08-30T13:30:00Z,0,1,1,1,Weserstadion,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_EIN_FRANKFURT,27798,720,14564,131,91,2014-08-30T13:30:00Z,1,1,2,2,Volkswagen Arena ,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_MGLADBACH,27802,720,14564,112,87,2014-08-31T15:30:00Z,0,0,0,0,MAGE SOLAR Stadion,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_HANNOVER,27799,720,14564,81,55,2014-08-31T13:30:00Z,0,0,0,0,Coface Arena,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_WERDER_BREMEN,27807,720,14565,6,134,2014-09-12T18:30:00Z,1,1,3,3,BayArena,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_STUTTGART,27805,720,14565,40,16,2014-09-13T13:30:00Z,1,0,2,0,Allianz Arena,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_FREIBURG,27806,720,14565,7,112,2014-09-13T13:30:00Z,2,0,3,1,Signal Iduna Park,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_MAINZ,27811,720,14565,54,81,2014-09-13T13:30:00Z,0,1,1,3,Olympiastadion,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_WOLFSBURG,27809,720,14565,175,131,2014-09-13T13:30:00Z,0,0,1,1,Rhein-Neckar-Arena,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_SCHALKE_04,27808,720,14565,87,9,2014-09-13T16:30:00Z,1,0,4,1,Borussia Park,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_FC_KOLN,27813,720,14565,31,65,2014-09-13T13:30:00Z,0,0,0,0,Benteler-Arena,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_AUGSBURG,27812,720,14565,91,95,2014-09-14T13:30:00Z,0,0,0,1,Commerzbank Arena,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_HAMBURG,27810,720,14565,55,100,2014-09-14T15:30:00Z,2,0,2,0,AWD Arena,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_HERTHA,27818,720,14566,112,54,2014-09-19T18:30:00Z,1,1,2,2,Badenova-Stadion,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_WERDER_BREMEN,27817,720,14566,95,134,2014-09-20T13:30:00Z,2,1,4,2,SGL Arena,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_BAYERN_MUNICH,27820,720,14566,100,40,2014-09-20T13:30:00Z,0,0,0,0,Imtech Arena,Hamburg ,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_DORTMUND,27816,720,14566,81,7,2014-09-20T16:30:00Z,0,0,2,0, Coface Arena,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_HANNOVER,27822,720,14566,31,55,2014-09-20T13:30:00Z,0,0,2,0,Benteler-Arena,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_EIN_FRANKFURT,27814,720,14566,9,91,2014-09-20T13:30:00Z,1,2,2,2,Veltins Arena,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_HOFFENHEIM,27819,720,14566,16,175,2014-09-20T13:30:00Z,0,1,0,2,Mercedes-Benz Arena,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_MGLADBACH,27821,720,14566,65,87,2014-09-21T15:30:00Z,0,0,0,0,ReinEnergieStadion,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_LEVERKUSEN,27815,720,14566,131,6,2014-09-21T13:30:00Z,2,1,4,1,Volkswagen Arena ,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_PADERBORN,27823,720,14567,40,31,2014-09-23T18:00:00Z,2,0,4,0,Allianz Arena,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_MAINZ,27831,720,14567,91,81,2014-09-23T18:00:00Z,1,2,2,2,Commerzbank Arena,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_FREIBURG,27827,720,14567,175,112,2014-09-23T18:00:00Z,1,2,3,3,Rhein-Neckar-Arena,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_SCHALKE_04,27830,720,14567,134,9,2014-09-23T18:00:00Z,0,0,0,3,Weserstadion,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_STUTTGART,27824,720,14567,7,16,2014-09-24T18:00:00Z,0,0,2,2,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_FC_KOLN,27828,720,14567,55,65,2014-09-24T18:00:00Z,1,0,1,0,HDI-Arena,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_WOLFSBURG,27829,720,14567,54,131,2014-09-24T18:00:00Z,1,0,1,0,Olympiastadion,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_AUGSBURG,27825,720,14567,6,95,2014-09-24T18:00:00Z,1,0,1,0,BayArena,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_HAMBURG,27826,720,14567,87,100,2014-09-24T18:00:00Z,1,0,1,0,Borussia Park,Gladbach		,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_HOFFENHEIM,28031,720,14568,81,175,2014-09-26T18:30:00Z,0,0,0,0, Coface Arena,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_BAYERN_MUNICH,28036,720,14568,65,40,2014-09-27T13:30:00Z,0,1,0,2,Müngersdorfer Stadion,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_LEVERKUSEN,28033,720,14568,112,6,2014-09-27T13:30:00Z,0,0,0,0,MAGE SOLAR Stadion,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_MGLADBACH,28037,720,14568,31,87,2014-09-27T13:30:00Z,0,2,1,2,Benteler-Arena,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_DORTMUND,28029,720,14568,9,7,2014-09-27T13:30:00Z,2,1,2,1,Veltins Arena,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_HANNOVER,28034,720,14568,16,55,2014-09-27T13:30:00Z,0,0,1,0, Mercedes-Benz Arena,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_WERDER_BREMEN,28030,720,14568,131,134,2014-09-27T16:30:00Z,1,1,2,1,Volkswagen Arena ,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_HERTHA,28032,720,14568,95,54,2014-09-28T13:30:00Z,1,0,1,0,SGL Arena,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_EIN_FRANKFURT,28035,720,14568,100,91,2014-09-28T15:30:00Z,0,1,1,2,HSH-Nordbank-Arena,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_STUTTGART,28044,720,14569,54,16,2014-10-03T18:30:00Z,1,1,3,2,Olympiastadion,Berlin			,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_HANNOVER,28038,720,14569,40,55,2014-10-04T13:30:00Z,3,0,4,0,Allianz Arena,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_HAMBURG,28039,720,14569,7,100,2014-10-04T13:30:00Z,0,1,0,1,Signal Iduna Park,Dortmund	,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_FC_KOLN,28046,720,14569,91,65,2014-10-04T16:30:00Z,1,1,3,2,Commerzbank Arena,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_SCHALKE_04,28043,720,14569,175,9,2014-10-04T13:30:00Z,2,0,2,1,Rhein-Neckar-Arena,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_PADERBORN,28040,720,14569,6,31,2014-10-04T13:30:00Z,1,1,2,2,BayArena,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_FREIBURG,28045,720,14569,134,112,2014-10-04T13:30:00Z,1,1,1,1,Weserstadion,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_MAINZ,28042,720,14569,87,81,2014-10-05T15:30:00Z,1,1,1,1,Borussia Park,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_AUGSBURG,28041,720,14569,131,95,2014-10-05T13:30:00Z,0,0,1,0,Volkswagen Arena ,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_WERDER_BREMEN,28047,720,14570,40,134,2014-10-18T13:30:00Z,4,0,6,0,Allianz Arena,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_DORTMUND,28054,720,14570,65,7,2014-10-18T13:30:00Z,1,0,2,1,Rhein Energie Stadion,Köln			,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_WOLFSBURG,28051,720,14570,112,131,2014-10-18T13:30:00Z,0,1,1,2,MAGE SOLAR Stadion,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_MGLADBACH,28050,720,14570,55,87,2014-10-18T13:30:00Z,0,3,0,3,HDI-Arena,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_AUGSBURG,28049,720,14570,81,95,2014-10-18T13:30:00Z,2,0,2,1,Coface Arena,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_HERTHA,28048,720,14570,9,54,2014-10-18T16:30:00Z,1,0,2,0,Veltins Arena,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_LEVERKUSEN,28052,720,14570,16,6,2014-10-18T13:30:00Z,0,3,3,3,Mercedes-Benz Arena,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_HOFFENHEIM,28053,720,14570,100,175,2014-10-19T13:30:00Z,1,1,1,1,Imtech Arena,Hamburg ,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_EIN_FRANKFURT,28055,720,14570,31,91,2014-10-19T15:30:00Z,0,0,3,1,Benteler-Arena,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_FC_KOLN,28063,720,14571,134,65,2014-10-24T18:30:00Z,0,0,0,1,Weserstadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_FREIBURG,28060,720,14571,95,112,2014-10-25T13:30:00Z,1,0,2,0,SGL Arena,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_HANNOVER,28056,720,14571,7,55,2014-10-25T13:30:00Z,0,0,0,1,Signal Iduna Park,Dortmund	,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_STUTTGART,28064,720,14571,91,16,2014-10-25T13:30:00Z,1,2,4,5,Commerzbank Arena,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_HAMBURG,28062,720,14571,54,100,2014-10-25T13:30:00Z,0,0,3,0,Olympiastadion,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_PADERBORN,28061,720,14571,175,31,2014-10-25T13:30:00Z,0,0,1,0,Rhein-Neckar-Arena,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_SCHALKE_04,28057,720,14571,6,9,2014-10-25T16:30:00Z,0,0,1,0,BayArena,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_BAYERN_MUNICH,28059,720,14571,87,40,2014-10-26T16:30:00Z,0,0,0,0,Borussia Park,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_MAINZ,28058,720,14571,131,81,2014-10-26T14:30:00Z,1,0,3,0,Volkswagen Arena ,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_AUGSBURG,28066,720,14572,9,95,2014-10-31T19:30:00Z,1,0,1,0,Veltins Arena,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_DORTMUND,28065,720,14572,40,7,2014-11-01T17:30:00Z,0,1,2,1,Allianz-Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_LEVERKUSEN,28071,720,14572,100,6,2014-11-01T14:30:00Z,1,0,1,0,Imtech-Arena,Hamburg,57000,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_EIN_FRANKFURT,28069,720,14572,55,91,2014-11-01T14:30:00Z,0,0,1,0,HDI Arena,Hannover,42200,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_WERDER_BREMEN,28068,720,14572,81,134,2014-11-01T14:30:00Z,1,1,1,2,Coface-Arena,Mainz,30000,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_WOLFSBURG,28070,720,14572,16,131,2014-11-01T14:30:00Z,0,2,0,4,Mercedes-Benz-Arena,Stuttgart,40000,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_FREIBURG,28072,720,14572,65,112,2014-11-02T16:30:00Z,0,0,0,1,Rhein-Energie-Stadion,Köln,49500,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_HOFFENHEIM,28067,720,14572,87,175,2014-11-02T14:30:00Z,2,1,3,1,Stadion im Borussia-Park,Gladbach,52409,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_HERTHA,28073,720,14572,31,54,2014-11-02T16:30:00Z,1,1,3,1,Benteler-Arena,Paderborn,14630,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_HANNOVER,28078,720,14573,54,55,2014-11-07T19:30:00Z,0,1,0,2,Olympiastadion,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_PADERBORN,28076,720,14573,95,31,2014-11-08T14:30:00Z,1,0,3,0,SGL Arena,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_BAYERN_MUNICH,28080,720,14573,91,40,2014-11-08T14:30:00Z,0,1,0,4,Commerzbank Arena,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_SCHALKE_04,28081,720,14573,112,9,2014-11-08T14:30:00Z,1,0,2,0,MAGE SOLAR Stadion,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_FC_KOLN,28077,720,14573,175,65,2014-11-08T14:30:00Z,3,3,3,4,Rhein-Neckar-Arena,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_MAINZ,28082,720,14573,6,81,2014-11-08T14:30:00Z,0,0,0,0,BayArena,Leverkusen,29714,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_STUTTGART,28079,720,14573,134,16,2014-11-08T17:30:00Z,1,0,2,0,Weserstadion,Bremen,40284,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_MGLADBACH,28074,720,14573,7,87,2014-11-09T16:30:00Z,0,0,1,0,Signal-Iduna-Park,Dortmund,80667,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_HAMBURG,28075,720,14573,131,100,2014-11-09T14:30:00Z,1,0,2,0,Volkswagen-Arena,Wolfsburg,30000,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_HOFFENHEIM,28083,720,14574,40,175,2014-11-22T14:30:00Z,2,0,4,0,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_HERTHA,28090,720,14574,65,54,2014-11-22T17:30:00Z,0,1,1,2,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_LEVERKUSEN,28087,720,14574,55,6,2014-11-22T14:30:00Z,0,0,1,3,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_FREIBURG,28086,720,14574,81,112,2014-11-22T14:30:00Z,1,1,2,2,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_EIN_FRANKFURT,28085,720,14574,87,91,2014-11-22T14:30:00Z,1,0,1,3,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_DORTMUND,28091,720,14574,31,7,2014-11-22T14:30:00Z,0,2,2,2,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_WOLFSBURG,28084,720,14574,9,131,2014-11-22T14:30:00Z,3,1,3,2,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_WERDER_BREMEN,28089,720,14574,100,134,2014-11-23T14:30:00Z,0,0,2,0,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_AUGSBURG,28088,720,14574,16,95,2014-11-23T16:30:00Z,0,0,0,1,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_STUTTGART,28100,720,14575,112,16,2014-11-28T19:30:00Z,1,1,1,4,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_HAMBURG,28095,720,14575,95,100,2014-11-29T14:30:00Z,0,1,3,1,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_BAYERN_MUNICH,28097,720,14575,54,40,2014-11-29T14:30:00Z,0,1,0,1,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_HANNOVER,28096,720,14575,175,55,2014-11-29T17:30:00Z,2,1,4,3,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_FC_KOLN,28093,720,14575,6,65,2014-11-29T14:30:00Z,1,1,5,1,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_MAINZ,28092,720,14575,9,81,2014-11-29T14:30:00Z,2,1,4,1,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_PADERBORN,28098,720,14575,134,31,2014-11-29T14:30:00Z,1,0,4,0,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_DORTMUND,28099,720,14575,91,7,2014-11-30T16:30:00Z,1,0,2,0,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_MGLADBACH,28094,720,14575,131,87,2014-11-30T14:30:00Z,1,0,1,0,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_HOFFENHEIM,28105,720,14576,7,175,2014-12-05T19:30:00Z,1,0,1,0,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,28101,720,14576,40,6,2014-12-06T17:30:00Z,0,0,1,0,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_AUGSBURG,28113,720,14576,65,95,2014-12-06T14:30:00Z,1,0,1,2,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_WOLFSBURG,28108,720,14576,55,131,2014-12-06T14:30:00Z,1,1,1,3,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_HERTHA,28106,720,14576,87,54,2014-12-06T14:30:00Z,1,1,3,2,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_FREIBURG,28115,720,14576,31,112,2014-12-06T14:30:00Z,0,1,1,1,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_SCHALKE_04,28111,720,14576,16,9,2014-12-06T14:30:00Z,0,3,0,4,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_WERDER_BREMEN,28110,720,14576,91,134,2014-12-07T16:30:00Z,1,1,5,2,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_MAINZ,28116,720,14576,100,81,2014-12-07T14:30:00Z,1,0,2,1,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_EIN_FRANKFURT,28124,720,14577,175,91,2014-12-12T19:30:00Z,1,0,3,2,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_BAYERN_MUNICH,28123,720,14577,95,40,2014-12-13T14:30:00Z,0,0,0,4,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_HAMBURG,28127,720,14577,112,100,2014-12-13T14:30:00Z,0,0,0,0,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_DORTMUND,28125,720,14577,54,7,2014-12-13T14:30:00Z,1,0,1,0,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_STUTTGART,28122,720,14577,81,16,2014-12-13T17:30:00Z,1,0,1,1,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_FC_KOLN,28119,720,14577,9,65,2014-12-13T14:30:00Z,0,0,1,2,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_HANNOVER,28126,720,14577,134,55,2014-12-13T14:30:00Z,1,1,3,3,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_MGLADBACH,28120,720,14577,6,87,2014-12-14T14:30:00Z,1,1,1,1,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_PADERBORN,28121,720,14577,131,31,2014-12-14T16:30:00Z,1,0,1,1,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_FREIBURG,28128,720,14578,40,112,2014-12-16T19:00:00Z,1,0,2,0,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_MAINZ,28135,720,14578,65,81,2014-12-16T19:00:00Z,0,0,0,0,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_STUTTGART,28134,720,14578,100,16,2014-12-16T19:00:00Z,0,1,0,1,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_AUGSBURG,28132,720,14578,55,95,2014-12-16T19:00:00Z,1,0,2,0,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_WOLFSBURG,28129,720,14578,7,131,2014-12-17T19:00:00Z,1,1,2,2,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_HERTHA,28133,720,14578,91,54,2014-12-17T19:00:00Z,1,3,4,4,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_LEVERKUSEN,28131,720,14578,175,6,2014-12-17T19:00:00Z,0,0,0,1,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_WERDER_BREMEN,28130,720,14578,87,134,2014-12-17T19:00:00Z,2,1,4,1,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_SCHALKE_04,28136,720,14578,31,9,2014-12-17T19:00:00Z,1,1,1,2,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_BAYERN_MUNICH,28145,720,14579,81,40,2014-12-19T19:30:00Z,1,1,1,2,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_MGLADBACH,28140,720,14579,95,87,2014-12-20T14:30:00Z,1,1,2,1,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_EIN_FRANKFURT,28138,720,14579,6,91,2014-12-20T14:30:00Z,0,1,1,1,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_HAMBURG,28137,720,14579,9,100,2014-12-20T14:30:00Z,0,0,0,0,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_PADERBORN,28144,720,14579,16,31,2014-12-20T14:30:00Z,0,0,0,0,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_DORTMUND,28142,720,14579,134,7,2014-12-20T14:30:00Z,1,0,2,1,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_FC_KOLN,28139,720,14579,131,65,2014-12-20T17:30:00Z,1,1,2,1,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_HANNOVER,28143,720,14579,112,55,2014-12-21T16:30:00Z,1,0,2,2,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_HOFFENHEIM,28141,720,14579,54,175,2014-12-21T14:30:00Z,0,3,0,5,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_BAYERN_MUNICH,28148,720,14580,131,40,2015-01-30T19:30:00Z,2,0,4,1,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_EIN_FRANKFURT,28152,720,14580,112,91,2015-01-31T14:30:00Z,0,1,4,1,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_FC_KOLN,28154,720,14580,100,65,2015-01-31T14:30:00Z,0,0,0,2,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_DORTMUND,28147,720,14580,6,7,2015-01-31T17:30:00Z,0,0,0,0,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_PADERBORN,28149,720,14580,81,31,2015-01-31T14:30:00Z,1,0,5,0,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_HANNOVER,28146,720,14580,9,55,2015-01-31T14:30:00Z,1,0,1,0,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_MGLADBACH,28153,720,14580,16,87,2015-01-31T14:30:00Z,0,0,0,1,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_HOFFENHEIM,28150,720,14580,95,175,2015-02-01T16:30:00Z,2,1,3,1,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_HERTHA,28151,720,14580,134,54,2015-02-01T14:30:00Z,1,0,2,0,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_SCHALKE_04,28155,720,14581,40,9,2015-02-03T19:00:00Z,0,0,1,1,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_WOLFSBURG,28161,720,14581,91,131,2015-02-03T19:00:00Z,0,0,1,1,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_MAINZ,28159,720,14581,55,81,2015-02-03T19:00:00Z,1,0,1,1,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_FREIBURG,28157,720,14581,87,112,2015-02-03T19:00:00Z,1,0,1,0,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_AUGSBURG,28156,720,14581,7,95,2015-02-04T19:00:00Z,0,0,0,1,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_STUTTGART,28162,720,14581,65,16,2015-02-04T19:00:00Z,0,0,0,0,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_LEVERKUSEN,28160,720,14581,54,6,2015-02-04T19:00:00Z,0,0,0,1,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_WERDER_BREMEN,28158,720,14581,175,134,2015-02-04T19:00:00Z,1,1,1,2,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_HAMBURG,28163,720,14581,31,100,2015-02-04T19:00:00Z,0,1,0,3,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_MGLADBACH,28164,720,14582,9,87,2015-02-06T19:30:00Z,1,0,1,0,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_PADERBORN,28172,720,14582,65,31,2015-02-07T14:30:00Z,0,0,0,0,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_DORTMUND,28169,720,14582,112,7,2015-02-07T14:30:00Z,0,1,0,3,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_HANNOVER,28171,720,14582,100,55,2015-02-07T17:30:00Z,1,0,2,1,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_HERTHA,28166,720,14582,81,54,2015-02-07T14:30:00Z,0,2,0,2,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_BAYERN_MUNICH,28170,720,14582,16,40,2015-02-07T14:30:00Z,0,1,0,2,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_HOFFENHEIM,28165,720,14582,131,175,2015-02-07T14:30:00Z,2,0,3,0,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_EIN_FRANKFURT,28167,720,14582,95,91,2015-02-08T16:30:00Z,2,1,2,2,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_LEVERKUSEN,28168,720,14582,134,6,2015-02-08T14:30:00Z,2,1,2,1,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_MAINZ,28174,720,14583,7,81,2015-02-13T19:30:00Z,0,1,4,2,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_HAMBURG,28173,720,14583,40,100,2015-02-14T14:30:00Z,3,0,8,0,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_SCHALKE_04,28181,720,14583,91,9,2015-02-14T17:30:00Z,0,0,1,0,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_STUTTGART,28177,720,14583,175,16,2015-02-14T14:30:00Z,1,1,2,1,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_WOLFSBURG,28175,720,14583,6,131,2015-02-14T14:30:00Z,0,3,4,5,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_FC_KOLN,28176,720,14583,87,65,2015-02-14T14:30:00Z,0,0,1,0,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_AUGSBURG,28180,720,14583,134,95,2015-02-14T14:30:00Z,3,1,3,2,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_PADERBORN,28178,720,14583,55,31,2015-02-15T16:30:00Z,0,0,1,2,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_FREIBURG,28179,720,14583,54,112,2015-02-15T14:30:00Z,0,1,0,2,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_DORTMUND,28188,720,14584,16,7,2015-02-20T19:30:00Z,1,2,2,3,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_LEVERKUSEN,28186,720,14584,95,6,2015-02-21T14:30:00Z,0,1,2,2,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_HANNOVER,28190,720,14584,65,55,2015-02-21T17:30:00Z,1,1,1,1,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_HOFFENHEIM,28187,720,14584,112,175,2015-02-21T14:30:00Z,1,1,1,1,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_EIN_FRANKFURT,28185,720,14584,81,91,2015-02-21T14:30:00Z,1,1,3,1,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_BAYERN_MUNICH,28191,720,14584,31,40,2015-02-21T14:30:00Z,0,2,0,6,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_WERDER_BREMEN,28183,720,14584,9,134,2015-02-21T14:30:00Z,0,0,1,1,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_MGLADBACH,28189,720,14584,100,87,2015-02-22T14:30:00Z,0,0,1,1,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_HERTHA,28184,720,14584,131,54,2015-02-22T16:30:00Z,1,1,2,1,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_FC_KOLN,28192,720,14585,40,65,2015-02-27T19:30:00Z,2,1,4,1,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_SCHALKE_04,28193,720,14585,7,9,2015-02-28T14:30:00Z,0,0,3,0,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_HAMBURG,28200,720,14585,91,100,2015-02-28T17:30:00Z,1,1,2,1,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_STUTTGART,28197,720,14585,55,16,2015-02-28T14:30:00Z,0,0,1,1,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_AUGSBURG,28198,720,14585,54,95,2015-02-28T14:30:00Z,0,0,1,0,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_MAINZ,28196,720,14585,175,81,2015-02-28T14:30:00Z,0,0,2,0,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_FREIBURG,28194,720,14585,6,112,2015-02-28T14:30:00Z,1,0,1,0,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_PADERBORN,28195,720,14585,87,31,2015-03-01T14:30:00Z,1,0,2,0,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_WOLFSBURG,28199,720,14585,134,131,2015-03-01T16:30:00Z,3,2,3,5,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_HERTHA,28206,720,14586,16,54,2015-03-06T19:30:00Z,0,0,0,0,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_WOLFSBURG,28203,720,14586,95,131,2015-03-07T14:30:00Z,0,0,1,0,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_WERDER_BREMEN,28205,720,14586,112,134,2015-03-07T14:30:00Z,0,1,0,1,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_DORTMUND,28207,720,14586,100,7,2015-03-07T14:30:00Z,0,0,0,0,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_BAYERN_MUNICH,28204,720,14586,55,40,2015-03-07T14:30:00Z,1,1,1,3,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_MGLADBACH,28202,720,14586,81,87,2015-03-07T17:30:00Z,0,1,2,2,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_HOFFENHEIM,28201,720,14586,9,175,2015-03-07T14:30:00Z,2,0,3,1,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_EIN_FRANKFURT,28208,720,14586,65,91,2015-03-08T14:30:00Z,1,1,4,2,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_LEVERKUSEN,28209,720,14586,31,6,2015-03-08T16:30:00Z,0,0,0,3,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_STUTTGART,28211,720,14587,6,16,2015-03-13T19:30:00Z,2,0,4,0,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_MAINZ,28214,720,14587,95,81,2015-03-14T14:30:00Z,0,1,0,2,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_FC_KOLN,28210,720,14587,7,65,2015-03-14T17:30:00Z,0,0,0,0,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_PADERBORN,28218,720,14587,91,31,2015-03-14T14:30:00Z,2,0,4,0,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_SCHALKE_04,28216,720,14587,54,9,2015-03-14T14:30:00Z,1,1,2,2,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_HAMBURG,28215,720,14587,175,100,2015-03-14T14:30:00Z,1,0,3,0,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_BAYERN_MUNICH,28217,720,14587,134,40,2015-03-14T14:30:00Z,0,2,0,4,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_HANNOVER,28213,720,14587,87,55,2015-03-15T16:30:00Z,1,0,2,0,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_FREIBURG,28212,720,14587,131,112,2015-03-15T14:30:00Z,1,0,3,0,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_HERTHA,28225,720,14588,100,54,2015-03-20T19:30:00Z,0,0,0,1,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_WERDER_BREMEN,28226,720,14588,65,134,2015-03-21T14:30:00Z,0,1,1,1,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_AUGSBURG,28223,720,14588,112,95,2015-03-21T14:30:00Z,0,0,2,0,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_DORTMUND,28222,720,14588,55,7,2015-03-21T14:30:00Z,1,1,2,3,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_HOFFENHEIM,28227,720,14588,31,175,2015-03-21T14:30:00Z,0,0,0,0,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_LEVERKUSEN,28220,720,14588,9,6,2015-03-21T17:30:00Z,0,1,0,1,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_EIN_FRANKFURT,28224,720,14588,16,91,2015-03-21T14:30:00Z,0,0,3,1,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_MGLADBACH,28219,720,14588,40,87,2015-03-22T16:30:00Z,0,1,0,2,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_WOLFSBURG,28221,720,14588,81,131,2015-03-22T14:30:00Z,1,0,1,1,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_BAYERN_MUNICH,28228,720,14589,7,40,2015-04-04T16:30:00Z,0,1,0,1,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_HANNOVER,28235,720,14589,91,55,2015-04-04T13:30:00Z,1,0,2,2,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_FC_KOLN,28236,720,14589,112,65,2015-04-04T13:30:00Z,1,0,1,0,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_MGLADBACH,28232,720,14589,175,87,2015-04-04T13:30:00Z,1,3,1,4,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_HAMBURG,28229,720,14589,6,100,2015-04-04T13:30:00Z,2,0,4,0,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_MAINZ,28234,720,14589,134,81,2015-04-04T13:30:00Z,0,0,0,0,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_STUTTGART,28230,720,14589,131,16,2015-04-04T13:30:00Z,1,1,3,1,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_SCHALKE_04,28231,720,14589,95,9,2015-04-05T13:30:00Z,0,0,0,0,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_PADERBORN,28233,720,14589,54,31,2015-04-05T15:30:00Z,0,0,2,0,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_HERTHA,28241,720,14590,55,54,2015-04-10T18:30:00Z,0,0,1,1,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_EIN_FRANKFURT,28237,720,14590,40,91,2015-04-11T13:30:00Z,1,0,3,0,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_WOLFSBURG,28245,720,14590,100,131,2015-04-11T16:30:00Z,0,1,0,2,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_LEVERKUSEN,28240,720,14590,81,6,2015-04-11T13:30:00Z,0,1,2,3,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_DORTMUND,28239,720,14590,87,7,2015-04-11T13:30:00Z,2,0,3,1,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_AUGSBURG,28244,720,14590,31,95,2015-04-11T13:30:00Z,0,0,2,1,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_FREIBURG,28238,720,14590,9,112,2015-04-11T13:30:00Z,0,0,0,0,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_HOFFENHEIM,28243,720,14590,65,175,2015-04-12T13:30:00Z,1,0,3,2,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_WERDER_BREMEN,28242,720,14590,16,134,2015-04-12T15:30:00Z,1,0,3,2,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_MGLADBACH,28252,720,14591,91,87,2015-04-17T18:30:00Z,0,0,0,0,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_STUTTGART,28249,720,14591,95,16,2015-04-18T16:30:00Z,1,1,2,1,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_PADERBORN,28246,720,14591,7,31,2015-04-18T13:30:00Z,0,0,3,0,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_MAINZ,28253,720,14591,112,81,2015-04-18T13:30:00Z,0,2,2,3,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_FC_KOLN,28254,720,14591,54,65,2015-04-18T13:30:00Z,0,0,0,0,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_BAYERN_MUNICH,28250,720,14591,175,40,2015-04-18T13:30:00Z,0,1,0,2,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_HANNOVER,28247,720,14591,6,55,2015-04-18T13:30:00Z,2,0,4,0,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_HAMBURG,28251,720,14591,134,100,2015-04-19T13:30:00Z,0,0,1,0,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_SCHALKE_04,28248,720,14591,131,9,2015-04-19T15:30:00Z,0,0,1,1,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_SCHALKE_04,28258,720,14592,81,9,2015-04-24T18:30:00Z,2,0,2,0,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_HERTHA,28255,720,14592,40,54,2015-04-25T16:30:00Z,0,0,1,0,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_EIN_FRANKFURT,28256,720,14592,7,91,2015-04-25T13:30:00Z,2,0,2,0,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_LEVERKUSEN,28262,720,14592,65,6,2015-04-25T13:30:00Z,0,0,1,1,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_AUGSBURG,28261,720,14592,100,95,2015-04-25T13:30:00Z,2,1,3,2,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_HOFFENHEIM,28259,720,14592,55,175,2015-04-25T13:30:00Z,1,1,1,2,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_FREIBURG,28260,720,14592,16,112,2015-04-25T13:30:00Z,2,0,2,2,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_WOLFSBURG,28257,720,14592,87,131,2015-04-26T15:30:00Z,0,0,1,0,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_WERDER_BREMEN,28263,720,14592,31,134,2015-04-26T13:30:00Z,2,1,2,2,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_FC_KOLN,28269,720,14593,95,65,2015-05-02T13:30:00Z,0,0,0,0,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_PADERBORN,28273,720,14593,112,31,2015-05-02T13:30:00Z,1,0,1,2,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_DORTMUND,28270,720,14593,175,7,2015-05-02T13:30:00Z,1,1,1,1,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_BAYERN_MUNICH,28266,720,14593,6,40,2015-05-02T16:30:00Z,0,0,2,0,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_STUTTGART,28265,720,14593,9,16,2015-05-02T13:30:00Z,1,1,3,2,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_EIN_FRANKFURT,28272,720,14593,134,91,2015-05-02T13:30:00Z,0,0,1,0,Weserstadion,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_HANNOVER,28267,720,14593,131,55,2015-05-02T13:30:00Z,2,0,2,2,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_MGLADBACH,28271,720,14593,54,87,2015-05-03T15:30:00Z,1,1,1,2,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_HAMBURG,28268,720,14593,81,100,2015-05-03T13:30:00Z,0,1,1,2,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_FREIBURG,28279,720,14594,100,112,2015-05-08T18:30:00Z,0,1,1,1,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_AUGSBURG,28274,720,14594,40,95,2015-05-09T13:30:00Z,0,0,0,1,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_HERTHA,28264,720,14594,7,54,2015-05-09T13:30:00Z,1,0,2,0,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_HOFFENHEIM,28277,720,14594,91,175,2015-05-09T13:30:00Z,3,0,3,1,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_WERDER_BREMEN,28276,720,14594,55,134,2015-05-09T13:30:00Z,1,0,1,1,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_LEVERKUSEN,28275,720,14594,87,6,2015-05-09T13:30:00Z,0,0,3,0,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_MAINZ,28278,720,14594,16,81,2015-05-09T16:30:00Z,0,0,2,0,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_SCHALKE_04,28280,720,14594,65,9,2015-05-10T15:30:00Z,1,0,2,0,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_WOLFSBURG,28281,720,14594,31,131,2015-05-10T13:30:00Z,0,2,1,3,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_AUGSBURG__DEU_HANNOVER,28286,720,14595,95,55,2015-05-16T13:30:00Z,1,1,1,2,,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FREIBURG__DEU_BAYERN_MUNICH,28289,720,14595,112,40,2015-05-16T13:30:00Z,1,1,2,1,,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HERTHA__DEU_EIN_FRANKFURT,28287,720,14595,54,91,2015-05-16T13:30:00Z,0,0,0,0,,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_LEVERKUSEN__DEU_HOFFENHEIM,28283,720,14595,6,175,2015-05-16T13:30:00Z,1,0,2,0,,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MAINZ__DEU_FC_KOLN,28285,720,14595,81,65,2015-05-16T13:30:00Z,0,0,2,0,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_SCHALKE_04__DEU_PADERBORN,28282,720,14595,9,31,2015-05-16T13:30:00Z,0,0,1,0,,Schalke,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_STUTTGART__DEU_HAMBURG,28290,720,14595,16,100,2015-05-16T13:30:00Z,2,1,2,1,,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WERDER_BREMEN__DEU_MGLADBACH,28288,720,14595,134,87,2015-05-16T13:30:00Z,0,0,0,2,,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_WOLFSBURG__DEU_DORTMUND,28284,720,14595,131,7,2015-05-16T13:30:00Z,1,1,2,1,,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_BAYERN_MUNICH__DEU_MAINZ,28291,720,14596,40,81,2015-05-23T13:30:00Z,1,0,2,0,,München,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_DORTMUND__DEU_WERDER_BREMEN,28292,720,14596,7,134,2015-05-23T13:30:00Z,3,1,3,2,,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_EIN_FRANKFURT__DEU_LEVERKUSEN,28296,720,14596,91,6,2015-05-23T13:30:00Z,2,1,2,1,,Frankfurt,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_FC_KOLN__DEU_WOLFSBURG,28298,720,14596,65,131,2015-05-23T13:30:00Z,1,2,2,2,,Köln,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HAMBURG__DEU_SCHALKE_04,28297,720,14596,100,9,2015-05-23T13:30:00Z,0,0,2,0,,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HANNOVER__DEU_FREIBURG,28295,720,14596,55,112,2015-05-23T13:30:00Z,1,0,2,1,,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_HOFFENHEIM__DEU_HERTHA,28294,720,14596,175,54,2015-05-23T13:30:00Z,1,0,2,1,,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_MGLADBACH__DEU_AUGSBURG,28293,720,14596,87,95,2015-05-23T13:30:00Z,1,0,1,3,,Gladbach,,https://api.openligadb.de/getmatchdata/bl1/2014
+DEU_BL1_2014_DEU_PADERBORN__DEU_STUTTGART,28299,720,14596,31,16,2015-05-23T13:30:00Z,1,1,1,2,,Paderborn,,https://api.openligadb.de/getmatchdata/bl1/2014

@@ -1,0 +1,65 @@
+match_id,inverted,provider_id,tournament,stage,group,kickoff_utc,home_team,away_team,home_ht,home_ft,home_aet,home_pens,away_ht,away_ft,away_aet,away_pens,venue,venue_city,venue_country,attendance,has_prematch_odds,has_inplay_odds,has_match_stats
+WC_2006_97410001,0,1,2006,Group stage,A,2006-06-09T15:59:00Z,Germany,Costa Rica,2,4,,,1,2,,,Allianz Arena,München,Germany,64950,False,False,True
+WC_2006_97410002,0,2,2006,Group stage,A,2006-06-09T19:00:00Z,Poland,Ecuador,0,0,,,1,2,,,Arena AufSchalke,Gelsenkirchen,Germany,52000,False,False,True
+WC_2006_97410017,0,17,2006,Group stage,A,2006-06-14T19:00:00Z,Germany,Poland,0,1,,,0,0,,,Signal Iduna Park,Dortmund,Germany,65000,False,False,True
+WC_2006_97410018,0,18,2006,Group stage,A,2006-06-15T13:00:00Z,Ecuador,Costa Rica,1,3,,,0,0,,,AOL-Arena,Hamburg,Germany,50000,False,False,True
+WC_2006_97410033,1,33,2006,Group stage,A,2006-06-20T14:00:00Z,Germany,Ecuador,2,3,,,0,0,,,Olympiastadion Berlin,Berlin,Germany,72000,False,False,True
+WC_2006_97410034,1,34,2006,Group stage,A,2006-06-20T14:00:00Z,Poland,Costa Rica,1,2,,,1,1,,,Heinz von Heiden-Arena,Hannover,Germany,43000,False,False,True
+WC_2006_97410003,0,3,2006,Group stage,B,2006-06-10T13:00:00Z,England,Paraguay,1,1,,,0,0,,,Waldstadion,Frankfurt,Germany,48000,False,False,True
+WC_2006_97410004,1,4,2006,Group stage,B,2006-06-10T15:59:00Z,Sweden,Trinidad and Tobago,0,0,,,0,0,,,Signal Iduna Park,Dortmund,Germany,65000,False,False,True
+WC_2006_97410019,0,19,2006,Group stage,B,2006-06-15T15:59:00Z,England,Trinidad and Tobago,0,2,,,0,0,,,Frankenstadion,Nuremberg,Germany,41000,False,False,True
+WC_2006_97410020,0,20,2006,Group stage,B,2006-06-15T19:00:00Z,Sweden,Paraguay,0,1,,,0,0,,,Olympiastadion Berlin,Berlin,Germany,72000,False,False,True
+WC_2006_97410035,0,36,2006,Group stage,B,2006-06-20T19:00:00Z,Sweden,England,0,2,,,1,2,,,Rhein Energie Stadion,Cologne,Germany,45000,False,False,True
+WC_2006_97410036,0,35,2006,Group stage,B,2006-06-20T19:00:00Z,Paraguay,Trinidad and Tobago,1,2,,,0,0,,,Fritz-Walter Stadion,Kaiserslautern,Germany,46000,False,False,True
+WC_2006_97410005,0,5,2006,Group stage,C,2006-06-10T19:00:00Z,Argentina,Ivory Coast,2,2,,,0,1,,,AOL-Arena,Hamburg,Germany,49480,False,False,True
+WC_2006_97410006,1,6,2006,Group stage,C,2006-06-11T13:00:00Z,Netherlands,Serbia,1,1,,,0,0,,,Zentralstadion,Leipzig,Germany,37216,False,False,True
+WC_2006_97410021,0,21,2006,Group stage,C,2006-06-16T13:00:00Z,Argentina,Serbia,3,6,,,0,0,,,Arena AufSchalke,Gelsenkirchen,Germany,52000,False,False,True
+WC_2006_97410022,0,22,2006,Group stage,C,2006-06-16T15:59:00Z,Netherlands,Ivory Coast,2,2,,,1,1,,,Gottlieb-Daimler Stadion,Stuttgart,Germany,52000,False,False,True
+WC_2006_97410037,0,40,2006,Group stage,C,2006-06-21T19:00:00Z,Netherlands,Argentina,0,0,,,0,0,,,Waldstadion,Frankfurt,Germany,48000,False,False,True
+WC_2006_97410038,0,39,2006,Group stage,C,2006-06-21T19:00:00Z,Ivory Coast,Serbia,1,3,,,2,2,,,Allianz Arena,München,Germany,66000,False,False,True
+WC_2006_97410007,0,7,2006,Group stage,D,2006-06-11T15:59:00Z,Mexico,Iran,1,3,,,1,1,,,Frankenstadion,Nuremberg,Germany,41000,False,False,True
+WC_2006_97410008,1,8,2006,Group stage,D,2006-06-11T19:00:00Z,Portugal,Angola,1,1,,,0,0,,,Rhein Energie Stadion,Cologne,Germany,45000,False,False,True
+WC_2006_97410023,0,23,2006,Group stage,D,2006-06-16T19:00:00Z,Mexico,Angola,0,0,,,0,0,,,Heinz von Heiden-Arena,Hannover,Germany,43000,False,False,True
+WC_2006_97410024,0,24,2006,Group stage,D,2006-06-17T13:00:00Z,Portugal,Iran,0,2,,,0,0,,,Waldstadion,Frankfurt,Germany,48000,False,False,True
+WC_2006_97410039,0,38,2006,Group stage,D,2006-06-21T14:00:00Z,Portugal,Mexico,2,2,,,1,1,,,Arena AufSchalke,Gelsenkirchen,Germany,52000,False,False,True
+WC_2006_97410040,0,37,2006,Group stage,D,2006-06-21T14:00:00Z,Iran,Angola,0,1,,,0,1,,,Zentralstadion,Leipzig,Germany,38000,False,False,True
+WC_2006_97410010,1,10,2006,Group stage,E,2006-06-12T15:59:00Z,Czech Republic,USA,2,3,,,0,0,,,Arena AufSchalke,Gelsenkirchen,Germany,52000,False,False,True
+WC_2006_97410009,0,11,2006,Group stage,E,2006-06-12T19:00:00Z,Italy,Ghana,1,2,,,0,0,,,Heinz von Heiden-Arena,Hannover,Germany,43000,False,False,True
+WC_2006_97410026,0,25,2006,Group stage,E,2006-06-17T15:59:00Z,Czech Republic,Ghana,0,0,,,1,2,,,Rhein Energie Stadion,Cologne,Germany,45000,False,False,True
+WC_2006_97410025,0,26,2006,Group stage,E,2006-06-17T19:00:00Z,Italy,USA,1,1,,,1,1,,,Fritz-Walter Stadion,Kaiserslautern,Germany,46000,False,False,True
+WC_2006_97410041,0,41,2006,Group stage,E,2006-06-22T14:00:00Z,Czech Republic,Italy,0,0,,,1,2,,,AOL-Arena,Hamburg,Germany,50000,False,False,True
+WC_2006_97410042,0,42,2006,Group stage,E,2006-06-22T14:00:00Z,Ghana,USA,2,2,,,1,1,,,Frankenstadion,Nuremberg,Germany,41000,False,False,True
+WC_2006_97410012,0,9,2006,Group stage,F,2006-06-12T13:00:00Z,Australia,Japan,0,3,,,1,1,,,Fritz-Walter Stadion,Kaiserslautern,Germany,46000,False,False,True
+WC_2006_97410011,0,14,2006,Group stage,F,2006-06-13T19:00:00Z,Brazil,Croatia,1,1,,,0,0,,,Olympiastadion Berlin,Berlin,Germany,72000,False,False,True
+WC_2006_97410028,0,27,2006,Group stage,F,2006-06-18T13:00:00Z,Japan,Croatia,0,0,,,0,0,,,Frankenstadion,Nuremberg,Germany,41000,False,False,True
+WC_2006_97410027,0,28,2006,Group stage,F,2006-06-18T15:59:00Z,Brazil,Australia,0,2,,,0,0,,,Allianz Arena,München,Germany,66000,False,False,True
+WC_2006_97410043,0,44,2006,Group stage,F,2006-06-22T19:00:00Z,Japan,Brazil,1,1,,,1,4,,,Signal Iduna Park,Dortmund,Germany,65000,False,False,True
+WC_2006_97410044,0,43,2006,Group stage,F,2006-06-22T19:00:00Z,Croatia,Australia,1,2,,,1,2,,,Gottlieb-Daimler Stadion,Stuttgart,Germany,52000,False,False,True
+WC_2006_97410014,0,12,2006,Group stage,G,2006-06-13T13:00:00Z,South Korea,Togo,0,2,,,1,1,,,Waldstadion,Frankfurt,Germany,48000,False,False,True
+WC_2006_97410013,0,13,2006,Group stage,G,2006-06-13T15:59:00Z,France,Switzerland,0,0,,,0,0,,,Gottlieb-Daimler Stadion,Stuttgart,Germany,52000,False,False,True
+WC_2006_97410029,0,29,2006,Group stage,G,2006-06-18T19:00:00Z,France,South Korea,1,1,,,0,1,,,Zentralstadion,Leipzig,Germany,43000,False,False,True
+WC_2006_97410030,0,30,2006,Group stage,G,2006-06-19T13:00:00Z,Togo,Switzerland,0,0,,,1,2,,,Signal Iduna Park,Dortmund,Germany,65000,False,False,True
+WC_2006_97410045,0,48,2006,Group stage,G,2006-06-23T19:00:00Z,Togo,France,0,0,,,0,2,,,Rhein Energie Stadion,Cologne,Germany,45000,False,False,True
+WC_2006_97410046,0,47,2006,Group stage,G,2006-06-23T19:00:00Z,Switzerland,South Korea,1,2,,,0,0,,,Heinz von Heiden-Arena,Hannover,Germany,43000,False,False,True
+WC_2006_97410015,0,15,2006,Group stage,H,2006-06-14T13:00:00Z,Spain,Ukraine,2,4,,,0,0,,,Zentralstadion,Leipzig,Germany,43000,False,False,True
+WC_2006_97410016,0,16,2006,Group stage,H,2006-06-14T15:59:00Z,Tunisia,Saudi Arabia,1,2,,,0,2,,,Allianz Arena,München,Germany,66000,False,False,True
+WC_2006_97410032,0,31,2006,Group stage,H,2006-06-19T15:59:00Z,Saudi Arabia,Ukraine,0,0,,,2,4,,,AOL-Arena,Hamburg,Germany,50000,False,False,True
+WC_2006_97410031,0,32,2006,Group stage,H,2006-06-19T19:00:00Z,Spain,Tunisia,0,3,,,1,1,,,Gottlieb-Daimler Stadion,Stuttgart,Germany,52000,False,False,True
+WC_2006_97410047,0,45,2006,Group stage,H,2006-06-23T14:00:00Z,Saudi Arabia,Spain,0,0,,,1,1,,,Fritz-Walter Stadion,Kaiserslautern,Germany,46000,False,False,True
+WC_2006_97410048,0,46,2006,Group stage,H,2006-06-23T14:00:00Z,Ukraine,Tunisia,0,1,,,0,0,,,Olympiastadion Berlin,Berlin,Germany,72000,False,False,True
+WC_2006_97410049,0,49,2006,Round of 16,,2006-06-24T15:00:00Z,Germany,Sweden,2,2,,,0,0,,,Allianz Arena,München,Germany,66000,False,False,True
+WC_2006_97410050,0,50,2006,Round of 16,,2006-06-24T19:00:00Z,Argentina,Mexico,1,1,,,1,1,,,Zentralstadion,Leipzig,Germany,43000,False,False,True
+WC_2006_97410051,0,51,2006,Round of 16,,2006-06-25T15:00:00Z,England,Ecuador,0,1,,,0,0,,,Gottlieb-Daimler Stadion,Stuttgart,Germany,52000,False,False,True
+WC_2006_97410052,0,52,2006,Round of 16,,2006-06-25T19:00:00Z,Portugal,Netherlands,1,1,,,0,0,,,Frankenstadion,Nuremberg,Germany,41000,False,False,True
+WC_2006_97410053,0,53,2006,Round of 16,,2006-06-26T15:00:00Z,Italy,Australia,0,1,,,0,0,,,Fritz-Walter Stadion,Kaiserslautern,Germany,46000,False,False,True
+WC_2006_97410054,0,54,2006,Round of 16,,2006-06-26T19:00:00Z,Switzerland,Ukraine,0,0,,,0,0,,,Rhein Energie Stadion,Cologne,Germany,45000,False,False,True
+WC_2006_97410055,0,55,2006,Round of 16,,2006-06-27T15:00:00Z,Brazil,Ghana,2,3,,,0,0,,,Signal Iduna Park,Dortmund,Germany,65000,False,False,True
+WC_2006_97410056,0,56,2006,Round of 16,,2006-06-27T19:00:00Z,Spain,France,1,1,,,1,3,,,Heinz von Heiden-Arena,Hannover,Germany,43000,False,False,True
+WC_2006_97410057,0,57,2006,Quarter-final,,2006-06-30T15:00:00Z,Germany,Argentina,0,1,,,0,1,,,Olympiastadion Berlin,Berlin,Germany,72000,False,False,True
+WC_2006_97410058,0,58,2006,Quarter-final,,2006-06-30T19:00:00Z,Italy,Ukraine,1,3,,,0,0,,,AOL-Arena,Hamburg,Germany,50000,False,False,True
+WC_2006_97410059,0,59,2006,Quarter-final,,2006-07-01T15:00:00Z,England,Portugal,0,0,,,0,0,,,Arena AufSchalke,Gelsenkirchen,Germany,52000,False,False,True
+WC_2006_97410060,0,60,2006,Quarter-final,,2006-07-01T19:00:00Z,Brazil,France,0,0,,,0,1,,,Waldstadion,Frankfurt,Germany,48000,False,False,True
+WC_2006_97410061,0,61,2006,Semi-final,,2006-07-04T19:00:00Z,Germany,Italy,0,0,,,0,0,,,Signal Iduna Park,Dortmund,Germany,65000,False,False,True
+WC_2006_97410062,0,62,2006,Semi-final,,2006-07-05T19:00:00Z,Portugal,France,0,0,,,1,1,,,Allianz Arena,München,Germany,66000,False,False,True
+WC_2006_97410063,0,63,2006,Third place,,2006-07-08T19:00:00Z,Germany,Portugal,0,3,,,0,1,,,Gottlieb-Daimler Stadion,Stuttgart,Germany,52000,False,False,True
+WC_2006_97410064,0,64,2006,Final,,2006-07-09T18:00:00Z,Italy,France,1,1,,,1,1,,,Olympiastadion Berlin,Berlin,Germany,69000,False,False,True

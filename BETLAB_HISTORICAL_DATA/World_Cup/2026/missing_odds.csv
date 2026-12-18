@@ -1,0 +1,15 @@
+match_id,bookmaker,market,selection,line,odds_type,raw_value
+WC_2026_400021464,1xbet,double_chance,1X,,pre_match,1.00
+WC_2026_400021464,bwin,double_chance,1X,,pre_match,1.00
+WC_2026_400021464,betfair,draw_no_bet,home,,pre_match,1.00
+WC_2026_400021464,bwin,draw_no_bet,home,,pre_match,1.00
+WC_2026_400021473,1xbet,double_chance,X2,,pre_match,1.00
+WC_2026_400021473,betfair,draw_no_bet,away,,pre_match,1.00
+WC_2026_400021482,1xbet,double_chance,1X,,pre_match,1.00
+WC_2026_400021482,bwin,double_chance,1X,,pre_match,1.00
+WC_2026_400021482,betfair,draw_no_bet,home,,pre_match,1.00
+WC_2026_400021482,bwin,draw_no_bet,home,,pre_match,1.00
+WC_2026_400021483,1xbet,double_chance,1X,,pre_match,1.00
+WC_2026_400021492,1xbet,double_chance,1X,,pre_match,1.00
+WC_2026_400021492,betfair,draw_no_bet,home,,pre_match,1.00
+WC_2026_400021521,1xbet,double_chance,1X,,pre_match,1.00

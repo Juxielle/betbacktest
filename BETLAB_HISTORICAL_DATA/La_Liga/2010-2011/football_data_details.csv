@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ESP_L1_2010_HERCULES_CF__ATHLETIC_CLUB,2,Hercules,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__SEVILLA_FC,3,Levante,Sevilla,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__VALENCIA_CF,4,Malaga,Valencia,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__GETAFE_CF,5,Espanol,Getafe,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__REAL_ZARAGOZA,6,La Coruna,Zaragoza,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__REAL_MADRID,7,Mallorca,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__UD_ALMERIA,8,Osasuna,Almeria,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__FC_BARCELONA,9,Santander,Barcelona,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__VILLARREAL_CF,10,Sociedad,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__SPORTING_DE_GIJON,11,Ath Madrid,Sp Gijon,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__ATLETICO_DE_MADRID,12,Ath Bilbao,Ath Madrid,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__HERCULES_CF,13,Barcelona,Hercules,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__CA_OSASUNA,14,Real Madrid,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__RACING_DE_SANTANDER,15,Valencia,Santander,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__LEVANTE_UD,16,Getafe,Levante,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__DEPORTIVO_DE_LA_CORUNA,17,Sevilla,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__RCD_MALLORCA,18,Sp Gijon,Mallorca,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__RCD_ESPANYOL,19,Villarreal,Espanol,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__MALAGA_CF,20,Zaragoza,Malaga,,1,5,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__REAL_SOCIEDAD,21,Almeria,Sociedad,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__UD_ALMERIA,22,Espanol,Almeria,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__CA_OSASUNA,23,Mallorca,Osasuna,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__REAL_MADRID,24,Sociedad,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__ATHLETIC_CLUB,25,Sp Gijon,Ath Bilbao,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__FC_BARCELONA,26,Ath Madrid,Barcelona,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__VALENCIA_CF,27,Hercules,Valencia,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__VILLARREAL_CF,28,Levante,Villarreal,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__SEVILLA_FC,29,Malaga,Sevilla,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__REAL_ZARAGOZA,30,Santander,Zaragoza,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__GETAFE_CF,31,La Coruna,Getafe,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__RCD_MALLORCA,32,Ath Bilbao,Mallorca,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__REAL_SOCIEDAD,33,Osasuna,Sociedad,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__RCD_ESPANYOL,34,Real Madrid,Espanol,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__LEVANTE_UD,35,Almeria,Levante,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__SPORTING_DE_GIJON,36,Barcelona,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__ATLETICO_DE_MADRID,37,Valencia,Ath Madrid,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__HERCULES_CF,38,Zaragoza,Hercules,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__MALAGA_CF,39,Getafe,Malaga,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__RACING_DE_SANTANDER,40,Sevilla,Santander,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__DEPORTIVO_DE_LA_CORUNA,41,Villarreal,La Coruna,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__FC_BARCELONA,42,Ath Bilbao,Barcelona,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__REAL_MADRID,43,Levante,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__VALENCIA_CF,44,Sp Gijon,Valencia,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__REAL_ZARAGOZA,45,Ath Madrid,Zaragoza,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__CA_OSASUNA,46,Espanol,Osasuna,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__SEVILLA_FC,47,Hercules,Sevilla,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__UD_ALMERIA,48,La Coruna,Almeria,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__REAL_SOCIEDAD,49,Mallorca,Sociedad,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__GETAFE_CF,50,Santander,Getafe,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__VILLARREAL_CF,51,Malaga,Villarreal,,2,3,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__RCD_ESPANYOL,52,Sociedad,Espanol,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__ATHLETIC_CLUB,53,Valencia,Ath Bilbao,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__SPORTING_DE_GIJON,54,Zaragoza,Sp Gijon,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__MALAGA_CF,55,Almeria,Malaga,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__RCD_MALLORCA,56,Barcelona,Mallorca,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__HERCULES_CF,57,Getafe,Hercules,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__LEVANTE_UD,58,Osasuna,Levante,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__DEPORTIVO_DE_LA_CORUNA,59,Real Madrid,La Coruna,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__ATLETICO_DE_MADRID,60,Sevilla,Ath Madrid,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__RACING_DE_SANTANDER,61,Villarreal,Santander,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__GETAFE_CF,62,Ath Madrid,Getafe,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__VALENCIA_CF,63,Barcelona,Valencia,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__REAL_MADRID,64,Malaga,Real Madrid,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__REAL_ZARAGOZA,65,Ath Bilbao,Zaragoza,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__CA_OSASUNA,66,La Coruna,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__REAL_SOCIEDAD,67,Levante,Sociedad,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__RCD_ESPANYOL,68,Mallorca,Espanol,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__UD_ALMERIA,69,Santander,Almeria,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__SEVILLA_FC,70,Sp Gijon,Sevilla,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__VILLARREAL_CF,71,Hercules,Villarreal,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__RACING_DE_SANTANDER,72,Real Madrid,Santander,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__RCD_MALLORCA,73,Valencia,Mallorca,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__FC_BARCELONA,74,Zaragoza,Barcelona,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__HERCULES_CF,75,Almeria,Hercules,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__LEVANTE_UD,76,Espanol,Levante,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__SPORTING_DE_GIJON,77,Getafe,Sp Gijon,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__MALAGA_CF,78,Osasuna,Malaga,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__ATHLETIC_CLUB,79,Sevilla,Ath Bilbao,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__ATLETICO_DE_MADRID,80,Villarreal,Ath Madrid,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__DEPORTIVO_DE_LA_CORUNA,81,Sociedad,La Coruna,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__SEVILLA_FC,82,Barcelona,Sevilla,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__REAL_MADRID,83,Hercules,Real Madrid,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__REAL_ZARAGOZA,84,Valencia,Zaragoza,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__GETAFE_CF,85,Ath Bilbao,Getafe,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__UD_ALMERIA,86,Ath Madrid,Almeria,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__RCD_ESPANYOL,87,La Coruna,Espanol,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__REAL_SOCIEDAD,88,Malaga,Sociedad,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__CA_OSASUNA,89,Santander,Osasuna,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__VILLARREAL_CF,90,Sp Gijon,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__LEVANTE_UD,91,Mallorca,Levante,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__MALAGA_CF,92,Espanol,Malaga,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__RACING_DE_SANTANDER,93,Sociedad,Santander,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__SPORTING_DE_GIJON,94,Almeria,Sp Gijon,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__FC_BARCELONA,95,Getafe,Barcelona,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__DEPORTIVO_DE_LA_CORUNA,96,Levante,La Coruna,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__HERCULES_CF,97,Osasuna,Hercules,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__ATLETICO_DE_MADRID,98,Real Madrid,Ath Madrid,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__ATHLETIC_CLUB,99,Villarreal,Ath Bilbao,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__RCD_MALLORCA,100,Zaragoza,Mallorca,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__VALENCIA_CF,101,Sevilla,Valencia,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__UD_ALMERIA,102,Ath Bilbao,Almeria,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__CA_OSASUNA,103,Ath Madrid,Osasuna,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__VILLARREAL_CF,104,Barcelona,Villarreal,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__REAL_SOCIEDAD,105,Hercules,Sociedad,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__LEVANTE_UD,106,Malaga,Levante,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__DEPORTIVO_DE_LA_CORUNA,107,Mallorca,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__RCD_ESPANYOL,108,Santander,Espanol,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__REAL_MADRID,109,Sp Gijon,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__GETAFE_CF,110,Valencia,Getafe,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__SEVILLA_FC,111,Zaragoza,Sevilla,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__FC_BARCELONA,112,Almeria,Barcelona,,0,5,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__ATHLETIC_CLUB,113,Real Madrid,Ath Bilbao,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__VALENCIA_CF,114,Villarreal,Valencia,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__HERCULES_CF,115,Espanol,Hercules,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__MALAGA_CF,116,La Coruna,Malaga,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__RACING_DE_SANTANDER,117,Levante,Santander,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__SPORTING_DE_GIJON,118,Osasuna,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__RCD_MALLORCA,119,Sevilla,Mallorca,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__ATLETICO_DE_MADRID,120,Sociedad,Ath Madrid,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__REAL_ZARAGOZA,121,Getafe,Zaragoza,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__RCD_ESPANYOL,122,Ath Madrid,Espanol,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__GETAFE_CF,123,Sevilla,Getafe,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__VILLARREAL_CF,124,Zaragoza,Villarreal,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__CA_OSASUNA,125,Ath Bilbao,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__LEVANTE_UD,126,Hercules,Levante,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__MALAGA_CF,127,Mallorca,Malaga,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__DEPORTIVO_DE_LA_CORUNA,128,Santander,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__REAL_SOCIEDAD,129,Sp Gijon,Sociedad,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__UD_ALMERIA,130,Valencia,Almeria,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__REAL_MADRID,131,Barcelona,Real Madrid,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__ATLETICO_DE_MADRID,132,Levante,Ath Madrid,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__FC_BARCELONA,133,Osasuna,Barcelona,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__VALENCIA_CF,134,Real Madrid,Valencia,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__REAL_ZARAGOZA,135,Almeria,Zaragoza,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__SPORTING_DE_GIJON,136,Espanol,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__RCD_MALLORCA,137,Getafe,Mallorca,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__RACING_DE_SANTANDER,138,Malaga,Santander,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__ATHLETIC_CLUB,139,Sociedad,Ath Bilbao,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__SEVILLA_FC,140,Villarreal,Sevilla,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__HERCULES_CF,141,La Coruna,Hercules,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__DEPORTIVO_DE_LA_CORUNA,142,Ath Madrid,La Coruna,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__VILLARREAL_CF,143,Getafe,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__UD_ALMERIA,144,Sevilla,Almeria,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__RCD_ESPANYOL,145,Ath Bilbao,Espanol,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__REAL_SOCIEDAD,146,Barcelona,Sociedad,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__MALAGA_CF,147,Hercules,Malaga,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__RACING_DE_SANTANDER,148,Mallorca,Santander,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__LEVANTE_UD,149,Sp Gijon,Levante,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__REAL_MADRID,150,Zaragoza,Real Madrid,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__CA_OSASUNA,151,Valencia,Osasuna,,3,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__FC_BARCELONA,152,Espanol,Barcelona,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__SPORTING_DE_GIJON,153,La Coruna,Sp Gijon,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__ATHLETIC_CLUB,154,Levante,Ath Bilbao,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__VALENCIA_CF,155,Sociedad,Valencia,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__RCD_MALLORCA,156,Villarreal,Mallorca,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__GETAFE_CF,157,Almeria,Getafe,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__ATLETICO_DE_MADRID,158,Malaga,Ath Madrid,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__REAL_ZARAGOZA,159,Osasuna,Zaragoza,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__SEVILLA_FC,160,Real Madrid,Sevilla,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__HERCULES_CF,161,Santander,Hercules,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__DEPORTIVO_DE_LA_CORUNA,162,Ath Bilbao,La Coruna,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__LEVANTE_UD,163,Barcelona,Levante,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__CA_OSASUNA,164,Sevilla,Osasuna,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__MALAGA_CF,165,Sp Gijon,Malaga,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__RCD_ESPANYOL,166,Valencia,Espanol,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__RACING_DE_SANTANDER,167,Ath Madrid,Santander,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__REAL_MADRID,168,Getafe,Real Madrid,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__HERCULES_CF,169,Mallorca,Hercules,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__UD_ALMERIA,170,Villarreal,Almeria,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__REAL_SOCIEDAD,171,Zaragoza,Sociedad,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__FC_BARCELONA,172,La Coruna,Barcelona,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__ATHLETIC_CLUB,173,Malaga,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__SEVILLA_FC,174,Sociedad,Sevilla,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__REAL_ZARAGOZA,175,Espanol,Zaragoza,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__VALENCIA_CF,176,Levante,Valencia,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__UD_ALMERIA,177,Mallorca,Almeria,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__GETAFE_CF,178,Osasuna,Getafe,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__VILLARREAL_CF,179,Real Madrid,Villarreal,,2,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__SPORTING_DE_GIJON,180,Santander,Sp Gijon,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__ATLETICO_DE_MADRID,181,Hercules,Ath Madrid,,4,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__RACING_DE_SANTANDER,182,Ath Bilbao,Santander,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__REAL_SOCIEDAD,183,Getafe,Sociedad,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__RCD_ESPANYOL,184,Sevilla,Espanol,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__HERCULES_CF,185,Sp Gijon,Hercules,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__CA_OSASUNA,186,Villarreal,Osasuna,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__LEVANTE_UD,187,Zaragoza,Levante,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__REAL_MADRID,188,Almeria,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__MALAGA_CF,189,Barcelona,Malaga,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__DEPORTIVO_DE_LA_CORUNA,190,Valencia,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__RCD_MALLORCA,191,Ath Madrid,Mallorca,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__RACING_DE_SANTANDER,192,Barcelona,Santander,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__LEVANTE_UD,193,Sevilla,Levante,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__MALAGA_CF,194,Valencia,Malaga,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__CA_OSASUNA,195,Almeria,Osasuna,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__RCD_ESPANYOL,196,Getafe,Espanol,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__RCD_MALLORCA,197,Real Madrid,Mallorca,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__ATLETICO_DE_MADRID,198,Sp Gijon,Ath Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__REAL_SOCIEDAD,199,Villarreal,Sociedad,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__DEPORTIVO_DE_LA_CORUNA,200,Zaragoza,La Coruna,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__HERCULES_CF,201,Ath Bilbao,Hercules,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__FC_BARCELONA,202,Hercules,Barcelona,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__SEVILLA_FC,203,La Coruna,Sevilla,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__GETAFE_CF,204,Levante,Getafe,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__REAL_ZARAGOZA,205,Malaga,Zaragoza,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__SPORTING_DE_GIJON,206,Mallorca,Sp Gijon,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__UD_ALMERIA,207,Sociedad,Almeria,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__ATHLETIC_CLUB,208,Ath Madrid,Ath Bilbao,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__VILLARREAL_CF,209,Espanol,Villarreal,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__REAL_MADRID,210,Osasuna,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__VALENCIA_CF,211,Santander,Valencia,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__RCD_ESPANYOL,212,Almeria,Espanol,,3,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__SPORTING_DE_GIJON,213,Ath Bilbao,Sp Gijon,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__ATLETICO_DE_MADRID,214,Barcelona,Ath Madrid,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__DEPORTIVO_DE_LA_CORUNA,215,Getafe,La Coruna,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__RCD_MALLORCA,216,Osasuna,Mallorca,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__LEVANTE_UD,217,Villarreal,Levante,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__RACING_DE_SANTANDER,218,Zaragoza,Santander,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__REAL_SOCIEDAD,219,Real Madrid,Sociedad,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__MALAGA_CF,220,Sevilla,Malaga,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__HERCULES_CF,221,Valencia,Hercules,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__VALENCIA_CF,222,Ath Madrid,Valencia,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__SEVILLA_FC,223,Santander,Sevilla,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__FC_BARCELONA,224,Sp Gijon,Barcelona,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__REAL_MADRID,225,Espanol,Real Madrid,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__REAL_ZARAGOZA,226,Hercules,Zaragoza,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__VILLARREAL_CF,227,La Coruna,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__UD_ALMERIA,228,Levante,Almeria,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__GETAFE_CF,229,Malaga,Getafe,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__CA_OSASUNA,230,Sociedad,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__ATHLETIC_CLUB,231,Mallorca,Ath Bilbao,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__LEVANTE_UD,232,Real Madrid,Levante,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__SPORTING_DE_GIJON,233,Valencia,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__ATLETICO_DE_MADRID,234,Zaragoza,Ath Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__DEPORTIVO_DE_LA_CORUNA,235,Almeria,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__ATHLETIC_CLUB,236,Barcelona,Ath Bilbao,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__RACING_DE_SANTANDER,237,Getafe,Santander,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__RCD_ESPANYOL,238,Osasuna,Espanol,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__HERCULES_CF,239,Sevilla,Hercules,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__MALAGA_CF,240,Villarreal,Malaga,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__RCD_MALLORCA,241,Sociedad,Mallorca,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__SEVILLA_FC,242,Ath Madrid,Sevilla,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__REAL_SOCIEDAD,243,Espanol,Sociedad,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__REAL_MADRID,244,La Coruna,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__FC_BARCELONA,245,Mallorca,Barcelona,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__REAL_ZARAGOZA,246,Sp Gijon,Zaragoza,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__VALENCIA_CF,247,Ath Bilbao,Valencia,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__GETAFE_CF,248,Hercules,Getafe,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__CA_OSASUNA,249,Levante,Osasuna,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__VILLARREAL_CF,250,Santander,Villarreal,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__UD_ALMERIA,251,Malaga,Almeria,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__RCD_MALLORCA,252,Espanol,Mallorca,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__SPORTING_DE_GIJON,253,Sevilla,Sp Gijon,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__ATLETICO_DE_MADRID,254,Getafe,Ath Madrid,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__DEPORTIVO_DE_LA_CORUNA,255,Osasuna,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__LEVANTE_UD,256,Sociedad,Levante,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__FC_BARCELONA,257,Valencia,Barcelona,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__HERCULES_CF,258,Villarreal,Hercules,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__ATHLETIC_CLUB,259,Zaragoza,Ath Bilbao,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__RACING_DE_SANTANDER,260,Almeria,Santander,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__MALAGA_CF,261,Real Madrid,Malaga,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__VILLARREAL_CF,262,Ath Madrid,Villarreal,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__REAL_ZARAGOZA,263,Barcelona,Zaragoza,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__VALENCIA_CF,264,Mallorca,Valencia,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__SEVILLA_FC,265,Ath Bilbao,Sevilla,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__UD_ALMERIA,266,Hercules,Almeria,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__RCD_ESPANYOL,267,Levante,Espanol,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__CA_OSASUNA,268,Malaga,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__REAL_MADRID,269,Santander,Real Madrid,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__GETAFE_CF,270,Sp Gijon,Getafe,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__REAL_SOCIEDAD,271,La Coruna,Sociedad,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__ATLETICO_DE_MADRID,272,Almeria,Ath Madrid,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__HERCULES_CF,273,Real Madrid,Hercules,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__VALENCIA_CF,274,Zaragoza,Valencia,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__DEPORTIVO_DE_LA_CORUNA,275,Espanol,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__RCD_MALLORCA,276,Levante,Mallorca,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__RACING_DE_SANTANDER,277,Osasuna,Santander,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__FC_BARCELONA,278,Sevilla,Barcelona,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__MALAGA_CF,279,Sociedad,Malaga,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__SPORTING_DE_GIJON,280,Villarreal,Sp Gijon,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__ATHLETIC_CLUB,281,Getafe,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__REAL_MADRID,282,Ath Madrid,Real Madrid,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__GETAFE_CF,283,Barcelona,Getafe,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__REAL_ZARAGOZA,284,Mallorca,Zaragoza,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__VILLARREAL_CF,285,Ath Bilbao,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__CA_OSASUNA,286,Hercules,Osasuna,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__LEVANTE_UD,287,La Coruna,Levante,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__RCD_ESPANYOL,288,Malaga,Espanol,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__REAL_SOCIEDAD,289,Santander,Sociedad,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__UD_ALMERIA,290,Sp Gijon,Almeria,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__SEVILLA_FC,291,Valencia,Sevilla,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__VALENCIA_CF,292,Getafe,Valencia,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__SPORTING_DE_GIJON,293,Real Madrid,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__FC_BARCELONA,294,Villarreal,Barcelona,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__RACING_DE_SANTANDER,295,Espanol,Santander,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__RCD_MALLORCA,296,La Coruna,Mallorca,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__MALAGA_CF,297,Levante,Malaga,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__ATLETICO_DE_MADRID,298,Osasuna,Ath Madrid,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__REAL_ZARAGOZA,299,Sevilla,Zaragoza,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__HERCULES_CF,300,Sociedad,Hercules,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__ATHLETIC_CLUB,301,Almeria,Ath Bilbao,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__REAL_MADRID,302,Ath Bilbao,Real Madrid,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__UD_ALMERIA,303,Barcelona,Almeria,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__SEVILLA_FC,304,Mallorca,Sevilla,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__REAL_SOCIEDAD,305,Ath Madrid,Sociedad,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__RCD_ESPANYOL,306,Hercules,Espanol,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__DEPORTIVO_DE_LA_CORUNA,307,Malaga,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__LEVANTE_UD,308,Santander,Levante,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__CA_OSASUNA,309,Sp Gijon,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__VILLARREAL_CF,310,Valencia,Villarreal,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__GETAFE_CF,311,Zaragoza,Getafe,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__VALENCIA_CF,312,Almeria,Valencia,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__SEVILLA_FC,313,Getafe,Sevilla,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__RCD_MALLORCA,314,Malaga,Mallorca,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__FC_BARCELONA,315,Real Madrid,Barcelona,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__ATLETICO_DE_MADRID,316,Espanol,Ath Madrid,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__RACING_DE_SANTANDER,317,La Coruna,Santander,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__HERCULES_CF,318,Levante,Hercules,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__ATHLETIC_CLUB,319,Osasuna,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__SPORTING_DE_GIJON,320,Sociedad,Sp Gijon,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__REAL_ZARAGOZA,321,Villarreal,Zaragoza,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__REAL_SOCIEDAD,322,Ath Bilbao,Sociedad,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__CA_OSASUNA,323,Barcelona,Osasuna,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__REAL_MADRID,324,Valencia,Real Madrid,,0,4,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__LEVANTE_UD,325,Ath Madrid,Levante,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__DEPORTIVO_DE_LA_CORUNA,326,Hercules,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__GETAFE_CF,327,Mallorca,Getafe,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__MALAGA_CF,328,Santander,Malaga,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__VILLARREAL_CF,329,Sevilla,Villarreal,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__RCD_ESPANYOL,330,Sp Gijon,Espanol,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__UD_ALMERIA,331,Zaragoza,Almeria,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__ATLETICO_DE_MADRID,332,La Coruna,Ath Madrid,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__REAL_ZARAGOZA,333,Real Madrid,Zaragoza,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__FC_BARCELONA,334,Sociedad,Barcelona,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__SEVILLA_FC,335,Almeria,Sevilla,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__SPORTING_DE_GIJON,336,Levante,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__HERCULES_CF,337,Malaga,Hercules,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__VALENCIA_CF,338,Osasuna,Valencia,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__RCD_MALLORCA,339,Santander,Mallorca,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__GETAFE_CF,340,Villarreal,Getafe,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__ATHLETIC_CLUB,341,Espanol,Ath Bilbao,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__LEVANTE_UD,342,Ath Bilbao,Levante,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__MALAGA_CF,343,Ath Madrid,Malaga,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__UD_ALMERIA,344,Getafe,Almeria,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__RACING_DE_SANTANDER,345,Hercules,Santander,,2,3,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__REAL_MADRID,346,Sevilla,Real Madrid,,0,3,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__DEPORTIVO_DE_LA_CORUNA,347,Sp Gijon,La Coruna,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__REAL_SOCIEDAD,348,Valencia,Sociedad,,3,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__RCD_ESPANYOL,349,Barcelona,Espanol,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__VILLARREAL_CF,350,Mallorca,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__CA_OSASUNA,351,Zaragoza,Osasuna,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__ATHLETIC_CLUB,352,La Coruna,Ath Bilbao,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__SPORTING_DE_GIJON,353,Malaga,Sp Gijon,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__GETAFE_CF,354,Real Madrid,Getafe,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__ATLETICO_DE_MADRID,355,Santander,Ath Madrid,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__VILLARREAL_CF,356,Almeria,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__VALENCIA_CF,357,Espanol,Valencia,,1,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__RCD_MALLORCA,358,Hercules,Mallorca,,2,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__FC_BARCELONA,359,Levante,Barcelona,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__SEVILLA_FC,360,Osasuna,Sevilla,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__REAL_ZARAGOZA,361,Sociedad,Zaragoza,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_UD_ALMERIA__RCD_MALLORCA,362,Almeria,Mallorca,,3,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATHLETIC_CLUB__MALAGA_CF,363,Ath Bilbao,Malaga,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_ATLETICO_DE_MADRID__HERCULES_CF,364,Ath Madrid,Hercules,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_FC_BARCELONA__DEPORTIVO_DE_LA_CORUNA,365,Barcelona,La Coruna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_GETAFE_CF__CA_OSASUNA,366,Getafe,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SEVILLA_FC__REAL_SOCIEDAD,367,Sevilla,Sociedad,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_SPORTING_DE_GIJON__RACING_DE_SANTANDER,368,Sp Gijon,Santander,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VALENCIA_CF__LEVANTE_UD,369,Valencia,Levante,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_VILLARREAL_CF__REAL_MADRID,370,Villarreal,Real Madrid,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_ZARAGOZA__RCD_ESPANYOL,371,Zaragoza,Espanol,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_ESPANYOL__SEVILLA_FC,372,Espanol,Sevilla,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_HERCULES_CF__SPORTING_DE_GIJON,373,Hercules,Sp Gijon,,0,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__VALENCIA_CF,374,La Coruna,Valencia,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_LEVANTE_UD__REAL_ZARAGOZA,375,Levante,Zaragoza,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_MALAGA_CF__FC_BARCELONA,376,Malaga,Barcelona,,1,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RCD_MALLORCA__ATLETICO_DE_MADRID,377,Mallorca,Ath Madrid,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_CA_OSASUNA__VILLARREAL_CF,378,Osasuna,Villarreal,,1,0,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_MADRID__UD_ALMERIA,379,Real Madrid,Almeria,,2,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_RACING_DE_SANTANDER__ATHLETIC_CLUB,380,Santander,Ath Bilbao,,0,2,1,https://football-data.co.uk/mmz4281/1011/SP1.csv
+ESP_L1_2010_REAL_SOCIEDAD__GETAFE_CF,381,Sociedad,Getafe,,0,1,1,https://football-data.co.uk/mmz4281/1011/SP1.csv

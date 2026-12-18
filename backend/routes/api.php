@@ -33,6 +33,7 @@ Route::prefix('v1')->group(function (): void {
     // Authenticated routes
     Route::middleware('auth:sanctum')->group(function (): void {
         Route::get('training', [LabController::class, 'training']);
+        Route::get('training/competitions', [LabController::class, 'competitions']);
         Route::post('email/verification-notification', [LabController::class, 'send'])->middleware('throttle:3,1');
         Route::get('portfolios', [LabController::class, 'index']);
         Route::get('portfolios/{uuid}', [LabController::class, 'portfolio']);

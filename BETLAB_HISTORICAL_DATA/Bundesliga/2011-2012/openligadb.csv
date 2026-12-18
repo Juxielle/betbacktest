@@ -1,0 +1,307 @@
+match_id,external_id,league_id,group_id,home_id,away_id,kickoff_iso_utc,ht_home,ht_away,ft_home,ft_away,stadium,city,spectators,source
+DEU_BL1_2011_DEU_DORTMUND__DEU_HAMBURG,14008,307,12574,7,100,2011-08-05T18:30:00Z,2,0,3,1,Signal-Iduna-Park,Dortmund,80720,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_FREIBURG,14013,307,12574,95,112,2011-08-06T13:30:00Z,0,0,2,2,SGL-Arena,Augsburg,30403,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_WOLFSBURG,14012,307,12574,65,131,2011-08-06T13:30:00Z,0,1,0,3,Rhein-Energie-Stadion,Köln,47000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_HOFFENHEIM,14016,307,12574,55,123,2011-08-06T13:30:00Z,2,1,2,1,AWD-Arena,Hannover,40315,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_NURNBERG,14014,307,12574,54,79,2011-08-06T16:30:00Z,0,0,0,1,Olympiastadion,Berlin,61118,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_SCHALKE_04,14011,307,12574,16,9,2011-08-06T13:30:00Z,1,0,3,0,Mercedes-Benz-Arena,Stuttgart,60000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_KAISERSLAUTERN,14009,307,12574,134,76,2011-08-06T13:30:00Z,0,0,2,0,Weserstadion,Bremen,41100,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_MGLADBACH,14015,307,12574,40,87,2011-08-07T15:30:00Z,0,0,0,1,Allianz-Arena,München,69000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_LEVERKUSEN,14010,307,12574,81,6,2011-08-07T13:30:00Z,1,0,2,0,Coface-Arena,Mainz,32443,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_MAINZ,14021,307,12575,112,81,2011-08-13T13:30:00Z,0,0,1,2,Badenova-Stadion,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_HERTHA,14019,307,12575,100,54,2011-08-13T13:30:00Z,1,1,2,2,Imtech-Arena,Hamburg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_DORTMUND,14023,307,12575,123,7,2011-08-13T13:30:00Z,1,0,1,0,Wirsol Rhein-Neckar-Arena,Hoffenheim,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_STUTTGART,14025,307,12575,87,16,2011-08-13T16:30:00Z,0,0,1,1,Stadion im Borussia-Park,Gladbach,48000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_HANNOVER,14020,307,12575,79,55,2011-08-13T13:30:00Z,0,2,1,2,Easy-Credit-Stadion,Nürnberg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_FC_KOLN,14018,307,12575,9,65,2011-08-13T13:30:00Z,1,1,5,1,Veltins-Arena,Gelsenkirchen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_BAYERN_MUNICH,14024,307,12575,131,40,2011-08-13T13:30:00Z,0,0,0,1,Volkswagen-Arena,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_AUGSBURG,14022,307,12575,76,95,2011-08-14T13:30:00Z,0,1,1,1,Fritz-Walter-Stadion,Kaiserslautern,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_WERDER_BREMEN,14017,307,12575,6,134,2011-08-14T15:30:00Z,0,0,1,0,BayArena,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_WOLFSBURG,14033,307,12576,87,131,2011-08-19T18:30:00Z,3,1,4,1,Stadion im Borussia-Park,Mönchengladbach,43224,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_HOFFENHEIM,14034,307,12576,95,123,2011-08-20T13:30:00Z,0,1,0,2,SGL-Arena,Augsburg,30004,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_HAMBURG,14027,307,12576,40,100,2011-08-20T13:30:00Z,3,0,5,0,Allianz-Arena,München,69000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_NURNBERG,14026,307,12576,7,79,2011-08-20T13:30:00Z,0,0,2,0,Signal-Iduna-Park,Dortmund,78400,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_KAISERSLAUTERN,14032,307,12576,65,76,2011-08-20T16:30:00Z,1,1,1,1,Rhein-Energie-Stadion,Köln,47200,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_LEVERKUSEN,14031,307,12576,16,6,2011-08-20T13:30:00Z,0,1,0,1,Mercedes-Benz-Arena,Stuttgart,53000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_FREIBURG,14028,307,12576,134,112,2011-08-20T13:30:00Z,2,1,5,3,Weserstadion,Bremen,39201,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_HERTHA,14029,307,12576,55,54,2011-08-21T15:30:00Z,1,0,1,1,AWD Arena,Hannover,41200,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_SCHALKE_04,14030,307,12576,81,9,2011-08-21T13:30:00Z,2,0,2,4,Coface-Arena,Mainz,34034,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_STUTTGART,14043,307,12577,54,16,2011-08-26T18:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_WOLFSBURG,14040,307,12577,112,131,2011-08-27T13:30:00Z,2,0,3,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_FC_KOLN,14037,307,12577,100,65,2011-08-27T13:30:00Z,1,1,3,4,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_WERDER_BREMEN,14042,307,12577,123,134,2011-08-27T13:30:00Z,1,1,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_BAYERN_MUNICH,14041,307,12577,76,40,2011-08-27T13:30:00Z,0,1,0,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_DORTMUND,14035,307,12577,6,7,2011-08-27T16:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_AUGSBURG,14039,307,12577,79,95,2011-08-27T13:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_MAINZ,14038,307,12577,55,81,2011-08-28T13:30:00Z,1,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_MGLADBACH,14036,307,12577,9,87,2011-08-28T15:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_LEVERKUSEN,14052,307,12578,95,6,2011-09-09T18:30:00Z,1,2,1,4,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_FREIBURG,14045,307,12578,40,112,2011-09-10T13:30:00Z,3,0,7,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_HERTHA,14044,307,12578,7,54,2011-09-10T13:30:00Z,0,0,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_HOFFENHEIM,14047,307,12578,81,123,2011-09-10T13:30:00Z,0,2,0,4,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_KAISERSLAUTERN,14051,307,12578,87,76,2011-09-10T13:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_HANNOVER,14048,307,12578,16,55,2011-09-10T13:30:00Z,1,0,3,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_HAMBURG,14046,307,12578,134,100,2011-09-10T16:30:00Z,0,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_NURNBERG,14049,307,12578,65,79,2011-09-11T13:30:00Z,1,2,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_SCHALKE_04,14050,307,12578,131,9,2011-09-11T15:30:00Z,1,1,2,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_STUTTGART,14058,307,12579,112,16,2011-09-16T18:30:00Z,0,1,1,2,Badenova-Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_MGLADBACH,14055,307,12579,100,87,2011-09-17T13:30:00Z,0,0,0,1,Imtech-Arena,Hamburg,55797,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_AUGSBURG,14061,307,12579,54,95,2011-09-17T13:30:00Z,0,1,2,2,Olympiastadion,Berlin,48385,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_WOLFSBURG,14060,307,12579,123,131,2011-09-17T13:30:00Z,2,0,3,1,Wirsol Rhein-Neckar-Arena,Hoffenheim,26850,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_MAINZ,14059,307,12579,76,81,2011-09-17T16:30:00Z,1,1,3,1,Fritz-Walter-Stadion,Kaiserslautern,43952,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_FC_KOLN,14053,307,12579,6,65,2011-09-17T13:30:00Z,0,1,1,4,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_WERDER_BREMEN,14057,307,12579,79,134,2011-09-17T13:30:00Z,0,1,1,1,Easy-Credit-Stadion,Nürnberg,43121,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_DORTMUND,14056,307,12579,55,7,2011-09-18T13:30:00Z,0,0,2,1,AWD-Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_BAYERN_MUNICH,14054,307,12579,9,40,2011-09-18T15:30:00Z,0,1,0,2,Veltins-Arena,Gelsenkirchen,61673,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_HAMBURG,14066,307,12580,16,100,2011-09-23T18:40:00Z,1,0,1,2,Mercedes-Benz-Arena,Stuttgart,50000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_HANNOVER,14070,307,12580,95,55,2011-09-24T13:30:00Z,0,0,0,0,SGL-Arena,Augsburg,29113,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,14062,307,12580,40,6,2011-09-24T16:30:00Z,2,0,3,0,Allianz-Arena,München,69000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_DORTMUND,14065,307,12580,81,7,2011-09-24T13:30:00Z,1,0,1,2,Coface-Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_NURNBERG,14069,307,12580,87,79,2011-09-24T13:30:00Z,0,0,1,0,Stadion im Borussia-Park,Mönchengladbach,51117,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_FREIBURG,14063,307,12580,9,112,2011-09-24T13:30:00Z,1,1,4,2,Veltins-Arena,Gelsenkirchen,60545,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_KAISERSLAUTERN,14068,307,12580,131,76,2011-09-24T13:30:00Z,0,0,1,0,Volkswagen-Arena,Wolfsburg,26779,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_HOFFENHEIM,14067,307,12580,65,123,2011-09-25T13:30:00Z,1,0,2,0,Rhein-Energie-Stadion,Köln,45500,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_HERTHA,14064,307,12580,134,54,2011-09-25T15:30:00Z,1,1,2,1,Weserstadion,Bremen,41000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_STUTTGART,14077,307,12581,76,16,2011-09-30T18:30:00Z,0,0,0,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_AUGSBURG,14071,307,12581,7,95,2011-10-01T13:30:00Z,2,0,4,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_MGLADBACH,14076,307,12581,112,87,2011-10-01T13:30:00Z,1,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_FC_KOLN,14079,307,12581,54,65,2011-10-01T16:30:00Z,3,0,3,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_BAYERN_MUNICH,14078,307,12581,123,40,2011-10-01T13:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_WOLFSBURG,14072,307,12581,6,131,2011-10-01T13:30:00Z,1,0,3,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_MAINZ,14075,307,12581,79,81,2011-10-01T13:30:00Z,2,2,3,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_SCHALKE_04,14073,307,12581,100,9,2011-10-02T15:30:00Z,1,1,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_WERDER_BREMEN,14074,307,12581,55,134,2011-10-02T13:30:00Z,2,1,3,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_DORTMUND,14082,307,12582,134,7,2011-10-14T18:30:00Z,0,1,0,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_HERTHA,14080,307,12582,40,54,2011-10-15T13:30:00Z,3,0,4,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_AUGSBURG,14083,307,12582,81,95,2011-10-15T13:30:00Z,0,0,0,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_LEVERKUSEN,14088,307,12582,87,6,2011-10-15T13:30:00Z,0,1,2,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_KAISERSLAUTERN,14081,307,12582,9,76,2011-10-15T16:30:00Z,0,1,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_HOFFENHEIM,14085,307,12582,16,123,2011-10-15T13:30:00Z,0,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_NURNBERG,14087,307,12582,131,79,2011-10-15T13:30:00Z,1,0,2,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_HANNOVER,14086,307,12582,65,55,2011-10-16T15:30:00Z,1,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_HAMBURG,14084,307,12582,112,100,2011-10-16T13:30:00Z,0,1,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_WERDER_BREMEN,14095,307,12583,95,134,2011-10-21T18:30:00Z,1,0,1,1,Stadion,Stadt,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_FC_KOLN,14089,307,12583,7,65,2011-10-22T13:30:00Z,3,0,5,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_WOLFSBURG,14091,307,12583,100,131,2011-10-22T16:30:00Z,0,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_MAINZ,14096,307,12583,54,81,2011-10-22T13:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_MGLADBACH,14094,307,12583,123,87,2011-10-22T13:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_FREIBURG,14097,307,12583,76,112,2011-10-22T13:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_STUTTGART,14093,307,12583,79,16,2011-10-22T13:30:00Z,1,0,2,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_BAYERN_MUNICH,14092,307,12583,55,40,2011-10-23T15:30:00Z,1,0,2,1,AWD-Arena,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_SCHALKE_04,14090,307,12583,6,9,2011-10-23T13:30:00Z,0,0,0,1,BayArena,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_LEVERKUSEN,14102,307,12584,112,6,2011-10-28T18:30:00Z,0,1,0,1,Badenova-Stadion,Freiburg,22300,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_NURNBERG,14098,307,12584,40,79,2011-10-29T13:30:00Z,3,0,4,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_WERDER_BREMEN,14101,307,12584,81,134,2011-10-29T16:30:00Z,1,1,1,3,Coface Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_HANNOVER,14106,307,12584,87,55,2011-10-29T13:30:00Z,1,1,2,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_HOFFENHEIM,14099,307,12584,9,123,2011-10-29T13:30:00Z,1,0,3,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_DORTMUND,14103,307,12584,16,7,2011-10-29T13:30:00Z,1,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_HERTHA,14105,307,12584,131,54,2011-10-29T13:30:00Z,1,2,2,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_AUGSBURG,14104,307,12584,65,95,2011-10-30T14:30:00Z,2,0,3,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_KAISERSLAUTERN,14100,307,12584,100,76,2011-10-30T16:30:00Z,0,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_STUTTGART,14111,307,12585,81,16,2011-11-04T19:30:00Z,0,0,3,1,,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_WOLFSBURG,14107,307,12585,7,131,2011-11-05T14:30:00Z,2,0,5,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_MGLADBACH,14115,307,12585,54,87,2011-11-05T14:30:00Z,1,1,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_KAISERSLAUTERN,14113,307,12585,123,76,2011-11-05T14:30:00Z,1,0,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_HAMBURG,14108,307,12585,6,100,2011-11-05T17:30:00Z,2,1,2,2,BayArena,Leverkusen,30000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_FREIBURG,14112,307,12585,79,112,2011-11-05T14:30:00Z,1,1,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_FC_KOLN,14109,307,12585,134,65,2011-11-05T14:30:00Z,0,2,3,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_BAYERN_MUNICH,14114,307,12585,95,40,2011-11-06T16:30:00Z,0,2,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_SCHALKE_04,14110,307,12585,55,9,2011-11-06T14:30:00Z,1,1,2,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_LEVERKUSEN,14120,307,12586,76,6,2011-11-18T19:30:00Z,0,0,0,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_DORTMUND,14116,307,12586,40,7,2011-11-19T17:30:00Z,0,0,0,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_HERTHA,14119,307,12586,112,54,2011-11-19T14:30:00Z,0,2,2,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_WERDER_BREMEN,14124,307,12586,87,134,2011-11-19T14:30:00Z,3,0,5,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_NURNBERG,14117,307,12586,9,79,2011-11-19T14:30:00Z,2,0,4,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_HANNOVER,14123,307,12586,131,55,2011-11-19T14:30:00Z,2,1,4,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_HOFFENHEIM,14118,307,12586,100,123,2011-11-20T16:30:00Z,1,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_AUGSBURG,14121,307,12586,16,95,2011-11-20T14:30:00Z,1,0,2,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_MGLADBACH,14131,307,12587,65,87,2011-11-25T19:30:00Z,0,2,0,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_WOLFSBURG,14132,307,12587,95,131,2011-11-26T14:30:00Z,0,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_SCHALKE_04,14125,307,12587,7,9,2011-11-26T14:30:00Z,1,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_HAMBURG,14127,307,12587,55,100,2011-11-26T17:30:00Z,0,0,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_LEVERKUSEN,14133,307,12587,54,6,2011-11-26T14:30:00Z,2,1,3,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_FREIBURG,14130,307,12587,123,112,2011-11-26T14:30:00Z,1,0,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_KAISERSLAUTERN,14129,307,12587,79,76,2011-11-26T14:30:00Z,1,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_BAYERN_MUNICH,14128,307,12587,81,40,2011-11-27T16:30:00Z,1,0,3,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_STUTTGART,14126,307,12587,134,16,2011-11-27T14:30:00Z,0,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_HOFFENHEIM,14134,307,12588,6,123,2011-12-02T19:30:00Z,1,0,2,0,BayArena,Leverkusen,25000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_WERDER_BREMEN,14135,307,12588,40,134,2011-12-03T14:30:00Z,1,0,4,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_HANNOVER,14138,307,12588,112,55,2011-12-03T14:30:00Z,0,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_HERTHA,14139,307,12588,76,54,2011-12-03T14:30:00Z,1,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_DORTMUND,14142,307,12588,87,7,2011-12-03T14:30:00Z,0,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_FC_KOLN,14140,307,12588,16,65,2011-12-03T17:30:00Z,2,1,2,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_MAINZ,14141,307,12588,131,81,2011-12-03T14:30:00Z,2,0,2,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_NURNBERG,14137,307,12588,100,79,2011-12-04T14:30:00Z,1,0,2,0,Imtech-Arena,Hamburg,50000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_AUGSBURG,14136,307,12588,9,95,2011-12-04T16:30:00Z,1,0,3,1,Veltins Arena,Gelsenkirchen,60000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_SCHALKE_04,14151,307,12589,54,9,2011-12-09T19:30:00Z,1,2,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_MGLADBACH,14150,307,12589,95,87,2011-12-10T14:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_FREIBURG,14149,307,12589,65,112,2011-12-10T14:30:00Z,1,0,4,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_LEVERKUSEN,14145,307,12589,55,6,2011-12-10T17:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_HAMBURG,14146,307,12589,81,100,2011-12-10T14:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_HOFFENHEIM,14147,307,12589,79,123,2011-12-10T14:30:00Z,0,1,0,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_WOLFSBURG,14144,307,12589,134,131,2011-12-10T14:30:00Z,2,0,4,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_KAISERSLAUTERN,14143,307,12589,7,76,2011-12-11T14:30:00Z,1,0,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_BAYERN_MUNICH,14148,307,12589,16,40,2011-12-11T16:30:00Z,1,1,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_MAINZ,14122,307,12586,65,81,2011-12-13T19:30:00Z,0,0,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_FC_KOLN,14153,307,12590,40,65,2011-12-16T19:30:00Z,0,0,3,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_DORTMUND,14156,307,12590,112,7,2011-12-17T14:30:00Z,1,2,1,4,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_AUGSBURG,14155,307,12590,100,95,2011-12-17T14:30:00Z,0,0,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_HERTHA,14158,307,12590,123,54,2011-12-17T14:30:00Z,1,0,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_NURNBERG,14152,307,12590,6,79,2011-12-17T14:30:00Z,0,2,0,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_WERDER_BREMEN,14154,307,12590,9,134,2011-12-17T17:30:00Z,2,0,5,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_STUTTGART,14159,307,12590,131,16,2011-12-17T14:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_HANNOVER,14157,307,12590,76,55,2011-12-18T14:30:00Z,0,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_MAINZ,14160,307,12590,87,81,2011-12-18T16:30:00Z,1,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_BAYERN_MUNICH,14168,307,12591,87,40,2012-01-20T19:30:00Z,2,0,3,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_AUGSBURG,14165,307,12591,112,95,2012-01-21T14:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_HANNOVER,14167,307,12591,123,55,2012-01-21T14:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_WERDER_BREMEN,14166,307,12591,76,134,2012-01-21T17:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_HERTHA,14164,307,12591,79,54,2012-01-21T14:30:00Z,1,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_STUTTGART,14162,307,12591,9,16,2012-01-21T14:30:00Z,1,0,3,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_FC_KOLN,14169,307,12591,131,65,2012-01-21T14:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_DORTMUND,14163,307,12591,100,7,2012-01-22T14:30:00Z,0,2,1,5,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_MAINZ,14161,307,12591,6,81,2012-01-22T16:30:00Z,2,0,3,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_NURNBERG,14173,307,12592,55,79,2012-01-27T19:30:00Z,1,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_KAISERSLAUTERN,14175,307,12592,95,76,2012-01-28T14:30:00Z,1,1,2,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_WOLFSBURG,14177,307,12592,40,131,2012-01-28T14:30:00Z,0,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_HOFFENHEIM,14176,307,12592,7,123,2012-01-28T14:30:00Z,2,0,3,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_SCHALKE_04,14171,307,12592,65,9,2012-01-28T17:30:00Z,1,0,1,4,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_HAMBURG,14172,307,12592,54,100,2012-01-28T14:30:00Z,0,2,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_LEVERKUSEN,14170,307,12592,134,6,2012-01-28T14:30:00Z,1,0,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_FREIBURG,14174,307,12592,81,112,2012-01-29T14:30:00Z,3,0,3,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_MGLADBACH,14178,307,12592,16,87,2012-01-29T16:30:00Z,0,1,0,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_DORTMUND,14179,307,12593,79,7,2012-02-03T19:30:00Z,0,0,0,2,easyCredit-Stadion,Nürnberg,45572,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_BAYERN_MUNICH,14180,307,12593,100,40,2012-02-04T17:30:00Z,1,0,1,1,Imtech Arena,Hamburg ,57000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_HANNOVER,14182,307,12593,54,55,2012-02-04T14:30:00Z,0,0,0,1,Olympiastadion,Berlin,36997,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_AUGSBURG,14187,307,12593,123,95,2012-02-04T14:30:00Z,1,1,2,2,Wirsol Rhein-Neckar-Arena,Hoffenheim,22500,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_STUTTGART,14184,307,12593,6,16,2012-02-04T14:30:00Z,1,1,2,2,BayArena,Leverkusen,27929,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_MAINZ,14183,307,12593,9,81,2012-02-04T14:30:00Z,0,1,1,1,Veltins Arena,Gelsenkirchen,60557,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_MGLADBACH,14186,307,12593,131,87,2012-02-04T14:30:00Z,0,0,0,0,Volkswagen Arena ,Wolfsburg,30000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_WERDER_BREMEN,14181,307,12593,112,134,2012-02-05T14:30:00Z,1,1,2,2,Mega Solar Stadion,Freiburg,22000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_FC_KOLN,14185,307,12593,76,65,2012-02-05T16:30:00Z,0,0,0,1,Fritz-Walter-Stadion,Kaiserslautern,38043,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_FREIBURG,14193,307,12594,131,112,2012-02-10T19:30:00Z,2,2,3,2,Volkswagen Arena ,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_KAISERSLAUTERN,14194,307,12594,40,76,2012-02-11T14:30:00Z,2,0,2,0,Alianz Arena,München,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_LEVERKUSEN,14188,307,12594,7,6,2012-02-11T14:30:00Z,1,0,1,0,Signal Iduna Park,Dortmund,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_HANNOVER,14191,307,12594,81,55,2012-02-11T14:30:00Z,1,0,1,1,Coface Arena,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_SCHALKE_04,14189,307,12594,87,9,2012-02-11T17:30:00Z,3,0,3,0,Borussia-Park,Mönchengladbach,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_HERTHA,14196,307,12594,16,54,2012-02-11T14:30:00Z,4,0,5,0,Mercedes-Benz Arena,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_HOFFENHEIM,14195,307,12594,134,123,2012-02-11T14:30:00Z,0,1,1,1,Weser-Stadion,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_NURNBERG,14192,307,12594,95,79,2012-02-12T14:30:00Z,0,0,0,0,SGL Arena,Augsburg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_HAMBURG,14190,307,12594,65,100,2012-02-12T16:30:00Z,0,0,0,1,ReinEnergieStadion,Köln,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_MAINZ,14200,307,12595,123,81,2012-02-17T19:30:00Z,1,1,1,1,Wirsol Rhein-Neckar-Arena,Hoffenheim,24300,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_BAYERN_MUNICH,14198,307,12595,112,40,2012-02-18T17:30:00Z,0,0,0,0,Mega Solar Stadion,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_WERDER_BREMEN,14199,307,12595,100,134,2012-02-18T14:30:00Z,0,2,1,3,Imtech Arena,Hamburg ,53000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_DORTMUND,14197,307,12595,54,7,2012-02-18T14:30:00Z,0,0,0,1,Olympiastadion,Berlin,74244,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_MGLADBACH,14204,307,12595,76,87,2012-02-18T14:30:00Z,0,2,1,2,Fritz-Walter-Stadion,Kaiserslautern,46000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_AUGSBURG,14205,307,12595,6,95,2012-02-18T14:30:00Z,1,0,4,1,BayArena,Leverkusen,28000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_FC_KOLN,14202,307,12595,79,65,2012-02-18T14:30:00Z,1,0,2,1,easyCredit-Stadion,Nürnberg,42000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_STUTTGART,14201,307,12595,55,16,2012-02-19T16:30:00Z,2,0,4,2,AWD-Arena,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_WOLFSBURG,14203,307,12595,9,131,2012-02-19T14:30:00Z,2,0,4,0,Veltins-Arena,Gelsenkirchen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_HAMBURG,14208,307,12596,87,100,2012-02-24T19:30:00Z,1,0,1,1,Borussia-Park,Mönchengladbach,54049,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_HERTHA,14214,307,12596,95,54,2012-02-25T14:30:00Z,0,0,3,0,SGL Arena,Augsburg,29123,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_LEVERKUSEN,14206,307,12596,65,6,2012-02-25T14:30:00Z,0,1,0,2,ReinEnergieStadion,Köln,48000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_KAISERSLAUTERN,14212,307,12596,81,76,2012-02-25T14:30:00Z,3,0,4,0,Coface Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_FREIBURG,14211,307,12596,16,112,2012-02-25T14:30:00Z,2,1,4,1,Mercedes-Benz Arena,Stuttgart,48000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_NURNBERG,14210,307,12596,134,79,2012-02-25T17:30:00Z,0,0,0,1,Weser-Stadion,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_HOFFENHEIM,14213,307,12596,131,123,2012-02-25T14:30:00Z,0,1,1,2,Volkswagen Arena ,Wolfsburg,20000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_SCHALKE_04,14207,307,12596,40,9,2012-02-26T14:30:00Z,1,0,2,0,Alianz Arena,München,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_HANNOVER,14209,307,12596,7,55,2012-02-26T16:30:00Z,1,0,3,1,Signal Iduna Park,Dortmund,80500,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_MAINZ,14218,307,12597,7,81,2012-03-03T17:30:00Z,1,0,2,1,Signal Iduna Park,Dortmund,80720,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_SCHALKE_04,14216,307,12597,112,9,2012-03-03T14:30:00Z,1,0,2,1,MAGE SOLAR Stadion,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_STUTTGART,14219,307,12597,100,16,2012-03-03T14:30:00Z,0,2,0,4,Imtech Arena,Hamburg ,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_AUGSBURG,14223,307,12597,55,95,2012-03-03T14:30:00Z,1,1,2,2,AWD-Arena,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_WERDER_BREMEN,14217,307,12597,54,134,2012-03-03T14:30:00Z,0,0,1,0,Olympiastadion,Berlin,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_WOLFSBURG,14221,307,12597,76,131,2012-03-03T14:30:00Z,0,0,0,0,Fritz-Walter-Stadion,Kaiserslautern,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_BAYERN_MUNICH,14215,307,12597,6,40,2012-03-03T14:30:00Z,0,0,2,0,BayArena,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_FC_KOLN,14220,307,12597,123,65,2012-03-04T16:30:00Z,1,0,1,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_MGLADBACH,14222,307,12597,79,87,2012-03-04T14:30:00Z,0,0,1,0,easyCredit-Stadion,Nürnberg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_KAISERSLAUTERN,14231,307,12598,16,76,2012-03-09T19:30:00Z,0,0,0,0,Gottlieb-Daimler-Stadion,Stuttgart,50000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_DORTMUND,14224,307,12598,95,7,2012-03-10T17:30:00Z,0,0,0,0,SGL Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_HOFFENHEIM,14232,307,12598,40,123,2012-03-10T14:30:00Z,5,0,7,1,Allianz Arena,München,69000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_HERTHA,14233,307,12598,65,54,2012-03-10T14:30:00Z,1,0,1,0,RheinEnergieStadion ,Köln,45000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_NURNBERG,14228,307,12598,81,79,2012-03-10T14:30:00Z,2,0,2,1,Coface Arena,Mainz,32000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_FREIBURG,14229,307,12598,87,112,2012-03-10T14:30:00Z,0,0,0,0,Borussia-Park,Mönchengladbach,53000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_LEVERKUSEN,14225,307,12598,131,6,2012-03-10T14:30:00Z,2,1,3,2,Volkswagen Arena ,Wolfsburg,20000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_HAMBURG,14226,307,12598,9,100,2012-03-11T16:30:00Z,3,1,3,1,Veltins-Arena,Gelsenkirchen,61000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_HANNOVER,14227,307,12598,134,55,2012-03-11T14:30:00Z,1,0,3,0,Weser-Stadion,Bremen,42000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_STUTTGART,14240,307,12599,123,16,2012-03-16T19:30:00Z,0,2,1,2,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_MAINZ,14238,307,12599,95,81,2012-03-17T14:30:00Z,1,1,2,1,SGL Arena,Augsburg,26000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_WERDER_BREMEN,14237,307,12599,7,134,2012-03-17T14:30:00Z,1,0,1,0,Signal Iduna Park,Dortmund,80720,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_FREIBURG,14239,307,12599,100,112,2012-03-17T14:30:00Z,0,2,1,3,Imtech Arena,Hamburg ,50000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_BAYERN_MUNICH,14235,307,12599,54,40,2012-03-17T17:30:00Z,0,3,0,6,Olympiastadion,Berlin,74244,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_MGLADBACH,14243,307,12599,6,87,2012-03-17T14:30:00Z,0,1,1,2,BayArena,Leverkusen,30000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_WOLFSBURG,14242,307,12599,79,131,2012-03-17T14:30:00Z,1,2,1,3,Easy-Credit-Stadion,Nürnberg,40000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_FC_KOLN,14241,307,12599,55,65,2012-03-18T16:30:00Z,1,1,4,1,AWD-Arena,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_SCHALKE_04,14236,307,12599,76,9,2012-03-18T14:30:00Z,1,2,1,4,Fritz-Walter-Stadion,Kaiserslautern,49000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_HAMBURG,14246,307,12600,131,100,2012-03-23T19:30:00Z,0,0,2,1,Volkswagen Arena ,Wolfsburg,30000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_HANNOVER,14247,307,12600,40,55,2012-03-24T14:30:00Z,1,0,2,1,Allianz Arena,München,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_KAISERSLAUTERN,14249,307,12600,112,76,2012-03-24T14:30:00Z,2,0,2,0,MAGE SOLAR Stadion,Freiburg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_HERTHA,14252,307,12600,81,54,2012-03-24T14:30:00Z,0,1,1,3,Coface Arena,Mainz,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_HOFFENHEIM,14250,307,12600,87,123,2012-03-24T14:30:00Z,1,0,1,2,Borussia-Park,Mönchengladbach,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_LEVERKUSEN,14245,307,12600,9,6,2012-03-24T17:30:00Z,1,0,2,0,Veltins-Arena,Gelsenkirchen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_AUGSBURG,14251,307,12600,134,95,2012-03-24T14:30:00Z,0,0,1,1,Weser-Stadion,Bremen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_DORTMUND,14244,307,12600,65,7,2012-03-25T15:30:00Z,1,1,1,6,RheinEnergieStadion ,Köln,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_NURNBERG,14248,307,12600,16,79,2012-03-25T13:30:00Z,0,0,1,0,Mercedes-Benz Arena,Stuttgart,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_STUTTGART,14258,307,12601,7,16,2012-03-30T18:30:00Z,1,0,4,4,Signal Iduna Park,Dortmund,80720,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_FC_KOLN,14259,307,12601,95,65,2012-03-31T13:30:00Z,2,1,2,1,SGL Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_WOLFSBURG,14260,307,12601,54,131,2012-03-31T16:30:00Z,1,2,1,4,Olympiastadion,Berlin,50000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_HAMBURG,14255,307,12601,76,100,2012-03-31T13:30:00Z,0,1,0,1,Fritz-Walter-Stadion,Kaiserslautern,45000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_FREIBURG,14257,307,12601,6,112,2012-03-31T13:30:00Z,0,1,0,2,BayArena,Leverkusen,28000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_BAYERN_MUNICH,14253,307,12601,79,40,2012-03-31T13:30:00Z,0,0,0,1,easyCredit-Stadion,Nürnberg,48548,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_MAINZ,14256,307,12601,134,81,2012-03-31T13:30:00Z,0,1,0,3,Weser-Stadion,Bremen,40000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_MGLADBACH,14261,307,12601,55,87,2012-04-01T13:30:00Z,0,0,2,1,AWD-Arena,Hannover,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_SCHALKE_04,14254,307,12601,123,9,2012-04-01T15:30:00Z,1,0,1,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,30000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_AUGSBURG,14269,307,12602,40,95,2012-04-07T13:30:00Z,1,1,2,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_WERDER_BREMEN,14264,307,12602,65,134,2012-04-07T13:30:00Z,1,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_NURNBERG,14267,307,12602,112,79,2012-04-07T13:30:00Z,0,2,2,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_HOFFENHEIM,14268,307,12602,76,123,2012-04-07T13:30:00Z,0,1,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_HERTHA,14270,307,12602,87,54,2012-04-07T16:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_MAINZ,14266,307,12602,16,81,2012-04-07T13:30:00Z,1,1,4,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_DORTMUND,14262,307,12602,131,7,2012-04-07T13:30:00Z,0,1,1,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_LEVERKUSEN,14263,307,12602,100,6,2012-04-08T15:30:00Z,1,1,1,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_HANNOVER,14265,307,12602,9,55,2012-04-08T13:30:00Z,1,0,3,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_STUTTGART,14276,307,12603,95,16,2012-04-10T18:00:00Z,1,2,1,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_FREIBURG,14274,307,12603,54,112,2012-04-10T18:00:00Z,0,1,1,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_FC_KOLN,14277,307,12603,81,65,2012-04-10T18:00:00Z,3,0,4,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_MGLADBACH,14279,307,12603,134,87,2012-04-10T18:00:00Z,1,0,2,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_BAYERN_MUNICH,14271,307,12603,7,40,2012-04-11T18:00:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_WOLFSBURG,14278,307,12603,55,131,2012-04-11T18:00:00Z,1,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_HAMBURG,14273,307,12603,123,100,2012-04-11T18:00:00Z,2,0,4,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_KAISERSLAUTERN,14275,307,12603,6,76,2012-04-11T18:00:00Z,1,1,3,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_SCHALKE_04,14272,307,12603,79,9,2012-04-11T18:00:00Z,3,0,4,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_WERDER_BREMEN,14280,307,12604,16,134,2012-04-13T18:30:00Z,2,1,4,1,Mercedes-Benz-Arena,Stuttgart,58000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_MAINZ,14282,307,12604,40,81,2012-04-14T16:30:00Z,0,0,0,0,Allianz Arena,München,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_HANNOVER,14281,307,12604,100,55,2012-04-14T13:30:00Z,1,0,1,0,Imtech Arena,Hamburg ,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_NURNBERG,14283,307,12604,76,79,2012-04-14T13:30:00Z,0,1,0,2,Fritz-Walter-Stadion,Kaiserslautern,42000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_HERTHA,14287,307,12604,6,54,2012-04-14T13:30:00Z,1,0,3,3,BayArena,Leverkusen,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_DORTMUND,14288,307,12604,9,7,2012-04-14T13:30:00Z,1,1,1,2,Veltins-Arena,Gelsenkirchen,61673,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_AUGSBURG,14286,307,12604,131,95,2012-04-14T13:30:00Z,1,1,1,2,Volkswagen Arena ,Wolfsburg,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_HOFFENHEIM,14284,307,12604,112,123,2012-04-15T15:30:00Z,0,0,0,0,MAGE SOLAR Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_FC_KOLN,14285,307,12604,87,65,2012-04-15T13:30:00Z,1,0,3,0,Borussia-Park,Mönchengladbach,53000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_WOLFSBURG,14296,307,12605,81,131,2012-04-20T18:30:00Z,0,0,0,0,Coface-Arena,Mainz,31100,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_MGLADBACH,14297,307,12605,7,87,2012-04-21T16:30:00Z,1,0,2,0,Signal Iduna Park,Dortmund,80720,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_STUTTGART,14295,307,12605,65,16,2012-04-21T13:30:00Z,0,0,1,1,Rhein-Energie-Stadion,Köln,50000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_KAISERSLAUTERN,14294,307,12605,54,76,2012-04-21T13:30:00Z,0,2,1,2,Olympiastadion,Berlin,51461,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_LEVERKUSEN,14289,307,12605,123,6,2012-04-21T13:30:00Z,0,0,0,1,Wirsol Rhein-Neckar-Arena,,28150,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_HAMBURG,14292,307,12605,79,100,2012-04-21T13:30:00Z,0,0,1,1,Easy-Credit-Stadion,Nürnberg,45873,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_BAYERN_MUNICH,14290,307,12605,134,40,2012-04-21T13:30:00Z,0,0,1,2,Weserstadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_SCHALKE_04,14291,307,12605,95,9,2012-04-22T13:30:00Z,1,1,1,1,SGL-Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_FREIBURG,14293,307,12605,55,112,2012-04-22T15:30:00Z,0,0,0,0,AWD-Arena,Hannover,48000,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_STUTTGART,14303,307,12606,40,16,2012-04-28T13:30:00Z,1,0,2,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FREIBURG__DEU_FC_KOLN,14304,307,12606,112,65,2012-04-28T13:30:00Z,1,0,4,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HAMBURG__DEU_MAINZ,14301,307,12606,100,81,2012-04-28T13:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_NURNBERG,14302,307,12606,123,79,2012-04-28T13:30:00Z,1,2,2,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_DORTMUND,14298,307,12606,76,7,2012-04-28T13:30:00Z,1,3,2,5,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_HANNOVER,14300,307,12606,6,55,2012-04-28T13:30:00Z,0,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MGLADBACH__DEU_AUGSBURG,14305,307,12606,87,95,2012-04-28T13:30:00Z,0,0,0,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_HERTHA,14306,307,12606,9,54,2012-04-28T13:30:00Z,1,0,4,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_WERDER_BREMEN,14299,307,12606,131,134,2012-04-28T13:30:00Z,1,1,3,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_AUGSBURG__DEU_HAMBURG,14310,307,12607,95,100,2012-05-05T13:30:00Z,1,0,1,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_DORTMUND__DEU_FREIBURG,14311,307,12607,7,112,2012-05-05T13:30:00Z,4,0,4,0,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_FC_KOLN__DEU_BAYERN_MUNICH,14308,307,12607,65,40,2012-05-05T13:30:00Z,0,1,1,4,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HANNOVER__DEU_KAISERSLAUTERN,14312,307,12607,55,76,2012-05-05T13:30:00Z,1,1,2,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_HERTHA__DEU_HOFFENHEIM,14313,307,12607,54,123,2012-05-05T13:30:00Z,1,0,3,1,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_MAINZ__DEU_MGLADBACH,14315,307,12607,81,87,2012-05-05T13:30:00Z,0,1,0,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_NURNBERG__DEU_LEVERKUSEN,14307,307,12607,79,6,2012-05-05T13:30:00Z,0,2,1,4,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_STUTTGART__DEU_WOLFSBURG,14314,307,12607,16,131,2012-05-05T13:30:00Z,0,1,3,2,,,,https://api.openligadb.de/getmatchdata/bl1/2011
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_SCHALKE_04,14309,307,12607,134,9,2012-05-05T13:30:00Z,1,1,2,3,,,,https://api.openligadb.de/getmatchdata/bl1/2011

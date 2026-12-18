@@ -1,0 +1,2 @@
+competition_id,country,competition_name,competition_type,source,external_id
+DEU_BL1,Germany,Bundesliga,league,https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/de.1.json,

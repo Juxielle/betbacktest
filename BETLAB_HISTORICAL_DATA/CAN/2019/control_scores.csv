@@ -1,0 +1,53 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+CAN_2019_20190621_EGYPT__ZIMBABWE,Egypt,Zimbabwe,1,0,Cairo,Egypt,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190622_DR_CONGO__UGANDA,DR Congo,Uganda,0,2,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190626_UGANDA__ZIMBABWE,Uganda,Zimbabwe,1,1,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190626_EGYPT__DR_CONGO,Egypt,DR Congo,2,0,Cairo,Egypt,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190630_UGANDA__EGYPT,Egypt,Uganda,2,0,Cairo,Egypt,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190630_ZIMBABWE__DR_CONGO,Zimbabwe,DR Congo,0,4,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190622_NIGERIA__BURUNDI,Nigeria,Burundi,1,0,Alexandria,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190622_GUINEA__MADAGASCAR,Guinea,Madagascar,2,2,Alexandria,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190626_NIGERIA__GUINEA,Nigeria,Guinea,1,0,Alexandria,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190627_MADAGASCAR__BURUNDI,Madagascar,Burundi,1,0,Alexandria,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190630_MADAGASCAR__NIGERIA,Madagascar,Nigeria,2,0,Alexandria,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190630_BURUNDI__GUINEA,Burundi,Guinea,0,2,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190623_SENEGAL__TANZANIA,Senegal,Tanzania,2,0,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190623_ALGERIA__KENYA,Algeria,Kenya,2,0,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190627_SENEGAL__ALGERIA,Senegal,Algeria,0,1,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190627_KENYA__TANZANIA,Kenya,Tanzania,3,2,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190701_KENYA__SENEGAL,Kenya,Senegal,0,3,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190701_TANZANIA__ALGERIA,Tanzania,Algeria,0,3,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190623_MOROCCO__NAMIBIA,Morocco,Namibia,1,0,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190624_IVORY_COAST__SOUTH_AFRICA,Ivory Coast,South Africa,1,0,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190628_MOROCCO__IVORY_COAST,Morocco,Ivory Coast,1,0,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190628_SOUTH_AFRICA__NAMIBIA,South Africa,Namibia,1,0,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190701_SOUTH_AFRICA__MOROCCO,South Africa,Morocco,0,1,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190701_NAMIBIA__IVORY_COAST,Namibia,Ivory Coast,1,4,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190624_TUNISIA__ANGOLA,Tunisia,Angola,1,1,Suez,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190624_MALI__MAURITANIA,Mali,Mauritania,4,1,Suez,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190628_TUNISIA__MALI,Tunisia,Mali,1,1,Suez,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190629_MAURITANIA__ANGOLA,Mauritania,Angola,0,0,Suez,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190702_MAURITANIA__TUNISIA,Mauritania,Tunisia,0,0,Suez,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190702_ANGOLA__MALI,Angola,Mali,0,1,Ismailia,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190625_CAMEROON__GUINEA_BISSAU,Cameroon,Guinea-Bissau,2,0,Ismailia,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190625_GHANA__BENIN,Ghana,Benin,2,2,Ismailia,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190629_CAMEROON__GHANA,Cameroon,Ghana,0,0,Ismailia,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190629_BENIN__GUINEA_BISSAU,Benin,Guinea-Bissau,0,0,Ismailia,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190702_BENIN__CAMEROON,Benin,Cameroon,0,0,Ismailia,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190702_GUINEA_BISSAU__GHANA,Guinea-Bissau,Ghana,0,2,Suez,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190705_MOROCCO__BENIN,Morocco,Benin,1,1,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190705_UGANDA__SENEGAL,Uganda,Senegal,0,1,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190706_NIGERIA__CAMEROON,Nigeria,Cameroon,3,2,Alexandria,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190706_EGYPT__SOUTH_AFRICA,Egypt,South Africa,0,1,Cairo,Egypt,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190707_MADAGASCAR__DR_CONGO,Madagascar,DR Congo,2,2,Alexandria,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190707_ALGERIA__GUINEA,Algeria,Guinea,3,0,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190708_MALI__IVORY_COAST,Mali,Ivory Coast,0,1,Suez,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190708_GHANA__TUNISIA,Ghana,Tunisia,1,1,Ismailia,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190710_SENEGAL__BENIN,Senegal,Benin,1,0,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190710_NIGERIA__SOUTH_AFRICA,Nigeria,South Africa,2,1,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190711_IVORY_COAST__ALGERIA,Ivory Coast,Algeria,1,1,Suez,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190711_MADAGASCAR__TUNISIA,Madagascar,Tunisia,0,3,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190714_SENEGAL__TUNISIA,Senegal,Tunisia,1,0,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190714_ALGERIA__NIGERIA,Algeria,Nigeria,2,1,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190717_TUNISIA__NIGERIA,Tunisia,Nigeria,0,1,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2019_20190719_SENEGAL__ALGERIA,Senegal,Algeria,0,1,Cairo,Egypt,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

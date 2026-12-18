@@ -495,7 +495,9 @@ function MatchCard({
               )}{" "}
           ·{" "}
           {m.day
-            ? "J" + m.day + " · " + m.season
+            ? (m.round_label ?? (m.playoff ? "Barrage de maintien" : "J" + m.day)) +
+              " · " +
+              m.season
             : m.data_origin === "synthetic_dev"
               ? "Démo"
               : m.data_origin}
@@ -567,7 +569,7 @@ function MatchCard({
               .filter((p) => p !== "Estimation BETLAB")
               .map((p) => (
                 <span key={p}>
-                  {market?.title === "Total de buts" ? "2,5 buts · " : ""}
+                  {market?.title === "Total de buts" && !m.round_label ? "2,5 buts · " : ""}
                   {p}
                 </span>
               ))}

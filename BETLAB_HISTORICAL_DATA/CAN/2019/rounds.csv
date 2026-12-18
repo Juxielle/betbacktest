@@ -1,0 +1,24 @@
+round_id,season_id,stage,group_name,round_name,round_number
+CAN_2019_A1,CAN_2019,Group stage,A,Matchday 1,1
+CAN_2019_A2,CAN_2019,Group stage,A,Matchday 2,2
+CAN_2019_A3,CAN_2019,Group stage,A,Matchday 3,3
+CAN_2019_B1,CAN_2019,Group stage,B,Matchday 1,1
+CAN_2019_B2,CAN_2019,Group stage,B,Matchday 2,2
+CAN_2019_B3,CAN_2019,Group stage,B,Matchday 3,3
+CAN_2019_C1,CAN_2019,Group stage,C,Matchday 1,1
+CAN_2019_C2,CAN_2019,Group stage,C,Matchday 2,2
+CAN_2019_C3,CAN_2019,Group stage,C,Matchday 3,3
+CAN_2019_D1,CAN_2019,Group stage,D,Matchday 1,1
+CAN_2019_D2,CAN_2019,Group stage,D,Matchday 2,2
+CAN_2019_D3,CAN_2019,Group stage,D,Matchday 3,3
+CAN_2019_E1,CAN_2019,Group stage,E,Matchday 1,1
+CAN_2019_E2,CAN_2019,Group stage,E,Matchday 2,2
+CAN_2019_E3,CAN_2019,Group stage,E,Matchday 3,3
+CAN_2019_F1,CAN_2019,Group stage,F,Matchday 1,1
+CAN_2019_F2,CAN_2019,Group stage,F,Matchday 2,2
+CAN_2019_F3,CAN_2019,Group stage,F,Matchday 3,3
+CAN_2019_ROUND_OF_16,CAN_2019,Round of 16,,Round of 16,
+CAN_2019_QUARTER_FINALS,CAN_2019,Quarter-finals,,Quarter-finals,
+CAN_2019_SEMI_FINALS,CAN_2019,Semi-finals,,Semi-finals,
+CAN_2019_THIRD_PLACE_PLAY_OFF,CAN_2019,Third place play-off,,Third place play-off,
+CAN_2019_FINAL,CAN_2019,Final,,Final,

@@ -1,0 +1,381 @@
+match_id,stadium,source
+ESP_L1_2025_GIRONA_FC__RAYO_VALLECANO,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__REAL_OVIEDO,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__FC_BARCELONA,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__LEVANTE_UD,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__REAL_SOCIEDAD,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__GETAFE_CF,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__SEVILLA_FC,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__ATLETICO_DE_MADRID,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__REAL_BETIS,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__CA_OSASUNA,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__DEPORTIVO_ALAVES,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__RC_CELTA_DE_VIGO,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__ELCHE_CF,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__FC_BARCELONA,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__VALENCIA_CF,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__RCD_ESPANYOL,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__GIRONA_FC,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__REAL_MADRID,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__RAYO_VALLECANO,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__GETAFE_CF,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__REAL_BETIS,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__LEVANTE_UD,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__GETAFE_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__ATLETICO_DE_MADRID,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__REAL_SOCIEDAD,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__SEVILLA_FC,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__RCD_MALLORCA,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__VILLARREAL_CF,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__ATHLETIC_CLUB,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__CA_OSASUNA,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__FC_BARCELONA,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__ELCHE_CF,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__REAL_OVIEDO,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__REAL_MADRID,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__DEPORTIVO_ALAVES,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__VILLARREAL_CF,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__GIRONA_FC,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__REAL_BETIS,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__RAYO_VALLECANO,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__VALENCIA_CF,Johan Cruyff,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__RCD_MALLORCA,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__REAL_SOCIEDAD,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__LEVANTE_UD,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__RCD_ESPANYOL,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__SEVILLA_FC,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__CA_OSASUNA,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__ATHLETIC_CLUB,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__RC_CELTA_DE_VIGO,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__ATLETICO_DE_MADRID,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__REAL_OVIEDO,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__GETAFE_CF,Johan Cruyff,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__GIRONA_FC,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__VALENCIA_CF,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__REAL_MADRID,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__VILLARREAL_CF,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__DEPORTIVO_ALAVES,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__RAYO_VALLECANO,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__RCD_MALLORCA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__ELCHE_CF,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__FC_BARCELONA,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__RCD_ESPANYOL,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__LEVANTE_UD,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__REAL_MADRID,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__DEPORTIVO_ALAVES,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__ATHLETIC_CLUB,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__SEVILLA_FC,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__RC_CELTA_DE_VIGO,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__REAL_SOCIEDAD,Olímpico Lluís Companys,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__CA_OSASUNA,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__REAL_OVIEDO,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__GETAFE_CF,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__LEVANTE_UD,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__VALENCIA_CF,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__RCD_MALLORCA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__VILLARREAL_CF,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__ELCHE_CF,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__FC_BARCELONA,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__REAL_BETIS,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__RAYO_VALLECANO,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__ATLETICO_DE_MADRID,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__RCD_ESPANYOL,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__RCD_MALLORCA,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__GIRONA_FC,Olímpico Lluís Companys,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__REAL_BETIS,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__CA_OSASUNA,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__ATHLETIC_CLUB,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__REAL_SOCIEDAD,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__RAYO_VALLECANO,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__REAL_MADRID,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__VALENCIA_CF,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__SEVILLA_FC,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__REAL_OVIEDO,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__ELCHE_CF,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__GETAFE_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__VILLARREAL_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__LEVANTE_UD,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__FC_BARCELONA,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__RC_CELTA_DE_VIGO,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__DEPORTIVO_ALAVES,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__ATLETICO_DE_MADRID,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__GIRONA_FC,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__RAYO_VALLECANO,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__SEVILLA_FC,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__ATHLETIC_CLUB,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__VALENCIA_CF,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__RC_CELTA_DE_VIGO,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__RCD_ESPANYOL,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__ELCHE_CF,Olímpico Lluís Companys,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__RCD_MALLORCA,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__CA_OSASUNA,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__REAL_SOCIEDAD,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__DEPORTIVO_ALAVES,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__CA_OSASUNA,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__LEVANTE_UD,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__VILLARREAL_CF,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__REAL_OVIEDO,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__REAL_MADRID,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__GETAFE_CF,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__REAL_BETIS,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__FC_BARCELONA,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__LEVANTE_UD,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__RC_CELTA_DE_VIGO,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__ATHLETIC_CLUB,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__REAL_SOCIEDAD,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__RCD_MALLORCA,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__RAYO_VALLECANO,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__GIRONA_FC,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__ATLETICO_DE_MADRID,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__REAL_MADRID,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__SEVILLA_FC,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__ELCHE_CF,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__CA_OSASUNA,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__DEPORTIVO_ALAVES,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__ATHLETIC_CLUB,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__REAL_OVIEDO,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__VILLARREAL_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__REAL_BETIS,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__RCD_ESPANYOL,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__REAL_MADRID,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__VALENCIA_CF,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__ATLETICO_DE_MADRID,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__REAL_MADRID,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__RCD_MALLORCA,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__GETAFE_CF,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__REAL_SOCIEDAD,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__FC_BARCELONA,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__ATLETICO_DE_MADRID,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__GIRONA_FC,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__SEVILLA_FC,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__RAYO_VALLECANO,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__RC_CELTA_DE_VIGO,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__LEVANTE_UD,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__GIRONA_FC,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__VALENCIA_CF,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__ELCHE_CF,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__CA_OSASUNA,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__RCD_ESPANYOL,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__REAL_OVIEDO,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__ATHLETIC_CLUB,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__REAL_MADRID,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__REAL_BETIS,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__RCD_MALLORCA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__RC_CELTA_DE_VIGO,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__REAL_SOCIEDAD,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__DEPORTIVO_ALAVES,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__SEVILLA_FC,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__ATLETICO_DE_MADRID,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__FC_BARCELONA,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__RAYO_VALLECANO,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__GETAFE_CF,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__RCD_ESPANYOL,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__GETAFE_CF,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__VALENCIA_CF,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__ATHLETIC_CLUB,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__VILLARREAL_CF,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__FC_BARCELONA,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__LEVANTE_UD,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__REAL_BETIS,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__REAL_OVIEDO,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__GIRONA_FC,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__ATLETICO_DE_MADRID,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__REAL_SOCIEDAD,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__REAL_BETIS,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__DEPORTIVO_ALAVES,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__CA_OSASUNA,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__ELCHE_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__RCD_MALLORCA,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__RCD_ESPANYOL,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__RC_CELTA_DE_VIGO,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__GIRONA_FC,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__LEVANTE_UD,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__ATHLETIC_CLUB,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__REAL_OVIEDO,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__VILLARREAL_CF,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__VALENCIA_CF,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__DEPORTIVO_ALAVES,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__RAYO_VALLECANO,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__FC_BARCELONA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__SEVILLA_FC,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__ELCHE_CF,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__CA_OSASUNA,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__RCD_ESPANYOL,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__ATHLETIC_CLUB,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__REAL_MADRID,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__RCD_MALLORCA,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__REAL_OVIEDO,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__RC_CELTA_DE_VIGO,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__REAL_BETIS,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__GETAFE_CF,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__DEPORTIVO_ALAVES,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__GIRONA_FC,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__VILLARREAL_CF,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__ATLETICO_DE_MADRID,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__FC_BARCELONA,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__RAYO_VALLECANO,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__VALENCIA_CF,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__RC_CELTA_DE_VIGO,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__REAL_SOCIEDAD,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__SEVILLA_FC,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__CA_OSASUNA,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__RCD_MALLORCA,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__ELCHE_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__GETAFE_CF,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__LEVANTE_UD,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__GIRONA_FC,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__REAL_BETIS,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__REAL_MADRID,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__RCD_ESPANYOL,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__CA_OSASUNA,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__RC_CELTA_DE_VIGO,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__VILLARREAL_CF,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__DEPORTIVO_ALAVES,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__REAL_SOCIEDAD,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__ATHLETIC_CLUB,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__ATLETICO_DE_MADRID,Ontime Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__VALENCIA_CF,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__REAL_BETIS,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__FC_BARCELONA,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__VILLARREAL_CF,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__ELCHE_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__REAL_OVIEDO,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__RAYO_VALLECANO,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__REAL_MADRID,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__RCD_ESPANYOL,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__SEVILLA_FC,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__LEVANTE_UD,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__RCD_MALLORCA,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__VALENCIA_CF,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__GIRONA_FC,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__DEPORTIVO_ALAVES,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__ATHLETIC_CLUB,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__VILLARREAL_CF,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__REAL_SOCIEDAD,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__ATLETICO_DE_MADRID,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__RCD_ESPANYOL,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__CA_OSASUNA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__SEVILLA_FC,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__RC_CELTA_DE_VIGO,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__GETAFE_CF,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__REAL_OVIEDO,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__REAL_MADRID,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__RCD_MALLORCA,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__GIRONA_FC,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__REAL_SOCIEDAD,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__FC_BARCELONA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__ELCHE_CF,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__REAL_BETIS,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__RAYO_VALLECANO,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__DEPORTIVO_ALAVES,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__REAL_OVIEDO,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__VILLARREAL_CF,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__ATHLETIC_CLUB,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__GETAFE_CF,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__VALENCIA_CF,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__ELCHE_CF,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__RCD_ESPANYOL,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__SEVILLA_FC,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__RC_CELTA_DE_VIGO,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__CA_OSASUNA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__LEVANTE_UD,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__REAL_SOCIEDAD,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__RCD_MALLORCA,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__GETAFE_CF,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__REAL_OVIEDO,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__GIRONA_FC,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__VALENCIA_CF,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__RAYO_VALLECANO,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__DEPORTIVO_ALAVES,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__REAL_BETIS,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__ATLETICO_DE_MADRID,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__ELCHE_CF,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__LEVANTE_UD,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__REAL_MADRID,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__RCD_ESPANYOL,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__FC_BARCELONA,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__ATHLETIC_CLUB,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__RC_CELTA_DE_VIGO,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__SEVILLA_FC,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__CA_OSASUNA,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__VILLARREAL_CF,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__GIRONA_FC,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__DEPORTIVO_ALAVES,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__VALENCIA_CF,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__RCD_ESPANYOL,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__ATLETICO_DE_MADRID,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__REAL_BETIS,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__RAYO_VALLECANO,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__REAL_OVIEDO,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__VILLARREAL_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__GETAFE_CF,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__CA_OSASUNA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__VALENCIA_CF,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__REAL_BETIS,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__DEPORTIVO_ALAVES,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__ATLETICO_DE_MADRID,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__GETAFE_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__RC_CELTA_DE_VIGO,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__SEVILLA_FC,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__RCD_ESPANYOL,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__VILLARREAL_CF,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__REAL_MADRID,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__RCD_MALLORCA,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__FC_BARCELONA,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__GIRONA_FC,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__ATHLETIC_CLUB,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__REAL_SOCIEDAD,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__ELCHE_CF,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__SEVILLA_FC,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__RC_CELTA_DE_VIGO,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__LEVANTE_UD,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__RCD_MALLORCA,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__LEVANTE_UD,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__ATLETICO_DE_MADRID,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__ATHLETIC_CLUB,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__FC_BARCELONA,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__ELCHE_CF,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__RAYO_VALLECANO,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__REAL_OVIEDO,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__REAL_MADRID,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__REAL_SOCIEDAD,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__CA_OSASUNA,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__DEPORTIVO_ALAVES,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__RCD_ESPANYOL,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__RC_CELTA_DE_VIGO,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__REAL_BETIS,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__VILLARREAL_CF,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__VALENCIA_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__GETAFE_CF,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__REAL_MADRID,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__GIRONA_FC,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__LEVANTE_UD,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__ELCHE_CF,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__ATLETICO_DE_MADRID,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__ATHLETIC_CLUB,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__SEVILLA_FC,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__FC_BARCELONA,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__RCD_MALLORCA,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__RAYO_VALLECANO,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__REAL_SOCIEDAD,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__REAL_OVIEDO,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATHLETIC_CLUB__RC_CELTA_DE_VIGO,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ATLETICO_DE_MADRID__GIRONA_FC,Riyadh Air Metropolitano,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_ELCHE_CF__GETAFE_CF,Martínez Valero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_LEVANTE_UD__RCD_MALLORCA,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_CA_OSASUNA__RCD_ESPANYOL,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_OVIEDO__DEPORTIVO_ALAVES,Carlos Tartiere,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_SEVILLA_FC__REAL_MADRID,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_SOCIEDAD__VALENCIA_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RAYO_VALLECANO__VILLARREAL_CF,Estadio de Vallecas,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_FC_BARCELONA__REAL_BETIS,Spotify Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_DEPORTIVO_ALAVES__RAYO_VALLECANO,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_BETIS__LEVANTE_UD,La Cartuja,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RC_CELTA_DE_VIGO__SEVILLA_FC,Abanca-Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_ESPANYOL__REAL_SOCIEDAD,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GETAFE_CF__CA_OSASUNA,Coliseum,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_GIRONA_FC__ELCHE_CF,Montilivi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_RCD_MALLORCA__REAL_OVIEDO,Mallorca Son Moix,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_REAL_MADRID__ATHLETIC_CLUB,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VALENCIA_CF__FC_BARCELONA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26
+ESP_L1_2025_VILLARREAL_CF__ATLETICO_DE_MADRID,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26

@@ -1,0 +1,628 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UEL_2035360,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Malmö FF,F91 Dudelange,HT et score concordants
+UEL_2035360,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2259926,Malmo FF,F91 Dudelange,2022-08-04T17:00:00Z
+UEL_2035367,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,F91 Dudelange,Malmö FF,HT et score concordants
+UEL_2035367,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923194,F91 Dudelange,Malmo FF,3rd Qualifying Round
+UEL_2035367,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2259923,F91 Dudelange,Malmo FF,2022-08-11T18:00:00Z
+UEL_2035361,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shamrock Rovers,Shkupi,HT et score concordants
+UEL_2035361,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923166,Shamrock Rovers,Shkupi 1927,3rd Qualifying Round
+UEL_2035361,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2258204,Shamrock Rovers,FK Shkupi,2022-08-04T19:00:00Z
+UEL_2035368,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shkupi,Shamrock Rovers,HT et score concordants
+UEL_2035368,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923167,Shkupi 1927,Shamrock Rovers,3rd Qualifying Round
+UEL_2035368,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2258202,FK Shkupi,Shamrock Rovers,2022-08-09T19:00:00Z
+UEL_2035362,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Linfield,FC Zürich,HT et score concordants
+UEL_2035362,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923195,Linfield,FC Zurich,3rd Qualifying Round
+UEL_2035362,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2259927,Linfield FC,FC Zurich,2022-08-04T18:45:00Z
+UEL_2035369,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Zürich,Linfield,HT et score concordants
+UEL_2035369,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923196,FC Zurich,Linfield,3rd Qualifying Round
+UEL_2035369,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2259922,FC Zurich,Linfield FC,2022-08-11T17:00:00Z
+UEL_2035363,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympiacos,Slovan Bratislava,HT et score concordants
+UEL_2035363,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923197,Olympiakos Piraeus,Slovan Bratislava,3rd Qualifying Round
+UEL_2035363,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2259924,Olympiakos Piraeus,Slovan Bratislava,2022-08-04T19:00:00Z
+UEL_2035370,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Slovan Bratislava,Olympiacos,HT et score concordants
+UEL_2035370,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2259921,Slovan Bratislava,Olympiakos Piraeus,2022-08-11T18:30:00Z
+UEL_2035364,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Maribor,HJK Helsinki,HT et score concordants
+UEL_2035364,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923168,Maribor,HJK helsinki,3rd Qualifying Round
+UEL_2035364,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2258206,Maribor,HJK Helsinki,2022-08-04T18:15:00Z
+UEL_2035371,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HJK Helsinki,Maribor,HT et score concordants
+UEL_2035371,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923169,HJK helsinki,Maribor,3rd Qualifying Round
+UEL_2035371,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2258203,HJK Helsinki,Maribor,2022-08-11T15:59:00Z
+UEL_2035365,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEK Larnaca,Partizan Beograd,HT et score concordants
+UEL_2035365,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923170,AEK Larnaca,FK Partizan,3rd Qualifying Round
+UEL_2035365,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2258205,AEK Larnaca,Partizan Belgrade,2022-08-04T15:59:00Z
+UEL_2035372,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Partizan Beograd,AEK Larnaca,HT et score concordants
+UEL_2035372,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923171,FK Partizan,AEK Larnaca,3rd Qualifying Round
+UEL_2035372,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2258201,Partizan Belgrade,AEK Larnaca,2022-08-11T19:00:00Z
+UEL_2035366,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fenerbahçe,1. FC Slovácko,HT et score concordants
+UEL_2035366,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923199,Fenerbahce,Slovácko,3rd Qualifying Round
+UEL_2035366,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2259925,Fenerbahce,Synot Slovacko,2022-08-04T17:00:00Z
+UEL_2035373,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,1. FC Slovácko,Fenerbahçe,HT et score concordants
+UEL_2035373,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,923200,Slovácko,Fenerbahce,3rd Qualifying Round
+UEL_2035373,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2259920,Synot Slovacko,Fenerbahce,2022-08-11T17:00:00Z
+UEL_2035492,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SK Dnipro-1,AEK Larnaca,HT et score concordants
+UEL_2035492,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269898,Dnipro-1,AEK Larnaca,2022-08-18T18:00:00Z
+UEL_2035502,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEK Larnaca,SK Dnipro-1,HT et score concordants
+UEL_2035502,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269909,AEK Larnaca,Dnipro-1,2022-08-25T15:59:00Z
+UEL_2035493,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Gent,Omonia,HT et score concordants
+UEL_2035493,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269903,KAA Gent,Omonia Nicosia FC,2022-08-18T18:30:00Z
+UEL_2035503,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Omonia,Gent,HT et score concordants
+UEL_2035503,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269905,Omonia Nicosia FC,KAA Gent,2022-08-25T17:00:00Z
+UEL_2035494,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Austria Wien,Fenerbahçe,HT et score concordants
+UEL_2035494,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269897,Austria Wien,Fenerbahce,2022-08-18T19:00:00Z
+UEL_2035504,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fenerbahçe,Austria Wien,HT et score concordants
+UEL_2035504,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269908,Fenerbahce,Austria Wien,2022-08-25T17:00:00Z
+UEL_2035495,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Zürich,Heart of Midlothian,HT et score concordants
+UEL_2035495,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269901,FC Zurich,Heart of Midlothian,2022-08-18T17:00:00Z
+UEL_2035505,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Heart of Midlothian,FC Zürich,HT et score concordants
+UEL_2035505,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269912,Heart of Midlothian,FC Zurich,2022-08-25T19:00:00Z
+UEL_2035496,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HJK Helsinki,Silkeborg IF,HT et score concordants
+UEL_2035496,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269899,HJK Helsinki,Silkeborg IF,2022-08-18T15:59:00Z
+UEL_2035506,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Silkeborg IF,HJK Helsinki,HT et score concordants
+UEL_2035506,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269910,Silkeborg IF,HJK Helsinki,2022-08-25T16:30:00Z
+UEL_2035497,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Malmö FF,Sivasspor,HT et score concordants
+UEL_2035497,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269900,Malmo FF,Sivasspor,2022-08-18T17:00:00Z
+UEL_2035507,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sivasspor,Malmö FF,HT et score concordants
+UEL_2035507,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269911,Sivasspor,Malmo FF,2022-08-25T17:00:00Z
+UEL_2035498,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ferencváros,Shamrock Rovers,HT et score concordants
+UEL_2035498,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269894,Ferencvarosi TC,Shamrock Rovers,2022-08-18T16:30:00Z
+UEL_2035508,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shamrock Rovers,Ferencváros,HT et score concordants
+UEL_2035508,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269913,Shamrock Rovers,Ferencvarosi TC,2022-08-25T19:00:00Z
+UEL_2035499,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Apollon Limassol,Olympiacos,HT et score concordants
+UEL_2035499,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269896,Apollon Limassol FC,Olympiakos Piraeus,2022-08-18T17:00:00Z
+UEL_2035509,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympiacos,Apollon Limassol,HT et score concordants
+UEL_2035509,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269907,Olympiakos Piraeus,Apollon Limassol FC,2022-08-25T19:00:00Z
+UEL_2035500,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Pyunik,Sheriff Tiraspol,HT et score concordants
+UEL_2035500,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269895,FC Pyunik,Sheriff Tiraspol,2022-08-18T17:10:00Z
+UEL_2035510,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sheriff Tiraspol,Pyunik,HT et score concordants
+UEL_2035510,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269906,Sheriff Tiraspol,FC Pyunik,2022-08-25T17:00:00Z
+UEL_2035501,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ludogorets Razgrad,Žalgiris Vilnius,HT et score concordants
+UEL_2035501,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269902,Ludogorets Razgrad,FK Zalgiris Vilnius,2022-08-18T17:45:00Z
+UEL_2035511,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Žalgiris Vilnius,Ludogorets Razgrad,HT et score concordants
+UEL_2035511,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2269904,FK Zalgiris Vilnius,Ludogorets Razgrad,2022-08-25T15:59:00Z
+UEL_2035953,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21156,Zürich ch,Arsenal,https://fbref.com/en/matches/e77d99bf/Zurich-Arsenal-September-8-2022-Europa-League
+UEL_2035953,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Zürich,Arsenal,HT et score concordants
+UEL_2035953,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946753,FC Zurich,Arsenal,Group Stage - 1
+UEL_2035953,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278057,FC Zurich,Arsenal,2022-09-08T16:45:00Z
+UEL_2035954,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21154,PSV Eindhoven nl,Bodø/Glimt no,https://fbref.com/en/matches/f80ace32/PSV-Eindhoven-BodoGlimt-September-8-2022-Europa-League
+UEL_2035954,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Bodø/Glimt,HT et score concordants
+UEL_2035954,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946754,PSV Eindhoven,Bodo/Glimt,Group Stage - 1
+UEL_2035954,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278058,PSV Eindhoven,Bodo Glimt,2022-09-08T16:45:00Z
+UEL_2035956,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21179,Bodø/Glimt no,Zürich ch,https://fbref.com/en/matches/9813d6de/BodoGlimt-Zurich-September-15-2022-Europa-League
+UEL_2035956,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bodø/Glimt,FC Zürich,HT et score concordants
+UEL_2035956,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946778,Bodo/Glimt,FC Zurich,Group Stage - 2
+UEL_2035956,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278060,Bodo Glimt,FC Zurich,2022-09-15T19:00:00Z
+UEL_2035957,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21189,Zürich ch,PSV Eindhoven nl,https://fbref.com/en/matches/102d138c/Zurich-PSV-Eindhoven-October-6-2022-Europa-League
+UEL_2035957,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Zürich,PSV Eindhoven,HT et score concordants
+UEL_2035957,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946785,FC Zurich,PSV Eindhoven,Group Stage - 3
+UEL_2035957,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278061,FC Zurich,PSV Eindhoven,2022-10-06T16:45:00Z
+UEL_2035958,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21193,Arsenal,Bodø/Glimt no,https://fbref.com/en/matches/91a1d3df/Arsenal-BodoGlimt-October-6-2022-Europa-League
+UEL_2035958,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Arsenal,Bodø/Glimt,HT et score concordants
+UEL_2035958,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946793,Arsenal,Bodo/Glimt,Group Stage - 3
+UEL_2035958,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278062,Arsenal,Bodo Glimt,2022-10-06T19:00:00Z
+UEL_2035959,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21202,Bodø/Glimt no,Arsenal,https://fbref.com/en/matches/04e59775/BodoGlimt-Arsenal-October-13-2022-Europa-League
+UEL_2035959,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bodø/Glimt,Arsenal,HT et score concordants
+UEL_2035959,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946801,Bodo/Glimt,Arsenal,Group Stage - 4
+UEL_2035959,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278063,Bodo Glimt,Arsenal,2022-10-13T16:45:00Z
+UEL_2035960,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21212,PSV Eindhoven nl,Zürich ch,https://fbref.com/en/matches/4fd729ec/PSV-Eindhoven-Zurich-October-13-2022-Europa-League
+UEL_2035960,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,FC Zürich,HT et score concordants
+UEL_2035960,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946809,PSV Eindhoven,FC Zurich,Group Stage - 4
+UEL_2035960,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278064,PSV Eindhoven,FC Zurich,2022-10-13T19:00:00Z
+UEL_2035955,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21184,Arsenal,PSV Eindhoven nl,https://fbref.com/en/matches/ba3ab652/Arsenal-PSV-Eindhoven-October-20-2022-Europa-League
+UEL_2035955,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946777,Arsenal,PSV Eindhoven,Group Stage - 2
+UEL_2035955,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278059,Arsenal,PSV Eindhoven,2022-10-20T17:00:00Z
+UEL_2035961,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21221,Zürich ch,Bodø/Glimt no,https://fbref.com/en/matches/e63105f4/Zurich-BodoGlimt-October-27-2022-Europa-League
+UEL_2035961,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Zürich,Bodø/Glimt,HT et score concordants
+UEL_2035961,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946817,FC Zurich,Bodo/Glimt,Group Stage - 5
+UEL_2035961,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278066,FC Zurich,Bodo Glimt,2022-10-27T16:45:00Z
+UEL_2035962,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21219,PSV Eindhoven nl,Arsenal,https://fbref.com/en/matches/96e0d9c5/PSV-Eindhoven-Arsenal-October-27-2022-Europa-League
+UEL_2035962,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946818,PSV Eindhoven,Arsenal,Group Stage - 5
+UEL_2035962,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278065,PSV Eindhoven,Arsenal,2022-10-27T16:45:00Z
+UEL_2035963,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21239,Arsenal,Zürich ch,https://fbref.com/en/matches/75b5ef0d/Arsenal-Zurich-November-3-2022-Europa-League
+UEL_2035963,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Arsenal,FC Zürich,HT et score concordants
+UEL_2035963,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946841,Arsenal,FC Zurich,Group Stage - 6
+UEL_2035963,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278067,Arsenal,FC Zurich,2022-11-03T20:00:00Z
+UEL_2035964,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21243,Bodø/Glimt no,PSV Eindhoven nl,https://fbref.com/en/matches/949d8041/BodoGlimt-PSV-Eindhoven-November-3-2022-Europa-League
+UEL_2035964,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bodø/Glimt,PSV Eindhoven,HT et score concordants
+UEL_2035964,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946842,Bodo/Glimt,PSV Eindhoven,Group Stage - 6
+UEL_2035964,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278068,Bodo Glimt,PSV Eindhoven,2022-11-03T20:00:00Z
+UEL_2035965,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21157,AÉK Lárnaka cy,Rennes,https://fbref.com/en/matches/f4f7bdea/AEK-Larnaka-Rennes-September-8-2022-Europa-League
+UEL_2035965,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEK Larnaca,Stade Rennais,HT et score concordants
+UEL_2035965,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946755,AEK Larnaca,Rennes,Group Stage - 1
+UEL_2035965,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278069,AEK Larnaca,Rennes,2022-09-08T16:45:00Z
+UEL_2035966,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21158,Fenerbahçe tr,Dynamo Kyiv ua,https://fbref.com/en/matches/94d6bbe2/Fenerbahce-Dynamo-Kyiv-September-8-2022-Europa-League
+UEL_2035966,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fenerbahçe,Dynamo Kyiv,HT et score concordants
+UEL_2035966,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946756,Fenerbahce,Dynamo Kyiv,Group Stage - 1
+UEL_2035966,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278070,Fenerbahce,Dynamo Kyiv,2022-09-08T16:45:00Z
+UEL_2035967,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21180,Dynamo Kyiv ua,AÉK Lárnaka cy,https://fbref.com/en/matches/6734d21e/Dynamo-Kyiv-AEK-Larnaka-September-15-2022-Europa-League
+UEL_2035967,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,AEK Larnaca,HT et score concordants
+UEL_2035967,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946779,Dynamo Kyiv,AEK Larnaca,Group Stage - 2
+UEL_2035967,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278071,Dynamo Kyiv,AEK Larnaca,2022-09-15T19:00:00Z
+UEL_2035968,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21181,Rennes,Fenerbahçe tr,https://fbref.com/en/matches/60e4529b/Rennes-Fenerbahce-September-15-2022-Europa-League
+UEL_2035968,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946780,Rennes,Fenerbahce,Group Stage - 2
+UEL_2035968,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278072,Rennes,Fenerbahce,2022-09-15T19:00:00Z
+UEL_2035969,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21197,Rennes,Dynamo Kyiv ua,https://fbref.com/en/matches/fc809c25/Rennes-Dynamo-Kyiv-October-6-2022-Europa-League
+UEL_2035969,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Stade Rennais,Dynamo Kyiv,HT et score concordants
+UEL_2035969,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946794,Rennes,Dynamo Kyiv,Group Stage - 3
+UEL_2035969,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278074,Rennes,Dynamo Kyiv,2022-10-06T19:00:00Z
+UEL_2035970,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21199,Fenerbahçe tr,AÉK Lárnaka cy,https://fbref.com/en/matches/e99d3a54/Fenerbahce-AEK-Larnaka-October-6-2022-Europa-League
+UEL_2035970,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fenerbahçe,AEK Larnaca,HT et score concordants
+UEL_2035970,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946795,Fenerbahce,AEK Larnaca,Group Stage - 3
+UEL_2035970,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278073,Fenerbahce,AEK Larnaca,2022-10-06T19:00:00Z
+UEL_2035971,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21203,Dynamo Kyiv ua,Rennes,https://fbref.com/en/matches/da975920/Dynamo-Kyiv-Rennes-October-13-2022-Europa-League
+UEL_2035971,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Stade Rennais,HT et score concordants
+UEL_2035971,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946803,Dynamo Kyiv,Rennes,Group Stage - 4
+UEL_2035971,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278076,Dynamo Kyiv,Rennes,2022-10-13T16:45:00Z
+UEL_2035972,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21207,AÉK Lárnaka cy,Fenerbahçe tr,https://fbref.com/en/matches/d72be394/AEK-Larnaka-Fenerbahce-October-13-2022-Europa-League
+UEL_2035972,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEK Larnaca,Fenerbahçe,HT et score concordants
+UEL_2035972,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946802,AEK Larnaca,Fenerbahce,Group Stage - 4
+UEL_2035972,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278075,AEK Larnaca,Fenerbahce,2022-10-13T16:45:00Z
+UEL_2035973,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21223,Fenerbahçe tr,Rennes,https://fbref.com/en/matches/8db0f2a3/Fenerbahce-Rennes-October-27-2022-Europa-League
+UEL_2035973,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fenerbahçe,Stade Rennais,HT et score concordants
+UEL_2035973,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946821,Fenerbahce,Rennes,Group Stage - 5
+UEL_2035973,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278078,Fenerbahce,Rennes,2022-10-27T16:45:00Z
+UEL_2035974,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21222,AÉK Lárnaka cy,Dynamo Kyiv ua,https://fbref.com/en/matches/270cc772/AEK-Larnaka-Dynamo-Kyiv-October-27-2022-Europa-League
+UEL_2035974,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEK Larnaca,Dynamo Kyiv,HT et score concordants
+UEL_2035974,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946820,AEK Larnaca,Dynamo Kyiv,Group Stage - 5
+UEL_2035974,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278077,AEK Larnaca,Dynamo Kyiv,2022-10-27T16:45:00Z
+UEL_2035975,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21244,Dynamo Kyiv ua,Fenerbahçe tr,https://fbref.com/en/matches/0421a566/Dynamo-Kyiv-Fenerbahce-November-3-2022-Europa-League
+UEL_2035975,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Fenerbahçe,HT et score concordants
+UEL_2035975,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946843,Dynamo Kyiv,Fenerbahce,Group Stage - 6
+UEL_2035975,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278079,Dynamo Kyiv,Fenerbahce,2022-11-03T20:00:00Z
+UEL_2035976,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21245,Rennes,AÉK Lárnaka cy,https://fbref.com/en/matches/3cee68ac/Rennes-AEK-Larnaka-November-3-2022-Europa-League
+UEL_2035976,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Stade Rennais,AEK Larnaca,HT et score concordants
+UEL_2035976,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946844,Rennes,AEK Larnaca,Group Stage - 6
+UEL_2035976,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278080,Rennes,AEK Larnaca,2022-11-03T20:00:00Z
+UEL_2035977,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21160,Ludogorets bg,Roma,https://fbref.com/en/matches/3b06e377/Ludogorets-Razgrad-Roma-September-8-2022-Europa-League
+UEL_2035977,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ludogorets Razgrad,Roma,HT et score concordants
+UEL_2035977,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946757,Ludogorets,AS Roma,Group Stage - 1
+UEL_2035977,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278081,Ludogorets Razgrad,AS Roma,2022-09-08T16:45:00Z
+UEL_2035978,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21159,HJK fi,Betis,https://fbref.com/en/matches/9ac86ddd/HJK-Helsinki-Real-Betis-September-8-2022-Europa-League
+UEL_2035978,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HJK Helsinki,Real Betis,HT et score concordants
+UEL_2035978,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946758,HJK helsinki,Real Betis,Group Stage - 1
+UEL_2035978,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278082,HJK Helsinki,Real Betis,2022-09-08T16:45:00Z
+UEL_2035979,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21178,Betis,Ludogorets bg,https://fbref.com/en/matches/fe974f88/Real-Betis-Ludogorets-Razgrad-September-15-2022-Europa-League
+UEL_2035979,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Betis,Ludogorets Razgrad,HT et score concordants
+UEL_2035979,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946781,Real Betis,Ludogorets,Group Stage - 2
+UEL_2035979,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278084,Real Betis,Ludogorets Razgrad,2022-09-15T19:00:00Z
+UEL_2035980,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21182,Roma,HJK fi,https://fbref.com/en/matches/7bbcfc08/Roma-HJK-Helsinki-September-15-2022-Europa-League
+UEL_2035980,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Roma,HJK Helsinki,HT et score concordants
+UEL_2035980,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946782,AS Roma,HJK helsinki,Group Stage - 2
+UEL_2035980,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278083,AS Roma,HJK Helsinki,2022-09-15T19:00:00Z
+UEL_2035982,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21191,HJK fi,Ludogorets bg,https://fbref.com/en/matches/72182e54/HJK-Helsinki-Ludogorets-Razgrad-October-6-2022-Europa-League
+UEL_2035982,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HJK Helsinki,Ludogorets Razgrad,HT et score concordants
+UEL_2035982,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946786,HJK helsinki,Ludogorets,Group Stage - 3
+UEL_2035982,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278085,HJK Helsinki,Ludogorets Razgrad,2022-10-06T16:45:00Z
+UEL_2035981,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21198,Roma,Betis,https://fbref.com/en/matches/2e126502/Roma-Real-Betis-October-6-2022-Europa-League
+UEL_2035981,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Roma,Real Betis,HT et score concordants
+UEL_2035981,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946796,AS Roma,Real Betis,Group Stage - 3
+UEL_2035981,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278086,AS Roma,Real Betis,2022-10-06T19:00:00Z
+UEL_2035983,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21201,Betis,Roma,https://fbref.com/en/matches/913355c7/Real-Betis-Roma-October-13-2022-Europa-League
+UEL_2035983,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Betis,Roma,HT et score concordants
+UEL_2035983,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946804,Real Betis,AS Roma,Group Stage - 4
+UEL_2035983,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278087,Real Betis,AS Roma,2022-10-13T16:45:00Z
+UEL_2035984,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21215,Ludogorets bg,HJK fi,https://fbref.com/en/matches/0d17938c/Ludogorets-Razgrad-HJK-Helsinki-October-13-2022-Europa-League
+UEL_2035984,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ludogorets Razgrad,HJK Helsinki,HT et score concordants
+UEL_2035984,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946810,Ludogorets,HJK helsinki,Group Stage - 4
+UEL_2035984,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278088,Ludogorets Razgrad,HJK Helsinki,2022-10-13T19:00:00Z
+UEL_2035986,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21224,Ludogorets bg,Betis,https://fbref.com/en/matches/58c8819c/Ludogorets-Razgrad-Real-Betis-October-27-2022-Europa-League
+UEL_2035986,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ludogorets Razgrad,Real Betis,HT et score concordants
+UEL_2035986,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946822,Ludogorets,Real Betis,Group Stage - 5
+UEL_2035986,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278089,Ludogorets Razgrad,Real Betis,2022-10-27T16:45:00Z
+UEL_2035985,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21232,HJK fi,Roma,https://fbref.com/en/matches/a5d377bb/HJK-Helsinki-Roma-October-27-2022-Europa-League
+UEL_2035985,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HJK Helsinki,Roma,HT et score concordants
+UEL_2035985,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946827,HJK helsinki,AS Roma,Group Stage - 5
+UEL_2035985,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278090,HJK Helsinki,AS Roma,2022-10-27T19:00:00Z
+UEL_2035987,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21246,Roma,Ludogorets bg,https://fbref.com/en/matches/a8a65952/Roma-Ludogorets-Razgrad-November-3-2022-Europa-League
+UEL_2035987,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Roma,Ludogorets Razgrad,HT et score concordants
+UEL_2035987,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946846,AS Roma,Ludogorets,Group Stage - 6
+UEL_2035987,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278091,AS Roma,Ludogorets Razgrad,2022-11-03T20:00:00Z
+UEL_2035988,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21242,Betis,HJK fi,https://fbref.com/en/matches/f7b5cc09/Real-Betis-HJK-Helsinki-November-3-2022-Europa-League
+UEL_2035988,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Betis,HJK Helsinki,HT et score concordants
+UEL_2035988,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946845,Real Betis,HJK helsinki,Group Stage - 6
+UEL_2035988,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278092,Real Betis,HJK Helsinki,2022-11-03T20:00:00Z
+UEL_2035989,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21153,Malmö se,Braga pt,https://fbref.com/en/matches/00efb0a2/Malmo-Braga-September-8-2022-Europa-League
+UEL_2035989,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Malmö FF,Braga,HT et score concordants
+UEL_2035989,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946759,Malmo FF,SC Braga,Group Stage - 1
+UEL_2035989,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278093,Malmo FF,Sporting Braga,2022-09-08T16:45:00Z
+UEL_2035990,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21155,Union Berlin,Union SG be,https://fbref.com/en/matches/221a0613/Union-Berlin-Union-SG-September-8-2022-Europa-League
+UEL_2035990,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Union Berlin,Union Saint-Gilloise,HT et score concordants
+UEL_2035990,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946760,Union Berlin,Union St. Gilloise,Group Stage - 1
+UEL_2035990,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278094,Union Berlin,Saint Gilloise,2022-09-08T16:45:00Z
+UEL_2035991,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21183,Union SG be,Malmö se,https://fbref.com/en/matches/10dcba1f/Union-SG-Malmo-September-15-2022-Europa-League
+UEL_2035991,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Union Saint-Gilloise,Malmö FF,HT et score concordants
+UEL_2035991,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946783,Union St. Gilloise,Malmo FF,Group Stage - 2
+UEL_2035991,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278096,Saint Gilloise,Malmo FF,2022-09-15T19:00:00Z
+UEL_2035992,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21176,Braga pt,Union Berlin,https://fbref.com/en/matches/6eee5981/Braga-Union-Berlin-September-15-2022-Europa-League
+UEL_2035992,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Braga,Union Berlin,HT et score concordants
+UEL_2035992,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946784,SC Braga,Union Berlin,Group Stage - 2
+UEL_2035992,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278095,Sporting Braga,Union Berlin,2022-09-15T19:00:00Z
+UEL_2035994,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21185,Malmö se,Union Berlin,https://fbref.com/en/matches/941f1dd4/Malmo-Union-Berlin-October-6-2022-Europa-League
+UEL_2035994,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Malmö FF,Union Berlin,HT et score concordants
+UEL_2035994,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946787,Malmo FF,Union Berlin,Group Stage - 3
+UEL_2035994,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278097,Malmo FF,Union Berlin,2022-10-06T16:45:00Z
+UEL_2035993,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21194,Braga pt,Union SG be,https://fbref.com/en/matches/d3b15c1c/Braga-Union-SG-October-6-2022-Europa-League
+UEL_2035993,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Braga,Union Saint-Gilloise,HT et score concordants
+UEL_2035993,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946797,SC Braga,Union St. Gilloise,Group Stage - 3
+UEL_2035993,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278098,Sporting Braga,Saint Gilloise,2022-10-06T19:00:00Z
+UEL_2035995,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21206,Union SG be,Braga pt,https://fbref.com/en/matches/043bb0c9/Union-SG-Braga-October-13-2022-Europa-League
+UEL_2035995,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Union Saint-Gilloise,Braga,HT et score concordants
+UEL_2035995,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946805,Union St. Gilloise,SC Braga,Group Stage - 4
+UEL_2035995,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278099,Saint Gilloise,Sporting Braga,2022-10-13T16:45:00Z
+UEL_2035996,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21214,Union Berlin,Malmö se,https://fbref.com/en/matches/58f28919/Union-Berlin-Malmo-October-13-2022-Europa-League
+UEL_2035996,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Union Berlin,Malmö FF,HT et score concordants
+UEL_2035996,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946811,Union Berlin,Malmo FF,Group Stage - 4
+UEL_2035996,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278100,Union Berlin,Malmo FF,2022-10-13T19:00:00Z
+UEL_2035997,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21218,Malmö se,Union SG be,https://fbref.com/en/matches/c73c23ab/Malmo-Union-SG-October-27-2022-Europa-League
+UEL_2035997,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Malmö FF,Union Saint-Gilloise,HT et score concordants
+UEL_2035997,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946823,Malmo FF,Union St. Gilloise,Group Stage - 5
+UEL_2035997,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278101,Malmo FF,Saint Gilloise,2022-10-27T16:45:00Z
+UEL_2035998,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21220,Union Berlin,Braga pt,https://fbref.com/en/matches/8f2cd541/Union-Berlin-Braga-October-27-2022-Europa-League
+UEL_2035998,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Union Berlin,Braga,HT et score concordants
+UEL_2035998,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946824,Union Berlin,SC Braga,Group Stage - 5
+UEL_2035998,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278102,Union Berlin,Sporting Braga,2022-10-27T16:45:00Z
+UEL_2035999,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21247,Union SG be,Union Berlin,https://fbref.com/en/matches/e303b57b/Union-SG-Union-Berlin-November-3-2022-Europa-League
+UEL_2035999,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Union Saint-Gilloise,Union Berlin,HT et score concordants
+UEL_2035999,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946847,Union St. Gilloise,Union Berlin,Group Stage - 6
+UEL_2035999,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278104,Saint Gilloise,Union Berlin,2022-11-03T20:00:00Z
+UEL_2036000,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21240,Braga pt,Malmö se,https://fbref.com/en/matches/abc37057/Braga-Malmo-November-3-2022-Europa-League
+UEL_2036000,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Braga,Malmö FF,HT et score concordants
+UEL_2036000,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946848,SC Braga,Malmo FF,Group Stage - 6
+UEL_2036000,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278103,Sporting Braga,Malmo FF,2022-11-03T20:00:00Z
+UEL_2035941,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21161,Manchester Utd,Real Sociedad,https://fbref.com/en/matches/edf0e464/Manchester-United-Real-Sociedad-September-8-2022-Europa-League
+UEL_2035941,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester United,Real Sociedad,HT et score concordants
+UEL_2035941,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946761,Manchester United,Real Sociedad,Group Stage - 1
+UEL_2035941,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278105,Manchester United,Real Sociedad,2022-09-08T19:00:00Z
+UEL_2035942,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21168,AC Omonia cy,Sheriff Tiraspol md,https://fbref.com/en/matches/f2d15d64/AC-Omonia-Sheriff-Tiraspol-September-8-2022-Europa-League
+UEL_2035942,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Omonia,Sheriff Tiraspol,HT et score concordants
+UEL_2035942,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946762,Omonia Nicosia,Sheriff Tiraspol,Group Stage - 1
+UEL_2035942,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278106,Omonia Nicosia FC,Sheriff Tiraspol,2022-09-08T19:00:00Z
+UEL_2035943,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21174,Sheriff Tiraspol md,Manchester Utd,https://fbref.com/en/matches/8812c2ac/Sheriff-Tiraspol-Manchester-United-September-15-2022-Europa-League
+UEL_2035943,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sheriff Tiraspol,Manchester United,HT et score concordants
+UEL_2035943,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946770,Sheriff Tiraspol,Manchester United,Group Stage - 2
+UEL_2035943,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278108,Sheriff Tiraspol,Manchester United,2022-09-15T16:45:00Z
+UEL_2035944,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21172,Real Sociedad,AC Omonia cy,https://fbref.com/en/matches/00ab5d89/Real-Sociedad-AC-Omonia-September-15-2022-Europa-League
+UEL_2035944,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Sociedad,Omonia,HT et score concordants
+UEL_2035944,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946769,Real Sociedad,Omonia Nicosia,Group Stage - 2
+UEL_2035944,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278107,Real Sociedad,Omonia Nicosia FC,2022-09-15T16:45:00Z
+UEL_2035945,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21192,Sheriff Tiraspol md,Real Sociedad,https://fbref.com/en/matches/90f57a4a/Sheriff-Tiraspol-Real-Sociedad-October-6-2022-Europa-League
+UEL_2035945,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sheriff Tiraspol,Real Sociedad,HT et score concordants
+UEL_2035945,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946788,Sheriff Tiraspol,Real Sociedad,Group Stage - 3
+UEL_2035945,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278110,Sheriff Tiraspol,Real Sociedad,2022-10-06T16:45:00Z
+UEL_2035946,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21190,AC Omonia cy,Manchester Utd,https://fbref.com/en/matches/7f6eec90/AC-Omonia-Manchester-United-October-6-2022-Europa-League
+UEL_2035946,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Omonia,Manchester United,HT et score concordants
+UEL_2035946,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946789,Omonia Nicosia,Manchester United,Group Stage - 3
+UEL_2035946,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278109,Omonia Nicosia FC,Manchester United,2022-10-06T16:45:00Z
+UEL_2035947,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21208,Manchester Utd,AC Omonia cy,https://fbref.com/en/matches/d9273781/Manchester-United-AC-Omonia-October-13-2022-Europa-League
+UEL_2035947,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester United,Omonia,HT et score concordants
+UEL_2035947,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946812,Manchester United,Omonia Nicosia,Group Stage - 4
+UEL_2035947,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278111,Manchester United,Omonia Nicosia FC,2022-10-13T19:00:00Z
+UEL_2035948,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21213,Real Sociedad,Sheriff Tiraspol md,https://fbref.com/en/matches/01bd8376/Real-Sociedad-Sheriff-Tiraspol-October-13-2022-Europa-League
+UEL_2035948,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Sociedad,Sheriff Tiraspol,HT et score concordants
+UEL_2035948,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946813,Real Sociedad,Sheriff Tiraspol,Group Stage - 4
+UEL_2035948,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278112,Real Sociedad,Sheriff Tiraspol,2022-10-13T19:00:00Z
+UEL_2035949,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21225,Manchester Utd,Sheriff Tiraspol md,https://fbref.com/en/matches/bf2f426b/Manchester-United-Sheriff-Tiraspol-October-27-2022-Europa-League
+UEL_2035949,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester United,Sheriff Tiraspol,HT et score concordants
+UEL_2035949,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946825,Manchester United,Sheriff Tiraspol,Group Stage - 5
+UEL_2035949,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278113,Manchester United,Sheriff Tiraspol,2022-10-27T19:00:00Z
+UEL_2035950,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21231,AC Omonia cy,Real Sociedad,https://fbref.com/en/matches/7ee1f398/AC-Omonia-Real-Sociedad-October-27-2022-Europa-League
+UEL_2035950,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Omonia,Real Sociedad,HT et score concordants
+UEL_2035950,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946826,Omonia Nicosia,Real Sociedad,Group Stage - 5
+UEL_2035950,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278114,Omonia Nicosia FC,Real Sociedad,2022-10-27T19:00:00Z
+UEL_2035951,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21236,Real Sociedad,Manchester Utd,https://fbref.com/en/matches/5c6990ab/Real-Sociedad-Manchester-United-November-3-2022-Europa-League
+UEL_2035951,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Sociedad,Manchester United,HT et score concordants
+UEL_2035951,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946833,Real Sociedad,Manchester United,Group Stage - 6
+UEL_2035951,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278115,Real Sociedad,Manchester United,2022-11-03T17:45:00Z
+UEL_2035952,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21238,Sheriff Tiraspol md,AC Omonia cy,https://fbref.com/en/matches/335e9a66/Sheriff-Tiraspol-AC-Omonia-November-3-2022-Europa-League
+UEL_2035952,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sheriff Tiraspol,Omonia,HT et score concordants
+UEL_2035952,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946834,Sheriff Tiraspol,Omonia Nicosia,Group Stage - 6
+UEL_2035952,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278116,Sheriff Tiraspol,Omonia Nicosia FC,2022-11-03T17:45:00Z
+UEL_2035929,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21164,Lazio,Feyenoord nl,https://fbref.com/en/matches/d5eadc89/Lazio-Feyenoord-September-8-2022-Europa-League
+UEL_2035929,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lazio,Feyenoord,HT et score concordants
+UEL_2035929,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946763,Lazio,Feyenoord,Group Stage - 1
+UEL_2035929,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278117,Lazio,Feyenoord,2022-09-08T19:00:00Z
+UEL_2035930,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21167,Sturm Graz at,Midtjylland dk,https://fbref.com/en/matches/053e8256/Sturm-Graz-Midtjylland-September-8-2022-Europa-League
+UEL_2035930,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sturm Graz,Midtjylland,HT et score concordants
+UEL_2035930,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946764,Sturm Graz,FC Midtjylland,Group Stage - 1
+UEL_2035930,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278118,Sturm Graz,Midtjylland,2022-09-08T19:00:00Z
+UEL_2035931,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21170,Midtjylland dk,Lazio,https://fbref.com/en/matches/278f3d8d/Midtjylland-Lazio-September-15-2022-Europa-League
+UEL_2035931,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Midtjylland,Lazio,HT et score concordants
+UEL_2035931,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946771,FC Midtjylland,Lazio,Group Stage - 2
+UEL_2035931,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278120,Midtjylland,Lazio,2022-09-15T16:45:00Z
+UEL_2035932,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21169,Feyenoord nl,Sturm Graz at,https://fbref.com/en/matches/dd75d8b1/Feyenoord-Sturm-Graz-September-15-2022-Europa-League
+UEL_2035932,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Sturm Graz,HT et score concordants
+UEL_2035932,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946772,Feyenoord,Sturm Graz,Group Stage - 2
+UEL_2035932,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278119,Feyenoord,Sturm Graz,2022-09-15T16:45:00Z
+UEL_2035933,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21188,Sturm Graz at,Lazio,https://fbref.com/en/matches/e6bf4e1d/Sturm-Graz-Lazio-October-6-2022-Europa-League
+UEL_2035933,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sturm Graz,Lazio,HT et score concordants
+UEL_2035933,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946790,Sturm Graz,Lazio,Group Stage - 3
+UEL_2035933,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278121,Sturm Graz,Lazio,2022-10-06T16:45:00Z
+UEL_2035934,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21196,Midtjylland dk,Feyenoord nl,https://fbref.com/en/matches/557fe576/Midtjylland-Feyenoord-October-6-2022-Europa-League
+UEL_2035934,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Midtjylland,Feyenoord,HT et score concordants
+UEL_2035934,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946798,FC Midtjylland,Feyenoord,Group Stage - 3
+UEL_2035934,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278122,Midtjylland,Feyenoord,2022-10-06T19:00:00Z
+UEL_2035935,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21204,Feyenoord nl,Midtjylland dk,https://fbref.com/en/matches/a10b85a8/Feyenoord-Midtjylland-October-13-2022-Europa-League
+UEL_2035935,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Midtjylland,HT et score concordants
+UEL_2035935,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946806,Feyenoord,FC Midtjylland,Group Stage - 4
+UEL_2035935,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278123,Feyenoord,Midtjylland,2022-10-13T16:45:00Z
+UEL_2035936,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21211,Lazio,Sturm Graz at,https://fbref.com/en/matches/f561e590/Lazio-Sturm-Graz-October-13-2022-Europa-League
+UEL_2035936,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lazio,Sturm Graz,HT et score concordants
+UEL_2035936,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946814,Lazio,Sturm Graz,Group Stage - 4
+UEL_2035936,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278124,Lazio,Sturm Graz,2022-10-13T19:00:00Z
+UEL_2035938,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21217,Lazio,Midtjylland dk,https://fbref.com/en/matches/5a9a0fd0/Lazio-Midtjylland-October-27-2022-Europa-League
+UEL_2035938,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lazio,Midtjylland,HT et score concordants
+UEL_2035938,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946819,Lazio,FC Midtjylland,Group Stage - 5
+UEL_2035938,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278125,Lazio,Midtjylland,2022-10-27T16:45:00Z
+UEL_2035937,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21230,Sturm Graz at,Feyenoord nl,https://fbref.com/en/matches/5a81b2ff/Sturm-Graz-Feyenoord-October-27-2022-Europa-League
+UEL_2035937,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sturm Graz,Feyenoord,HT et score concordants
+UEL_2035937,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946828,Sturm Graz,Feyenoord,Group Stage - 5
+UEL_2035937,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278126,Sturm Graz,Feyenoord,2022-10-27T19:00:00Z
+UEL_2035939,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21234,Midtjylland dk,Sturm Graz at,https://fbref.com/en/matches/2733baba/Midtjylland-Sturm-Graz-November-3-2022-Europa-League
+UEL_2035939,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Midtjylland,Sturm Graz,HT et score concordants
+UEL_2035939,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946835,FC Midtjylland,Sturm Graz,Group Stage - 6
+UEL_2035939,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278128,Midtjylland,Sturm Graz,2022-11-03T17:45:00Z
+UEL_2035940,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21233,Feyenoord nl,Lazio,https://fbref.com/en/matches/8023dd35/Feyenoord-Lazio-November-3-2022-Europa-League
+UEL_2035940,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Lazio,HT et score concordants
+UEL_2035940,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946836,Feyenoord,Lazio,Group Stage - 6
+UEL_2035940,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278127,Feyenoord,Lazio,2022-11-03T17:45:00Z
+UEL_2036001,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21165,Nantes,Olympiacos gr,https://fbref.com/en/matches/f9f4c3d3/Nantes-Olympiacos-September-8-2022-Europa-League
+UEL_2036001,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Nantes,Olympiacos,HT et score concordants
+UEL_2036001,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946766,Nantes,Olympiakos Piraeus,Group Stage - 1
+UEL_2036001,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278130,Nantes,Olympiakos Piraeus,2022-09-08T19:00:00Z
+UEL_2036002,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21163,Freiburg,Qarabağ Ağdam az,https://fbref.com/en/matches/8de4e976/Freiburg-Qarabag-Agdam-September-8-2022-Europa-League
+UEL_2036002,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SC Freiburg,Qarabağ Ağdam,HT et score concordants
+UEL_2036002,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946765,SC Freiburg,Qarabag,Group Stage - 1
+UEL_2036002,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278129,SC Freiburg,Qarabag,2022-09-08T19:00:00Z
+UEL_2036003,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21173,Olympiacos gr,Freiburg,https://fbref.com/en/matches/4a1aa454/Olympiacos-Freiburg-September-15-2022-Europa-League
+UEL_2036003,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympiacos,SC Freiburg,HT et score concordants
+UEL_2036003,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946773,Olympiakos Piraeus,SC Freiburg,Group Stage - 2
+UEL_2036003,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278131,Olympiakos Piraeus,SC Freiburg,2022-09-15T16:45:00Z
+UEL_2036004,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21177,Qarabağ Ağdam az,Nantes,https://fbref.com/en/matches/f1393237/Qarabag-Agdam-Nantes-September-15-2022-Europa-League
+UEL_2036004,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Nantes,HT et score concordants
+UEL_2036004,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946774,Qarabag,Nantes,Group Stage - 2
+UEL_2036004,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278132,Qarabag,Nantes,2022-09-15T16:45:00Z
+UEL_2036005,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21200,Olympiacos gr,Qarabağ Ağdam az,https://fbref.com/en/matches/b6d398c4/Olympiacos-Qarabag-Agdam-October-6-2022-Europa-League
+UEL_2036005,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympiacos,Qarabağ Ağdam,HT et score concordants
+UEL_2036005,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946800,Olympiakos Piraeus,Qarabag,Group Stage - 3
+UEL_2036005,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278134,Olympiakos Piraeus,Qarabag,2022-10-06T19:00:00Z
+UEL_2036006,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21195,Freiburg,Nantes,https://fbref.com/en/matches/514639e4/Freiburg-Nantes-October-6-2022-Europa-League
+UEL_2036006,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SC Freiburg,Nantes,HT et score concordants
+UEL_2036006,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946799,SC Freiburg,Nantes,Group Stage - 3
+UEL_2036006,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278133,SC Freiburg,Nantes,2022-10-06T19:00:00Z
+UEL_2036007,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21205,Nantes,Freiburg,https://fbref.com/en/matches/32f3d8a1/Nantes-Freiburg-October-13-2022-Europa-League
+UEL_2036007,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Nantes,SC Freiburg,HT et score concordants
+UEL_2036007,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946807,Nantes,SC Freiburg,Group Stage - 4
+UEL_2036007,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278135,Nantes,SC Freiburg,2022-10-13T16:45:00Z
+UEL_2036008,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21209,Qarabağ Ağdam az,Olympiacos gr,https://fbref.com/en/matches/7eb8246b/Qarabag-Agdam-Olympiacos-October-13-2022-Europa-League
+UEL_2036008,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Olympiacos,HT et score concordants
+UEL_2036008,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946808,Qarabag,Olympiakos Piraeus,Group Stage - 4
+UEL_2036008,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278136,Qarabag,Olympiakos Piraeus,2022-10-13T16:45:00Z
+UEL_2036009,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21227,Freiburg,Olympiacos gr,https://fbref.com/en/matches/3fb66fd6/Freiburg-Olympiacos-October-27-2022-Europa-League
+UEL_2036009,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SC Freiburg,Olympiacos,HT et score concordants
+UEL_2036009,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946829,SC Freiburg,Olympiakos Piraeus,Group Stage - 5
+UEL_2036009,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278137,SC Freiburg,Olympiakos Piraeus,2022-10-27T19:00:00Z
+UEL_2036010,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21228,Nantes,Qarabağ Ağdam az,https://fbref.com/en/matches/b369c52b/Nantes-Qarabag-Agdam-October-27-2022-Europa-League
+UEL_2036010,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Nantes,Qarabağ Ağdam,HT et score concordants
+UEL_2036010,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946830,Nantes,Qarabag,Group Stage - 5
+UEL_2036010,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278138,Nantes,Qarabag,2022-10-27T19:00:00Z
+UEL_2036011,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21248,Qarabağ Ağdam az,Freiburg,https://fbref.com/en/matches/6000f907/Qarabag-Agdam-Freiburg-November-3-2022-Europa-League
+UEL_2036011,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,SC Freiburg,HT et score concordants
+UEL_2036011,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946838,Qarabag,SC Freiburg,Group Stage - 6
+UEL_2036011,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278140,Qarabag,SC Freiburg,2022-11-03T17:45:00Z
+UEL_2036012,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21237,Olympiacos gr,Nantes,https://fbref.com/en/matches/b0d3c2f0/Olympiacos-Nantes-November-3-2022-Europa-League
+UEL_2036012,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympiacos,Nantes,HT et score concordants
+UEL_2036012,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946837,Olympiakos Piraeus,Nantes,Group Stage - 6
+UEL_2036012,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278139,Olympiakos Piraeus,Nantes,2022-11-03T17:45:00Z
+UEL_2036013,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21166,Red Star rs,Monaco,https://fbref.com/en/matches/b2e4c2df/Red-Star-Belgrade-Monaco-September-8-2022-Europa-League
+UEL_2036013,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Crvena Zvezda,Monaco,HT et score concordants
+UEL_2036013,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946767,FK Crvena Zvezda,Monaco,Group Stage - 1
+UEL_2036013,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278141,Crvena Zvezda,Monaco,2022-09-08T19:00:00Z
+UEL_2036014,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21162,Ferencváros hu,Trabzonspor tr,https://fbref.com/en/matches/96b02d50/Ferencvaros-Trabzonspor-September-8-2022-Europa-League
+UEL_2036014,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ferencváros,Trabzonspor,HT et score concordants
+UEL_2036014,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946768,Ferencvarosi TC,Trabzonspor,Group Stage - 1
+UEL_2036014,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278142,Ferencvarosi TC,Trabzonspor,2022-09-08T19:00:00Z
+UEL_2036015,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21175,Trabzonspor tr,Red Star rs,https://fbref.com/en/matches/2f87030c/Trabzonspor-Red-Star-Belgrade-September-15-2022-Europa-League
+UEL_2036015,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Trabzonspor,Crvena Zvezda,HT et score concordants
+UEL_2036015,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946775,Trabzonspor,FK Crvena Zvezda,Group Stage - 2
+UEL_2036015,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278144,Trabzonspor,Crvena Zvezda,2022-09-15T16:45:00Z
+UEL_2036016,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21171,Monaco,Ferencváros hu,https://fbref.com/en/matches/f151486e/Monaco-Ferencvaros-September-15-2022-Europa-League
+UEL_2036016,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Monaco,Ferencváros,HT et score concordants
+UEL_2036016,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946776,Monaco,Ferencvarosi TC,Group Stage - 2
+UEL_2036016,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278143,Monaco,Ferencvarosi TC,2022-09-15T16:45:00Z
+UEL_2036017,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21187,Red Star rs,Ferencváros hu,https://fbref.com/en/matches/e49f99aa/Red-Star-Belgrade-Ferencvaros-October-6-2022-Europa-League
+UEL_2036017,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Crvena Zvezda,Ferencváros,HT et score concordants
+UEL_2036017,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946791,FK Crvena Zvezda,Ferencvarosi TC,Group Stage - 3
+UEL_2036017,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278145,Crvena Zvezda,Ferencvarosi TC,2022-10-06T16:45:00Z
+UEL_2036018,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21186,Monaco,Trabzonspor tr,https://fbref.com/en/matches/d122c3da/Monaco-Trabzonspor-October-6-2022-Europa-League
+UEL_2036018,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Monaco,Trabzonspor,HT et score concordants
+UEL_2036018,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946792,Monaco,Trabzonspor,Group Stage - 3
+UEL_2036018,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278146,Monaco,Trabzonspor,2022-10-06T16:45:00Z
+UEL_2036019,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21216,Trabzonspor tr,Monaco,https://fbref.com/en/matches/9a894cc4/Trabzonspor-Monaco-October-13-2022-Europa-League
+UEL_2036019,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Trabzonspor,Monaco,HT et score concordants
+UEL_2036019,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946815,Trabzonspor,Monaco,Group Stage - 4
+UEL_2036019,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278148,Trabzonspor,Monaco,2022-10-13T19:00:00Z
+UEL_2036020,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21210,Ferencváros hu,Red Star rs,https://fbref.com/en/matches/bf59a132/Ferencvaros-Red-Star-Belgrade-October-13-2022-Europa-League
+UEL_2036020,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ferencváros,Crvena Zvezda,HT et score concordants
+UEL_2036020,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946816,Ferencvarosi TC,FK Crvena Zvezda,Group Stage - 4
+UEL_2036020,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278147,Ferencvarosi TC,Crvena Zvezda,2022-10-13T19:00:00Z
+UEL_2036021,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21229,Red Star rs,Trabzonspor tr,https://fbref.com/en/matches/1e78cbb8/Red-Star-Belgrade-Trabzonspor-October-27-2022-Europa-League
+UEL_2036021,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Crvena Zvezda,Trabzonspor,HT et score concordants
+UEL_2036021,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946831,FK Crvena Zvezda,Trabzonspor,Group Stage - 5
+UEL_2036021,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278149,Crvena Zvezda,Trabzonspor,2022-10-27T19:00:00Z
+UEL_2036022,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21226,Ferencváros hu,Monaco,https://fbref.com/en/matches/a86d3d3c/Ferencvaros-Monaco-October-27-2022-Europa-League
+UEL_2036022,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ferencváros,Monaco,HT et score concordants
+UEL_2036022,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946832,Ferencvarosi TC,Monaco,Group Stage - 5
+UEL_2036022,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278150,Ferencvarosi TC,Monaco,2022-10-27T19:00:00Z
+UEL_2036023,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21241,Trabzonspor tr,Ferencváros hu,https://fbref.com/en/matches/b932d9e0/Trabzonspor-Ferencvaros-November-3-2022-Europa-League
+UEL_2036023,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Trabzonspor,Ferencváros,HT et score concordants
+UEL_2036023,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946839,Trabzonspor,Ferencvarosi TC,Group Stage - 6
+UEL_2036023,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278152,Trabzonspor,Ferencvarosi TC,2022-11-03T17:45:00Z
+UEL_2036024,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21235,Monaco,Red Star rs,https://fbref.com/en/matches/9776c6a2/Monaco-Red-Star-Belgrade-November-3-2022-Europa-League
+UEL_2036024,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Monaco,Crvena Zvezda,HT et score concordants
+UEL_2036024,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,946840,Monaco,FK Crvena Zvezda,Group Stage - 6
+UEL_2036024,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2278151,Monaco,Crvena Zvezda,2022-11-03T17:45:00Z
+UEL_2036598,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21250,Barcelona,Manchester Utd,https://fbref.com/en/matches/96fc7983/Barcelona-Manchester-United-February-16-2023-Europa-League
+UEL_2036598,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Barcelona,Manchester United,HT et score concordants
+UEL_2036598,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971761,Barcelona,Manchester United,Knockout Round Play-offs
+UEL_2036598,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310341,FC Barcelona,Manchester United,2023-02-16T17:45:00Z
+UEL_2036610,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21261,Manchester Utd,Barcelona,https://fbref.com/en/matches/a096cedf/Manchester-United-Barcelona-February-23-2023-Europa-League
+UEL_2036610,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971762,Manchester United,Barcelona,Knockout Round Play-offs
+UEL_2036610,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310400,Manchester United,FC Barcelona,2023-02-23T20:00:00Z
+UEL_2036602,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21254,Juventus,Nantes,https://fbref.com/en/matches/11b532e8/Juventus-Nantes-February-16-2023-Europa-League
+UEL_2036602,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Juventus,Nantes,HT et score concordants
+UEL_2036602,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971769,Juventus,Nantes,Knockout Round Play-offs
+UEL_2036602,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310336,Juventus,Nantes,2023-02-16T20:00:00Z
+UEL_2036606,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21259,Nantes,Juventus,https://fbref.com/en/matches/d4192ebc/Nantes-Juventus-February-23-2023-Europa-League
+UEL_2036606,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971770,Nantes,Juventus,Knockout Round Play-offs
+UEL_2036606,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310396,Nantes,Juventus,2023-02-23T17:45:00Z
+UEL_2036603,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21253,Sporting CP pt,Midtjylland dk,https://fbref.com/en/matches/6abb67e1/Sporting-CP-Midtjylland-February-16-2023-Europa-League
+UEL_2036603,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,Midtjylland,HT et score concordants
+UEL_2036603,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971771,Sporting CP,FC Midtjylland,Knockout Round Play-offs
+UEL_2036603,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310342,Sporting CP,Midtjylland,2023-02-16T20:00:00Z
+UEL_2036607,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21257,Midtjylland dk,Sporting CP pt,https://fbref.com/en/matches/4a8b6462/Midtjylland-Sporting-CP-February-23-2023-Europa-League
+UEL_2036607,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971772,FC Midtjylland,Sporting CP,Knockout Round Play-offs
+UEL_2036607,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310397,Midtjylland,Sporting CP,2023-02-23T17:45:00Z
+UEL_2036599,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21252,Shakhtar ua,Rennes,https://fbref.com/en/matches/297774ea/Shakhtar-Donetsk-Rennes-February-16-2023-Europa-League
+UEL_2036599,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shakhtar Donetsk,Stade Rennais,HT et score concordants
+UEL_2036599,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971763,Shakhtar Donetsk,Rennes,Knockout Round Play-offs
+UEL_2036599,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310343,FC Shakhtar Donetsk,Rennes,2023-02-16T17:45:00Z
+UEL_2036611,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21262,Rennes,Shakhtar ua,https://fbref.com/en/matches/47feaf03/Rennes-Shakhtar-Donetsk-February-23-2023-Europa-League
+UEL_2036611,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310401,Rennes,FC Shakhtar Donetsk,2023-02-23T20:00:00Z
+UEL_2036600,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21249,Ajax nl,Union Berlin,https://fbref.com/en/matches/61adf829/Ajax-Union-Berlin-February-16-2023-Europa-League
+UEL_2036600,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ajax,Union Berlin,HT et score concordants
+UEL_2036600,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971765,Ajax,Union Berlin,Knockout Round Play-offs
+UEL_2036600,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310339,AFC Ajax,Union Berlin,2023-02-16T17:45:00Z
+UEL_2036612,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21264,Union Berlin,Ajax nl,https://fbref.com/en/matches/db4c2e9d/Union-Berlin-Ajax-February-23-2023-Europa-League
+UEL_2036612,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971766,Union Berlin,Ajax,Knockout Round Play-offs
+UEL_2036612,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310402,Union Berlin,AFC Ajax,2023-02-23T20:00:00Z
+UEL_2036604,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21255,Leverkusen,Monaco,https://fbref.com/en/matches/1dfa7eaa/Bayer-Leverkusen-Monaco-February-16-2023-Europa-League
+UEL_2036604,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Monaco,HT et score concordants
+UEL_2036604,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971773,Bayer Leverkusen,Monaco,Knockout Round Play-offs
+UEL_2036604,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310338,Bayer Leverkusen,Monaco,2023-02-16T20:00:00Z
+UEL_2036608,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21258,Monaco,Leverkusen,https://fbref.com/en/matches/6424f62f/Monaco-Bayer-Leverkusen-February-23-2023-Europa-League
+UEL_2036608,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310398,Monaco,Bayer Leverkusen,2023-02-23T17:45:00Z
+UEL_2036605,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21256,Sevilla,PSV Eindhoven nl,https://fbref.com/en/matches/5e724386/Sevilla-PSV-Eindhoven-February-16-2023-Europa-League
+UEL_2036605,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,PSV Eindhoven,HT et score concordants
+UEL_2036605,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971775,Sevilla,PSV Eindhoven,Knockout Round Play-offs
+UEL_2036605,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310337,Sevilla,PSV Eindhoven,2023-02-16T20:00:00Z
+UEL_2036609,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21260,PSV Eindhoven nl,Sevilla,https://fbref.com/en/matches/a4cd0f99/PSV-Eindhoven-Sevilla-February-23-2023-Europa-League
+UEL_2036609,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971776,PSV Eindhoven,Sevilla,Knockout Round Play-offs
+UEL_2036609,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310399,PSV Eindhoven,Sevilla,2023-02-23T17:45:00Z
+UEL_2036601,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21251,RB Salzburg at,Roma,https://fbref.com/en/matches/9c97dcc0/Red-Bull-Salzburg-Roma-February-16-2023-Europa-League
+UEL_2036601,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Red Bull Salzburg,Roma,HT et score concordants
+UEL_2036601,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971767,Red Bull Salzburg,AS Roma,Knockout Round Play-offs
+UEL_2036601,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310340,Red Bull Salzburg,AS Roma,2023-02-16T17:45:00Z
+UEL_2036613,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21263,Roma,RB Salzburg at,https://fbref.com/en/matches/479025c9/Roma-Red-Bull-Salzburg-February-23-2023-Europa-League
+UEL_2036613,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,971768,AS Roma,Red Bull Salzburg,Knockout Round Play-offs
+UEL_2036613,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2310403,AS Roma,Red Bull Salzburg,2023-02-23T20:00:00Z
+UEL_2037606,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21276,Union Berlin,Union SG be,https://fbref.com/en/matches/8cf47b5e/Union-Berlin-Union-SG-March-9-2023-Europa-League
+UEL_2037606,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Union Berlin,Union Saint-Gilloise,HT et score concordants
+UEL_2037606,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010822,Union Berlin,Union St. Gilloise,Round of 16
+UEL_2037606,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354955,Union Berlin,Saint Gilloise,2023-03-09T17:45:00Z
+UEL_2037614,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21288,Union SG be,Union Berlin,https://fbref.com/en/matches/1aeb6caf/Union-SG-Union-Berlin-March-16-2023-Europa-League
+UEL_2037614,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Union Saint-Gilloise,Union Berlin,HT et score concordants
+UEL_2037614,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010823,Union St. Gilloise,Union Berlin,Round of 16
+UEL_2037614,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354944,Saint Gilloise,Union Berlin,2023-03-16T20:00:00Z
+UEL_2037607,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21279,Sevilla,Fenerbahçe tr,https://fbref.com/en/matches/32b1570a/Sevilla-Fenerbahce-March-9-2023-Europa-League
+UEL_2037607,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Fenerbahçe,HT et score concordants
+UEL_2037607,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010832,Sevilla,Fenerbahce,Round of 16
+UEL_2037607,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354950,Sevilla,Fenerbahce,2023-03-09T20:00:00Z
+UEL_2037615,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21285,Fenerbahçe tr,Sevilla,https://fbref.com/en/matches/2b8032a8/Fenerbahce-Sevilla-March-16-2023-Europa-League
+UEL_2037615,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fenerbahçe,Sevilla,HT et score concordants
+UEL_2037615,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010833,Fenerbahce,Sevilla,Round of 16
+UEL_2037615,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354947,Fenerbahce,Sevilla,2023-03-16T17:45:00Z
+UEL_2037608,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21278,Juventus,Freiburg,https://fbref.com/en/matches/a99b5410/Juventus-Freiburg-March-9-2023-Europa-League
+UEL_2037608,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Juventus,SC Freiburg,HT et score concordants
+UEL_2037608,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010830,Juventus,SC Freiburg,Round of 16
+UEL_2037608,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354956,Juventus,SC Freiburg,2023-03-09T20:00:00Z
+UEL_2037616,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21283,Freiburg,Juventus,https://fbref.com/en/matches/39d16658/Freiburg-Juventus-March-16-2023-Europa-League
+UEL_2037616,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SC Freiburg,Juventus,HT et score concordants
+UEL_2037616,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010831,SC Freiburg,Juventus,Round of 16
+UEL_2037616,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354946,SC Freiburg,Juventus,2023-03-16T17:45:00Z
+UEL_2037609,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21274,Leverkusen,Ferencváros hu,https://fbref.com/en/matches/8234f7ec/Bayer-Leverkusen-Ferencvaros-March-9-2023-Europa-League
+UEL_2037609,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Ferencváros,HT et score concordants
+UEL_2037609,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010824,Bayer Leverkusen,Ferencvarosi TC,Round of 16
+UEL_2037609,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354949,Bayer Leverkusen,Ferencvarosi TC,2023-03-09T17:45:00Z
+UEL_2037617,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21286,Ferencváros hu,Leverkusen,https://fbref.com/en/matches/0dfde02c/Ferencvaros-Bayer-Leverkusen-March-16-2023-Europa-League
+UEL_2037617,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ferencváros,Bayer Leverkusen,HT et score concordants
+UEL_2037617,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010825,Ferencvarosi TC,Bayer Leverkusen,Round of 16
+UEL_2037617,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354948,Ferencvarosi TC,Bayer Leverkusen,2023-03-16T20:00:00Z
+UEL_2037610,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21273,Sporting CP pt,Arsenal,https://fbref.com/en/matches/0f67bdaa/Sporting-CP-Arsenal-March-9-2023-Europa-League
+UEL_2037610,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,Arsenal,HT et score concordants
+UEL_2037610,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010826,Sporting CP,Arsenal,Round of 16
+UEL_2037610,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354954,Sporting CP,Arsenal,2023-03-09T17:45:00Z
+UEL_2037618,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21284,Arsenal,Sporting CP pt,https://fbref.com/en/matches/e180013b/Arsenal-Sporting-CP-March-16-2023-Europa-League
+UEL_2037618,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Arsenal,Sporting CP,HT et score concordants
+UEL_2037618,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354945,Arsenal,Sporting CP,2023-03-16T20:00:00Z
+UEL_2037611,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21277,Manchester Utd,Betis,https://fbref.com/en/matches/d23b725f/Manchester-United-Real-Betis-March-9-2023-Europa-League
+UEL_2037611,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester United,Real Betis,HT et score concordants
+UEL_2037611,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010834,Manchester United,Real Betis,Round of 16
+UEL_2037611,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354953,Manchester United,Real Betis,2023-03-09T20:00:00Z
+UEL_2037619,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21281,Betis,Manchester Utd,https://fbref.com/en/matches/2f7b523a/Real-Betis-Manchester-United-March-16-2023-Europa-League
+UEL_2037619,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Betis,Manchester United,HT et score concordants
+UEL_2037619,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010835,Real Betis,Manchester United,Round of 16
+UEL_2037619,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354941,Real Betis,Manchester United,2023-03-16T17:45:00Z
+UEL_2037612,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21275,Roma,Real Sociedad,https://fbref.com/en/matches/5b886548/Roma-Real-Sociedad-March-9-2023-Europa-League
+UEL_2037612,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Roma,Real Sociedad,HT et score concordants
+UEL_2037612,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010828,AS Roma,Real Sociedad,Round of 16
+UEL_2037612,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354952,AS Roma,Real Sociedad,2023-03-09T17:45:00Z
+UEL_2037620,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21287,Real Sociedad,Roma,https://fbref.com/en/matches/05c0021b/Real-Sociedad-Roma-March-16-2023-Europa-League
+UEL_2037620,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Real Sociedad,Roma,HT et score concordants
+UEL_2037620,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010829,Real Sociedad,AS Roma,Round of 16
+UEL_2037620,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354943,Real Sociedad,AS Roma,2023-03-16T20:00:00Z
+UEL_2037613,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21280,Shakhtar ua,Feyenoord nl,https://fbref.com/en/matches/1d014b6c/Shakhtar-Donetsk-Feyenoord-March-9-2023-Europa-League
+UEL_2037613,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shakhtar Donetsk,Feyenoord,HT et score concordants
+UEL_2037613,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010836,Shakhtar Donetsk,Feyenoord,Round of 16
+UEL_2037613,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354951,FC Shakhtar Donetsk,Feyenoord,2023-03-09T20:00:00Z
+UEL_2037621,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21282,Feyenoord nl,Shakhtar ua,https://fbref.com/en/matches/28317be2/Feyenoord-Shakhtar-Donetsk-March-16-2023-Europa-League
+UEL_2037621,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Shakhtar Donetsk,HT et score concordants
+UEL_2037621,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1010837,Feyenoord,Shakhtar Donetsk,Round of 16
+UEL_2037621,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2354942,Feyenoord,FC Shakhtar Donetsk,2023-03-16T17:45:00Z
+UEL_2037776,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21266,Manchester Utd,Sevilla,https://fbref.com/en/matches/01fa98a5/Manchester-United-Sevilla-April-13-2023-Europa-League
+UEL_2037776,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester United,Sevilla,HT et score concordants
+UEL_2037776,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1016041,Manchester United,Sevilla,Quarter-finals
+UEL_2037776,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2365736,Manchester United,Sevilla,2023-04-13T19:00:00Z
+UEL_2037780,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21271,Sevilla,Manchester Utd,https://fbref.com/en/matches/d76a64a2/Sevilla-Manchester-United-April-20-2023-Europa-League
+UEL_2037780,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Manchester United,HT et score concordants
+UEL_2037780,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1016042,Sevilla,Manchester United,Quarter-finals
+UEL_2037780,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2365866,Sevilla,Manchester United,2023-04-20T19:00:00Z
+UEL_2037777,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21267,Juventus,Sporting CP pt,https://fbref.com/en/matches/32c37d07/Juventus-Sporting-CP-April-13-2023-Europa-League
+UEL_2037777,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Juventus,Sporting CP,HT et score concordants
+UEL_2037777,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1016043,Juventus,Sporting CP,Quarter-finals
+UEL_2037777,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2365735,Juventus,Sporting CP,2023-04-13T19:00:00Z
+UEL_2037781,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21269,Sporting CP pt,Juventus,https://fbref.com/en/matches/b0ced1b2/Sporting-CP-Juventus-April-20-2023-Europa-League
+UEL_2037781,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,Juventus,HT et score concordants
+UEL_2037781,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1016044,Sporting CP,Juventus,Quarter-finals
+UEL_2037781,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2365865,Sporting CP,Juventus,2023-04-20T19:00:00Z
+UEL_2037778,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21268,Leverkusen,Union SG be,https://fbref.com/en/matches/c20774ea/Bayer-Leverkusen-Union-SG-April-13-2023-Europa-League
+UEL_2037778,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Union Saint-Gilloise,HT et score concordants
+UEL_2037778,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1016045,Bayer Leverkusen,Union St. Gilloise,Quarter-finals
+UEL_2037778,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2365738,Bayer Leverkusen,Saint Gilloise,2023-04-13T19:00:00Z
+UEL_2037782,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21272,Union SG be,Leverkusen,https://fbref.com/en/matches/cb356229/Union-SG-Bayer-Leverkusen-April-20-2023-Europa-League
+UEL_2037782,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Union Saint-Gilloise,Bayer Leverkusen,HT et score concordants
+UEL_2037782,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1016046,Union St. Gilloise,Bayer Leverkusen,Quarter-finals
+UEL_2037782,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2365863,Saint Gilloise,Bayer Leverkusen,2023-04-20T19:00:00Z
+UEL_2037779,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21265,Feyenoord nl,Roma,https://fbref.com/en/matches/6fa57edf/Feyenoord-Roma-April-13-2023-Europa-League
+UEL_2037779,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Roma,HT et score concordants
+UEL_2037779,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1016039,Feyenoord,AS Roma,Quarter-finals
+UEL_2037779,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2365737,Feyenoord,AS Roma,2023-04-13T16:45:00Z
+UEL_2037783,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21270,Roma,Feyenoord nl,https://fbref.com/en/matches/6ff39099/Roma-Feyenoord-April-20-2023-Europa-League
+UEL_2037783,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Roma,Feyenoord,HT et score concordants
+UEL_2037783,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2365864,AS Roma,Feyenoord,2023-04-20T19:00:00Z
+UEL_2037793,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21289,Juventus,Sevilla,https://fbref.com/en/matches/764d8a90/Juventus-Sevilla-May-11-2023-Europa-League
+UEL_2037793,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Juventus,Sevilla,HT et score concordants
+UEL_2037793,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1022970,Juventus,Sevilla,Semi-finals
+UEL_2037793,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2382013,Juventus,Sevilla,2023-05-11T19:00:00Z
+UEL_2037795,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21292,Sevilla,Juventus,https://fbref.com/en/matches/61b7a47e/Sevilla-Juventus-May-18-2023-Europa-League
+UEL_2037795,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Juventus,HT et score concordants
+UEL_2037795,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2382049,Sevilla,Juventus,2023-05-18T19:00:00Z
+UEL_2037794,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21290,Roma,Leverkusen,https://fbref.com/en/matches/28a23be1/Roma-Bayer-Leverkusen-May-11-2023-Europa-League
+UEL_2037794,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Roma,Bayer Leverkusen,HT et score concordants
+UEL_2037794,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1022972,AS Roma,Bayer Leverkusen,Semi-finals
+UEL_2037794,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2382012,AS Roma,Bayer Leverkusen,2023-05-11T19:00:00Z
+UEL_2037796,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21291,Leverkusen,Roma,https://fbref.com/en/matches/4b84e97a/Bayer-Leverkusen-Roma-May-18-2023-Europa-League
+UEL_2037796,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Roma,HT et score concordants
+UEL_2037796,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,1022973,Bayer Leverkusen,AS Roma,Semi-finals
+UEL_2037796,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2382048,Bayer Leverkusen,AS Roma,2023-05-18T19:00:00Z
+UEL_2037767,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,21152,Sevilla,Roma,https://fbref.com/en/matches/ac86bb5f/Sevilla-Roma-May-31-2023-Europa-League
+UEL_2037767,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Roma,HT et score concordants
+UEL_2037767,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2391644,Sevilla,AS Roma,2023-05-31T19:00:00Z

@@ -33,25 +33,39 @@ final class Football implements MarketRuleInterface
         return $this->verdict($h, $a, $selection);
     }
 
+    private function quarterVerdict(int $quarters): string
+    {
+        return match ($quarters) {
+            0 => 'void',
+            1 => 'half_won',
+            -1 => 'half_lost',
+            default => $quarters > 0 ? 'won' : 'lost',
+        };
+    }
+
     public function verdict(int $h, int $a, string $selection): string
     {
+        if ($selection === 'DNB_HOME' || $selection === 'DNB_AWAY') {
+            if ($h === $a) {
+                return 'void';
+            }
+
+            return ($h > $a) === ($selection === 'DNB_HOME') ? 'won' : 'lost';
+        }
         if (preg_match('/^AH_(HOME|AWAY)_(-?\d+)$/D', $selection, $line)) {
             $difference = $line[1] === 'HOME' ? $h - $a : $a - $h;
-            $quarters = 4 * $difference + (int) $line[2];
 
-            return match ($quarters) {
-                0 => 'void',
-                1 => 'half_won',
-                -1 => 'half_lost',
-                default => $quarters > 0 ? 'won' : 'lost',
-            };
+            return $this->quarterVerdict(4 * $difference + (int) $line[2]);
         }
-        if (preg_match('/^(OVER|UNDER)_([0-5])\.5$/D', $selection, $line)) {
-            $over = $h + $a > (int) $line[2];
+        if (preg_match('/^(OVER|UNDER)_([0-5])\.(0|25|5|75)$/D', $selection, $line)) {
+            $quarters = 4 * ($h + $a - (int) $line[2]) - match ($line[3]) {
+                '0' => 0, '25' => 1, '5' => 2, '75' => 3,
+            };
 
-            return $over === ($line[1] === 'OVER') ? 'won' : 'lost';
+            return $this->quarterVerdict($line[1] === 'OVER' ? $quarters : -$quarters);
         }
         $won = match ($selection) {
+            'SCORE_1_1' => $h === 1 && $a === 1,
             '1' => $h > $a,'X' => $h === $a,'2' => $h < $a,'1X' => $h >= $a,'X2' => $h <= $a,'12' => $h !== $a,
             'BTTS' => $h > 0 && $a > 0,'NO_BTTS' => $h === 0 || $a === 0,
             default => throw new \DomainException('Sélection inconnue'),

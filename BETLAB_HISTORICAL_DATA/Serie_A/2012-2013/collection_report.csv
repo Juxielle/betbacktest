@@ -1,0 +1,2 @@
+competition,season,expected_matches,collected_matches,missing_matches,matches_with_odds,odds_coverage_percentage,source,collection_status,comments
+Serie A,2012-2013,380,380,0,380,100.00,https://football-data.co.uk/mmz4281/1213/I1.csv | https://it.wikipedia.org/wiki/Serie_A_2012-2013 | https://raw.githubusercontent.com/footballcsv/france/master/2012-13/it.csv,complete_results_partial_enrichment,Résultats officiels dans outcomes.csv. Contrôler les cas particuliers.

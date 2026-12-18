@@ -1,0 +1,7 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+DEU_BL1_2013_DEU_DORTMUND__DEU_SCHALKE_04,IWH,Interwetten,1X2,1,pre_closing,
+DEU_BL1_2013_DEU_DORTMUND__DEU_SCHALKE_04,IWD,Interwetten,1X2,X,pre_closing,
+DEU_BL1_2013_DEU_DORTMUND__DEU_SCHALKE_04,IWA,Interwetten,1X2,2,pre_closing,
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_WOLFSBURG,IWH,Interwetten,1X2,1,pre_closing,
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_WOLFSBURG,IWD,Interwetten,1X2,X,pre_closing,
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_WOLFSBURG,IWA,Interwetten,1X2,2,pre_closing,

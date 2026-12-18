@@ -22,6 +22,12 @@ final class TrainingArchive
     }
 
     /** @return list<array<string,mixed>> */
+    public function competitions(): array
+    {
+        return $this->read(storage_path('app/private/competitions.json'));
+    }
+
+    /** @return list<array<string,mixed>> */
     public function fixtures(string $competition, string $season): array
     {
         abort_unless(preg_match('/^[A-Za-z0-9_]+$/D', $competition) && preg_match('/^\d{4}(-\d{4})?$/D', $season), 422);

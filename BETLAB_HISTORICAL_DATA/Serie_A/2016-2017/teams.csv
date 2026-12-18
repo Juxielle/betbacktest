@@ -1,0 +1,21 @@
+team_id,team_name,country,external_id,source
+ITA_ATALANTA,Atalanta,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_BOLOGNA,Bologna,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_CAGLIARI,Cagliari,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_CHIEVO_VERONA,Chievo Verona,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_CROTONE,Crotone,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_EMPOLI,Empoli,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_FIORENTINA,Fiorentina,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_GENOA,Genoa,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_INTER_MILAN,Inter Milan,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_JUVENTUS,Juventus,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_LAZIO,Lazio,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_AC_MILAN,AC Milan,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_NAPOLI,Napoli,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_PALERMO,Palermo,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_PESCARA,Pescara,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_AS_ROMA,AS Roma,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_SAMPDORIA,Sampdoria,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_SASSUOLO,Sassuolo,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_TORINO,Torino,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json
+ITA_UDINESE,Udinese,Italy,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json

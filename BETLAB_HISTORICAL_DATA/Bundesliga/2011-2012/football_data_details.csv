@@ -1,0 +1,307 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+DEU_BL1_2011_DEU_DORTMUND__DEU_HAMBURG,2,Dortmund,Hamburg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,2,0
+DEU_BL1_2011_DEU_AUGSBURG__DEU_FREIBURG,3,Augsburg,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,0,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_WOLFSBURG,4,FC Koln,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,3,0,1
+DEU_BL1_2011_DEU_HANNOVER__DEU_HOFFENHEIM,5,Hannover,Hoffenheim,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,2,1
+DEU_BL1_2011_DEU_HERTHA__DEU_NURNBERG,6,Hertha,Nurnberg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_SCHALKE_04,7,Stuttgart,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,1,0
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_KAISERSLAUTERN,8,Werder Bremen,Kaiserslautern,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,0,0
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_MGLADBACH,9,Bayern Munich,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_MAINZ__DEU_LEVERKUSEN,10,Mainz,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_MAINZ,11,Freiburg,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_HERTHA,12,Hamburg,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,1,1
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_DORTMUND,13,Hoffenheim,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_STUTTGART,14,M'gladbach,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_HANNOVER,15,Nurnberg,Hannover,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,2
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_FC_KOLN,16,Schalke 04,FC Koln,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,5,1,1,1
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_BAYERN_MUNICH,17,Wolfsburg,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_AUGSBURG,18,Kaiserslautern,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,1
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_WERDER_BREMEN,19,Leverkusen,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_WOLFSBURG,20,M'gladbach,Wolfsburg,,3,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,3,1
+DEU_BL1_2011_DEU_AUGSBURG__DEU_HOFFENHEIM,21,Augsburg,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,1
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_HAMBURG,22,Bayern Munich,Hamburg,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,5,0,3,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_NURNBERG,23,Dortmund,Nurnberg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,0,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_KAISERSLAUTERN,24,FC Koln,Kaiserslautern,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,1
+DEU_BL1_2011_DEU_STUTTGART__DEU_LEVERKUSEN,25,Stuttgart,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,1
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_FREIBURG,26,Werder Bremen,Freiburg,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,5,3,2,1
+DEU_BL1_2011_DEU_HANNOVER__DEU_HERTHA,27,Hannover,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_MAINZ__DEU_SCHALKE_04,28,Mainz,Schalke 04,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,4,2,0
+DEU_BL1_2011_DEU_HERTHA__DEU_STUTTGART,29,Hertha,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_WOLFSBURG,30,Freiburg,Wolfsburg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,2,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_FC_KOLN,31,Hamburg,FC Koln,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,4,1,1
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_WERDER_BREMEN,32,Hoffenheim,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,1
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_BAYERN_MUNICH,33,Kaiserslautern,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,3,0,1
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_DORTMUND,34,Leverkusen,Dortmund,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_AUGSBURG,35,Nurnberg,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_HANNOVER__DEU_MAINZ,36,Hannover,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,1
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_MGLADBACH,37,Schalke 04,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_AUGSBURG__DEU_LEVERKUSEN,38,Augsburg,Leverkusen,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,4,1,2
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_FREIBURG,39,Bayern Munich,Freiburg,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,7,0,3,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_HERTHA,40,Dortmund,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,0
+DEU_BL1_2011_DEU_MAINZ__DEU_HOFFENHEIM,41,Mainz,Hoffenheim,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,4,0,2
+DEU_BL1_2011_DEU_MGLADBACH__DEU_KAISERSLAUTERN,42,M'gladbach,Kaiserslautern,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_HANNOVER,43,Stuttgart,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,1,0
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_HAMBURG,44,Werder Bremen,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,0,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_NURNBERG,45,FC Koln,Nurnberg,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,2
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_SCHALKE_04,46,Wolfsburg,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,1
+DEU_BL1_2011_DEU_FREIBURG__DEU_STUTTGART,47,Freiburg,Stuttgart,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,1
+DEU_BL1_2011_DEU_HAMBURG__DEU_MGLADBACH,48,Hamburg,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_HERTHA__DEU_AUGSBURG,49,Hertha,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,0,1
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_WOLFSBURG,50,Hoffenheim,Wolfsburg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,2,0
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_MAINZ,51,Kaiserslautern,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,1,1
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_FC_KOLN,52,Leverkusen,FC Koln,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,4,0,1
+DEU_BL1_2011_DEU_NURNBERG__DEU_WERDER_BREMEN,53,Nurnberg,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,1
+DEU_BL1_2011_DEU_HANNOVER__DEU_DORTMUND,54,Hannover,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,0,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_BAYERN_MUNICH,55,Schalke 04,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,1
+DEU_BL1_2011_DEU_STUTTGART__DEU_HAMBURG,56,Stuttgart,Hamburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,0
+DEU_BL1_2011_DEU_AUGSBURG__DEU_HANNOVER,57,Augsburg,Hannover,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,58,Bayern Munich,Leverkusen,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,2,0
+DEU_BL1_2011_DEU_MAINZ__DEU_DORTMUND,59,Mainz,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_NURNBERG,60,M'gladbach,Nurnberg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_FREIBURG,61,Schalke 04,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,2,1,1
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_KAISERSLAUTERN,62,Wolfsburg,Kaiserslautern,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_HOFFENHEIM,63,FC Koln,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_HERTHA,64,Werder Bremen,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,1
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_STUTTGART,65,Kaiserslautern,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_AUGSBURG,66,Dortmund,Augsburg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,2,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_MGLADBACH,67,Freiburg,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_HERTHA__DEU_FC_KOLN,68,Hertha,FC Koln,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,3,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_BAYERN_MUNICH,69,Hoffenheim,Bayern Munich,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_WOLFSBURG,70,Leverkusen,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,1,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_MAINZ,71,Nurnberg,Mainz,,2,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,3,2,2
+DEU_BL1_2011_DEU_HAMBURG__DEU_SCHALKE_04,72,Hamburg,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,1
+DEU_BL1_2011_DEU_HANNOVER__DEU_WERDER_BREMEN,73,Hannover,Werder Bremen,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,2,2,1
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_DORTMUND,74,Werder Bremen,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,1
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_HERTHA,75,Bayern Munich,Hertha,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,3,0
+DEU_BL1_2011_DEU_MAINZ__DEU_AUGSBURG,76,Mainz,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_LEVERKUSEN,77,M'gladbach,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,0,1
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_KAISERSLAUTERN,78,Schalke 04,Kaiserslautern,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,1
+DEU_BL1_2011_DEU_STUTTGART__DEU_HOFFENHEIM,79,Stuttgart,Hoffenheim,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,0,0
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_NURNBERG,80,Wolfsburg,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_HANNOVER,81,FC Koln,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_HAMBURG,82,Freiburg,Hamburg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,1
+DEU_BL1_2011_DEU_AUGSBURG__DEU_WERDER_BREMEN,83,Augsburg,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_FC_KOLN,84,Dortmund,FC Koln,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,5,0,3,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_WOLFSBURG,85,Hamburg,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,1
+DEU_BL1_2011_DEU_HERTHA__DEU_MAINZ,86,Hertha,Mainz,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_MGLADBACH,87,Hoffenheim,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_FREIBURG,88,Kaiserslautern,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_STUTTGART,89,Nurnberg,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,1,0
+DEU_BL1_2011_DEU_HANNOVER__DEU_BAYERN_MUNICH,90,Hannover,Bayern Munich,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,0
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_SCHALKE_04,91,Leverkusen,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_LEVERKUSEN,92,Freiburg,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,1
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_NURNBERG,93,Bayern Munich,Nurnberg,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,3,0
+DEU_BL1_2011_DEU_MAINZ__DEU_WERDER_BREMEN,94,Mainz,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,3,1,1
+DEU_BL1_2011_DEU_MGLADBACH__DEU_HANNOVER,95,M'gladbach,Hannover,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,1
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_HOFFENHEIM,96,Schalke 04,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,1,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_DORTMUND,97,Stuttgart,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,1
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_HERTHA,98,Wolfsburg,Hertha,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,3,1,2
+DEU_BL1_2011_DEU_FC_KOLN__DEU_AUGSBURG,99,FC Koln,Augsburg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,2,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_KAISERSLAUTERN,100,Hamburg,Kaiserslautern,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,1
+DEU_BL1_2011_DEU_MAINZ__DEU_STUTTGART,101,Mainz,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,0,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_WOLFSBURG,102,Dortmund,Wolfsburg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,5,1,2,0
+DEU_BL1_2011_DEU_HERTHA__DEU_MGLADBACH,103,Hertha,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,1
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_KAISERSLAUTERN,104,Hoffenheim,Kaiserslautern,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_HAMBURG,105,Leverkusen,Hamburg,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,2,1
+DEU_BL1_2011_DEU_NURNBERG__DEU_FREIBURG,106,Nurnberg,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,1
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_FC_KOLN,107,Werder Bremen,FC Koln,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,2,0,2
+DEU_BL1_2011_DEU_AUGSBURG__DEU_BAYERN_MUNICH,108,Augsburg,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,2
+DEU_BL1_2011_DEU_HANNOVER__DEU_SCHALKE_04,109,Hannover,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,1,1
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_LEVERKUSEN,110,Kaiserslautern,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,0
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_DORTMUND,111,Bayern Munich,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_HERTHA,112,Freiburg,Hertha,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,0,2
+DEU_BL1_2011_DEU_MGLADBACH__DEU_WERDER_BREMEN,113,M'gladbach,Werder Bremen,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,5,0,3,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_NURNBERG,114,Schalke 04,Nurnberg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,2,0
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_HANNOVER,115,Wolfsburg,Hannover,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,2,1
+DEU_BL1_2011_DEU_HAMBURG__DEU_HOFFENHEIM,116,Hamburg,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_AUGSBURG,117,Stuttgart,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_MGLADBACH,118,FC Koln,M'gladbach,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,3,0,2
+DEU_BL1_2011_DEU_AUGSBURG__DEU_WOLFSBURG,119,Augsburg,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,0,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_SCHALKE_04,120,Dortmund,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_HANNOVER__DEU_HAMBURG,121,Hannover,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,0
+DEU_BL1_2011_DEU_HERTHA__DEU_LEVERKUSEN,122,Hertha,Leverkusen,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,3,2,1
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_FREIBURG,123,Hoffenheim,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_KAISERSLAUTERN,124,Nurnberg,Kaiserslautern,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_MAINZ__DEU_BAYERN_MUNICH,125,Mainz,Bayern Munich,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,2,1,0
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_STUTTGART,126,Werder Bremen,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,0,0
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_HOFFENHEIM,127,Leverkusen,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_WERDER_BREMEN,128,Bayern Munich,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,1,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_HANNOVER,129,Freiburg,Hannover,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,1
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_HERTHA,130,Kaiserslautern,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,1
+DEU_BL1_2011_DEU_MGLADBACH__DEU_DORTMUND,131,M'gladbach,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,1
+DEU_BL1_2011_DEU_STUTTGART__DEU_FC_KOLN,132,Stuttgart,FC Koln,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,2,1
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_MAINZ,133,Wolfsburg,Mainz,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,2,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_NURNBERG,134,Hamburg,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_AUGSBURG,135,Schalke 04,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,1,0
+DEU_BL1_2011_DEU_HERTHA__DEU_SCHALKE_04,136,Hertha,Schalke 04,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,2
+DEU_BL1_2011_DEU_AUGSBURG__DEU_MGLADBACH,137,Augsburg,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_FREIBURG,138,FC Koln,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,1,0
+DEU_BL1_2011_DEU_HANNOVER__DEU_LEVERKUSEN,139,Hannover,Leverkusen,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_MAINZ__DEU_HAMBURG,140,Mainz,Hamburg,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_HOFFENHEIM,141,Nurnberg,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,1
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_WOLFSBURG,142,Werder Bremen,Wolfsburg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,2,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_KAISERSLAUTERN,143,Dortmund,Kaiserslautern,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_BAYERN_MUNICH,144,Stuttgart,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,1
+DEU_BL1_2011_DEU_FC_KOLN__DEU_MAINZ,145,FC Koln,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,0
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_FC_KOLN,146,Bayern Munich,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,0,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_DORTMUND,147,Freiburg,Dortmund,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,4,1,2
+DEU_BL1_2011_DEU_HAMBURG__DEU_AUGSBURG,148,Hamburg,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_HERTHA,149,Hoffenheim,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_NURNBERG,150,Leverkusen,Nurnberg,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,3,0,2
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_WERDER_BREMEN,151,Schalke 04,Werder Bremen,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,5,0,2,0
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_STUTTGART,152,Wolfsburg,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_HANNOVER,153,Kaiserslautern,Hannover,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,1
+DEU_BL1_2011_DEU_MGLADBACH__DEU_MAINZ,154,M'gladbach,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_BAYERN_MUNICH,155,M'gladbach,Bayern Munich,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,2,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_AUGSBURG,156,Freiburg,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_HANNOVER,157,Hoffenheim,Hannover,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_WERDER_BREMEN,158,Kaiserslautern,Werder Bremen,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_HERTHA,159,Nurnberg,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_STUTTGART,160,Schalke 04,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,1,0
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_FC_KOLN,161,Wolfsburg,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_DORTMUND,162,Hamburg,Dortmund,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,5,0,2
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_MAINZ,163,Leverkusen,Mainz,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,2,2,0
+DEU_BL1_2011_DEU_HANNOVER__DEU_NURNBERG,164,Hannover,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_AUGSBURG__DEU_KAISERSLAUTERN,165,Augsburg,Kaiserslautern,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,1,1
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_WOLFSBURG,166,Bayern Munich,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,0,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_HOFFENHEIM,167,Dortmund,Hoffenheim,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,2,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_SCHALKE_04,168,FC Koln,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,4,1,0
+DEU_BL1_2011_DEU_HERTHA__DEU_HAMBURG,169,Hertha,Hamburg,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,2
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_LEVERKUSEN,170,Werder Bremen,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_MAINZ__DEU_FREIBURG,171,Mainz,Freiburg,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,3,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_MGLADBACH,172,Stuttgart,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,3,0,1
+DEU_BL1_2011_DEU_NURNBERG__DEU_DORTMUND,173,Nurnberg,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_BAYERN_MUNICH,174,Hamburg,Bayern Munich,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_HERTHA__DEU_HANNOVER,175,Hertha,Hannover,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_AUGSBURG,176,Hoffenheim,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,1,1
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_STUTTGART,177,Leverkusen,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,1,1
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_MAINZ,178,Schalke 04,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,1
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_MGLADBACH,179,Wolfsburg,M'gladbach,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_WERDER_BREMEN,180,Freiburg,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,1,1
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_FC_KOLN,181,Kaiserslautern,FC Koln,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_FREIBURG,182,Wolfsburg,Freiburg,,2,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,2,2,2
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_KAISERSLAUTERN,183,Bayern Munich,Kaiserslautern,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,2,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_LEVERKUSEN,184,Dortmund,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_MAINZ__DEU_HANNOVER,185,Mainz,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_SCHALKE_04,186,M'gladbach,Schalke 04,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,3,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_HERTHA,187,Stuttgart,Hertha,,4,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,5,0,4,0
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_HOFFENHEIM,188,Werder Bremen,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,1
+DEU_BL1_2011_DEU_AUGSBURG__DEU_NURNBERG,189,Augsburg,Nurnberg,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_HAMBURG,190,FC Koln,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_MAINZ,191,Hoffenheim,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,1
+DEU_BL1_2011_DEU_FREIBURG__DEU_BAYERN_MUNICH,192,Freiburg,Bayern Munich,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_WERDER_BREMEN,193,Hamburg,Werder Bremen,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,3,0,2
+DEU_BL1_2011_DEU_HERTHA__DEU_DORTMUND,194,Hertha,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_MGLADBACH,195,Kaiserslautern,M'gladbach,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,2
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_AUGSBURG,196,Leverkusen,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,1,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_FC_KOLN,197,Nurnberg,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,0
+DEU_BL1_2011_DEU_HANNOVER__DEU_STUTTGART,198,Hannover,Stuttgart,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,2,2,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_WOLFSBURG,199,Schalke 04,Wolfsburg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,2,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_HAMBURG,200,M'gladbach,Hamburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_AUGSBURG__DEU_HERTHA,201,Augsburg,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,0,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_LEVERKUSEN,202,FC Koln,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,1
+DEU_BL1_2011_DEU_MAINZ__DEU_KAISERSLAUTERN,203,Mainz,Kaiserslautern,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,3,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_FREIBURG,204,Stuttgart,Freiburg,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,2,1
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_NURNBERG,205,Werder Bremen,Nurnberg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_HOFFENHEIM,206,Wolfsburg,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,1
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_SCHALKE_04,207,Bayern Munich,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_HANNOVER,208,Dortmund,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,1,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_MAINZ,209,Dortmund,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_SCHALKE_04,210,Freiburg,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_STUTTGART,211,Hamburg,Stuttgart,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,4,0,2
+DEU_BL1_2011_DEU_HANNOVER__DEU_AUGSBURG,212,Hannover,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,1,1
+DEU_BL1_2011_DEU_HERTHA__DEU_WERDER_BREMEN,213,Hertha,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_WOLFSBURG,214,Kaiserslautern,Wolfsburg,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_BAYERN_MUNICH,215,Leverkusen,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,0,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_FC_KOLN,216,Hoffenheim,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_MGLADBACH,217,Nurnberg,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_KAISERSLAUTERN,218,Stuttgart,Kaiserslautern,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_AUGSBURG__DEU_DORTMUND,219,Augsburg,Dortmund,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_HOFFENHEIM,220,Bayern Munich,Hoffenheim,,5,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,7,1,5,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_HERTHA,221,FC Koln,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_MAINZ__DEU_NURNBERG,222,Mainz,Nurnberg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,2,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_FREIBURG,223,M'gladbach,Freiburg,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_LEVERKUSEN,224,Wolfsburg,Leverkusen,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,2,2,1
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_HAMBURG,225,Schalke 04,Hamburg,,3,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,3,1
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_HANNOVER,226,Werder Bremen,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,1,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_STUTTGART,227,Hoffenheim,Stuttgart,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,2
+DEU_BL1_2011_DEU_AUGSBURG__DEU_MAINZ,228,Augsburg,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,1
+DEU_BL1_2011_DEU_DORTMUND__DEU_WERDER_BREMEN,229,Dortmund,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_FREIBURG,230,Hamburg,Freiburg,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,3,0,2
+DEU_BL1_2011_DEU_HERTHA__DEU_BAYERN_MUNICH,231,Hertha,Bayern Munich,,0,3,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,6,0,3
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_MGLADBACH,232,Leverkusen,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,1
+DEU_BL1_2011_DEU_NURNBERG__DEU_WOLFSBURG,233,Nurnberg,Wolfsburg,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,3,1,2
+DEU_BL1_2011_DEU_HANNOVER__DEU_FC_KOLN,234,Hannover,FC Koln,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,1,1
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_SCHALKE_04,235,Kaiserslautern,Schalke 04,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,4,1,2
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_HAMBURG,236,Wolfsburg,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,0,0
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_HANNOVER,237,Bayern Munich,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_KAISERSLAUTERN,238,Freiburg,Kaiserslautern,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,2,0
+DEU_BL1_2011_DEU_MAINZ__DEU_HERTHA,239,Mainz,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,3,0,1
+DEU_BL1_2011_DEU_MGLADBACH__DEU_HOFFENHEIM,240,M'gladbach,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_LEVERKUSEN,241,Schalke 04,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_AUGSBURG,242,Werder Bremen,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_DORTMUND,243,FC Koln,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,6,1,1
+DEU_BL1_2011_DEU_STUTTGART__DEU_NURNBERG,244,Stuttgart,Nurnberg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_STUTTGART,245,Dortmund,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,4,1,0
+DEU_BL1_2011_DEU_AUGSBURG__DEU_FC_KOLN,246,Augsburg,FC Koln,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,2,1
+DEU_BL1_2011_DEU_HERTHA__DEU_WOLFSBURG,247,Hertha,Wolfsburg,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,4,1,2
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_HAMBURG,248,Kaiserslautern,Hamburg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,1
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_FREIBURG,249,Leverkusen,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,1
+DEU_BL1_2011_DEU_NURNBERG__DEU_BAYERN_MUNICH,250,Nurnberg,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_MAINZ,251,Werder Bremen,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,3,0,1
+DEU_BL1_2011_DEU_HANNOVER__DEU_MGLADBACH,252,Hannover,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,0,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_SCHALKE_04,253,Hoffenheim,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_AUGSBURG,254,Bayern Munich,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,1
+DEU_BL1_2011_DEU_FC_KOLN__DEU_WERDER_BREMEN,255,FC Koln,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,1
+DEU_BL1_2011_DEU_FREIBURG__DEU_NURNBERG,256,Freiburg,Nurnberg,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,0,2
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_HOFFENHEIM,257,Kaiserslautern,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,1
+DEU_BL1_2011_DEU_MGLADBACH__DEU_HERTHA,258,M'gladbach,Hertha,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_MAINZ,259,Stuttgart,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,1,1
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_DORTMUND,260,Wolfsburg,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,3,0,1
+DEU_BL1_2011_DEU_HAMBURG__DEU_LEVERKUSEN,261,Hamburg,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_HANNOVER,262,Schalke 04,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,1,0
+DEU_BL1_2011_DEU_AUGSBURG__DEU_STUTTGART,263,Augsburg,Stuttgart,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,3,1,2
+DEU_BL1_2011_DEU_HERTHA__DEU_FREIBURG,264,Hertha,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,1
+DEU_BL1_2011_DEU_MAINZ__DEU_FC_KOLN,265,Mainz,FC Koln,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,3,0
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_MGLADBACH,266,Werder Bremen,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,2,1,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_BAYERN_MUNICH,267,Dortmund,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_HANNOVER__DEU_WOLFSBURG,268,Hannover,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_HAMBURG,269,Hoffenheim,Hamburg,,2,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,2,0
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_KAISERSLAUTERN,270,Leverkusen,Kaiserslautern,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,1,1
+DEU_BL1_2011_DEU_NURNBERG__DEU_SCHALKE_04,271,Nurnberg,Schalke 04,,3,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,3,0
+DEU_BL1_2011_DEU_STUTTGART__DEU_WERDER_BREMEN,272,Stuttgart,Werder Bremen,,2,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,2,1
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_MAINZ,273,Bayern Munich,Mainz,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_HANNOVER,274,Hamburg,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_NURNBERG,275,Kaiserslautern,Nurnberg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,2,0,1
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_HERTHA,276,Leverkusen,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,3,1,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_DORTMUND,277,Schalke 04,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,1
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_AUGSBURG,278,Wolfsburg,Augsburg,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,1,1
+DEU_BL1_2011_DEU_FREIBURG__DEU_HOFFENHEIM,279,Freiburg,Hoffenheim,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_FC_KOLN,280,M'gladbach,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,0,1,0
+DEU_BL1_2011_DEU_MAINZ__DEU_WOLFSBURG,281,Mainz,Wolfsburg,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_MGLADBACH,282,Dortmund,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_STUTTGART,283,FC Koln,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,0
+DEU_BL1_2011_DEU_HERTHA__DEU_KAISERSLAUTERN,284,Hertha,Kaiserslautern,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,2
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_LEVERKUSEN,285,Hoffenheim,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,1,0,0
+DEU_BL1_2011_DEU_NURNBERG__DEU_HAMBURG,286,Nurnberg,Hamburg,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,0,0
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_BAYERN_MUNICH,287,Werder Bremen,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,2,0,0
+DEU_BL1_2011_DEU_AUGSBURG__DEU_SCHALKE_04,288,Augsburg,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,1,1,1
+DEU_BL1_2011_DEU_HANNOVER__DEU_FREIBURG,289,Hannover,Freiburg,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_BAYERN_MUNICH__DEU_STUTTGART,290,Bayern Munich,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,0,1,0
+DEU_BL1_2011_DEU_FREIBURG__DEU_FC_KOLN,291,Freiburg,FC Koln,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,1,1,0
+DEU_BL1_2011_DEU_HAMBURG__DEU_MAINZ,292,Hamburg,Mainz,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_HOFFENHEIM__DEU_NURNBERG,293,Hoffenheim,Nurnberg,,1,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,3,1,2
+DEU_BL1_2011_DEU_KAISERSLAUTERN__DEU_DORTMUND,294,Kaiserslautern,Dortmund,,1,3,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,5,1,3
+DEU_BL1_2011_DEU_LEVERKUSEN__DEU_HANNOVER,295,Leverkusen,Hannover,,0,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,0,0
+DEU_BL1_2011_DEU_MGLADBACH__DEU_AUGSBURG,296,M'gladbach,Augsburg,,0,0,1,https://football-data.co.uk/mmz4281/1112/D1.csv,0,0,0,0
+DEU_BL1_2011_DEU_SCHALKE_04__DEU_HERTHA,297,Schalke 04,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,1,0
+DEU_BL1_2011_DEU_WOLFSBURG__DEU_WERDER_BREMEN,298,Wolfsburg,Werder Bremen,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,1,1
+DEU_BL1_2011_DEU_AUGSBURG__DEU_HAMBURG,299,Augsburg,Hamburg,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,0,1,0
+DEU_BL1_2011_DEU_DORTMUND__DEU_FREIBURG,300,Dortmund,Freiburg,,4,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,4,0,4,0
+DEU_BL1_2011_DEU_FC_KOLN__DEU_BAYERN_MUNICH,301,FC Koln,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,4,0,1
+DEU_BL1_2011_DEU_HANNOVER__DEU_KAISERSLAUTERN,302,Hannover,Kaiserslautern,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,1,1,1
+DEU_BL1_2011_DEU_HERTHA__DEU_HOFFENHEIM,303,Hertha,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,1,1,0
+DEU_BL1_2011_DEU_MAINZ__DEU_MGLADBACH,304,Mainz,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,0,3,0,1
+DEU_BL1_2011_DEU_NURNBERG__DEU_LEVERKUSEN,305,Nurnberg,Leverkusen,,0,2,0,https://football-data.co.uk/mmz4281/1112/D1.csv,1,4,0,2
+DEU_BL1_2011_DEU_STUTTGART__DEU_WOLFSBURG,306,Stuttgart,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,3,2,0,1
+DEU_BL1_2011_DEU_WERDER_BREMEN__DEU_SCHALKE_04,307,Werder Bremen,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1112/D1.csv,2,3,1,1

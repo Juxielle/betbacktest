@@ -1,0 +1,2 @@
+competition,season,expected_matches,collected_matches,missing_matches,matches_with_odds,odds_coverage_percentage,source,collection_status,comments
+La Liga,2017-2018,380,380,0,380,100.00,https://football-data.co.uk/mmz4281/1718/SP1.csv | https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2017-18 | https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/es.1.json,complete_results_partial_enrichment,Horodatage individuel inconnu. Football-Data sous restrictions.

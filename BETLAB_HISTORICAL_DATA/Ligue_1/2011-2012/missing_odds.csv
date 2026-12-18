@@ -1,0 +1,4 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+FRA_L1_2011_AC_AJACCIO__OLYMPIQUE_LYONNAIS,IWH,Interwetten,1X2,1,pre_closing,
+FRA_L1_2011_AC_AJACCIO__OLYMPIQUE_LYONNAIS,IWD,Interwetten,1X2,X,pre_closing,
+FRA_L1_2011_AC_AJACCIO__OLYMPIQUE_LYONNAIS,IWA,Interwetten,1X2,2,pre_closing,

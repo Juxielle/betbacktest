@@ -1,10 +1,9 @@
 import 'dart:convert';
-import 'dart:io';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:dio/dio.dart';
 import 'package:drift/drift.dart';
-import 'package:drift/native.dart';
+import 'database_native.dart' if (dart.library.js_interop) 'database_web.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
-import 'package:path_provider/path_provider.dart';
 import 'package:uuid/uuid.dart';
 import 'package:workmanager/workmanager.dart';
 import 'core/config/app_config.dart';
@@ -47,6 +46,7 @@ class LabDatabase extends GeneratedDatabase {
     List<String> selections, {
     String? batch,
     bool instant = false,
+    bool training = false,
   }) async {
     final id = const Uuid().v4();
     await customStatement('INSERT INTO outbox VALUES (?,?,?,?)', [
@@ -57,7 +57,8 @@ class LabDatabase extends GeneratedDatabase {
         'portfolio_id': portfolio,
         'stake': stake,
         'selections': selections,
-        'instant': instant,
+        'instant': training || instant,
+        'training': training,
         'batch': batch,
       }),
       'pending_sync',
@@ -73,16 +74,13 @@ class LabStore {
     BaseOptions(
       baseUrl: AppConfig.apiBaseUrl,
       headers: {'Accept': 'application/json'},
-      connectTimeout: const Duration(seconds: 6),
+      connectTimeout: kIsWeb ? null : const Duration(seconds: 6),
       receiveTimeout: const Duration(seconds: 12),
     ),
   );
   String? owner;
   static Future<LabStore> open() async {
-    final dir = await getApplicationSupportDirectory();
-    final store = LabStore(
-      LabDatabase(NativeDatabase(File('${dir.path}/lab.sqlite'))),
-    );
+    final store = LabStore(LabDatabase(await openDatabase()));
     final saved = await storage.read(key: 'lab-session');
     if (saved != null) {
       store.attach(jsonDecode(saved) as Json);
@@ -104,11 +102,7 @@ class LabStore {
         'email': email,
         'password': password,
         'device_uuid': device,
-        'platform': Platform.isAndroid
-            ? 'android'
-            : Platform.isIOS
-            ? 'ios'
-            : 'desktop',
+        'platform': devicePlatform,
       },
     );
     final data = response.data['data'];
@@ -130,7 +124,7 @@ class LabStore {
     owner = null;
   }
 
-  Future<void> sync() async {
+  Future<void> sync({void Function(String, List<Json>)? onBatch}) async {
     final user = owner;
     if (user == null) {
       return;
@@ -149,8 +143,9 @@ class LabStore {
         options: Options(headers: {'Idempotency-Key': batch.key}),
         data: {'mutations': batch.value},
       );
+      final results = (response.data['data']['results'] as List).cast<Json>();
       await db.transaction(() async {
-        for (final item in response.data['data']['results']) {
+        for (final item in results) {
           final id = item['client_mutation_id'];
           if (item['status'] == 'accepted') {
             await db.customStatement(
@@ -165,6 +160,7 @@ class LabStore {
           }
         }
       });
+      onBatch?.call(batch.key, results);
     }
     final response = await api.get('/sync/pull');
     await db.customStatement('INSERT OR REPLACE INTO cache VALUES (?,?)', [

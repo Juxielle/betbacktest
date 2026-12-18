@@ -1,0 +1,4 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+DEU_BL1_2016_DEU_INGOLSTADT__DEU_EIN_FRANKFURT,WHH,William Hill,1X2,1,pre_closing,
+DEU_BL1_2016_DEU_INGOLSTADT__DEU_EIN_FRANKFURT,WHD,William Hill,1X2,X,pre_closing,
+DEU_BL1_2016_DEU_INGOLSTADT__DEU_EIN_FRANKFURT,WHA,William Hill,1X2,2,pre_closing,

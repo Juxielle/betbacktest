@@ -1,0 +1,7 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_HANNOVER,PSH,Pinnacle,1X2,1,pre_closing,
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_HANNOVER,PSD,Pinnacle,1X2,X,pre_closing,
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_HANNOVER,PSA,Pinnacle,1X2,2,pre_closing,
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_HANNOVER,PSCH,Pinnacle,1X2,1,closing,
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_HANNOVER,PSCD,Pinnacle,1X2,X,closing,
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_HANNOVER,PSCA,Pinnacle,1X2,2,closing,

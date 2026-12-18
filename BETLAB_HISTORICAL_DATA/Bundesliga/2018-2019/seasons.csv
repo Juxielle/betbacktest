@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+DEU_BL1_2018,DEU_BL1,2018-2019,2018-08-24,2019-05-18,https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/de.1.json

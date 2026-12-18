@@ -1,0 +1,13 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ITA_A_2016_CROTONE__LAZIO,IWH,Interwetten,1X2,1,pre_closing,
+ITA_A_2016_CROTONE__LAZIO,IWD,Interwetten,1X2,X,pre_closing,
+ITA_A_2016_CROTONE__LAZIO,IWA,Interwetten,1X2,2,pre_closing,
+ITA_A_2016_FIORENTINA__PESCARA,PSH,Pinnacle,1X2,1,pre_closing,
+ITA_A_2016_FIORENTINA__PESCARA,PSD,Pinnacle,1X2,X,pre_closing,
+ITA_A_2016_FIORENTINA__PESCARA,PSA,Pinnacle,1X2,2,pre_closing,
+ITA_A_2016_AS_ROMA__GENOA,PSH,Pinnacle,1X2,1,pre_closing,
+ITA_A_2016_AS_ROMA__GENOA,PSD,Pinnacle,1X2,X,pre_closing,
+ITA_A_2016_AS_ROMA__GENOA,PSA,Pinnacle,1X2,2,pre_closing,
+ITA_A_2016_SAMPDORIA__NAPOLI,PSH,Pinnacle,1X2,1,pre_closing,
+ITA_A_2016_SAMPDORIA__NAPOLI,PSD,Pinnacle,1X2,X,pre_closing,
+ITA_A_2016_SAMPDORIA__NAPOLI,PSA,Pinnacle,1X2,2,pre_closing,

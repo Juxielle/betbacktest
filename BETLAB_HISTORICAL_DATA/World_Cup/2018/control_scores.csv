@@ -1,0 +1,65 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+WC_2018_300331503,Russia,Saudi Arabia,5,0,Moscow,Russia,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300353632,Egypt,Uruguay,0,1,Ekaterinburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331495,Russia,Egypt,3,1,Saint Petersburg,Russia,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331530,Uruguay,Saudi Arabia,1,0,Rostov-on-Don,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331516,Russia,Uruguay,0,3,Samara,Russia,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331509,Saudi Arabia,Egypt,2,1,Volgograd,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331526,Morocco,Iran,0,1,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331524,Portugal,Spain,3,3,Sochi,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331511,Portugal,Morocco,1,0,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331496,Iran,Spain,0,1,Kazan,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331500,Iran,Portugal,1,1,Saransk,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300340184,Spain,Morocco,2,2,Kaliningrad,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331533,France,Australia,2,1,Kazan,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331528,Peru,Denmark,0,1,Saransk,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331518,Denmark,Australia,1,1,Samara,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331527,France,Peru,1,0,Ekaterinburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331512,Denmark,France,0,0,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331506,Australia,Peru,0,2,Sochi,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331515,Argentina,Iceland,1,1,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331523,Croatia,Nigeria,2,0,Kaliningrad,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331513,Argentina,Croatia,0,3,Nizhny Novgorod,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331497,Nigeria,Iceland,2,0,Volgograd,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331519,Nigeria,Argentina,1,2,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331510,Iceland,Croatia,1,2,Rostov-on-Don,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331529,Costa Rica,Serbia,0,1,Samara,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331525,Brazil,Switzerland,1,1,Rostov-on-Don,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331540,Brazil,Costa Rica,2,0,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300340183,Serbia,Switzerland,1,2,Kaliningrad,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331521,Serbia,Brazil,0,2,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331534,Switzerland,Costa Rica,2,2,Nizhny Novgorod,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331502,Germany,Mexico,0,1,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331499,Sweden,South Korea,1,0,Nizhny Novgorod,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331549,South Korea,Mexico,1,2,Rostov-on-Don,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331501,Germany,Sweden,2,1,Sochi,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331532,South Korea,Germany,2,0,Kazan,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331548,Mexico,Sweden,0,3,Ekaterinburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331539,Belgium,Panama,3,0,Sochi,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331554,Tunisia,England,1,2,Volgograd,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331547,Belgium,Tunisia,5,2,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331546,England,Panama,6,1,Nizhny Novgorod,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300340182,England,Belgium,0,1,Kaliningrad,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331520,Panama,Tunisia,1,2,Saransk,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331550,Colombia,Japan,1,2,Saransk,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331545,Poland,Senegal,1,2,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331505,Japan,Senegal,2,2,Ekaterinburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331508,Poland,Colombia,0,3,Kazan,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331507,Japan,Poland,0,1,Volgograd,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331553,Senegal,Colombia,0,1,Samara,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331537,France,Argentina,4,3,Kazan,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331544,Uruguay,Portugal,2,1,Sochi,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331517,Russia,Spain,1,1,Moscow,Russia,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331498,Croatia,Denmark,1,1,Nizhny Novgorod,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331535,Brazil,Mexico,2,0,Samara,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331551,Belgium,Japan,3,2,Rostov-on-Don,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331514,Sweden,Switzerland,1,0,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331542,Colombia,England,1,1,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331543,Uruguay,France,0,2,Nizhny Novgorod,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331538,Brazil,Belgium,1,2,Kazan,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331541,Sweden,England,0,2,Samara,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331504,Russia,Croatia,2,2,Sochi,Russia,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331531,France,Belgium,1,0,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331522,Croatia,England,2,1,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331536,Belgium,England,2,0,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2018_300331552,France,Croatia,4,2,Moscow,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

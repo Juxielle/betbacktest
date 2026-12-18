@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source
+ESP_L1_2020_SD_EIBAR__RC_CELTA_DE_VIGO,2,Eibar,Celta,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__ATHLETIC_CLUB,3,Granada,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__CA_OSASUNA,4,Cadiz,Osasuna,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__REAL_BETIS,5,Alaves,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__REAL_SOCIEDAD,6,Valladolid,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__SD_HUESCA,7,Villarreal,Huesca,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__LEVANTE_UD,8,Valencia,Levante,,2,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__SD_EIBAR,9,Villarreal,Eibar,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__CA_OSASUNA,10,Getafe,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__VALENCIA_CF,11,Celta,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__CADIZ_CF,12,Huesca,Cadiz,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__REAL_VALLADOLID,13,Betis,Valladolid,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__DEPORTIVO_ALAVES,14,Granada,Alaves,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__REAL_MADRID,15,Sociedad,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__GETAFE_CF,16,Alaves,Getafe,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__SD_HUESCA,17,Valencia,Huesca,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__REAL_SOCIEDAD,18,Elche,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__REAL_MADRID,19,Betis,Real Madrid,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__LEVANTE_UD,20,Osasuna,Levante,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__ATHLETIC_CLUB,21,Eibar,Ath Bilbao,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__GRANADA_CF,22,Ath Madrid,Granada,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__SEVILLA_FC,23,Cadiz,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__RC_CELTA_DE_VIGO,24,Valladolid,Celta,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__VILLARREAL_CF,25,Barcelona,Villarreal,,4,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__VALENCIA_CF,26,Sociedad,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__REAL_BETIS,27,Getafe,Betis,,3,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__ATLETICO_DE_MADRID,28,Huesca,Ath Madrid,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__DEPORTIVO_ALAVES,29,Villarreal,Alaves,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__ELCHE_CF,30,Eibar,Elche,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__REAL_VALLADOLID,31,Real Madrid,Valladolid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__CADIZ_CF,32,Ath Bilbao,Cadiz,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__LEVANTE_UD,33,Sevilla,Levante,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__FC_BARCELONA,34,Celta,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__SD_EIBAR,35,Valladolid,Eibar,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__VILLARREAL_CF,36,Ath Madrid,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__SD_HUESCA,37,Elche,Huesca,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__GETAFE_CF,38,Sociedad,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__REAL_BETIS,39,Valencia,Betis,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__RC_CELTA_DE_VIGO,40,Osasuna,Celta,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__ATHLETIC_CLUB,41,Alaves,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__REAL_MADRID,42,Levante,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__GRANADA_CF,43,Cadiz,Granada,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__SEVILLA_FC,44,Barcelona,Sevilla,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__SEVILLA_FC,45,Granada,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__ATLETICO_DE_MADRID,46,Celta,Ath Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__CADIZ_CF,47,Real Madrid,Cadiz,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__FC_BARCELONA,48,Getafe,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__CA_OSASUNA,49,Eibar,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__LEVANTE_UD,50,Ath Bilbao,Levante,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__VALENCIA_CF,51,Villarreal,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__ELCHE_CF,52,Alaves,Elche,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__REAL_VALLADOLID,53,Huesca,Valladolid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__REAL_SOCIEDAD,54,Betis,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__VALENCIA_CF,55,Elche,Valencia,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__REAL_MADRID,56,Barcelona,Real Madrid,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__ATHLETIC_CLUB,57,Osasuna,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__SD_EIBAR,58,Sevilla,Eibar,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__REAL_BETIS,59,Ath Madrid,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__DEPORTIVO_ALAVES,60,Valladolid,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__VILLARREAL_CF,61,Cadiz,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__GRANADA_CF,62,Getafe,Granada,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__SD_HUESCA,63,Sociedad,Huesca,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__RC_CELTA_DE_VIGO,64,Levante,Celta,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__CADIZ_CF,65,Eibar,Cadiz,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__SD_HUESCA,66,Real Madrid,Huesca,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__SEVILLA_FC,67,Ath Bilbao,Sevilla,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__ATLETICO_DE_MADRID,68,Osasuna,Ath Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__FC_BARCELONA,69,Alaves,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__ELCHE_CF,70,Betis,Elche,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__REAL_SOCIEDAD,71,Celta,Sociedad,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__LEVANTE_UD,72,Granada,Levante,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__GETAFE_CF,73,Valencia,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__REAL_VALLADOLID,74,Villarreal,Valladolid,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__RC_CELTA_DE_VIGO,75,Elche,Celta,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__SD_EIBAR,76,Huesca,Eibar,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__REAL_BETIS,77,Barcelona,Betis,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__CA_OSASUNA,78,Sevilla,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__CADIZ_CF,79,Ath Madrid,Cadiz,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__VILLARREAL_CF,80,Getafe,Villarreal,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__GRANADA_CF,81,Sociedad,Granada,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__DEPORTIVO_ALAVES,82,Levante,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__ATHLETIC_CLUB,83,Valladolid,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__REAL_MADRID,84,Valencia,Real Madrid,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__SD_HUESCA,85,Osasuna,Huesca,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__ELCHE_CF,86,Levante,Elche,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__REAL_MADRID,87,Villarreal,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__RC_CELTA_DE_VIGO,88,Sevilla,Celta,,2,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__FC_BARCELONA,89,Ath Madrid,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__GETAFE_CF,90,Eibar,Getafe,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__REAL_SOCIEDAD,91,Cadiz,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__REAL_VALLADOLID,92,Granada,Valladolid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__VALENCIA_CF,93,Alaves,Valencia,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__REAL_BETIS,94,Ath Bilbao,Betis,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__LEVANTE_UD,95,Valladolid,Levante,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__CADIZ_CF,96,Elche,Cadiz,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__ATLETICO_DE_MADRID,97,Valencia,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__SEVILLA_FC,98,Huesca,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__DEPORTIVO_ALAVES,99,Real Madrid,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__CA_OSASUNA,100,Barcelona,Osasuna,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__ATHLETIC_CLUB,101,Getafe,Ath Bilbao,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__GRANADA_CF,102,Celta,Granada,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__VILLARREAL_CF,103,Sociedad,Villarreal,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__SD_EIBAR,104,Betis,Eibar,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__RC_CELTA_DE_VIGO,105,Ath Bilbao,Celta,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__GETAFE_CF,106,Levante,Getafe,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__REAL_MADRID,107,Sevilla,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__REAL_VALLADOLID,108,Ath Madrid,Valladolid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__FC_BARCELONA,109,Cadiz,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__SD_HUESCA,110,Granada,Huesca,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__REAL_BETIS,111,Osasuna,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__ELCHE_CF,112,Villarreal,Elche,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__REAL_SOCIEDAD,113,Alaves,Sociedad,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__VALENCIA_CF,114,Eibar,Valencia,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__CA_OSASUNA,115,Valladolid,Osasuna,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__ATHLETIC_CLUB,116,Valencia,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__SEVILLA_FC,117,Getafe,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__DEPORTIVO_ALAVES,118,Huesca,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__ATLETICO_DE_MADRID,119,Real Madrid,Ath Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__SD_EIBAR,120,Sociedad,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__VILLARREAL_CF,121,Betis,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__GRANADA_CF,122,Elche,Granada,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__LEVANTE_UD,123,Barcelona,Levante,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__CADIZ_CF,124,Celta,Cadiz,,4,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__ATHLETIC_CLUB,125,Real Madrid,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__REAL_SOCIEDAD,126,Barcelona,Sociedad,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__SD_HUESCA,127,Ath Bilbao,Huesca,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__ELCHE_CF,128,Ath Madrid,Elche,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__VALENCIA_CF,129,Barcelona,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__REAL_SOCIEDAD,130,Levante,Sociedad,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__VILLARREAL_CF,131,Osasuna,Villarreal,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__REAL_VALLADOLID,132,Sevilla,Valladolid,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__DEPORTIVO_ALAVES,133,Celta,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__REAL_BETIS,134,Granada,Betis,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__GETAFE_CF,135,Cadiz,Getafe,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__REAL_MADRID,136,Eibar,Real Madrid,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__CA_OSASUNA,137,Elche,Osasuna,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__SEVILLA_FC,138,Valencia,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__LEVANTE_UD,139,Huesca,Levante,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__ATLETICO_DE_MADRID,140,Sociedad,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__FC_BARCELONA,141,Valladolid,Barcelona,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__ATHLETIC_CLUB,142,Villarreal,Ath Bilbao,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__RC_CELTA_DE_VIGO,143,Getafe,Celta,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__GRANADA_CF,144,Real Madrid,Granada,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__SD_EIBAR,145,Alaves,Eibar,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__CADIZ_CF,146,Betis,Cadiz,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__VILLARREAL_CF,147,Sevilla,Villarreal,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__SD_EIBAR,148,Barcelona,Eibar,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__REAL_VALLADOLID,149,Cadiz,Valladolid,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__REAL_BETIS,150,Levante,Betis,,3,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__VALENCIA_CF,151,Granada,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__GETAFE_CF,152,Ath Madrid,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__SD_HUESCA,153,Celta,Huesca,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__REAL_MADRID,154,Elche,Real Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__REAL_SOCIEDAD,155,Ath Bilbao,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__DEPORTIVO_ALAVES,156,Osasuna,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__LEVANTE_UD,157,Villarreal,Levante,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__SEVILLA_FC,158,Betis,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__REAL_VALLADOLID,159,Getafe,Valladolid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__RC_CELTA_DE_VIGO,160,Real Madrid,Celta,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__ELCHE_CF,161,Ath Bilbao,Elche,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__ATLETICO_DE_MADRID,162,Alaves,Ath Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__GRANADA_CF,163,Eibar,Granada,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__CA_OSASUNA,164,Sociedad,Osasuna,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__FC_BARCELONA,165,Huesca,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__CADIZ_CF,166,Valencia,Cadiz,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__FC_BARCELONA,167,Ath Bilbao,Barcelona,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__VILLARREAL_CF,168,Celta,Villarreal,,0,4,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__REAL_SOCIEDAD,169,Sevilla,Sociedad,,2,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__FC_BARCELONA,170,Granada,Barcelona,,0,3,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__REAL_MADRID,171,Osasuna,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__SD_EIBAR,172,Levante,Eibar,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__DEPORTIVO_ALAVES,173,Cadiz,Alaves,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__VALENCIA_CF,174,Valladolid,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__GETAFE_CF,175,Elche,Getafe,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__REAL_BETIS,176,Huesca,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__CA_OSASUNA,177,Granada,Osasuna,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__SEVILLA_FC,178,Ath Madrid,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__LEVANTE_UD,179,Cadiz,Levante,,2,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__ELCHE_CF,180,Valladolid,Elche,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__SEVILLA_FC,181,Alaves,Sevilla,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__SD_HUESCA,182,Getafe,Huesca,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__RC_CELTA_DE_VIGO,183,Betis,Celta,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__GRANADA_CF,184,Villarreal,Granada,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__CA_OSASUNA,185,Valencia,Osasuna,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__ATLETICO_DE_MADRID,186,Eibar,Ath Madrid,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__REAL_VALLADOLID,187,Levante,Valladolid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__VILLARREAL_CF,188,Huesca,Villarreal,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__CADIZ_CF,189,Sevilla,Cadiz,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__REAL_BETIS,190,Sociedad,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__REAL_MADRID,191,Alaves,Real Madrid,,0,3,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__GRANADA_CF,192,Osasuna,Granada,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__FC_BARCELONA,193,Elche,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__SD_EIBAR,194,Celta,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__VALENCIA_CF,195,Ath Madrid,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__GETAFE_CF,196,Ath Bilbao,Getafe,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__SD_HUESCA,197,Valladolid,Huesca,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__SEVILLA_FC,198,Eibar,Sevilla,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__LEVANTE_UD,199,Real Madrid,Levante,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__ELCHE_CF,200,Valencia,Elche,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__REAL_SOCIEDAD,201,Villarreal,Sociedad,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__DEPORTIVO_ALAVES,202,Getafe,Alaves,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__ATLETICO_DE_MADRID,203,Cadiz,Ath Madrid,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__RC_CELTA_DE_VIGO,204,Granada,Celta,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__ATHLETIC_CLUB,205,Barcelona,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__CA_OSASUNA,206,Betis,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__REAL_VALLADOLID,207,Alaves,Valladolid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__GRANADA_CF,208,Levante,Granada,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__REAL_MADRID,209,Huesca,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__VILLARREAL_CF,210,Elche,Villarreal,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__GETAFE_CF,211,Sevilla,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__CADIZ_CF,212,Sociedad,Cadiz,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__VALENCIA_CF,213,Ath Bilbao,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__SD_EIBAR,214,Osasuna,Eibar,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__FC_BARCELONA,215,Betis,Barcelona,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__RC_CELTA_DE_VIGO,216,Ath Madrid,Celta,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__GETAFE_CF,217,Real Madrid,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__ELCHE_CF,218,Celta,Elche,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__ATLETICO_DE_MADRID,219,Granada,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__SD_HUESCA,220,Sevilla,Huesca,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__REAL_VALLADOLID,221,Eibar,Valladolid,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__DEPORTIVO_ALAVES,222,Barcelona,Alaves,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__REAL_SOCIEDAD,223,Getafe,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__VALENCIA_CF,224,Real Madrid,Valencia,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__CA_OSASUNA,225,Levante,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__REAL_BETIS,226,Villarreal,Betis,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__ATHLETIC_CLUB,227,Cadiz,Ath Bilbao,,0,3,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__ATLETICO_DE_MADRID,228,Levante,Ath Madrid,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__GETAFE_CF,229,Betis,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__SD_EIBAR,230,Elche,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__LEVANTE_UD,231,Ath Madrid,Levante,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__RC_CELTA_DE_VIGO,232,Valencia,Celta,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__REAL_MADRID,233,Valladolid,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__CADIZ_CF,234,Barcelona,Cadiz,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__DEPORTIVO_ALAVES,235,Sociedad,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__GRANADA_CF,236,Huesca,Granada,,3,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__VILLARREAL_CF,237,Ath Bilbao,Villarreal,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__SEVILLA_FC,238,Osasuna,Sevilla,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__ELCHE_CF,239,Barcelona,Elche,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__ATHLETIC_CLUB,240,Levante,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__SD_HUESCA,241,Eibar,Huesca,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__FC_BARCELONA,242,Sevilla,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__CA_OSASUNA,243,Alaves,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__VALENCIA_CF,244,Getafe,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__REAL_VALLADOLID,245,Celta,Valladolid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__REAL_BETIS,246,Cadiz,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__ELCHE_CF,247,Granada,Elche,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__ATLETICO_DE_MADRID,248,Villarreal,Ath Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__REAL_SOCIEDAD,249,Real Madrid,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__VILLARREAL_CF,250,Valencia,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__GETAFE_CF,251,Valladolid,Getafe,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__SEVILLA_FC,252,Elche,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__SD_EIBAR,253,Cadiz,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__FC_BARCELONA,254,Osasuna,Barcelona,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__RC_CELTA_DE_VIGO,255,Huesca,Celta,,2,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__REAL_MADRID,256,Ath Madrid,Real Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__LEVANTE_UD,257,Sociedad,Levante,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__GRANADA_CF,258,Ath Bilbao,Granada,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__DEPORTIVO_ALAVES,259,Betis,Alaves,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__ATHLETIC_CLUB,260,Ath Madrid,Ath Bilbao,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__VALENCIA_CF,261,Levante,Valencia,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__CADIZ_CF,262,Alaves,Cadiz,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__ELCHE_CF,263,Real Madrid,Elche,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__REAL_VALLADOLID,264,Osasuna,Valladolid,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__ATLETICO_DE_MADRID,265,Getafe,Ath Madrid,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__ATHLETIC_CLUB,266,Celta,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__REAL_SOCIEDAD,267,Granada,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__VILLARREAL_CF,268,Eibar,Villarreal,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__REAL_BETIS,269,Sevilla,Betis,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__SD_HUESCA,270,Barcelona,Huesca,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__ELCHE_CF,271,Sevilla,Elche,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__LEVANTE_UD,272,Betis,Levante,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__SD_EIBAR,273,Ath Bilbao,Eibar,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__REAL_MADRID,274,Celta,Real Madrid,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__CA_OSASUNA,275,Huesca,Osasuna,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__SEVILLA_FC,276,Valladolid,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__ELCHE_CF,277,Getafe,Elche,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__GRANADA_CF,278,Valencia,Granada,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__CADIZ_CF,279,Villarreal,Cadiz,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__DEPORTIVO_ALAVES,280,Ath Madrid,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__FC_BARCELONA,281,Sociedad,Barcelona,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__SD_HUESCA,282,Levante,Huesca,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__VILLARREAL_CF,283,Granada,Villarreal,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__SD_EIBAR,284,Real Madrid,Eibar,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__GETAFE_CF,285,Osasuna,Getafe,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__RC_CELTA_DE_VIGO,286,Alaves,Celta,,0,3,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__REAL_BETIS,287,Elche,Betis,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__VALENCIA_CF,288,Cadiz,Valencia,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__ATLETICO_DE_MADRID,289,Sevilla,Ath Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__REAL_VALLADOLID,290,Barcelona,Valladolid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__ATHLETIC_CLUB,291,Sociedad,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__ELCHE_CF,292,Huesca,Elche,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__CADIZ_CF,293,Getafe,Cadiz,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__DEPORTIVO_ALAVES,294,Ath Bilbao,Alaves,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__LEVANTE_UD,295,Eibar,Levante,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__FC_BARCELONA,296,Real Madrid,Barcelona,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__CA_OSASUNA,297,Villarreal,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__REAL_SOCIEDAD,298,Valencia,Sociedad,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__GRANADA_CF,299,Valladolid,Granada,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__ATLETICO_DE_MADRID,300,Betis,Ath Madrid,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__SEVILLA_FC,301,Celta,Sevilla,,3,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__ELCHE_CF,302,Osasuna,Elche,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__SEVILLA_FC,303,Sociedad,Sevilla,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__SD_HUESCA,304,Alaves,Huesca,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__SD_EIBAR,305,Ath Madrid,Eibar,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__VALENCIA_CF,306,Betis,Valencia,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__RC_CELTA_DE_VIGO,307,Cadiz,Celta,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__REAL_MADRID,308,Getafe,Real Madrid,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__VILLARREAL_CF,309,Levante,Villarreal,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__SEVILLA_FC,310,Levante,Sevilla,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__VALENCIA_CF,311,Osasuna,Valencia,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__ATHLETIC_CLUB,312,Betis,Ath Bilbao,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__VILLARREAL_CF,313,Alaves,Villarreal,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__REAL_VALLADOLID,314,Elche,Valladolid,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__REAL_MADRID,315,Cadiz,Real Madrid,,0,3,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__SD_HUESCA,316,Ath Madrid,Huesca,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__SD_EIBAR,317,Granada,Eibar,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__RC_CELTA_DE_VIGO,318,Sociedad,Celta,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__GETAFE_CF,319,Barcelona,Getafe,,3,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__LEVANTE_UD,320,Elche,Levante,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__CADIZ_CF,321,Valladolid,Cadiz,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__DEPORTIVO_ALAVES,322,Valencia,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__REAL_BETIS,323,Real Madrid,Betis,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__GETAFE_CF,324,Huesca,Getafe,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__FC_BARCELONA,325,Villarreal,Barcelona,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__CA_OSASUNA,326,Celta,Osasuna,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__GRANADA_CF,327,Sevilla,Granada,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__ATLETICO_DE_MADRID,328,Ath Bilbao,Ath Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__REAL_SOCIEDAD,329,Eibar,Sociedad,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__REAL_VALLADOLID,330,Ath Bilbao,Valladolid,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__GRANADA_CF,331,Barcelona,Granada,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__LEVANTE_UD,332,Celta,Levante,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__DEPORTIVO_ALAVES,333,Eibar,Alaves,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__ATLETICO_DE_MADRID,334,Elche,Ath Madrid,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__REAL_SOCIEDAD,335,Huesca,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__CA_OSASUNA,336,Real Madrid,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__REAL_BETIS,337,Valladolid,Betis,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__GETAFE_CF,338,Villarreal,Getafe,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__CADIZ_CF,339,Granada,Cadiz,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__FC_BARCELONA,340,Valencia,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__ATHLETIC_CLUB,341,Sevilla,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__ELCHE_CF,342,Sociedad,Elche,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__LEVANTE_UD,343,Alaves,Levante,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__ATLETICO_DE_MADRID,344,Barcelona,Ath Madrid,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__SD_HUESCA,345,Cadiz,Huesca,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__CA_OSASUNA,346,Ath Bilbao,Osasuna,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__SD_EIBAR,347,Getafe,Eibar,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__REAL_VALLADOLID,348,Valencia,Valladolid,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__RC_CELTA_DE_VIGO,349,Villarreal,Celta,,1,3,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__SEVILLA_FC,350,Real Madrid,Sevilla,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__GRANADA_CF,351,Betis,Granada,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__CADIZ_CF,352,Osasuna,Cadiz,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__DEPORTIVO_ALAVES,353,Elche,Alaves,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__FC_BARCELONA,354,Levante,Barcelona,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__VALENCIA_CF,355,Sevilla,Valencia,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__GETAFE_CF,356,Celta,Getafe,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__ATHLETIC_CLUB,357,Huesca,Ath Bilbao,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__REAL_SOCIEDAD,358,Ath Madrid,Sociedad,,2,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__VILLARREAL_CF,359,Valladolid,Villarreal,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__REAL_BETIS,360,Eibar,Betis,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__REAL_MADRID,361,Granada,Real Madrid,,0,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_DEPORTIVO_ALAVES__GRANADA_CF,362,Alaves,Granada,,2,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATHLETIC_CLUB__REAL_MADRID,363,Ath Bilbao,Real Madrid,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ATLETICO_DE_MADRID__CA_OSASUNA,364,Ath Madrid,Osasuna,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_FC_BARCELONA__RC_CELTA_DE_VIGO,365,Barcelona,Celta,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_BETIS__SD_HUESCA,366,Betis,Huesca,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CADIZ_CF__ELCHE_CF,367,Cadiz,Elche,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GETAFE_CF__LEVANTE_UD,368,Getafe,Levante,,1,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_SOCIEDAD__REAL_VALLADOLID,369,Sociedad,Valladolid,,4,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VALENCIA_CF__SD_EIBAR,370,Valencia,Eibar,,3,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_VILLARREAL_CF__SEVILLA_FC,371,Villarreal,Sevilla,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_LEVANTE_UD__CADIZ_CF,372,Levante,Cadiz,,1,2,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_RC_CELTA_DE_VIGO__REAL_BETIS,373,Celta,Betis,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_EIBAR__FC_BARCELONA,374,Eibar,Barcelona,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_ELCHE_CF__ATHLETIC_CLUB,375,Elche,Ath Bilbao,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SD_HUESCA__VALENCIA_CF,376,Huesca,Valencia,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_CA_OSASUNA__REAL_SOCIEDAD,377,Osasuna,Sociedad,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_MADRID__VILLARREAL_CF,378,Real Madrid,Villarreal,,0,1,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_REAL_VALLADOLID__ATLETICO_DE_MADRID,379,Valladolid,Ath Madrid,,1,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_GRANADA_CF__GETAFE_CF,380,Granada,Getafe,,0,0,1,https://football-data.co.uk/mmz4281/2021/SP1.csv
+ESP_L1_2020_SEVILLA_FC__DEPORTIVO_ALAVES,381,Sevilla,Alaves,,0,0,0,https://football-data.co.uk/mmz4281/2021/SP1.csv

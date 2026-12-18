@@ -1,0 +1,30 @@
+round_id,season_id,stage,group_name,round_name,round_number
+WC_2018_A1,WC_2018,Group stage,A,Matchday 1,1
+WC_2018_A2,WC_2018,Group stage,A,Matchday 2,2
+WC_2018_A3,WC_2018,Group stage,A,Matchday 3,3
+WC_2018_B1,WC_2018,Group stage,B,Matchday 1,1
+WC_2018_B2,WC_2018,Group stage,B,Matchday 2,2
+WC_2018_B3,WC_2018,Group stage,B,Matchday 3,3
+WC_2018_C1,WC_2018,Group stage,C,Matchday 1,1
+WC_2018_C2,WC_2018,Group stage,C,Matchday 2,2
+WC_2018_C3,WC_2018,Group stage,C,Matchday 3,3
+WC_2018_D1,WC_2018,Group stage,D,Matchday 1,1
+WC_2018_D2,WC_2018,Group stage,D,Matchday 2,2
+WC_2018_D3,WC_2018,Group stage,D,Matchday 3,3
+WC_2018_E1,WC_2018,Group stage,E,Matchday 1,1
+WC_2018_E2,WC_2018,Group stage,E,Matchday 2,2
+WC_2018_E3,WC_2018,Group stage,E,Matchday 3,3
+WC_2018_F1,WC_2018,Group stage,F,Matchday 1,1
+WC_2018_F2,WC_2018,Group stage,F,Matchday 2,2
+WC_2018_F3,WC_2018,Group stage,F,Matchday 3,3
+WC_2018_G1,WC_2018,Group stage,G,Matchday 1,1
+WC_2018_G2,WC_2018,Group stage,G,Matchday 2,2
+WC_2018_G3,WC_2018,Group stage,G,Matchday 3,3
+WC_2018_H1,WC_2018,Group stage,H,Matchday 1,1
+WC_2018_H2,WC_2018,Group stage,H,Matchday 2,2
+WC_2018_H3,WC_2018,Group stage,H,Matchday 3,3
+WC_2018_ROUND_OF_16,WC_2018,Round of 16,,Round of 16,
+WC_2018_QUARTER_FINALS,WC_2018,Quarter-finals,,Quarter-finals,
+WC_2018_SEMI_FINALS,WC_2018,Semi-finals,,Semi-finals,
+WC_2018_MATCH_FOR_THIRD_PLACE,WC_2018,Match for third place,,Match for third place,
+WC_2018_FINAL,WC_2018,Final,,Final,

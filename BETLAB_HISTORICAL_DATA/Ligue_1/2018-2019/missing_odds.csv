@@ -1,0 +1,7 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+FRA_L1_2018_GIRONDINS_DE_BORDEAUX__EA_GUINGAMP,VCH,VC Bet,1X2,1,pre_closing,
+FRA_L1_2018_GIRONDINS_DE_BORDEAUX__EA_GUINGAMP,VCD,VC Bet,1X2,X,pre_closing,
+FRA_L1_2018_GIRONDINS_DE_BORDEAUX__EA_GUINGAMP,VCA,VC Bet,1X2,2,pre_closing,
+FRA_L1_2018_PARIS_SAINT_GERMAIN__OGC_NICE,PSH,Pinnacle,1X2,1,pre_closing,
+FRA_L1_2018_PARIS_SAINT_GERMAIN__OGC_NICE,PSD,Pinnacle,1X2,X,pre_closing,
+FRA_L1_2018_PARIS_SAINT_GERMAIN__OGC_NICE,PSA,Pinnacle,1X2,2,pre_closing,

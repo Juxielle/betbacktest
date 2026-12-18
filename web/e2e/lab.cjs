@@ -159,8 +159,111 @@ async function run() {
         .count())
     )
       throw Error("Filtre de journée incorrect");
+    await competition.selectOption("La_Liga");
+    await page.getByText("La Liga · 2025-2026").waitFor();
+    await page.getByText("Girona FC – Rayo Vallecano").waitFor();
+    const season = page.getByLabel("Saison", { exact: true });
+    if (
+      (await season.locator("option").count()) !== 16 ||
+      (await day.inputValue()) !== "1" ||
+      (await day.locator("option").count()) !== 38 ||
+      (await page.locator(".fixture").count()) !== 10
+    )
+      throw Error("Calendrier de La Liga incomplet");
+    await season.selectOption("2010-2011");
+    await page.getByText(/Hércules CF – Athletic Club/).waitFor();
+    await competition.selectOption("Ligue_1");
+    await page.getByText("Stade Rennais FC – Olympique de Marseille").waitFor();
+    await page.getByText("305 matchs · 34 journées").waitFor();
+    if (
+      (await season.locator("option").count()) !== 16 ||
+      (await page.locator(".fixture").count()) !== 9
+    )
+      throw Error("Calendrier de Ligue 1 incomplet");
+    await season.selectOption("2019-2020");
+    await page.getByText("279 matchs · 28 journées").waitFor();
+    await day.selectOption("28");
+    await page.getByText(/9 matchs · Cotes historiques/).waitFor();
+    await competition.selectOption("Serie_A");
+    await page.getByText("Genoa – Lecce").waitFor();
+    if ((await season.locator("option").count()) !== 16)
+      throw Error("Saisons de Serie A incomplètes");
+    await season.selectOption("2022-2023");
+    await page.getByText("381 matchs · 38 journées + barrage").waitFor();
+    await day.selectOption({ label: "Barrage de maintien" });
+    await page.getByText("Spezia – Hellas Verona").waitFor();
+    await page.getByRole("tab", { name: "Score exact" }).click();
+    await page.getByRole("button", { name: /Score exact · 1–1/ }).waitFor();
+    await competition.selectOption("Bundesliga");
+    await page.getByText("FC Bayern München – RB Leipzig").waitFor();
+    await page.getByText("306 matchs · 34 journées").waitFor();
+    if (
+      (await season.locator("option").count()) !== 16 ||
+      (await day.locator("option").count()) !== 34 ||
+      (await page.locator(".fixture").count()) !== 9
+    )
+      throw Error("Calendrier de Bundesliga incomplet");
+    await season.selectOption("2010-2011");
+    await page.getByText("Bayern München – VfL Wolfsburg").waitFor();
+    await page.getByText("305 matchs · 34 journées").waitFor();
+    await competition.selectOption("Champions_League");
+    await page.getByText("281 matchs · 25 tours").waitFor();
+    const round = page.getByLabel("Tour", { exact: true });
+    if ((await season.locator("option").count()) !== 16 ||
+        (await round.inputValue()) !== "1" ||
+        (await page.locator(".fixture").count()) !== 18)
+      throw Error("Calendrier de Ligue des champions incomplet");
+    await round.selectOption({ label: "Finale" });
+    await page.getByText("Paris Saint-Germain – Arsenal").waitFor();
+    await season.selectOption("2010-2011");
+    await page.getByText("212 matchs · 21 tours").waitFor();
+    await round.selectOption({ label: "Finale" });
+    await page.getByText("Barcelona – Manchester United").waitFor();
+    await competition.selectOption("Europa_League");
+    await page.getByText("271 matchs · 25 tours").waitFor();
+    if ((await season.locator("option").count()) !== 16 ||
+        (await round.inputValue()) !== "1" ||
+        (await page.locator(".fixture").count()) !== 18)
+      throw Error("Calendrier de Ligue Europa incomplet");
+    await round.selectOption({ label: "Finale" });
+    await page.getByText("SC Freiburg – Aston Villa").waitFor();
+    await season.selectOption("2010-2011");
+    await page.getByText("479 matchs · 23 tours").waitFor();
+    await page.getByText(/24 matchs · Scores à 90 minutes/).waitFor();
+    await round.selectOption({ label: "Finale" });
+    await page.getByText("Porto – Braga").waitFor();
     await competition.selectOption("CAN");
-    await page.getByText(/Aucun calendrier importé pour CAN/).waitFor();
+    await page.getByText("52 matchs · 8 tours").waitFor();
+    if ((await season.locator("option").count()) !== 9 ||
+        (await round.inputValue()) !== "1" ||
+        (await page.locator(".fixture").count()) !== 12)
+      throw Error("Calendrier de CAN incomplet");
+    await round.selectOption({ label: "Match pour la 3e place" });
+    await page.getByText("Egypt – Nigeria").waitFor();
+    await round.selectOption({ label: "Finale" });
+    await page.getByText("Senegal – Morocco").waitFor();
+    await page.getByRole("tab", { name: "Double chance" }).click();
+    await season.selectOption("2010");
+    await page.getByText("29 matchs · 7 tours").waitFor();
+    await page.getByText("Angola – Mali").waitFor();
+    await competition.selectOption("World_Cup");
+    await page.getByText("104 matchs · 9 tours").waitFor();
+    await page.getByText(/24 matchs · Scores à 90 minutes/).waitFor();
+    if ((await season.locator("option").count()) !== 6 || (await round.inputValue()) !== "1")
+      throw Error("Calendrier de Coupe du monde incomplet");
+    await page.getByRole("button", { name: "Afficher plus de matchs" }).click();
+    if ((await page.locator(".fixture").count()) !== 24)
+      throw Error("Journée de Coupe du monde incomplète");
+    await round.selectOption({ label: "Seizièmes de finale" });
+    await page.getByText(/16 matchs · Scores à 90 minutes/).waitFor();
+    await round.selectOption({ label: "Finale" });
+    await page.getByText("Spain – Argentina").waitFor();
+    await page.getByRole("tab", { name: "Remboursé si nul" }).click();
+    await season.selectOption("2006");
+    await page.getByText("64 matchs · 8 tours").waitFor();
+    await page.getByText("Germany – Costa Rica").waitFor();
+    await competition.selectOption("Euro");
+    await page.getByText(/Aucun calendrier importé pour Euro/).waitFor();
     if (await page.locator(".fixture").count())
       throw Error("Matchs non filtrés");
     await competition.selectOption("Premier_League");
@@ -195,8 +298,24 @@ async function run() {
     if (!trainingResponses.length) throw Error("Archive non chargée");
     for (const response of trainingResponses) {
       const list = (await response.json()).data;
+      const params = new URL(response.url()).searchParams;
+      const expected = {
+        "Champions_League/2025-2026": 281,
+        "Champions_League/2010-2011": 212,
+        "Europa_League/2025-2026": 271,
+        "Europa_League/2010-2011": 479,
+        "CAN/2025": 52,
+        "CAN/2010": 29,
+        "World_Cup/2006": 64,
+        "World_Cup/2026": 104,
+        "Ligue_1/2019-2020": 279,
+        "Ligue_1/2025-2026": 305,
+        "Serie_A/2022-2023": 381,
+        "Bundesliga/2010-2011": 305,
+        "Bundesliga/2025-2026": 306,
+      }[params.get("competition") + "/" + params.get("season")] ?? 380;
       if (
-        list.length !== 380 ||
+        list.length !== expected ||
         list.some((m) =>
           Object.keys(m).some((k) => /score|verdict|result|^h$|^a$/.test(k)),
         )

@@ -1,0 +1,381 @@
+match_id,stadium,source
+ESP_L1_2010_HERCULES_CF__ATHLETIC_CLUB,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__SEVILLA_FC,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__VALENCIA_CF,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__GETAFE_CF,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__REAL_ZARAGOZA,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__REAL_MADRID,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__UD_ALMERIA,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__FC_BARCELONA,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__VILLARREAL_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__SPORTING_DE_GIJON,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__ATLETICO_DE_MADRID,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__HERCULES_CF,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__CA_OSASUNA,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__RACING_DE_SANTANDER,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__LEVANTE_UD,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__DEPORTIVO_DE_LA_CORUNA,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__RCD_MALLORCA,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__RCD_ESPANYOL,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__MALAGA_CF,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__REAL_SOCIEDAD,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__UD_ALMERIA,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__CA_OSASUNA,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__REAL_MADRID,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__ATHLETIC_CLUB,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__FC_BARCELONA,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__VALENCIA_CF,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__VILLARREAL_CF,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__SEVILLA_FC,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__REAL_ZARAGOZA,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__GETAFE_CF,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__RCD_MALLORCA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__REAL_SOCIEDAD,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__RCD_ESPANYOL,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__LEVANTE_UD,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__SPORTING_DE_GIJON,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__ATLETICO_DE_MADRID,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__HERCULES_CF,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__MALAGA_CF,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__RACING_DE_SANTANDER,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__DEPORTIVO_DE_LA_CORUNA,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__FC_BARCELONA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__REAL_MADRID,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__VALENCIA_CF,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__REAL_ZARAGOZA,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__CA_OSASUNA,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__SEVILLA_FC,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__UD_ALMERIA,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__REAL_SOCIEDAD,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__GETAFE_CF,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__VILLARREAL_CF,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__RCD_ESPANYOL,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__ATHLETIC_CLUB,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__SPORTING_DE_GIJON,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__MALAGA_CF,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__RCD_MALLORCA,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__HERCULES_CF,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__LEVANTE_UD,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__DEPORTIVO_DE_LA_CORUNA,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__ATLETICO_DE_MADRID,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__RACING_DE_SANTANDER,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__GETAFE_CF,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__VALENCIA_CF,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__REAL_MADRID,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__REAL_ZARAGOZA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__CA_OSASUNA,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__REAL_SOCIEDAD,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__RCD_ESPANYOL,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__UD_ALMERIA,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__SEVILLA_FC,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__VILLARREAL_CF,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__RACING_DE_SANTANDER,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__RCD_MALLORCA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__FC_BARCELONA,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__HERCULES_CF,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__LEVANTE_UD,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__SPORTING_DE_GIJON,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__MALAGA_CF,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__ATHLETIC_CLUB,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__ATLETICO_DE_MADRID,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__DEPORTIVO_DE_LA_CORUNA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__SEVILLA_FC,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__REAL_MADRID,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__REAL_ZARAGOZA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__GETAFE_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__UD_ALMERIA,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__RCD_ESPANYOL,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__REAL_SOCIEDAD,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__CA_OSASUNA,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__VILLARREAL_CF,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__LEVANTE_UD,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__MALAGA_CF,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__RACING_DE_SANTANDER,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__SPORTING_DE_GIJON,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__FC_BARCELONA,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__DEPORTIVO_DE_LA_CORUNA,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__HERCULES_CF,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__ATLETICO_DE_MADRID,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__ATHLETIC_CLUB,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__RCD_MALLORCA,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__VALENCIA_CF,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__UD_ALMERIA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__CA_OSASUNA,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__VILLARREAL_CF,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__REAL_SOCIEDAD,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__LEVANTE_UD,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__DEPORTIVO_DE_LA_CORUNA,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__RCD_ESPANYOL,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__REAL_MADRID,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__GETAFE_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__SEVILLA_FC,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__FC_BARCELONA,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__ATHLETIC_CLUB,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__VALENCIA_CF,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__HERCULES_CF,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__MALAGA_CF,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__RACING_DE_SANTANDER,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__SPORTING_DE_GIJON,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__RCD_MALLORCA,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__ATLETICO_DE_MADRID,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__REAL_ZARAGOZA,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__RCD_ESPANYOL,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__GETAFE_CF,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__VILLARREAL_CF,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__CA_OSASUNA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__LEVANTE_UD,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__MALAGA_CF,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__DEPORTIVO_DE_LA_CORUNA,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__REAL_SOCIEDAD,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__UD_ALMERIA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__REAL_MADRID,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__ATLETICO_DE_MADRID,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__FC_BARCELONA,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__VALENCIA_CF,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__REAL_ZARAGOZA,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__SPORTING_DE_GIJON,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__RCD_MALLORCA,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__RACING_DE_SANTANDER,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__ATHLETIC_CLUB,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__SEVILLA_FC,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__HERCULES_CF,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__DEPORTIVO_DE_LA_CORUNA,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__VILLARREAL_CF,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__UD_ALMERIA,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__RCD_ESPANYOL,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__REAL_SOCIEDAD,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__MALAGA_CF,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__RACING_DE_SANTANDER,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__LEVANTE_UD,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__REAL_MADRID,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__CA_OSASUNA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__FC_BARCELONA,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__SPORTING_DE_GIJON,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__ATHLETIC_CLUB,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__VALENCIA_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__RCD_MALLORCA,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__GETAFE_CF,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__ATLETICO_DE_MADRID,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__REAL_ZARAGOZA,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__SEVILLA_FC,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__HERCULES_CF,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__DEPORTIVO_DE_LA_CORUNA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__LEVANTE_UD,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__CA_OSASUNA,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__MALAGA_CF,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__RCD_ESPANYOL,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__RACING_DE_SANTANDER,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__REAL_MADRID,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__HERCULES_CF,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__UD_ALMERIA,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__REAL_SOCIEDAD,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__FC_BARCELONA,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__ATHLETIC_CLUB,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__SEVILLA_FC,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__REAL_ZARAGOZA,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__VALENCIA_CF,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__UD_ALMERIA,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__GETAFE_CF,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__VILLARREAL_CF,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__SPORTING_DE_GIJON,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__ATLETICO_DE_MADRID,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__RACING_DE_SANTANDER,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__REAL_SOCIEDAD,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__RCD_ESPANYOL,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__HERCULES_CF,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__CA_OSASUNA,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__LEVANTE_UD,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__REAL_MADRID,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__MALAGA_CF,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__DEPORTIVO_DE_LA_CORUNA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__RCD_MALLORCA,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__RACING_DE_SANTANDER,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__LEVANTE_UD,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__MALAGA_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__CA_OSASUNA,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__RCD_ESPANYOL,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__RCD_MALLORCA,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__ATLETICO_DE_MADRID,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__REAL_SOCIEDAD,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__DEPORTIVO_DE_LA_CORUNA,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__HERCULES_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__FC_BARCELONA,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__SEVILLA_FC,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__GETAFE_CF,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__REAL_ZARAGOZA,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__SPORTING_DE_GIJON,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__UD_ALMERIA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__ATHLETIC_CLUB,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__VILLARREAL_CF,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__REAL_MADRID,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__VALENCIA_CF,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__RCD_ESPANYOL,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__SPORTING_DE_GIJON,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__ATLETICO_DE_MADRID,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__DEPORTIVO_DE_LA_CORUNA,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__RCD_MALLORCA,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__LEVANTE_UD,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__RACING_DE_SANTANDER,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__REAL_SOCIEDAD,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__MALAGA_CF,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__HERCULES_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__VALENCIA_CF,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__SEVILLA_FC,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__FC_BARCELONA,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__REAL_MADRID,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__REAL_ZARAGOZA,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__VILLARREAL_CF,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__UD_ALMERIA,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__GETAFE_CF,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__CA_OSASUNA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__ATHLETIC_CLUB,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__LEVANTE_UD,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__SPORTING_DE_GIJON,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__ATLETICO_DE_MADRID,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__DEPORTIVO_DE_LA_CORUNA,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__ATHLETIC_CLUB,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__RACING_DE_SANTANDER,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__RCD_ESPANYOL,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__HERCULES_CF,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__MALAGA_CF,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__RCD_MALLORCA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__SEVILLA_FC,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__REAL_SOCIEDAD,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__REAL_MADRID,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__FC_BARCELONA,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__REAL_ZARAGOZA,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__VALENCIA_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__GETAFE_CF,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__CA_OSASUNA,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__VILLARREAL_CF,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__UD_ALMERIA,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__RCD_MALLORCA,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__SPORTING_DE_GIJON,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__ATLETICO_DE_MADRID,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__DEPORTIVO_DE_LA_CORUNA,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__LEVANTE_UD,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__FC_BARCELONA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__HERCULES_CF,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__ATHLETIC_CLUB,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__RACING_DE_SANTANDER,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__MALAGA_CF,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__VILLARREAL_CF,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__REAL_ZARAGOZA,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__VALENCIA_CF,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__SEVILLA_FC,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__UD_ALMERIA,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__RCD_ESPANYOL,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__CA_OSASUNA,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__REAL_MADRID,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__GETAFE_CF,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__REAL_SOCIEDAD,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__ATLETICO_DE_MADRID,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__HERCULES_CF,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__VALENCIA_CF,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__DEPORTIVO_DE_LA_CORUNA,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__RCD_MALLORCA,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__RACING_DE_SANTANDER,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__FC_BARCELONA,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__MALAGA_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__SPORTING_DE_GIJON,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__ATHLETIC_CLUB,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__REAL_MADRID,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__GETAFE_CF,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__REAL_ZARAGOZA,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__VILLARREAL_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__CA_OSASUNA,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__LEVANTE_UD,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__RCD_ESPANYOL,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__REAL_SOCIEDAD,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__UD_ALMERIA,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__SEVILLA_FC,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__VALENCIA_CF,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__SPORTING_DE_GIJON,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__FC_BARCELONA,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__RACING_DE_SANTANDER,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__RCD_MALLORCA,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__MALAGA_CF,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__ATLETICO_DE_MADRID,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__REAL_ZARAGOZA,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__HERCULES_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__ATHLETIC_CLUB,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__REAL_MADRID,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__UD_ALMERIA,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__SEVILLA_FC,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__REAL_SOCIEDAD,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__RCD_ESPANYOL,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__DEPORTIVO_DE_LA_CORUNA,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__LEVANTE_UD,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__CA_OSASUNA,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__VILLARREAL_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__GETAFE_CF,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__VALENCIA_CF,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__SEVILLA_FC,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__RCD_MALLORCA,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__FC_BARCELONA,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__ATLETICO_DE_MADRID,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__RACING_DE_SANTANDER,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__HERCULES_CF,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__ATHLETIC_CLUB,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__SPORTING_DE_GIJON,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__REAL_ZARAGOZA,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__REAL_SOCIEDAD,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__CA_OSASUNA,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__REAL_MADRID,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__LEVANTE_UD,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__DEPORTIVO_DE_LA_CORUNA,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__GETAFE_CF,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__MALAGA_CF,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__VILLARREAL_CF,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__RCD_ESPANYOL,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__UD_ALMERIA,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__ATLETICO_DE_MADRID,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__REAL_ZARAGOZA,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__FC_BARCELONA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__SEVILLA_FC,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__SPORTING_DE_GIJON,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__HERCULES_CF,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__VALENCIA_CF,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__RCD_MALLORCA,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__GETAFE_CF,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__ATHLETIC_CLUB,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__LEVANTE_UD,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__MALAGA_CF,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__UD_ALMERIA,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__RACING_DE_SANTANDER,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__REAL_MADRID,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__DEPORTIVO_DE_LA_CORUNA,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__REAL_SOCIEDAD,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__RCD_ESPANYOL,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__VILLARREAL_CF,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__CA_OSASUNA,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__ATHLETIC_CLUB,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__SPORTING_DE_GIJON,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__GETAFE_CF,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__ATLETICO_DE_MADRID,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__VILLARREAL_CF,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__VALENCIA_CF,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__RCD_MALLORCA,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__FC_BARCELONA,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__SEVILLA_FC,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__REAL_ZARAGOZA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_UD_ALMERIA__RCD_MALLORCA,Juegos Mediterráneos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATHLETIC_CLUB__MALAGA_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_ATLETICO_DE_MADRID__HERCULES_CF,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_FC_BARCELONA__DEPORTIVO_DE_LA_CORUNA,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_GETAFE_CF__CA_OSASUNA,Coliseum Alfonso Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SEVILLA_FC__REAL_SOCIEDAD,Ramón Sánchez Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_SPORTING_DE_GIJON__RACING_DE_SANTANDER,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VALENCIA_CF__LEVANTE_UD,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_VILLARREAL_CF__REAL_MADRID,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_ZARAGOZA__RCD_ESPANYOL,La Romareda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_ESPANYOL__SEVILLA_FC,Cornellà-El Prat,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_HERCULES_CF__SPORTING_DE_GIJON,José Rico Pérez,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_DEPORTIVO_DE_LA_CORUNA__VALENCIA_CF,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_LEVANTE_UD__REAL_ZARAGOZA,Ciutat de València,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_MALAGA_CF__FC_BARCELONA,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RCD_MALLORCA__ATLETICO_DE_MADRID,Iberostar Estadi,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_CA_OSASUNA__VILLARREAL_CF,Reyno de Navarra,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_MADRID__UD_ALMERIA,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_RACING_DE_SANTANDER__ATHLETIC_CLUB,El Sardinero,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11
+ESP_L1_2010_REAL_SOCIEDAD__GETAFE_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2010-11

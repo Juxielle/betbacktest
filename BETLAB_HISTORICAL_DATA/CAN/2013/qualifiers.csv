@@ -1,0 +1,61 @@
+season_id,match_date,home_team,away_team,home_goals,away_goals,city,country,neutral,source
+CAN_2013,2012-01-15,São Tomé and Príncipe,Lesotho,1,0,São Tomé,São Tomé and Príncipe,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-01-22,Lesotho,São Tomé and Príncipe,0,0,Maseru,Lesotho,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Ethiopia,Benin,0,0,Addis Ababa,Ethiopia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Rwanda,Nigeria,0,0,Kigali,Rwanda,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Congo,Uganda,3,1,Pointe-Noire,Congo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Burundi,Zimbabwe,2,1,Bujumbura,Burundi,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Gambia,Algeria,1,2,Bakau,Gambia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Kenya,Togo,2,1,Nairobi,Kenya,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,São Tomé and Príncipe,Sierra Leone,2,1,São Tomé,São Tomé and Príncipe,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Guinea-Bissau,Cameroon,0,1,Bissau,Guinea-Bissau,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Chad,Malawi,3,2,N'Djamena,Chad,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Seychelles,DR Congo,0,4,Victoria,Seychelles,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Tanzania,Mozambique,1,1,Dar es Salaam,Tanzania,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Madagascar,Cape Verde,0,4,Antananarivo,Madagascar,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-02-29,Liberia,Namibia,1,0,Monrovia,Liberia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-15,Algeria,Gambia,4,1,Blida,Algeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-15,Egypt,Central African Republic,2,3,Alexandria,Egypt,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-16,Nigeria,Rwanda,2,0,Calabar,Nigeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-16,Uganda,Congo,4,0,Kampala,Uganda,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-16,Sierra Leone,São Tomé and Príncipe,4,2,Freetown,Sierra Leone,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-16,Cameroon,Guinea-Bissau,1,0,Yaoundé,Cameroon,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-16,Malawi,Chad,2,0,Blantyre,Malawi,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-16,Cape Verde,Madagascar,3,1,Praia,Cape Verde,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-16,Namibia,Liberia,0,0,Windhoek,Namibia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-17,Benin,Ethiopia,1,1,Cotonou,Benin,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-17,Zimbabwe,Burundi,1,0,Harare,Zimbabwe,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-17,Togo,Kenya,1,0,Lomé,Togo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-17,DR Congo,Seychelles,3,0,Kinshasa,DR Congo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-17,Mozambique,Tanzania,1,1,Maputo,Mozambique,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-06-30,Central African Republic,Egypt,1,1,Bangui,Central African Republic,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Mali,Botswana,3,0,Bamako,Mali,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Ghana,Malawi,2,0,Accra,Ghana,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Liberia,Nigeria,2,2,Paynesville,Liberia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Zambia,Uganda,1,0,Ndola,Zambia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Cape Verde,Cameroon,2,0,Praia,Cape Verde,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Sierra Leone,Tunisia,2,2,Freetown,Sierra Leone,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Sudan,Ethiopia,5,3,Khartoum,Sudan,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Ivory Coast,Senegal,4,2,Abidjan,Ivory Coast,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Gabon,Togo,1,1,Libreville,Gabon,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-08,Central African Republic,Burkina Faso,1,0,Bangui,Central African Republic,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-09,Zimbabwe,Angola,3,1,Harare,Zimbabwe,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-09,Mozambique,Morocco,2,0,Maputo,Mozambique,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-09,Guinea,Niger,1,0,Conakry,Guinea,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-09,Libya,Algeria,0,1,Casablanca,Morocco,TRUE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-09-09,DR Congo,Equatorial Guinea,4,0,Kinshasa,DR Congo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-13,Botswana,Mali,1,4,Lobatse,Botswana,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-13,Malawi,Ghana,0,1,Lilongwe,Malawi,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-13,Nigeria,Liberia,6,1,Calabar,Nigeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-13,Uganda,Zambia,1,0,Kampala,Uganda,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-13,Morocco,Mozambique,4,0,Marrakesh,Morocco,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-13,Tunisia,Sierra Leone,0,0,Monastir,Tunisia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-13,Senegal,Ivory Coast,0,2,Dakar,Senegal,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-14,Angola,Zimbabwe,2,0,Luanda,Angola,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-14,Cameroon,Cape Verde,2,1,Yaoundé,Cameroon,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-14,Niger,Guinea,2,0,Niamey,Niger,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-14,Ethiopia,Sudan,2,0,Addis Ababa,Ethiopia,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-14,Algeria,Libya,2,0,Blida,Algeria,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-14,Equatorial Guinea,DR Congo,2,1,Malabo,Equatorial Guinea,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-14,Togo,Gabon,2,1,Lomé,Togo,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2013,2012-10-14,Burkina Faso,Central African Republic,3,1,Ouagadougou,Burkina Faso,FALSE,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

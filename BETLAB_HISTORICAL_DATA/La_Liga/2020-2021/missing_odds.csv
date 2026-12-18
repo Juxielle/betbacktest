@@ -1,0 +1,5 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ESP_L1_2020_SD_EIBAR__FC_BARCELONA,P>2.5,Pinnacle,total_goals,over,pre_closing,
+ESP_L1_2020_SD_EIBAR__FC_BARCELONA,P<2.5,Pinnacle,total_goals,under,pre_closing,
+ESP_L1_2020_SD_EIBAR__FC_BARCELONA,PC>2.5,Pinnacle,total_goals,over,closing,
+ESP_L1_2020_SD_EIBAR__FC_BARCELONA,PC<2.5,Pinnacle,total_goals,under,closing,

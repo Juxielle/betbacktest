@@ -1,0 +1,782 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UCL_2040967,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,zDDCxH4N,Slovan Bratislava (Svk),Struga (Mkd),
+UCL_2040967,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592144,Slovan Bratislava,FC Struga Trim Lum,2024-07-10T17:00:00Z
+UCL_2040981,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,WrarXfSp,Struga (Mkd),Slovan Bratislava (Svk),
+UCL_2040981,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592159,FC Struga Trim Lum,Slovan Bratislava,2024-07-17T15:00:00Z
+UCL_2040968,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,nisVfbKi,TNS (Wal),Decic (Mne),
+UCL_2040968,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592145,The New Saints,Decic Tuzi,2024-07-09T18:00:00Z
+UCL_2040982,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,hlpwgxk4,Decic (Mne),TNS (Wal),
+UCL_2040982,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592152,Decic Tuzi,The New Saints,2024-07-16T19:00:00Z
+UCL_2040969,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tEIQqYBj,Borac Banja Luka (Bih),Egnatia (Alb),
+UCL_2040969,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592134,Borac Banja Luka,Egnatia,2024-07-10T19:00:00Z
+UCL_2040983,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Y75C7y4c,Egnatia (Alb),Borac Banja Luka (Bih),
+UCL_2040983,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592148,Egnatia,Borac Banja Luka,2024-07-17T19:00:00Z
+UCL_2040970,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,E3YoiGJG,Hamrun (Mlt),Lincoln Red Imps (Gib),
+UCL_2040970,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12438133,Ħamrun Spartans FC,Lincoln Red Imps,
+UCL_2040970,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592139,Hamrun Spartans,Lincoln Red Imps FC,2024-07-09T16:45:00Z
+UCL_2040984,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,MTyfkflT,Lincoln Red Imps (Gib),Hamrun (Mlt),
+UCL_2040984,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592155,Lincoln Red Imps FC,Hamrun Spartans,2024-07-16T15:59:00Z
+UCL_2040971,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,6J6dta5b,UE Santa Coloma (And),FC Ballkani (Kos),
+UCL_2040971,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592150,UE Santa Coloma,FC Ballkani,2024-07-09T18:00:00Z
+UCL_2040985,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,voK3vwzB,FC Ballkani (Kos),UE Santa Coloma (And),
+UCL_2040985,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592136,FC Ballkani,UE Santa Coloma,2024-07-16T14:30:00Z
+UCL_2040972,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,nmiJw0pg,Flora (Est),Celje (Slo),
+UCL_2040972,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592138,FC Flora Tallinn,NK Publikum Celje,2024-07-10T15:59:00Z
+UCL_2040986,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,fDfRyvF5,Celje (Slo),Flora (Est),
+UCL_2040986,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592154,NK Publikum Celje,FC Flora Tallinn,2024-07-16T17:00:00Z
+UCL_2040973,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,lCmzzIqI,Klaksvik (Fai),Differdange (Lux),
+UCL_2040973,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592140,KI Klaksvik,FC Differdange 03,2024-07-10T18:00:00Z
+UCL_2040987,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,MPorYeEU,Differdange (Lux),Klaksvik (Fai),
+UCL_2040987,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592156,FC Differdange 03,KI Klaksvik,2024-07-17T17:00:00Z
+UCL_2040974,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,UX9DWrwQ,FK Panevezys (Ltu),HJK (Fin),
+UCL_2040974,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592137,FK Panevezys,HJK Helsinki,2024-07-09T15:30:00Z
+UCL_2040988,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0G0qRM0m,HJK (Fin),FK Panevezys (Ltu),
+UCL_2040988,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592153,HJK Helsinki,FK Panevezys,2024-07-16T15:59:00Z
+UCL_2040975,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,drfhP0Va,RFS (Lat),Larne (Nir),
+UCL_2040975,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592143,FK Rigas Futbola skola,Larne FC,2024-07-10T17:00:00Z
+UCL_2040989,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Ueh0Nv0C,Larne (Nir),RFS (Lat),
+UCL_2040989,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592151,Larne FC,FK Rigas Futbola skola,2024-07-17T19:00:00Z
+UCL_2040976,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,z9N0LIUO,Vikingur Reykjavik (Ice),Shamrock Rovers (Irl),
+UCL_2040976,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592146,Vikingur Reykjavik,Shamrock Rovers,2024-07-09T18:45:00Z
+UCL_2040990,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,QX2AuMFt,Shamrock Rovers (Irl),Vikingur Reykjavik (Ice),
+UCL_2040990,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592160,Shamrock Rovers,Vikingur Reykjavik,2024-07-16T19:00:00Z
+UCL_2040977,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Gn7HneTN,Virtus (San),FCSB (Rou),
+UCL_2040977,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592147,SS Virtus,FCSB,2024-07-09T19:00:00Z
+UCL_2040991,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,zXmlsZjo,FCSB (Rou),Virtus (San),
+UCL_2040991,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592161,FCSB,SS Virtus,2024-07-16T17:30:00Z
+UCL_2040978,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,SQzz5xqh,Ludogorets (Bul),Dinamo Batumi (Geo),
+UCL_2040978,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592141,Ludogorets Razgrad,Dinamo Batumi,2024-07-10T18:00:00Z
+UCL_2040992,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,OhUr3GD4,Dinamo Batumi (Geo),Ludogorets (Bul),
+UCL_2040992,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592157,Dinamo Batumi,Ludogorets Razgrad,2024-07-17T17:00:00Z
+UCL_2040979,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,G0nj1frH,Ordabasy (Kaz),Petrocub (Mda),
+UCL_2040979,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592142,Ordabasy,CS Petrocub,2024-07-10T15:00:00Z
+UCL_2040993,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,zkaOrnSk,Petrocub (Mda),Ordabasy (Kaz),
+UCL_2040993,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592158,CS Petrocub,Ordabasy,2024-07-17T17:00:00Z
+UCL_2040980,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,rF2WtQd2,Din. Minsk (Blr),Pyunik Yerevan (Arm),
+UCL_2040980,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592135,Dinamo Minsk,FC Pyunik,2024-07-10T18:45:00Z
+UCL_2040994,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0jXGlxG8,Pyunik Yerevan (Arm),Din. Minsk (Blr),
+UCL_2040994,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592149,FC Pyunik,Dinamo Minsk,2024-07-16T15:59:00Z
+UCL_2041057,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xnoukjq9,Ludogorets (Bul),Din. Minsk (Blr),
+UCL_2041057,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620900,Ludogorets Razgrad,Dinamo Minsk,2024-07-24T18:00:00Z
+UCL_2041071,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,pClmmUDL,Din. Minsk (Blr),Ludogorets (Bul),
+UCL_2041071,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620909,Dinamo Minsk,Ludogorets Razgrad,2024-07-31T18:45:00Z
+UCL_2041058,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,pY1xZwgB,APOEL (Cyp),Petrocub (Mda),
+UCL_2041058,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620899,APOEL Nicosia,CS Petrocub,2024-07-23T17:00:00Z
+UCL_2041072,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Io0pXHNN,Petrocub (Mda),APOEL (Cyp),
+UCL_2041072,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12568934,FC Petrocub Hîncesti,APOEL Nicosia,
+UCL_2041072,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620908,CS Petrocub,APOEL Nicosia,2024-07-30T17:00:00Z
+UCL_2041059,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,n7ohwRtm,Ferencvaros (Hun),TNS (Wal),
+UCL_2041059,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12548601,Ferencváros TC,The New Saints,
+UCL_2041059,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620901,Ferencvarosi TC,The New Saints,2024-07-23T18:00:00Z
+UCL_2041073,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8MZ0y5Ba,TNS (Wal),Ferencvaros (Hun),
+UCL_2041073,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12548607,The New Saints,Ferencváros TC,
+UCL_2041073,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620904,The New Saints,Ferencvarosi TC,2024-07-30T18:00:00Z
+UCL_2041060,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,nL6jXJet,PAOK (Gre),Borac Banja Luka (Bih),
+UCL_2041060,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620902,PAOK Saloniki,Borac Banja Luka,2024-07-24T17:30:00Z
+UCL_2041074,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8zeaVcQh,Borac Banja Luka (Bih),PAOK (Gre),
+UCL_2041074,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620911,Borac Banja Luka,PAOK Saloniki,2024-07-31T19:00:00Z
+UCL_2041061,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8xIlGC2b,Bodo/Glimt (Nor),RFS (Lat),
+UCL_2041061,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620891,Bodo Glimt,FK Rigas Futbola skola,2024-07-23T15:00:00Z
+UCL_2041075,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Ui6cEjXA,RFS (Lat),Bodo/Glimt (Nor),
+UCL_2041075,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620910,FK Rigas Futbola skola,Bodo Glimt,2024-07-31T17:00:00Z
+UCL_2041062,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,40R3KvvI,Malmo FF (Swe),Klaksvik (Fai),
+UCL_2041062,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620898,Malmo FF,KI Klaksvik,2024-07-23T17:00:00Z
+UCL_2041076,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CQUBII8U,Klaksvik (Fai),Malmo FF (Swe),
+UCL_2041076,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12568929,Klaksvíkar Ítróttarfelag,Malmö FF,
+UCL_2041076,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620907,KI Klaksvik,Malmo FF,2024-07-30T18:45:00Z
+UCL_2041063,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tlm8ZrtC,Shamrock Rovers (Irl),Sparta Prague (Cze),
+UCL_2041063,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620896,Shamrock Rovers,AC Sparta Prague,2024-07-23T19:00:00Z
+UCL_2041077,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xGtHXMAO,Sparta Prague (Cze),Shamrock Rovers (Irl),
+UCL_2041077,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12548611,AC Sparta Praha,Shamrock Rovers,
+UCL_2041077,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620905,AC Sparta Prague,Shamrock Rovers,2024-07-30T17:00:00Z
+UCL_2041064,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,jXFVnB0M,UE Santa Coloma (And),Midtjylland (Den),
+UCL_2041064,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12548609,UE Santa Coloma,FC Midtjylland,
+UCL_2041064,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620892,UE Santa Coloma,Midtjylland,2024-07-23T18:00:00Z
+UCL_2041078,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,nHG0skOq,Midtjylland (Den),UE Santa Coloma (And),
+UCL_2041078,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12558955,FC Midtjylland,UE Santa Coloma,
+UCL_2041078,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620912,Midtjylland,UE Santa Coloma,2024-07-31T17:15:00Z
+UCL_2041065,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,t0FhH6NH,Celje (Slo),Slovan Bratislava (Svk),
+UCL_2041065,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620897,NK Publikum Celje,Slovan Bratislava,2024-07-24T18:15:00Z
+UCL_2041079,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,lQI0FphU,Slovan Bratislava (Svk),Celje (Slo),
+UCL_2041079,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12568932,ŠK Slovan Bratislava,NK Celje,
+UCL_2041079,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620906,Slovan Bratislava,NK Publikum Celje,2024-07-30T18:30:00Z
+UCL_2041066,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,APpD1v3N,FK Panevezys (Ltu),Jagiellonia (Pol),
+UCL_2041066,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620893,FK Panevezys,Jagiellonia Bialystok,2024-07-23T15:30:00Z
+UCL_2041080,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,6eWrdIQp,Jagiellonia (Pol),FK Panevezys (Ltu),
+UCL_2041080,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620914,Jagiellonia Bialystok,FK Panevezys,2024-07-31T18:30:00Z
+UCL_2041067,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,nywszTqT,Lincoln Red Imps (Gib),Qarabag (Aze),
+UCL_2041067,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620894,Lincoln Red Imps FC,Qarabag,2024-07-23T15:59:00Z
+UCL_2041081,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,IJTCU67j,Qarabag (Aze),Lincoln Red Imps (Gib),
+UCL_2041081,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12548608,Qarabağ FK,Lincoln Red Imps,
+UCL_2041081,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620903,Qarabag,Lincoln Red Imps FC,2024-07-30T15:59:00Z
+UCL_2041068,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Esm5GlHq,FCSB (Rou),Maccabi Tel Aviv (Isr),
+UCL_2041068,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620895,FCSB,Maccabi Tel Aviv,2024-07-23T17:30:00Z
+UCL_2041082,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,zcyEESod,Maccabi Tel Aviv (Isr),FCSB (Rou),
+UCL_2041082,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2620913,Maccabi Tel Aviv,FCSB,2024-07-31T18:00:00Z
+UCL_2041069,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,EgT4TFlD,Lugano (Sui),Fenerbahce (Tur),
+UCL_2041069,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12442373,FC Lugano,Fenerbahçe,
+UCL_2041069,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592163,Lugano,Fenerbahce,2024-07-23T18:30:00Z
+UCL_2041083,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,t0LjiJtK,Fenerbahce (Tur),Lugano (Sui),
+UCL_2041083,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12444861,Fenerbahçe,FC Lugano,
+UCL_2041083,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592164,Fenerbahce,Lugano,2024-07-30T17:00:00Z
+UCL_2041070,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,bH1Noc4s,Dyn. Kyiv (Ukr),Partizan (Srb),
+UCL_2041070,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592162,Dynamo Kyiv,Partizan Belgrade,2024-07-23T18:00:00Z
+UCL_2041084,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,WUaVqyZg,Partizan (Srb),Dyn. Kyiv (Ukr),
+UCL_2041084,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2592165,Partizan Belgrade,Dynamo Kyiv,2024-07-31T18:00:00Z
+UCL_2041679,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,OWQjLPdm,Qarabag (Aze),Ludogorets (Bul),
+UCL_2041679,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641340,Qarabag,Ludogorets Razgrad,2024-08-06T15:59:00Z
+UCL_2041689,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,WdUbJ3Ra,Ludogorets (Bul),Qarabag (Aze),
+UCL_2041689,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641350,Ludogorets Razgrad,Qarabag,2024-08-13T18:00:00Z
+UCL_2041680,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,G8QNu1s1,Slovan Bratislava (Svk),APOEL (Cyp),
+UCL_2041680,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12627098,ŠK Slovan Bratislava,APOEL Nicosia,
+UCL_2041680,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641343,Slovan Bratislava,APOEL Nicosia,2024-08-07T18:30:00Z
+UCL_2041690,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,lMOVwuCD,APOEL (Cyp),Slovan Bratislava (Svk),
+UCL_2041690,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641345,APOEL Nicosia,Slovan Bratislava,2024-08-13T17:00:00Z
+UCL_2041681,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tj4BYKED,Sparta Prague (Cze),FCSB (Rou),
+UCL_2041681,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641338,AC Sparta Prague,FCSB,2024-08-06T18:00:00Z
+UCL_2041691,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,YqicdO6K,FCSB (Rou),Sparta Prague (Cze),
+UCL_2041691,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641348,FCSB,AC Sparta Prague,2024-08-13T18:30:00Z
+UCL_2041682,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,p4h1phmD,Malmo FF (Swe),PAOK (Gre),
+UCL_2041682,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12630514,Malmö FF,PAOK,
+UCL_2041682,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641341,Malmo FF,PAOK Saloniki,2024-08-06T17:00:00Z
+UCL_2041692,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xbum8euK,PAOK (Gre),Malmo FF (Swe),
+UCL_2041692,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641351,PAOK Saloniki,Malmo FF,2024-08-13T17:30:00Z
+UCL_2041683,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,IusIpX6F,Midtjylland (Den),Ferencvaros (Hun),
+UCL_2041683,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12630419,FC Midtjylland,Ferencváros TC,
+UCL_2041683,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641336,Midtjylland,Ferencvarosi TC,2024-08-06T17:15:00Z
+UCL_2041693,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Q5pQrByS,Ferencvaros (Hun),Midtjylland (Den),
+UCL_2041693,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12630420,Ferencváros TC,FC Midtjylland,
+UCL_2041693,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641346,Ferencvarosi TC,Midtjylland,2024-08-13T18:00:00Z
+UCL_2041684,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,jo7FjEid,Jagiellonia (Pol),Bodo/Glimt (Nor),
+UCL_2041684,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12630518,Jagiellonia Białystok,Bodø/Glimt,
+UCL_2041684,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641339,Jagiellonia Bialystok,Bodo Glimt,2024-08-07T18:45:00Z
+UCL_2041694,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Iia1EHq3,Bodo/Glimt (Nor),Jagiellonia (Pol),
+UCL_2041694,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641349,Bodo Glimt,Jagiellonia Bialystok,2024-08-13T17:00:00Z
+UCL_2041685,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8hClJZFj,Slavia Prague (Cze),Royale Union SG (Bel),
+UCL_2041685,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12584046,SK Slavia Praha,Royale Union Saint-Gilloise,
+UCL_2041685,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2640151,Slavia Praha,Saint Gilloise,2024-08-07T17:00:00Z
+UCL_2041695,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,nyHTtw8c,Royale Union SG (Bel),Slavia Prague (Cze),
+UCL_2041695,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2640153,Saint Gilloise,Slavia Praha,2024-08-13T18:30:00Z
+UCL_2041686,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,bLRDQoqQ,Lille (Fra),Fenerbahce (Tur),
+UCL_2041686,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12627097,Lille,Fenerbahçe,
+UCL_2041686,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641342,Lille,Fenerbahce,2024-08-06T18:30:00Z
+UCL_2041696,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,U3IqLP6m,Fenerbahce (Tur),Lille (Fra),
+UCL_2041696,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12628381,Fenerbahçe,Lille,
+UCL_2041696,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641344,Fenerbahce,Lille,2024-08-13T17:00:00Z
+UCL_2041687,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,fgWNsPiR,Dyn. Kyiv (Ukr),Rangers (Sco),
+UCL_2041687,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641337,Dynamo Kyiv,Glasgow Rangers,2024-08-06T18:00:00Z
+UCL_2041697,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,vR7fx3Fl,Rangers (Sco),Dyn. Kyiv (Ukr),
+UCL_2041697,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2641347,Glasgow Rangers,Dynamo Kyiv,2024-08-13T18:45:00Z
+UCL_2041688,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,GfX9QHNG,Salzburg (Aut),Twente (Ned),
+UCL_2041688,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12584047,Red Bull Salzburg,FC Twente,
+UCL_2041688,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2640150,Red Bull Salzburg,FC Twente Enschede,2024-08-06T18:45:00Z
+UCL_2041698,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CMQIOehT,Twente (Ned),Salzburg (Aut),
+UCL_2041698,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12587491,FC Twente,Red Bull Salzburg,
+UCL_2041698,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2640152,FC Twente Enschede,Red Bull Salzburg,2024-08-13T17:00:00Z
+UCL_2041871,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,t2SUcioL,Young Boys (Sui),Galatasaray (Tur),
+UCL_2041871,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12650706,BSC Young Boys,Galatasaray,
+UCL_2041871,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650846,Young Boys,Galatasaray,2024-08-21T19:00:00Z
+UCL_2041875,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0n91hV8r,Galatasaray (Tur),Young Boys (Sui),
+UCL_2041875,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12650707,Galatasaray,BSC Young Boys,
+UCL_2041875,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650850,Galatasaray,Young Boys,2024-08-27T19:00:00Z
+UCL_2041868,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,ja8H7jS6,Din. Zagreb (Cro),Qarabag (Aze),
+UCL_2041868,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684539,GNK Dinamo Zagreb,Qarabağ FK,
+UCL_2041868,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650844,Dinamo Zagreb,Qarabag,2024-08-20T19:00:00Z
+UCL_2041878,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CEdQ5UdJ,Qarabag (Aze),Din. Zagreb (Cro),
+UCL_2041878,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684546,Qarabağ FK,GNK Dinamo Zagreb,
+UCL_2041878,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650853,Qarabag,Dinamo Zagreb,2024-08-28T16:45:00Z
+UCL_2041872,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,6NAaaumg,Midtjylland (Den),Slovan Bratislava (Svk),
+UCL_2041872,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684535,FC Midtjylland,ŠK Slovan Bratislava,
+UCL_2041872,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650849,Midtjylland,Slovan Bratislava,2024-08-21T19:00:00Z
+UCL_2041879,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,2k48cJH5,Slovan Bratislava (Svk),Midtjylland (Den),
+UCL_2041879,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684537,ŠK Slovan Bratislava,FC Midtjylland,
+UCL_2041879,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650856,Slovan Bratislava,Midtjylland,2024-08-28T19:00:00Z
+UCL_2041869,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,OUDTkhy9,Bodo/Glimt (Nor),Crvena zvezda (Srb),
+UCL_2041869,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684538,Bodø/Glimt,FK Crvena Zvezda,
+UCL_2041869,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650843,Bodo Glimt,Crvena Zvezda,2024-08-20T19:00:00Z
+UCL_2041880,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,drCylW5L,Crvena zvezda (Srb),Bodo/Glimt (Nor),
+UCL_2041880,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684547,FK Crvena Zvezda,Bodø/Glimt,
+UCL_2041880,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650854,Crvena Zvezda,Bodo Glimt,2024-08-28T19:00:00Z
+UCL_2041873,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,AcECXlAd,Malmo FF (Swe),Sparta Prague (Cze),
+UCL_2041873,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684536,Malmö FF,AC Sparta Praha,
+UCL_2041873,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650848,Malmo FF,AC Sparta Prague,2024-08-21T19:00:00Z
+UCL_2041876,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Q5daeh23,Sparta Prague (Cze),Malmo FF (Swe),
+UCL_2041876,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684540,AC Sparta Praha,Malmö FF,
+UCL_2041876,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650852,AC Sparta Prague,Malmo FF,2024-08-27T19:00:00Z
+UCL_2041870,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0nTfpSg2,Lille (Fra),Slavia Prague (Cze),
+UCL_2041870,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684589,Lille,SK Slavia Praha,
+UCL_2041870,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650845,Lille,Slavia Praha,2024-08-20T19:00:00Z
+UCL_2041881,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,htGt8Vo9,Slavia Prague (Cze),Lille (Fra),
+UCL_2041881,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12685504,SK Slavia Praha,Lille,
+UCL_2041881,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650855,Slavia Praha,Lille,2024-08-28T19:00:00Z
+UCL_2041874,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xMZ8BYSs,Dyn. Kyiv (Ukr),Salzburg (Aut),
+UCL_2041874,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12684588,Dynamo Kyiv,Red Bull Salzburg,
+UCL_2041874,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650847,Dynamo Kyiv,Red Bull Salzburg,2024-08-21T19:00:00Z
+UCL_2041877,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,rZ499Ccf,Salzburg (Aut),Dyn. Kyiv (Ukr),
+UCL_2041877,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12685671,Red Bull Salzburg,Dynamo Kyiv,
+UCL_2041877,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2650851,Red Bull Salzburg,Dynamo Kyiv,2024-08-27T19:00:00Z
+UCL_2042041,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xpMC2jvC,Young Boys,Aston Villa,
+UCL_2042041,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764526,BSC Young Boys,Aston Villa,
+UCL_2042041,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659273,Young Boys,Aston Villa,2024-09-17T16:45:00Z
+UCL_2042029,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,fN51nJWG,Juventus,PSV,
+UCL_2042029,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764285,Juventus,PSV Eindhoven,
+UCL_2042029,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659257,Juventus,PSV Eindhoven,2024-09-17T16:45:00Z
+UCL_2042036,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,OQ7EPt7D,AC Milan,Liverpool,
+UCL_2042036,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763940,AC Milan,Liverpool FC,
+UCL_2042036,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659209,AC Milan,Liverpool,2024-09-17T19:00:00Z
+UCL_2042032,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,WW2NipYF,Bayern Munich,Din. Zagreb,
+UCL_2042032,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764072,FC Bayern München,GNK Dinamo Zagreb,
+UCL_2042032,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659173,Bayern Munchen,Dinamo Zagreb,2024-09-17T19:00:00Z
+UCL_2042038,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,2ZLJz7FE,Real Madrid,Stuttgart,
+UCL_2042038,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764442,Real Madrid,VfB Stuttgart,
+UCL_2042038,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659206,Real Madrid,VfB Stuttgart,2024-09-17T19:00:00Z
+UCL_2042040,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,K64H9nUs,Sporting CP,Lille,
+UCL_2042040,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764496,Sporting CP,Lille,
+UCL_2042040,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659268,Sporting CP,Lille,2024-09-17T19:00:00Z
+UCL_2042042,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,bix5TJrS,Sparta Prague,Salzburg,
+UCL_2042042,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764489,AC Sparta Praha,Red Bull Salzburg,
+UCL_2042042,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659286,AC Sparta Prague,Red Bull Salzburg,2024-09-18T16:45:00Z
+UCL_2042034,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,dSuJ09iR,Bologna,Shakhtar Donetsk,
+UCL_2042034,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764143,Bologna,Shakhtar Donetsk,
+UCL_2042034,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659264,Bologna,FC Shakhtar Donetsk,2024-09-18T16:45:00Z
+UCL_2042026,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,IyJyOc6k,Celtic,Slovan Bratislava,
+UCL_2042026,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764175,Celtic,ŠK Slovan Bratislava,
+UCL_2042026,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659287,Celtic FC,Slovan Bratislava,2024-09-18T19:00:00Z
+UCL_2042025,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,YLr0gIQH,Club Brugge KV,Dortmund,
+UCL_2042025,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764194,Club Brugge KV,Borussia Dortmund,
+UCL_2042025,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659190,Club Brugge,Borussia Dortmund,2024-09-18T19:00:00Z
+UCL_2042035,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,OW05c95U,Manchester City,Inter,
+UCL_2042035,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764343,Manchester City,Inter,
+UCL_2042035,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659157,Manchester City,Inter Milan,2024-09-18T19:00:00Z
+UCL_2042039,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,O4fPwXRN,PSG,Girona,
+UCL_2042039,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764383,Paris Saint-Germain,Girona FC,
+UCL_2042039,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659218,Paris Saint Germain (PSG),Girona,2024-09-18T19:00:00Z
+UCL_2042028,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,E95yf4ZI,Feyenoord,Bayer Leverkusen,
+UCL_2042028,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764229,Feyenoord,Bayer 04 Leverkusen,
+UCL_2042028,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659239,Feyenoord,Bayer Leverkusen,2024-09-19T16:45:00Z
+UCL_2042027,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xQc0JK2U,Crvena zvezda,Benfica,
+UCL_2042027,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764213,FK Crvena Zvezda,Benfica,
+UCL_2042027,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659249,Crvena Zvezda,Benfica,2024-09-19T16:45:00Z
+UCL_2042033,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0AFk0Qw2,Monaco,Barcelona,
+UCL_2042033,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764362,AS Monaco,FC Barcelona,
+UCL_2042033,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659200,Monaco,FC Barcelona,2024-09-19T19:00:00Z
+UCL_2042030,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,ba245wx3,Atalanta,Arsenal,
+UCL_2042030,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763970,Atalanta,Arsenal,
+UCL_2042030,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659230,Atalanta,Arsenal,2024-09-19T19:00:00Z
+UCL_2042031,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,KliVkqKP,Atl. Madrid,RB Leipzig,
+UCL_2042031,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763995,Atlético Madrid,RB Leipzig,
+UCL_2042031,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659182,Atletico Madrid,RB Leipzig,2024-09-19T19:00:00Z
+UCL_2042037,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,niTqG394,Brest,Sturm Graz,
+UCL_2042037,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764167,Stade Brestois,SK Sturm Graz,
+UCL_2042037,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659298,Stade Brestois,Sturm Graz,2024-09-19T19:00:00Z
+UCL_2041941,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,QwvcVuEF,Salzburg,Brest,
+UCL_2041941,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764453,Red Bull Salzburg,Stade Brestois,
+UCL_2041941,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659285,Red Bull Salzburg,Stade Brestois,2024-10-01T16:45:00Z
+UCL_2041943,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,jNxDh9Bt,Stuttgart,Sparta Prague,
+UCL_2041943,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764523,VfB Stuttgart,AC Sparta Praha,
+UCL_2041943,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659292,VfB Stuttgart,AC Sparta Prague,2024-10-01T16:45:00Z
+UCL_2041939,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,naa0qybn,Arsenal,PSG,
+UCL_2041939,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763954,Arsenal,Paris Saint-Germain,
+UCL_2041939,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659215,Arsenal,Paris Saint Germain (PSG),2024-10-01T19:00:00Z
+UCL_2041938,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,C4X1APJa,Bayer Leverkusen,AC Milan,
+UCL_2041938,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764036,Bayer 04 Leverkusen,AC Milan,
+UCL_2041938,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659242,Bayer Leverkusen,AC Milan,2024-10-01T19:00:00Z
+UCL_2041936,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Umx9ideU,Dortmund,Celtic,
+UCL_2041936,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764149,Borussia Dortmund,Celtic,
+UCL_2041936,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659191,Borussia Dortmund,Celtic FC,2024-10-01T19:00:00Z
+UCL_2041937,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,lAK99UGF,Barcelona,Young Boys,
+UCL_2041937,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764029,FC Barcelona,BSC Young Boys,
+UCL_2041937,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659197,FC Barcelona,Young Boys,2024-10-01T19:00:00Z
+UCL_2041935,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,trluu7lA,Inter,Crvena zvezda,
+UCL_2041935,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764267,Inter,FK Crvena Zvezda,
+UCL_2041935,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659168,Inter Milan,Crvena Zvezda,2024-10-01T19:00:00Z
+UCL_2041940,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,UDZe6Yvm,PSV,Sporting CP,
+UCL_2041940,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764410,PSV Eindhoven,Sporting CP,
+UCL_2041940,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659271,PSV Eindhoven,Sporting CP,2024-10-01T19:00:00Z
+UCL_2041942,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8GAbST44,Slovan Bratislava,Manchester City,
+UCL_2041942,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764476,ŠK Slovan Bratislava,Manchester City,
+UCL_2041942,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659164,Slovan Bratislava,Manchester City,2024-10-01T19:00:00Z
+UCL_2041947,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,fReD3H6F,Shakhtar Donetsk,Atalanta,
+UCL_2041947,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764462,Shakhtar Donetsk,Atalanta,
+UCL_2041947,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659231,FC Shakhtar Donetsk,Atalanta,2024-10-02T16:45:00Z
+UCL_2041951,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Y9pFKOac,Girona,Feyenoord,
+UCL_2041951,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764244,Girona FC,Feyenoord,
+UCL_2041951,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659280,Girona,Feyenoord,2024-10-02T16:45:00Z
+UCL_2041950,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,IkxSXqbs,Aston Villa,Bayern Munich,
+UCL_2041950,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763956,Aston Villa,FC Bayern München,
+UCL_2041950,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659178,Aston Villa,Bayern Munchen,2024-10-02T19:00:00Z
+UCL_2041948,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,6NrNI2U9,Din. Zagreb,Monaco,
+UCL_2041948,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764228,GNK Dinamo Zagreb,AS Monaco,
+UCL_2041948,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659281,Dinamo Zagreb,Monaco,2024-10-02T19:00:00Z
+UCL_2041944,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,t2vut2if,Liverpool,Bologna,
+UCL_2041944,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764320,Liverpool FC,Bologna,
+UCL_2041944,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659212,Liverpool,Bologna,2024-10-02T19:00:00Z
+UCL_2041949,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,MwqXC3N7,Lille,Real Madrid,
+UCL_2041949,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764304,Lille,Real Madrid,
+UCL_2041949,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659205,Lille,Real Madrid,2024-10-02T19:00:00Z
+UCL_2041945,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,hraqSuSI,RB Leipzig,Juventus,
+UCL_2041945,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764419,RB Leipzig,Juventus,
+UCL_2041945,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659181,RB Leipzig,Juventus,2024-10-02T19:00:00Z
+UCL_2041952,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,pWhvIGL8,Sturm Graz,Club Brugge KV,
+UCL_2041952,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764499,SK Sturm Graz,Club Brugge KV,
+UCL_2041952,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659235,Sturm Graz,Club Brugge,2024-10-02T19:00:00Z
+UCL_2041946,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CrvNh0hc,Benfica,Atl. Madrid,
+UCL_2041946,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764088,Benfica,Atlético Madrid,
+UCL_2041946,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659225,Benfica,Atletico Madrid,2024-10-02T19:00:00Z
+UCL_2041957,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,pUDKcnzf,AC Milan,Club Brugge KV,
+UCL_2041957,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763924,AC Milan,Club Brugge KV,
+UCL_2041957,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659237,AC Milan,Club Brugge,2024-10-22T16:45:00Z
+UCL_2041958,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,4Yh29bid,Monaco,Crvena zvezda,
+UCL_2041958,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764370,AS Monaco,FK Crvena Zvezda,
+UCL_2041958,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659284,Monaco,Crvena Zvezda,2024-10-22T16:45:00Z
+UCL_2041956,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,YX0qN235,Arsenal,Shakhtar Donetsk,
+UCL_2041956,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763955,Arsenal,Shakhtar Donetsk,
+UCL_2041956,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659247,Arsenal,FC Shakhtar Donetsk,2024-10-22T19:00:00Z
+UCL_2041959,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,bVnkfMno,Aston Villa,Bologna,
+UCL_2041959,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763957,Aston Villa,Bologna,
+UCL_2041959,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659297,Aston Villa,Bologna,2024-10-22T19:00:00Z
+UCL_2041960,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,MRQpoqAU,Girona,Slovan Bratislava,
+UCL_2041960,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764255,Girona FC,ŠK Slovan Bratislava,
+UCL_2041960,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659294,Girona,Slovan Bratislava,2024-10-22T19:00:00Z
+UCL_2041955,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,MyMsSlo2,Juventus,Stuttgart,
+UCL_2041955,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764289,Juventus,VfB Stuttgart,
+UCL_2041955,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659259,Juventus,VfB Stuttgart,2024-10-22T19:00:00Z
+UCL_2041954,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,fP28sFSb,PSG,PSV,
+UCL_2041954,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764392,Paris Saint-Germain,PSV Eindhoven,
+UCL_2041954,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659216,Paris Saint Germain (PSG),PSV Eindhoven,2024-10-22T19:00:00Z
+UCL_2042043,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Qkdqc0Rh,Real Madrid,Dortmund,
+UCL_2042043,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764435,Real Madrid,Borussia Dortmund,
+UCL_2042043,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659188,Real Madrid,Borussia Dortmund,2024-10-22T19:00:00Z
+UCL_2041961,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,hEcvrJcL,Sturm Graz,Sporting CP,
+UCL_2041961,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764511,SK Sturm Graz,Sporting CP,
+UCL_2041961,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659290,Sturm Graz,Sporting CP,2024-10-22T19:00:00Z
+UCL_2041966,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,pdxVjvN9,Atalanta,Celtic,
+UCL_2041966,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763972,Atalanta,Celtic,
+UCL_2041966,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659226,Atalanta,Celtic FC,2024-10-23T16:45:00Z
+UCL_2041970,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,QmZgCokm,Brest,Bayer Leverkusen,
+UCL_2041970,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764162,Stade Brestois,Bayer 04 Leverkusen,
+UCL_2041970,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659241,Stade Brestois,Bayer Leverkusen,2024-10-23T16:45:00Z
+UCL_2041965,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,KQxsdEsh,Atl. Madrid,Lille,
+UCL_2041965,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763988,Atlético Madrid,Lille,
+UCL_2041965,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659220,Atletico Madrid,Lille,2024-10-23T19:00:00Z
+UCL_2041969,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xAslwoJM,Young Boys,Inter,
+UCL_2041969,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764532,BSC Young Boys,Inter,
+UCL_2041969,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659169,Young Boys,Inter Milan,2024-10-23T19:00:00Z
+UCL_2041964,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,EHVzWNSg,Barcelona,Bayern Munich,
+UCL_2041964,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764014,FC Barcelona,FC Bayern München,
+UCL_2041964,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659179,FC Barcelona,Bayern Munchen,2024-10-23T19:00:00Z
+UCL_2041968,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tfEu4rbJ,Salzburg,Din. Zagreb,
+UCL_2041968,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764456,Red Bull Salzburg,GNK Dinamo Zagreb,
+UCL_2041968,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659270,Red Bull Salzburg,Dinamo Zagreb,2024-10-23T19:00:00Z
+UCL_2041962,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,lEfcUkzh,Manchester City,Sparta Prague,
+UCL_2041962,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764347,Manchester City,AC Sparta Praha,
+UCL_2041962,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659163,Manchester City,AC Sparta Prague,2024-10-23T19:00:00Z
+UCL_2041963,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,nVTrU1c6,RB Leipzig,Liverpool,
+UCL_2041963,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764425,RB Leipzig,Liverpool FC,
+UCL_2041963,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659180,RB Leipzig,Liverpool,2024-10-23T19:00:00Z
+UCL_2041967,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tb4iLtYH,Benfica,Feyenoord,
+UCL_2041967,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764105,Benfica,Feyenoord,
+UCL_2041967,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659248,Benfica,Feyenoord,2024-10-23T19:00:00Z
+UCL_2041975,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Q3Nm43FG,PSV,Girona,
+UCL_2041975,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764396,PSV Eindhoven,Girona FC,
+UCL_2041975,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659277,PSV Eindhoven,Girona,2024-11-05T17:45:00Z
+UCL_2041978,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CzENGtaM,Slovan Bratislava,Din. Zagreb,
+UCL_2041978,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764474,ŠK Slovan Bratislava,GNK Dinamo Zagreb,
+UCL_2041978,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659282,Slovan Bratislava,Dinamo Zagreb,2024-11-05T17:45:00Z
+UCL_2041979,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tWcB14fB,Bologna,Monaco,
+UCL_2041979,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764139,Bologna,AS Monaco,
+UCL_2041979,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659296,Bologna,Monaco,2024-11-05T20:00:00Z
+UCL_2041973,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tS5R9wBb,Dortmund,Sturm Graz,
+UCL_2041973,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764155,Borussia Dortmund,SK Sturm Graz,
+UCL_2041973,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659193,Borussia Dortmund,Sturm Graz,2024-11-05T20:00:00Z
+UCL_2041977,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CnW9r1Ca,Celtic,RB Leipzig,
+UCL_2041977,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764172,Celtic,RB Leipzig,
+UCL_2041977,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659184,Celtic FC,RB Leipzig,2024-11-05T20:00:00Z
+UCL_2041972,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,SbE5R2x1,Liverpool,Bayer Leverkusen,
+UCL_2041972,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764316,Liverpool FC,Bayer 04 Leverkusen,
+UCL_2041972,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659208,Liverpool,Bayer Leverkusen,2024-11-05T20:00:00Z
+UCL_2041976,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0MXYTAGk,Lille,Juventus,
+UCL_2041976,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764301,Lille,Juventus,
+UCL_2041976,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659258,Lille,Juventus,2024-11-05T20:00:00Z
+UCL_2041971,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,MF0pM70L,Real Madrid,AC Milan,
+UCL_2041971,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764432,Real Madrid,AC Milan,
+UCL_2041971,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659202,Real Madrid,AC Milan,2024-11-05T20:00:00Z
+UCL_2041974,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,dK7B6nro,Sporting CP,Manchester City,
+UCL_2041974,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764498,Sporting CP,Manchester City,
+UCL_2041974,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659162,Sporting CP,Manchester City,2024-11-05T20:00:00Z
+UCL_2041983,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,4zGifDT1,Club Brugge KV,Aston Villa,
+UCL_2041983,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764191,Club Brugge KV,Aston Villa,
+UCL_2041983,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659234,Club Brugge,Aston Villa,2024-11-06T17:45:00Z
+UCL_2041984,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,29dGtl0e,Shakhtar Donetsk,Young Boys,
+UCL_2041984,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764468,Shakhtar Donetsk,BSC Young Boys,
+UCL_2041984,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659261,FC Shakhtar Donetsk,Young Boys,2024-11-06T17:45:00Z
+UCL_2041987,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,rJMhEsvH,Sparta Prague,Brest,
+UCL_2041987,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764482,AC Sparta Praha,Stade Brestois,
+UCL_2041987,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659299,AC Sparta Prague,Stade Brestois,2024-11-06T20:00:00Z
+UCL_2041982,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8vgoJPRj,Inter,Arsenal,
+UCL_2041982,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764263,Inter,Arsenal,
+UCL_2041982,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659166,Inter Milan,Arsenal,2024-11-06T20:00:00Z
+UCL_2041985,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CbvBxcLr,Feyenoord,Salzburg,
+UCL_2041985,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764236,Feyenoord,Red Bull Salzburg,
+UCL_2041985,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659291,Feyenoord,Red Bull Salzburg,2024-11-06T20:00:00Z
+UCL_2041986,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8CzB78oS,Crvena zvezda,Barcelona,
+UCL_2041986,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764209,FK Crvena Zvezda,FC Barcelona,
+UCL_2041986,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659198,Crvena Zvezda,FC Barcelona,2024-11-06T20:00:00Z
+UCL_2041981,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,AsWexKjJ,PSG,Atl. Madrid,
+UCL_2041981,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764375,Paris Saint-Germain,Atlético Madrid,
+UCL_2041981,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659214,Paris Saint Germain (PSG),Atletico Madrid,2024-11-06T20:00:00Z
+UCL_2041988,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,WhAIszpd,Stuttgart,Atalanta,
+UCL_2041988,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764513,VfB Stuttgart,Atalanta,
+UCL_2041988,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659229,VfB Stuttgart,Atalanta,2024-11-06T20:00:00Z
+UCL_2041980,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,2JPfZyIl,Bayern Munich,Benfica,
+UCL_2041980,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764064,FC Bayern München,Benfica,
+UCL_2041980,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659174,Bayern Munchen,Benfica,2024-11-06T20:15:00Z
+UCL_2041997,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,pYN6jABT,Sparta Prague,Atl. Madrid,
+UCL_2041997,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764481,AC Sparta Praha,Atlético Madrid,
+UCL_2041997,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659223,AC Sparta Prague,Atletico Madrid,2024-11-26T17:45:00Z
+UCL_2041996,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,QsEpj1Xi,Slovan Bratislava,AC Milan,
+UCL_2041996,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764471,ŠK Slovan Bratislava,AC Milan,
+UCL_2041996,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659255,Slovan Bratislava,AC Milan,2024-11-26T17:45:00Z
+UCL_2041993,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,IsCSeQ46,Bayer Leverkusen,Salzburg,
+UCL_2041993,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764052,Bayer 04 Leverkusen,Red Bull Salzburg,
+UCL_2041993,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659238,Bayer Leverkusen,Red Bull Salzburg,2024-11-26T20:00:00Z
+UCL_2041995,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tOVwkIiM,Young Boys,Atalanta,
+UCL_2041995,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764527,BSC Young Boys,Atalanta,
+UCL_2041995,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659227,Young Boys,Atalanta,2024-11-26T20:00:00Z
+UCL_2041992,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,veRt2n9k,Barcelona,Brest,
+UCL_2041992,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764020,FC Barcelona,Stade Brestois,
+UCL_2041992,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659199,FC Barcelona,Stade Brestois,2024-11-26T20:00:00Z
+UCL_2041990,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,n7odw6zK,Bayern Munich,PSG,
+UCL_2041990,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764080,FC Bayern München,Paris Saint-Germain,
+UCL_2041990,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659177,Bayern Munchen,Paris Saint Germain (PSG),2024-11-26T20:00:00Z
+UCL_2041991,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xd2FOo4T,Inter,RB Leipzig,
+UCL_2041991,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764274,Inter,RB Leipzig,
+UCL_2041991,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659165,Inter Milan,RB Leipzig,2024-11-26T20:00:00Z
+UCL_2041989,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xzRvC8KN,Manchester City,Feyenoord,
+UCL_2041989,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764341,Manchester City,Feyenoord,
+UCL_2041989,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659161,Manchester City,Feyenoord,2024-11-26T20:00:00Z
+UCL_2041994,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tpPI6sJO,Sporting CP,Arsenal,
+UCL_2041994,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764491,Sporting CP,Arsenal,
+UCL_2041994,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659244,Sporting CP,Arsenal,2024-11-26T20:00:00Z
+UCL_2042001,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,rJ4gBKMq,Crvena zvezda,Stuttgart,
+UCL_2042001,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764218,FK Crvena Zvezda,VfB Stuttgart,
+UCL_2042001,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659283,Crvena Zvezda,VfB Stuttgart,2024-11-27T17:45:00Z
+UCL_2042006,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Y5f33QPb,Sturm Graz,Girona,
+UCL_2042006,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764501,SK Sturm Graz,Girona FC,
+UCL_2042006,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659295,Sturm Graz,Girona,2024-11-27T17:45:00Z
+UCL_2042003,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CvlBy2Ib,Monaco,Benfica,
+UCL_2042003,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764364,AS Monaco,Benfica,
+UCL_2042003,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659251,Monaco,Benfica,2024-11-27T20:00:00Z
+UCL_2042004,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,EqOSkhw9,Aston Villa,Juventus,
+UCL_2042004,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763959,Aston Villa,Juventus,
+UCL_2042004,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659260,Aston Villa,Juventus,2024-11-27T20:00:00Z
+UCL_2042005,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,K6Ku6Pp4,Bologna,Lille,
+UCL_2042005,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764118,Bologna,Lille,
+UCL_2042005,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659276,Bologna,Lille,2024-11-27T20:00:00Z
+UCL_2042002,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,dACqdZbk,Celtic,Club Brugge KV,
+UCL_2042002,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764168,Celtic,Club Brugge KV,
+UCL_2042002,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659233,Celtic FC,Club Brugge,2024-11-27T20:00:00Z
+UCL_2042000,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,p0CIBatn,Din. Zagreb,Dortmund,
+UCL_2042000,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764224,GNK Dinamo Zagreb,Borussia Dortmund,
+UCL_2042000,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659192,Dinamo Zagreb,Borussia Dortmund,2024-11-27T20:00:00Z
+UCL_2041998,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,SG7yOTV8,Liverpool,Real Madrid,
+UCL_2041998,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764328,Liverpool FC,Real Madrid,
+UCL_2041998,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659201,Liverpool,Real Madrid,2024-11-27T20:00:00Z
+UCL_2041999,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,86aOvSU7,PSV,Shakhtar Donetsk,
+UCL_2041999,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764404,PSV Eindhoven,Shakhtar Donetsk,
+UCL_2041999,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659262,PSV Eindhoven,FC Shakhtar Donetsk,2024-11-27T20:00:00Z
+UCL_2042014,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,xUXmvtM6,Girona,Liverpool,
+UCL_2042014,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764249,Girona FC,Liverpool FC,
+UCL_2042014,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659213,Girona,Liverpool,2024-12-10T17:45:00Z
+UCL_2042012,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,SW7P7Qbf,Din. Zagreb,Celtic,
+UCL_2042012,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764226,GNK Dinamo Zagreb,Celtic,
+UCL_2042012,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659269,Dinamo Zagreb,Celtic FC,2024-12-10T17:45:00Z
+UCL_2042009,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,IonGGoOr,Atalanta,Real Madrid,
+UCL_2042009,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763974,Atalanta,Real Madrid,
+UCL_2042009,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659203,Atalanta,Real Madrid,2024-12-10T20:00:00Z
+UCL_2042008,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8UkXtTJc,Bayer Leverkusen,Inter,
+UCL_2042008,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764043,Bayer 04 Leverkusen,Inter,
+UCL_2042008,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659167,Bayer Leverkusen,Inter Milan,2024-12-10T20:00:00Z
+UCL_2042010,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,SvfL1eyS,Club Brugge KV,Sporting CP,
+UCL_2042010,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764204,Club Brugge KV,Sporting CP,
+UCL_2042010,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659232,Club Brugge,Sporting CP,2024-12-10T20:00:00Z
+UCL_2042013,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,GviHugcB,Salzburg,PSG,
+UCL_2042013,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764458,Red Bull Salzburg,Paris Saint-Germain,
+UCL_2042013,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659217,Red Bull Salzburg,Paris Saint Germain (PSG),2024-12-10T20:00:00Z
+UCL_2042011,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,z59Eg633,Shakhtar Donetsk,Bayern Munich,
+UCL_2042011,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764464,Shakhtar Donetsk,FC Bayern München,
+UCL_2042011,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659172,FC Shakhtar Donetsk,Bayern Munchen,2024-12-10T20:00:00Z
+UCL_2042007,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,6oPItusC,RB Leipzig,Aston Villa,
+UCL_2042007,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764414,RB Leipzig,Aston Villa,
+UCL_2042007,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659185,RB Leipzig,Aston Villa,2024-12-10T20:00:00Z
+UCL_2042015,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,nJBd2spT,Brest,PSV,
+UCL_2042015,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764164,Stade Brestois,PSV Eindhoven,
+UCL_2042015,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659278,Stade Brestois,PSV Eindhoven,2024-12-10T20:00:00Z
+UCL_2042017,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,OIZchWtH,Atl. Madrid,Slovan Bratislava,
+UCL_2042017,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764001,Atlético Madrid,ŠK Slovan Bratislava,
+UCL_2042017,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659222,Atletico Madrid,Slovan Bratislava,2024-12-11T17:45:00Z
+UCL_2042023,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,OvRW7oGi,Lille,Sturm Graz,
+UCL_2042023,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764311,Lille,SK Sturm Graz,
+UCL_2042023,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659275,Lille,Sturm Graz,2024-12-11T17:45:00Z
+UCL_2042021,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,K4iJZumB,AC Milan,Crvena zvezda,
+UCL_2042021,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763934,AC Milan,FK Crvena Zvezda,
+UCL_2042021,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659252,AC Milan,Crvena Zvezda,2024-12-11T20:00:00Z
+UCL_2042020,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,KAfTQp4t,Arsenal,Monaco,
+UCL_2042020,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763949,Arsenal,AS Monaco,
+UCL_2042020,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659245,Arsenal,Monaco,2024-12-11T20:00:00Z
+UCL_2042016,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,IPhyaMdt,Dortmund,Barcelona,
+UCL_2042016,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764146,Borussia Dortmund,FC Barcelona,
+UCL_2042016,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659187,Borussia Dortmund,FC Barcelona,2024-12-11T20:00:00Z
+UCL_2042022,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,I12SdL7j,Feyenoord,Sparta Prague,
+UCL_2042022,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764239,Feyenoord,AC Sparta Praha,
+UCL_2042022,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659279,Feyenoord,AC Sparta Prague,2024-12-11T20:00:00Z
+UCL_2042018,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,U9NWDUkB,Juventus,Manchester City,
+UCL_2042018,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764281,Juventus,Manchester City,
+UCL_2042018,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659160,Juventus,Manchester City,2024-12-11T20:00:00Z
+UCL_2042019,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,hxY9wOmn,Benfica,Bologna,
+UCL_2042019,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764103,Benfica,Bologna,
+UCL_2042019,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659250,Benfica,Bologna,2024-12-11T20:00:00Z
+UCL_2042024,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,WpvoprOp,Stuttgart,Young Boys,
+UCL_2042024,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764525,VfB Stuttgart,BSC Young Boys,
+UCL_2042024,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659274,VfB Stuttgart,Young Boys,2024-12-11T20:00:00Z
+UCL_2042057,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0fgJU2Oc,Monaco,Aston Villa,
+UCL_2042057,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764355,AS Monaco,Aston Villa,
+UCL_2042057,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659300,Monaco,Aston Villa,2025-01-21T17:45:00Z
+UCL_2042056,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,AwM9qdFq,Atalanta,Sturm Graz,
+UCL_2042056,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763976,Atalanta,SK Sturm Graz,
+UCL_2042056,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659228,Atalanta,Sturm Graz,2025-01-21T17:45:00Z
+UCL_2042058,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,f79xolZj,Atl. Madrid,Bayer Leverkusen,
+UCL_2042058,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763983,Atlético Madrid,Bayer 04 Leverkusen,
+UCL_2042058,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659224,Atletico Madrid,Bayer Leverkusen,2025-01-21T20:00:00Z
+UCL_2042061,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,YZNY7HuB,Bologna,Dortmund,
+UCL_2042061,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764111,Bologna,Borussia Dortmund,
+UCL_2042061,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659194,Bologna,Borussia Dortmund,2025-01-21T20:00:00Z
+UCL_2042055,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,jVKBa85s,Club Brugge KV,Juventus,
+UCL_2042055,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764198,Club Brugge KV,Juventus,
+UCL_2042055,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659236,Club Brugge,Juventus,2025-01-21T20:00:00Z
+UCL_2042063,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,jTN44C9a,Crvena zvezda,PSV,
+UCL_2042063,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764217,FK Crvena Zvezda,PSV Eindhoven,
+UCL_2042063,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659272,Crvena Zvezda,PSV Eindhoven,2025-01-21T20:00:00Z
+UCL_2042060,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,l4a0mpaK,Liverpool,Lille,
+UCL_2042060,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764324,Liverpool FC,Lille,
+UCL_2042060,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659210,Liverpool,Lille,2025-01-21T20:00:00Z
+UCL_2042046,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,SSXym5uI,Slovan Bratislava,Stuttgart,
+UCL_2042046,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764480,ŠK Slovan Bratislava,VfB Stuttgart,
+UCL_2042046,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659293,Slovan Bratislava,VfB Stuttgart,2025-01-21T20:00:00Z
+UCL_2042059,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,GdM1Bjn3,Benfica,Barcelona,
+UCL_2042059,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764100,Benfica,FC Barcelona,
+UCL_2042059,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659196,Benfica,FC Barcelona,2025-01-21T20:00:00Z
+UCL_2042047,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,l2xB2VME,Shakhtar Donetsk,Brest,
+UCL_2042047,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764466,Shakhtar Donetsk,Stade Brestois,
+UCL_2042047,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659263,FC Shakhtar Donetsk,Stade Brestois,2025-01-22T17:45:00Z
+UCL_2042045,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,4MS1pNsm,RB Leipzig,Sporting CP,
+UCL_2042045,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764428,RB Leipzig,Sporting CP,
+UCL_2042045,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659183,RB Leipzig,Sporting CP,2025-01-22T17:45:00Z
+UCL_2042065,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,C2WcScuo,AC Milan,Girona,
+UCL_2042065,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763938,AC Milan,Girona FC,
+UCL_2042065,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659254,AC Milan,Girona,2025-01-22T20:00:00Z
+UCL_2042048,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,U7MSV2Bd,Sparta Prague,Inter,
+UCL_2042048,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764485,AC Sparta Praha,Inter,
+UCL_2042048,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659171,AC Sparta Prague,Inter Milan,2025-01-22T20:00:00Z
+UCL_2042054,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8WQA83lC,Arsenal,Din. Zagreb,
+UCL_2042054,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763942,Arsenal,GNK Dinamo Zagreb,
+UCL_2042054,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659243,Arsenal,Dinamo Zagreb,2025-01-22T20:00:00Z
+UCL_2042062,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8Szai5ED,Celtic,Young Boys,
+UCL_2042062,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764178,Celtic,BSC Young Boys,
+UCL_2042062,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659266,Celtic FC,Young Boys,2025-01-22T20:00:00Z
+UCL_2042064,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,boJ3XFn1,Feyenoord,Bayern Munich,
+UCL_2042064,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764233,Feyenoord,FC Bayern München,
+UCL_2042064,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659175,Feyenoord,Bayern Munchen,2025-01-22T20:00:00Z
+UCL_2042044,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,2cWFHCjn,PSG,Manchester City,
+UCL_2042044,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764388,Paris Saint-Germain,Manchester City,
+UCL_2042044,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659158,Paris Saint Germain (PSG),Manchester City,2025-01-22T20:00:00Z
+UCL_2041953,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,EDuPEPhe,Real Madrid,Salzburg,
+UCL_2041953,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764439,Real Madrid,Red Bull Salzburg,
+UCL_2041953,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659204,Real Madrid,Red Bull Salzburg,2025-01-22T20:00:00Z
+UCL_2042076,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Q1MqMyy2,Aston Villa,Celtic,
+UCL_2042076,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12763958,Aston Villa,Celtic,
+UCL_2042076,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659288,Aston Villa,Celtic FC,2025-01-29T20:00:00Z
+UCL_2042071,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tGcNH7RP,Bayer Leverkusen,Sparta Prague,
+UCL_2042071,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764059,Bayer 04 Leverkusen,AC Sparta Praha,
+UCL_2042071,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659240,Bayer Leverkusen,AC Sparta Prague,2025-01-29T20:00:00Z
+UCL_2042069,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,n5phevd5,Dortmund,Shakhtar Donetsk,
+UCL_2042069,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764152,Borussia Dortmund,Shakhtar Donetsk,
+UCL_2042069,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659189,Borussia Dortmund,FC Shakhtar Donetsk,2025-01-29T20:00:00Z
+UCL_2042051,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,GCMkemFl,Young Boys,Crvena zvezda,
+UCL_2042051,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764530,BSC Young Boys,FK Crvena Zvezda,
+UCL_2042051,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659265,Young Boys,Crvena Zvezda,2025-01-29T20:00:00Z
+UCL_2042070,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0lvFmmfd,Barcelona,Atalanta,
+UCL_2042070,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764006,FC Barcelona,Atalanta,
+UCL_2042070,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659195,FC Barcelona,Atalanta,2025-01-29T20:00:00Z
+UCL_2042067,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,4rMBVgHD,Bayern Munich,Slovan Bratislava,
+UCL_2042067,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764084,FC Bayern München,ŠK Slovan Bratislava,
+UCL_2042067,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659176,Bayern Munchen,Slovan Bratislava,2025-01-29T20:00:00Z
+UCL_2042068,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8hYJXOtp,Inter,Monaco,
+UCL_2042068,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764271,Inter,AS Monaco,
+UCL_2042068,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659170,Inter Milan,Monaco,2025-01-29T20:00:00Z
+UCL_2042074,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,GhWkfhC4,Salzburg,Atl. Madrid,
+UCL_2042074,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764448,Red Bull Salzburg,Atlético Madrid,
+UCL_2042074,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659221,Red Bull Salzburg,Atletico Madrid,2025-01-29T20:00:00Z
+UCL_2042077,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CICzPOYh,Girona,Arsenal,
+UCL_2042077,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764241,Girona FC,Arsenal,
+UCL_2042077,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659246,Girona,Arsenal,2025-01-29T20:00:00Z
+UCL_2042073,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tKuSXJHN,Din. Zagreb,AC Milan,
+UCL_2042073,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764222,GNK Dinamo Zagreb,AC Milan,
+UCL_2042073,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659253,Dinamo Zagreb,AC Milan,2025-01-29T20:00:00Z
+UCL_2042072,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,beChlu24,Juventus,Benfica,
+UCL_2042072,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764277,Juventus,Benfica,
+UCL_2042072,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659256,Juventus,Benfica,2025-01-29T20:00:00Z
+UCL_2042075,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,zZSpF86K,Lille,Feyenoord,
+UCL_2042075,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764296,Lille,Feyenoord,
+UCL_2042075,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659267,Lille,Feyenoord,2025-01-29T20:00:00Z
+UCL_2042066,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8fZNFjLb,Manchester City,Club Brugge KV,
+UCL_2042066,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764332,Manchester City,Club Brugge KV,
+UCL_2042066,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659159,Manchester City,Club Brugge,2025-01-29T20:00:00Z
+UCL_2042050,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,YyyXsOMs,PSV,Liverpool,
+UCL_2042050,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764399,PSV Eindhoven,Liverpool FC,
+UCL_2042050,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659211,PSV Eindhoven,Liverpool,2025-01-29T20:00:00Z
+UCL_2042053,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,vaNQvJBO,Sturm Graz,RB Leipzig,
+UCL_2042053,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764504,SK Sturm Graz,RB Leipzig,
+UCL_2042053,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659186,Sturm Graz,RB Leipzig,2025-01-29T20:00:00Z
+UCL_2042049,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,6caWquT8,Sporting CP,Bologna,
+UCL_2042049,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764494,Sporting CP,Bologna,
+UCL_2042049,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659289,Sporting CP,Bologna,2025-01-29T20:00:00Z
+UCL_2042078,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,z1ZQYppR,Brest,Real Madrid,
+UCL_2042078,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764165,Stade Brestois,Real Madrid,
+UCL_2042078,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659207,Stade Brestois,Real Madrid,2025-01-29T20:00:00Z
+UCL_2042052,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,SWkeYAko,Stuttgart,PSG,
+UCL_2042052,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,12764517,VfB Stuttgart,Paris Saint-Germain,
+UCL_2042052,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2659219,VfB Stuttgart,Paris Saint Germain (PSG),2025-01-29T20:00:00Z
+UCL_2044472,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,b7xfj9NF,Brest,PSG,
+UCL_2044472,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412173,Stade Brestois,Paris Saint-Germain,
+UCL_2044472,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727548,Stade Brestois,Paris Saint Germain (PSG),2025-02-11T17:45:00Z
+UCL_2044480,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,KMQ2lmhS,PSG,Brest,
+UCL_2044480,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412174,Paris Saint-Germain,Stade Brestois,
+UCL_2044480,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727656,Paris Saint Germain (PSG),Stade Brestois,2025-02-19T20:00:00Z
+UCL_2044473,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,j5HYrRFk,Club Brugge KV,Atalanta,
+UCL_2044473,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412190,Club Brugge KV,Atalanta,
+UCL_2044473,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727549,Club Brugge,Atalanta,2025-02-12T17:45:00Z
+UCL_2044481,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,p4Ass5p2,Atalanta,Club Brugge KV,
+UCL_2044481,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412191,Atalanta,Club Brugge KV,
+UCL_2044481,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727652,Atalanta,Club Brugge,2025-02-18T20:00:00Z
+UCL_2044474,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,pWYizcXH,Manchester City,Real Madrid,
+UCL_2044474,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412184,Manchester City,Real Madrid,
+UCL_2044474,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727550,Manchester City,Real Madrid,2025-02-11T20:00:00Z
+UCL_2044482,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,vXjQHlHj,Real Madrid,Manchester City,
+UCL_2044482,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412185,Real Madrid,Manchester City,
+UCL_2044482,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727658,Real Madrid,Manchester City,2025-02-19T20:00:00Z
+UCL_2044475,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,QmF7UR0d,Juventus,PSV,
+UCL_2044475,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412179,Juventus,PSV Eindhoven,
+UCL_2044475,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727551,Juventus,PSV Eindhoven,2025-02-11T20:00:00Z
+UCL_2044483,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,jsZohVh3,PSV,Juventus,
+UCL_2044483,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412181,PSV Eindhoven,Juventus,
+UCL_2044483,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727657,PSV Eindhoven,Juventus,2025-02-19T20:00:00Z
+UCL_2044479,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,4ArCuh9c,Monaco,Benfica,
+UCL_2044479,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412175,AS Monaco,Benfica,
+UCL_2044479,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727555,Monaco,Benfica,2025-02-12T20:00:00Z
+UCL_2044487,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,QPWKwWwA,Benfica,Monaco,
+UCL_2044487,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412176,Benfica,AS Monaco,
+UCL_2044487,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727654,Benfica,Monaco,2025-02-18T20:00:00Z
+UCL_2044478,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,QLIILcIO,Sporting CP,Dortmund,
+UCL_2044478,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412192,Sporting CP,Borussia Dortmund,
+UCL_2044478,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727554,Sporting CP,Borussia Dortmund,2025-02-11T20:00:00Z
+UCL_2044486,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,UZrTu13t,Dortmund,Sporting CP,
+UCL_2044486,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412194,Borussia Dortmund,Sporting CP,
+UCL_2044486,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727655,Borussia Dortmund,Sporting CP,2025-02-19T17:45:00Z
+UCL_2044477,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,YkzTyA8M,Celtic,Bayern Munich,
+UCL_2044477,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412186,Celtic,FC Bayern München,
+UCL_2044477,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727553,Celtic FC,Bayern Munchen,2025-02-12T20:00:00Z
+UCL_2044485,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,hzHaWmWq,Bayern Munich,Celtic,
+UCL_2044485,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412187,FC Bayern München,Celtic,
+UCL_2044485,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727653,Bayern Munchen,Celtic FC,2025-02-18T20:00:00Z
+UCL_2044476,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,GjsyvuYh,Feyenoord,AC Milan,
+UCL_2044476,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412180,Feyenoord,AC Milan,
+UCL_2044476,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727552,Feyenoord,AC Milan,2025-02-12T20:00:00Z
+UCL_2044484,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CIzpxJ25,AC Milan,Feyenoord,
+UCL_2044484,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13412182,AC Milan,Feyenoord,
+UCL_2044484,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2727651,AC Milan,Feyenoord,2025-02-18T17:45:00Z
+UCL_2044816,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,OGp4flY1,PSG,Liverpool,
+UCL_2044816,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511931,Paris Saint-Germain,Liverpool FC,
+UCL_2044816,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738337,Paris Saint Germain (PSG),Liverpool,2025-03-05T20:00:00Z
+UCL_2044776,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,UDXkIiQ8,Liverpool,PSG,
+UCL_2044776,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738342,Liverpool,Paris Saint Germain (PSG),2025-03-11T20:00:00Z
+UCL_2044817,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,d24uPawg,Club Brugge KV,Aston Villa,
+UCL_2044817,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511919,Club Brugge KV,Aston Villa,
+UCL_2044817,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738334,Club Brugge,Aston Villa,2025-03-04T17:45:00Z
+UCL_2044777,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,4S7mNw85,Aston Villa,Club Brugge KV,
+UCL_2044777,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511920,Aston Villa,Club Brugge KV,
+UCL_2044777,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738346,Aston Villa,Club Brugge,2025-03-12T20:00:00Z
+UCL_2044818,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,4WoYUU9E,Real Madrid,Atl. Madrid,
+UCL_2044818,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511923,Real Madrid,Atlético Madrid,
+UCL_2044818,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738339,Real Madrid,Atletico Madrid,2025-03-04T20:00:00Z
+UCL_2044778,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,CdktT8vR,Atl. Madrid,Real Madrid,
+UCL_2044778,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738347,Atletico Madrid,Real Madrid,2025-03-12T20:00:00Z
+UCL_2044819,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,WI5P1WuS,PSV,Arsenal,
+UCL_2044819,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511927,PSV Eindhoven,Arsenal,
+UCL_2044819,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738338,PSV Eindhoven,Arsenal,2025-03-04T20:00:00Z
+UCL_2044779,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,21dedA3k,Arsenal,PSV,
+UCL_2044779,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511928,Arsenal,PSV Eindhoven,
+UCL_2044779,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738343,Arsenal,PSV Eindhoven,2025-03-12T20:00:00Z
+UCL_2044823,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,WtWCNn2l,Benfica,Barcelona,
+UCL_2044823,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511933,Benfica,FC Barcelona,
+UCL_2044823,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738333,Benfica,FC Barcelona,2025-03-05T20:00:00Z
+UCL_2044783,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,4fUKLQW0,Barcelona,Benfica,
+UCL_2044783,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511934,FC Barcelona,Benfica,
+UCL_2044783,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738345,FC Barcelona,Benfica,2025-03-11T17:45:00Z
+UCL_2044822,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Iw6w9mme,Dortmund,Lille,
+UCL_2044822,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511921,Borussia Dortmund,Lille,
+UCL_2044822,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738335,Borussia Dortmund,Lille,2025-03-04T20:00:00Z
+UCL_2044782,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Oz9o7RH7,Lille,Dortmund,
+UCL_2044782,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511922,Lille,Borussia Dortmund,
+UCL_2044782,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738340,Lille,Borussia Dortmund,2025-03-12T17:45:00Z
+UCL_2044821,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,A7aLJ41D,Bayern Munich,Bayer Leverkusen,
+UCL_2044821,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511925,FC Bayern München,Bayer 04 Leverkusen,
+UCL_2044821,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738332,Bayern Munchen,Bayer Leverkusen,2025-03-05T20:00:00Z
+UCL_2044781,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,zmGWQL8t,Bayer Leverkusen,Bayern Munich,
+UCL_2044781,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511926,Bayer 04 Leverkusen,FC Bayern München,
+UCL_2044781,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738344,Bayer Leverkusen,Bayern Munchen,2025-03-11T20:00:00Z
+UCL_2044820,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,QuRbGVfL,Feyenoord,Inter,
+UCL_2044820,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511929,Feyenoord,Inter,
+UCL_2044820,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738336,Feyenoord,Inter Milan,2025-03-05T17:45:00Z
+UCL_2044780,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,MBCUA9Ir,Inter,Feyenoord,
+UCL_2044780,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13511930,Inter,Feyenoord,
+UCL_2044780,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2738341,Inter Milan,Feyenoord,2025-03-11T20:00:00Z
+UCL_2044848,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0IFOIFo9,PSG,Aston Villa,
+UCL_2044848,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513406,Paris Saint-Germain,Aston Villa,
+UCL_2044848,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2750135,Paris Saint Germain (PSG),Aston Villa,2025-04-09T19:00:00Z
+UCL_2044854,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,K6Sd07Vs,Aston Villa,PSG,
+UCL_2044854,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513421,Aston Villa,Paris Saint-Germain,
+UCL_2044854,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2750138,Aston Villa,Paris Saint Germain (PSG),2025-04-15T19:00:00Z
+UCL_2044849,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,UZYB9WPh,Arsenal,Real Madrid,
+UCL_2044849,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513403,Arsenal,Real Madrid,
+UCL_2044849,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2750136,Arsenal,Real Madrid,2025-04-08T19:00:00Z
+UCL_2044855,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,x0xK7Af5,Real Madrid,Arsenal,
+UCL_2044855,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513422,Real Madrid,Arsenal,
+UCL_2044855,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2750139,Real Madrid,Arsenal,2025-04-16T19:00:00Z
+UCL_2044851,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,tMQd9geT,Barcelona,Dortmund,
+UCL_2044851,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513404,FC Barcelona,Borussia Dortmund,
+UCL_2044851,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2750134,FC Barcelona,Borussia Dortmund,2025-04-09T19:00:00Z
+UCL_2044853,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,Qg2T3XIj,Dortmund,Barcelona,
+UCL_2044853,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513405,Borussia Dortmund,FC Barcelona,
+UCL_2044853,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2750137,Borussia Dortmund,FC Barcelona,2025-04-15T19:00:00Z
+UCL_2044852,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,YVVGlgae,Bayern Munich,Inter,
+UCL_2044852,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513402,FC Bayern München,Inter,
+UCL_2044852,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2749985,Bayern Munchen,Inter Milan,2025-04-08T19:00:00Z
+UCL_2044850,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,foKPnXT7,Inter,Bayern Munich,
+UCL_2044850,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513420,Inter,FC Bayern München,
+UCL_2044850,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2749986,Inter Milan,Bayern Munchen,2025-04-16T19:00:00Z
+UCL_2044857,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,8IilrmEN,Arsenal,PSG,
+UCL_2044857,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513415,Arsenal,Paris Saint-Germain,
+UCL_2044857,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2766560,Arsenal,Paris Saint Germain (PSG),2025-04-29T19:00:00Z
+UCL_2044858,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,QZXKxRyo,PSG,Arsenal,
+UCL_2044858,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513417,Paris Saint-Germain,Arsenal,
+UCL_2044858,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2766577,Paris Saint Germain (PSG),Arsenal,2025-05-07T19:00:00Z
+UCL_2044856,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,vw0XoVEb,Barcelona,Inter,
+UCL_2044856,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513414,FC Barcelona,Inter,
+UCL_2044856,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2766561,FC Barcelona,Inter Milan,2025-04-30T19:00:00Z
+UCL_2044859,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,0hltp9qB,Inter,Barcelona,
+UCL_2044859,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13513416,Inter,FC Barcelona,
+UCL_2044859,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2766576,Inter Milan,FC Barcelona,2025-05-06T19:00:00Z
+UCL_2044466,https://www.kaggle.com/datasets/omarameen99/football-matches-data-from-soccerway,6LTndcTP,PSG,Inter,
+UCL_2044466,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,13516694,Paris Saint-Germain,Inter,
+UCL_2044466,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2773822,Paris Saint Germain (PSG),Inter Milan,2025-05-31T19:00:00Z

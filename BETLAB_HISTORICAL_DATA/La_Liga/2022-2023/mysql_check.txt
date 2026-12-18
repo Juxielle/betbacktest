@@ -1,0 +1,23 @@
+MySQL Community 8.0.46 · lignes importées
+collection_report	1
+competitions	1
+discrepancies	0
+football_data_details	380
+match_sources	380
+matches	380
+matches_without_odds	0
+matches_without_results	0
+missing_data	20
+missing_odds	0
+odds	19760
+odds_aggregates	5320
+rounds	38
+seasons	1
+source_manifest	4
+statistics	2280
+teams	20
+time_conflicts	3
+venues	380
+
+Matchs joints, cotes distinctes, mi-temps vides, minimum, maximum
+380	19760	26	1.0600000	35.0000000

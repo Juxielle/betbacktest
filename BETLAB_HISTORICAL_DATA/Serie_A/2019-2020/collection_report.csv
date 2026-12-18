@@ -1,0 +1,2 @@
+competition,season,expected_matches,collected_matches,missing_matches,matches_with_odds,odds_coverage_percentage,source,collection_status,comments
+Serie A,2019-2020,380,380,0,380,100.00,https://football-data.co.uk/mmz4281/1920/I1.csv | https://it.wikipedia.org/wiki/Serie_A_2019-2020 | https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/it.1.json,complete_results_partial_enrichment,Résultats officiels dans outcomes.csv. Contrôler les cas particuliers.

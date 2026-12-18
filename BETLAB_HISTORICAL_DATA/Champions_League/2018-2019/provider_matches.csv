@@ -1,0 +1,342 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UCL_2024528,https://tipsterarea.com/matches/date-26-06-2018,520635,FC Santa Coloma,Drita Gjilan,https://tipsterarea.com/match/fc-santa-coloma-drita-gjilan-champions-league-qualification-520635
+UCL_2024529,https://tipsterarea.com/matches/date-26-06-2018,520497,SP La Fiorita,Lincoln Red Imps,https://tipsterarea.com/match/sp-la-fiorita-lincoln-red-imps-champions-league-qualification-520497
+UCL_2024530,https://tipsterarea.com/matches/date-29-06-2018,520636,Lincoln Red Imps,Drita Gjilan,https://tipsterarea.com/match/lincoln-red-imps-drita-gjilan-champions-league-qualification-520636
+UCL_2024593,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556395,Torpedo Kutaisi,Sheriff Tiraspol,2018-07-10T15:30:00Z
+UCL_2024609,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556386,Sheriff Tiraspol,Torpedo Kutaisi,2018-07-18T17:00:00Z
+UCL_2024594,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556393,FK Shkendija 79,The New Saints,2018-07-10T18:15:00Z
+UCL_2024610,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556378,The New Saints,FK Shkendija 79,2018-07-17T18:00:00Z
+UCL_2024595,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556401,Suduva,APOEL Nicosia,2018-07-11T15:59:00Z
+UCL_2024611,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556381,APOEL Nicosia,Suduva,2018-07-17T17:00:00Z
+UCL_2024596,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556391,NK Olimpija Ljubljana,Qarabag,2018-07-11T18:00:00Z
+UCL_2024612,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556387,Qarabag,NK Olimpija Ljubljana,2018-07-18T17:00:00Z
+UCL_2024597,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556396,F91 Dudelange,Fehervar Videoton,2018-07-10T15:59:00Z
+UCL_2024613,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556384,Fehervar Videoton,F91 Dudelange,2018-07-17T18:15:00Z
+UCL_2024598,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1563637,KF Drita Gjilan,Malmo FF,2018-07-10T18:45:00Z
+UCL_2024614,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1563639,Malmo FF,KF Drita Gjilan,2018-07-17T17:00:00Z
+UCL_2024599,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556379,Vikingur Gota,HJK Helsinki,2018-07-10T18:00:00Z
+UCL_2024615,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556398,HJK Helsinki,Vikingur Gota,2018-07-17T15:59:00Z
+UCL_2024600,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556389,Ludogorets Razgrad,Crusaders,2018-07-11T17:00:00Z
+UCL_2024616,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556377,Crusaders,Ludogorets Razgrad,2018-07-17T19:00:00Z
+UCL_2024601,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556400,Cork City,Legia Warszawa,2018-07-10T18:45:00Z
+UCL_2024617,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556385,Legia Warszawa,Cork City,2018-07-17T19:00:00Z
+UCL_2024602,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556403,Valur Reykjavik,Rosenborg BK,2018-07-11T20:00:00Z
+UCL_2024618,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556382,Rosenborg BK,Valur Reykjavik,2018-07-18T17:45:00Z
+UCL_2024603,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556394,KS Perparimi Kukesi,Valletta FC,2018-07-11T17:00:00Z
+UCL_2024619,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556388,Valletta FC,KS Perparimi Kukesi,2018-07-17T15:59:00Z
+UCL_2024604,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556392,FC Flora Tallinn,Hapoel Beer Sheva,2018-07-10T15:30:00Z
+UCL_2024620,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556383,Hapoel Beer Sheva,FC Flora Tallinn,2018-07-17T17:00:00Z
+UCL_2024605,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556399,FK Spartaks Jurmala,Crvena Zvezda,2018-07-11T15:59:00Z
+UCL_2024621,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556376,Crvena Zvezda,FK Spartaks Jurmala,2018-07-17T18:30:00Z
+UCL_2024606,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556402,Alashkert,Celtic FC,2018-07-10T15:59:00Z
+UCL_2024622,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556374,Celtic FC,Alashkert,2018-07-18T18:45:00Z
+UCL_2024607,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556390,Spartak Trnava,HSK Zrinjski Mostar,2018-07-11T15:59:00Z
+UCL_2024623,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556375,HSK Zrinjski Mostar,Spartak Trnava,2018-07-18T17:00:00Z
+UCL_2024608,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556397,FC Astana,FK Sutjeska Niksic,2018-07-11T14:00:00Z
+UCL_2024624,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1556380,FK Sutjeska Niksic,FC Astana,2018-07-18T18:00:00Z
+UCL_2024625,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577865,FC Astana,Midtjylland,2018-07-24T14:00:00Z
+UCL_2024637,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1580991,Midtjylland,FC Astana,2018-08-01T17:00:00Z
+UCL_2024626,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577716,Ludogorets Razgrad,Fehervar Videoton,2018-07-25T17:00:00Z
+UCL_2024638,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577723,Fehervar Videoton,Ludogorets Razgrad,2018-08-01T18:00:00Z
+UCL_2024627,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1580988,KS Perparimi Kukesi,Qarabag,2018-07-25T17:00:00Z
+UCL_2024639,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1580989,Qarabag,KS Perparimi Kukesi,2018-08-01T17:00:00Z
+UCL_2024628,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577711,CFR Cluj,Malmo FF,2018-07-24T15:59:00Z
+UCL_2024640,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577720,Malmo FF,CFR Cluj,2018-08-01T17:15:00Z
+UCL_2024629,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577713,Dinamo Zagreb,Hapoel Beer Sheva,2018-07-24T18:00:00Z
+UCL_2024641,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577718,Hapoel Beer Sheva,Dinamo Zagreb,2018-07-31T17:00:00Z
+UCL_2024630,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577714,Crvena Zvezda,Suduva,2018-07-24T18:30:00Z
+UCL_2024642,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577721,Suduva,Crvena Zvezda,2018-08-01T17:30:00Z
+UCL_2024631,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577715,BATE Borisov,HJK Helsinki,2018-07-25T17:00:00Z
+UCL_2024643,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577719,HJK Helsinki,BATE Borisov,2018-08-01T15:59:00Z
+UCL_2024632,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577866,FK Shkendija 79,Sheriff Tiraspol,2018-07-24T18:15:00Z
+UCL_2024644,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1580990,Sheriff Tiraspol,FK Shkendija 79,2018-07-31T17:00:00Z
+UCL_2024633,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577867,Legia Warszawa,Spartak Trnava,2018-07-24T19:00:00Z
+UCL_2024645,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1580992,Spartak Trnava,Legia Warszawa,2018-07-31T18:30:00Z
+UCL_2024634,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577878,Celtic FC,Rosenborg BK,2018-07-25T18:45:00Z
+UCL_2024646,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1580987,Rosenborg BK,Celtic FC,2018-08-01T18:45:00Z
+UCL_2024635,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577712,PAOK Saloniki,Basel,2018-07-24T17:30:00Z
+UCL_2024647,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577722,Basel,PAOK Saloniki,2018-08-01T18:00:00Z
+UCL_2024636,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577717,AFC Ajax,Sturm Graz,2018-07-25T18:30:00Z
+UCL_2024648,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1577724,Sturm Graz,AFC Ajax,2018-08-01T18:30:00Z
+UCL_2025307,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589742,Celtic FC,AEK Athens,2018-08-08T18:45:00Z
+UCL_2025317,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1592159,AEK Athens,Celtic FC,2018-08-14T18:00:00Z
+UCL_2025308,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589736,Red Bull Salzburg,FK Shkendija 79,2018-08-08T17:00:00Z
+UCL_2025318,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1592164,FK Shkendija 79,Red Bull Salzburg,2018-08-14T18:15:00Z
+UCL_2025309,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589740,Crvena Zvezda,Spartak Trnava,2018-08-07T18:30:00Z
+UCL_2025319,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1592165,Spartak Trnava,Crvena Zvezda,2018-08-14T18:30:00Z
+UCL_2025310,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589738,Qarabag,BATE Borisov,2018-08-07T17:00:00Z
+UCL_2025320,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1592161,BATE Borisov,Qarabag,2018-08-14T17:00:00Z
+UCL_2025311,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589735,FC Astana,Dinamo Zagreb,2018-08-07T14:00:00Z
+UCL_2025321,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1592163,Dinamo Zagreb,FC Astana,2018-08-14T18:00:00Z
+UCL_2025312,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589741,Malmo FF,Fehervar Videoton,2018-08-07T17:15:00Z
+UCL_2025322,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1592166,Fehervar Videoton,Malmo FF,2018-08-14T18:00:00Z
+UCL_2025313,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589734,Standard Liege,AFC Ajax,2018-08-07T18:00:00Z
+UCL_2025323,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1592160,AFC Ajax,Standard Liege,2018-08-14T18:30:00Z
+UCL_2025314,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589728,Benfica,Fenerbahce,2018-08-07T19:00:00Z
+UCL_2025324,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589730,Fenerbahce,Benfica,2018-08-14T18:00:00Z
+UCL_2025315,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589727,Slavia Praha,Dynamo Kyiv,2018-08-07T17:30:00Z
+UCL_2025325,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589729,Dynamo Kyiv,Slavia Praha,2018-08-14T16:30:00Z
+UCL_2025316,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1589737,PAOK Saloniki,Spartak Moscow,2018-08-08T17:00:00Z
+UCL_2025326,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1592162,Spartak Moscow,PAOK Saloniki,2018-08-14T17:30:00Z
+UCL_2025295,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602009,Crvena Zvezda,Red Bull Salzburg,2018-08-21T19:00:00Z
+UCL_2025301,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602000,Red Bull Salzburg,Crvena Zvezda,2018-08-29T19:00:00Z
+UCL_2025296,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602008,BATE Borisov,PSV Eindhoven,2018-08-21T19:00:00Z
+UCL_2025302,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1601999,PSV Eindhoven,BATE Borisov,2018-08-29T19:00:00Z
+UCL_2025297,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602007,Young Boys,Dinamo Zagreb,2018-08-22T19:00:00Z
+UCL_2025303,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602003,Dinamo Zagreb,Young Boys,2018-08-28T19:00:00Z
+UCL_2025298,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602005,Fehervar Videoton,AEK Athens,2018-08-22T19:00:00Z
+UCL_2025304,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602004,AEK Athens,Fehervar Videoton,2018-08-28T19:00:00Z
+UCL_2025299,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602010,Benfica,PAOK Saloniki,2018-08-21T19:00:00Z
+UCL_2025305,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602001,PAOK Saloniki,Benfica,2018-08-29T19:00:00Z
+UCL_2025300,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602006,AFC Ajax,Dynamo Kyiv,2018-08-22T19:00:00Z
+UCL_2025306,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1602002,Dynamo Kyiv,AFC Ajax,2018-08-28T19:00:00Z
+UCL_2025053,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18691,Club Brugge be,Dortmund,https://fbref.com/en/matches/241e3375/Club-Brugge-Dortmund-September-18-2018-Champions-League
+UCL_2025053,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613751,Club Brugge,Borussia Dortmund,2018-09-18T19:00:00Z
+UCL_2025054,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18692,Monaco,Atlético Madrid,https://fbref.com/en/matches/52d5bc03/Monaco-Atletico-Madrid-September-18-2018-Champions-League
+UCL_2025054,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613752,Monaco,Atletico Madrid,2018-09-18T19:00:00Z
+UCL_2025077,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18716,Atlético Madrid,Club Brugge be,https://fbref.com/en/matches/fc814928/Atletico-Madrid-Club-Brugge-October-3-2018-Champions-League
+UCL_2025077,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613753,Atletico Madrid,Club Brugge,2018-10-03T19:00:00Z
+UCL_2025078,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18717,Dortmund,Monaco,https://fbref.com/en/matches/55cbaba1/Dortmund-Monaco-October-3-2018-Champions-League
+UCL_2025078,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613754,Borussia Dortmund,Monaco,2018-10-03T19:00:00Z
+UCL_2025094,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18728,Club Brugge be,Monaco,https://fbref.com/en/matches/2cd6adac/Club-Brugge-Monaco-October-24-2018-Champions-League
+UCL_2025094,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613755,Club Brugge,Monaco,2018-10-24T16:55:00Z
+UCL_2025093,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18732,Dortmund,Atlético Madrid,https://fbref.com/en/matches/9d7989c1/Dortmund-Atletico-Madrid-October-24-2018-Champions-League
+UCL_2025093,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613756,Borussia Dortmund,Atletico Madrid,2018-10-24T19:00:00Z
+UCL_2025102,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18736,Monaco,Club Brugge be,https://fbref.com/en/matches/d4afe562/Monaco-Club-Brugge-November-6-2018-Champions-League
+UCL_2025102,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613757,Monaco,Club Brugge,2018-11-06T17:55:00Z
+UCL_2025101,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18740,Atlético Madrid,Dortmund,https://fbref.com/en/matches/b23a5e56/Atletico-Madrid-Dortmund-November-6-2018-Champions-League
+UCL_2025101,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613758,Atletico Madrid,Borussia Dortmund,2018-11-06T20:00:00Z
+UCL_2025126,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18760,Atlético Madrid,Monaco,https://fbref.com/en/matches/1b3bdcdc/Atletico-Madrid-Monaco-November-28-2018-Champions-League
+UCL_2025126,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613759,Atletico Madrid,Monaco,2018-11-28T17:55:00Z
+UCL_2025125,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18764,Dortmund,Club Brugge be,https://fbref.com/en/matches/7322bbd8/Dortmund-Club-Brugge-November-28-2018-Champions-League
+UCL_2025125,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613760,Borussia Dortmund,Club Brugge,2018-11-28T20:00:00Z
+UCL_2025133,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18772,Club Brugge be,Atlético Madrid,https://fbref.com/en/matches/4f8b2fdd/Club-Brugge-Atletico-Madrid-December-11-2018-Champions-League
+UCL_2025133,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613761,Club Brugge,Atletico Madrid,2018-12-11T20:00:00Z
+UCL_2025134,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18774,Monaco,Dortmund,https://fbref.com/en/matches/3d6a50a1/Monaco-Dortmund-December-11-2018-Champions-League
+UCL_2025134,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613762,Monaco,Borussia Dortmund,2018-12-11T20:00:00Z
+UCL_2025055,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18688,Barcelona,PSV Eindhoven nl,https://fbref.com/en/matches/9ff2cb4e/Barcelona-PSV-Eindhoven-September-18-2018-Champions-League
+UCL_2025055,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613763,FC Barcelona,PSV Eindhoven,2018-09-18T16:55:00Z
+UCL_2025056,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18689,Inter,Tottenham,https://fbref.com/en/matches/a6718ed1/Internazionale-Tottenham-Hotspur-September-18-2018-Champions-League
+UCL_2025056,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613764,Inter Milan,Tottenham Hotspur,2018-09-18T16:55:00Z
+UCL_2025079,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18715,Tottenham,Barcelona,https://fbref.com/en/matches/8194631d/Tottenham-Hotspur-Barcelona-October-3-2018-Champions-League
+UCL_2025079,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613765,Tottenham Hotspur,FC Barcelona,2018-10-03T19:00:00Z
+UCL_2025080,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18719,PSV Eindhoven nl,Inter,https://fbref.com/en/matches/5c626964/PSV-Eindhoven-Internazionale-October-3-2018-Champions-League
+UCL_2025080,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613766,PSV Eindhoven,Inter Milan,2018-10-03T19:00:00Z
+UCL_2025095,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18729,PSV Eindhoven nl,Tottenham,https://fbref.com/en/matches/ac5a5950/PSV-Eindhoven-Tottenham-Hotspur-October-24-2018-Champions-League
+UCL_2025095,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613767,PSV Eindhoven,Tottenham Hotspur,2018-10-24T16:55:00Z
+UCL_2025096,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18731,Barcelona,Inter,https://fbref.com/en/matches/75424425/Barcelona-Internazionale-October-24-2018-Champions-League
+UCL_2025096,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613768,FC Barcelona,Inter Milan,2018-10-24T19:00:00Z
+UCL_2025103,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18739,Tottenham,PSV Eindhoven nl,https://fbref.com/en/matches/35c7a529/Tottenham-Hotspur-PSV-Eindhoven-November-6-2018-Champions-League
+UCL_2025103,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613769,Tottenham Hotspur,PSV Eindhoven,2018-11-06T20:00:00Z
+UCL_2025104,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18741,Inter,Barcelona,https://fbref.com/en/matches/e7f6f61a/Internazionale-Barcelona-November-6-2018-Champions-League
+UCL_2025104,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613770,Inter Milan,FC Barcelona,2018-11-06T20:00:00Z
+UCL_2025127,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18767,PSV Eindhoven nl,Barcelona,https://fbref.com/en/matches/9377a060/PSV-Eindhoven-Barcelona-November-28-2018-Champions-League
+UCL_2025127,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613771,PSV Eindhoven,FC Barcelona,2018-11-28T20:00:00Z
+UCL_2025128,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18762,Tottenham,Inter,https://fbref.com/en/matches/1d386bc5/Tottenham-Hotspur-Internazionale-November-28-2018-Champions-League
+UCL_2025128,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613772,Tottenham Hotspur,Inter Milan,2018-11-28T20:00:00Z
+UCL_2025135,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18771,Barcelona,Tottenham,https://fbref.com/en/matches/57137a56/Barcelona-Tottenham-Hotspur-December-11-2018-Champions-League
+UCL_2025135,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613773,FC Barcelona,Tottenham Hotspur,2018-12-11T20:00:00Z
+UCL_2025136,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18773,Inter,PSV Eindhoven nl,https://fbref.com/en/matches/e23c7560/Internazionale-PSV-Eindhoven-December-11-2018-Champions-League
+UCL_2025136,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613774,Inter Milan,PSV Eindhoven,2018-12-11T20:00:00Z
+UCL_2025057,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18690,Liverpool,Paris S-G,https://fbref.com/en/matches/622fe52e/Liverpool-Paris-Saint-Germain-September-18-2018-Champions-League
+UCL_2025057,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613775,Liverpool,Paris Saint Germain (PSG),2018-09-18T19:00:00Z
+UCL_2025058,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18693,Red Star rs,Napoli,https://fbref.com/en/matches/17e0800d/Red-Star-Napoli-September-18-2018-Champions-League
+UCL_2025058,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613776,Crvena Zvezda,Napoli,2018-09-18T19:00:00Z
+UCL_2025082,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18712,Paris S-G,Red Star rs,https://fbref.com/en/matches/2e82a41f/Paris-Saint-Germain-Red-Star-October-3-2018-Champions-League
+UCL_2025082,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613777,Paris Saint Germain (PSG),Crvena Zvezda,2018-10-03T16:55:00Z
+UCL_2025081,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18718,Napoli,Liverpool,https://fbref.com/en/matches/f7147222/Napoli-Liverpool-October-3-2018-Champions-League
+UCL_2025081,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613778,Napoli,Liverpool,2018-10-03T19:00:00Z
+UCL_2025097,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18733,Paris S-G,Napoli,https://fbref.com/en/matches/8c78d721/Paris-Saint-Germain-Napoli-October-24-2018-Champions-League
+UCL_2025097,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613779,Paris Saint Germain (PSG),Napoli,2018-10-24T19:00:00Z
+UCL_2025098,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18730,Liverpool,Red Star rs,https://fbref.com/en/matches/68ee0e55/Liverpool-Red-Star-October-24-2018-Champions-League
+UCL_2025098,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613780,Liverpool,Crvena Zvezda,2018-10-24T19:00:00Z
+UCL_2025106,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18737,Red Star rs,Liverpool,https://fbref.com/en/matches/d2090861/Red-Star-Liverpool-November-6-2018-Champions-League
+UCL_2025106,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613781,Crvena Zvezda,Liverpool,2018-11-06T17:55:00Z
+UCL_2025105,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18742,Napoli,Paris S-G,https://fbref.com/en/matches/634126f9/Napoli-Paris-Saint-Germain-November-6-2018-Champions-League
+UCL_2025105,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613782,Napoli,Paris Saint Germain (PSG),2018-11-06T20:00:00Z
+UCL_2025129,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18766,Paris S-G,Liverpool,https://fbref.com/en/matches/0b5760cc/Paris-Saint-Germain-Liverpool-November-28-2018-Champions-League
+UCL_2025129,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613783,Paris Saint Germain (PSG),Liverpool,2018-11-28T20:00:00Z
+UCL_2025130,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18765,Napoli,Red Star rs,https://fbref.com/en/matches/8d69041c/Napoli-Red-Star-November-28-2018-Champions-League
+UCL_2025130,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613784,Napoli,Crvena Zvezda,2018-11-28T20:00:00Z
+UCL_2025137,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18769,Liverpool,Napoli,https://fbref.com/en/matches/7b50a4ef/Liverpool-Napoli-December-11-2018-Champions-League
+UCL_2025137,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613785,Liverpool,Napoli,2018-12-11T20:00:00Z
+UCL_2025138,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18775,Red Star rs,Paris S-G,https://fbref.com/en/matches/1c0da541/Red-Star-Paris-Saint-Germain-December-11-2018-Champions-League
+UCL_2025138,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613786,Crvena Zvezda,Paris Saint Germain (PSG),2018-12-11T20:00:00Z
+UCL_2025059,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18695,Galatasaray tr,Loko Moscow ru,https://fbref.com/en/matches/4204103a/Galatasaray-Lokomotiv-Moscow-September-18-2018-Champions-League
+UCL_2025059,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613787,Galatasaray,Lokomotiv Moscow,2018-09-18T19:00:00Z
+UCL_2025060,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18694,Schalke 04,Porto pt,https://fbref.com/en/matches/e88880b3/Schalke-04-Porto-September-18-2018-Champions-League
+UCL_2025060,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613788,Schalke 04,FC Porto,2018-09-18T19:00:00Z
+UCL_2025084,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18713,Loko Moscow ru,Schalke 04,https://fbref.com/en/matches/3dab6507/Lokomotiv-Moscow-Schalke-04-October-3-2018-Champions-League
+UCL_2025084,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613789,Lokomotiv Moscow,Schalke 04,2018-10-03T16:55:00Z
+UCL_2025083,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18714,Porto pt,Galatasaray tr,https://fbref.com/en/matches/02d7240e/Porto-Galatasaray-October-3-2018-Champions-League
+UCL_2025083,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613790,FC Porto,Galatasaray,2018-10-03T19:00:00Z
+UCL_2025099,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18735,Loko Moscow ru,Porto pt,https://fbref.com/en/matches/62ab5d21/Lokomotiv-Moscow-Porto-October-24-2018-Champions-League
+UCL_2025099,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613791,Lokomotiv Moscow,FC Porto,2018-10-24T19:00:00Z
+UCL_2025100,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18734,Galatasaray tr,Schalke 04,https://fbref.com/en/matches/a3d918e7/Galatasaray-Schalke-04-October-24-2018-Champions-League
+UCL_2025100,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613792,Galatasaray,Schalke 04,2018-10-24T19:00:00Z
+UCL_2025107,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18738,Porto pt,Loko Moscow ru,https://fbref.com/en/matches/20d6f075/Porto-Lokomotiv-Moscow-November-6-2018-Champions-League
+UCL_2025107,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613793,FC Porto,Lokomotiv Moscow,2018-11-06T20:00:00Z
+UCL_2025108,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18743,Schalke 04,Galatasaray tr,https://fbref.com/en/matches/75598578/Schalke-04-Galatasaray-November-6-2018-Champions-League
+UCL_2025108,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613794,Schalke 04,Galatasaray,2018-11-06T20:00:00Z
+UCL_2025131,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18763,Loko Moscow ru,Galatasaray tr,https://fbref.com/en/matches/cd8c50cc/Lokomotiv-Moscow-Galatasaray-November-28-2018-Champions-League
+UCL_2025131,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613795,Lokomotiv Moscow,Galatasaray,2018-11-28T17:55:00Z
+UCL_2025132,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18761,Porto pt,Schalke 04,https://fbref.com/en/matches/b8513d9f/Porto-Schalke-04-November-28-2018-Champions-League
+UCL_2025132,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613796,FC Porto,Schalke 04,2018-11-28T20:00:00Z
+UCL_2025139,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18770,Galatasaray tr,Porto pt,https://fbref.com/en/matches/a6f2e800/Galatasaray-Porto-December-11-2018-Champions-League
+UCL_2025139,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613797,Galatasaray,FC Porto,2018-12-11T17:55:00Z
+UCL_2025140,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18768,Schalke 04,Loko Moscow ru,https://fbref.com/en/matches/6572b60f/Schalke-04-Lokomotiv-Moscow-December-11-2018-Champions-League
+UCL_2025140,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613798,Schalke 04,Lokomotiv Moscow,2018-12-11T17:55:00Z
+UCL_2025061,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18696,Ajax nl,AEK Athens gr,https://fbref.com/en/matches/fea8249c/Ajax-AEK-Athens-September-19-2018-Champions-League
+UCL_2025061,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613799,AFC Ajax,AEK Athens,2018-09-19T16:55:00Z
+UCL_2025062,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18698,Benfica pt,Bayern Munich,https://fbref.com/en/matches/9d299f9b/Benfica-Bayern-Munich-September-19-2018-Champions-League
+UCL_2025062,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613800,Benfica,Bayern Munchen,2018-09-19T19:00:00Z
+UCL_2025069,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18707,Bayern Munich,Ajax nl,https://fbref.com/en/matches/cc08673d/Bayern-Munich-Ajax-October-2-2018-Champions-League
+UCL_2025069,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613801,Bayern Munchen,AFC Ajax,2018-10-02T19:00:00Z
+UCL_2025070,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18710,AEK Athens gr,Benfica pt,https://fbref.com/en/matches/d93b37d2/AEK-Athens-Benfica-October-2-2018-Champions-League
+UCL_2025070,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613802,AEK Athens,Benfica,2018-10-02T19:00:00Z
+UCL_2025085,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18721,AEK Athens gr,Bayern Munich,https://fbref.com/en/matches/ee4e2e5d/AEK-Athens-Bayern-Munich-October-23-2018-Champions-League
+UCL_2025085,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613803,AEK Athens,Bayern Munchen,2018-10-23T16:55:00Z
+UCL_2025086,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18723,Ajax nl,Benfica pt,https://fbref.com/en/matches/eedd5ca6/Ajax-Benfica-October-23-2018-Champions-League
+UCL_2025086,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613804,AFC Ajax,Benfica,2018-10-23T19:00:00Z
+UCL_2025109,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18748,Bayern Munich,AEK Athens gr,https://fbref.com/en/matches/6e3cabd4/Bayern-Munich-AEK-Athens-November-7-2018-Champions-League
+UCL_2025109,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613805,Bayern Munchen,AEK Athens,2018-11-07T20:00:00Z
+UCL_2025110,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18745,Benfica pt,Ajax nl,https://fbref.com/en/matches/3d4c4155/Benfica-Ajax-November-7-2018-Champions-League
+UCL_2025110,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613806,Benfica,AFC Ajax,2018-11-07T20:00:00Z
+UCL_2025117,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18752,AEK Athens gr,Ajax nl,https://fbref.com/en/matches/ecf4e736/AEK-Athens-Ajax-November-27-2018-Champions-League
+UCL_2025117,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613807,AEK Athens,AFC Ajax,2018-11-27T17:55:00Z
+UCL_2025118,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18755,Bayern Munich,Benfica pt,https://fbref.com/en/matches/ff3de767/Bayern-Munich-Benfica-November-27-2018-Champions-League
+UCL_2025118,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613808,Bayern Munchen,Benfica,2018-11-27T20:00:00Z
+UCL_2025141,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18780,Ajax nl,Bayern Munich,https://fbref.com/en/matches/e025e0e3/Ajax-Bayern-Munich-December-12-2018-Champions-League
+UCL_2025141,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613809,AFC Ajax,Bayern Munchen,2018-12-12T20:00:00Z
+UCL_2025142,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18778,Benfica pt,AEK Athens gr,https://fbref.com/en/matches/376f382b/Benfica-AEK-Athens-December-12-2018-Champions-League
+UCL_2025142,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613810,Benfica,AEK Athens,2018-12-12T20:00:00Z
+UCL_2025063,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18697,Shakhtar ua,Hoffenheim,https://fbref.com/en/matches/c0fd0ba5/Shakhtar-Donetsk-Hoffenheim-September-19-2018-Champions-League
+UCL_2025063,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613811,FC Shakhtar Donetsk,TSG Hoffenheim,2018-09-19T16:55:00Z
+UCL_2025064,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18699,Manchester City,Lyon,https://fbref.com/en/matches/132a3ffe/Manchester-City-Lyon-September-19-2018-Champions-League
+UCL_2025064,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613812,Manchester City,Lyon,2018-09-19T19:00:00Z
+UCL_2025072,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18704,Hoffenheim,Manchester City,https://fbref.com/en/matches/4eb7976a/Hoffenheim-Manchester-City-October-2-2018-Champions-League
+UCL_2025072,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613813,TSG Hoffenheim,Manchester City,2018-10-02T16:55:00Z
+UCL_2025071,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18708,Lyon,Shakhtar ua,https://fbref.com/en/matches/dd69d5de/Lyon-Shakhtar-Donetsk-October-2-2018-Champions-League
+UCL_2025071,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613814,Lyon,FC Shakhtar Donetsk,2018-10-02T19:00:00Z
+UCL_2025087,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18724,Hoffenheim,Lyon,https://fbref.com/en/matches/e48a8b60/Hoffenheim-Lyon-October-23-2018-Champions-League
+UCL_2025087,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613815,TSG Hoffenheim,Lyon,2018-10-23T19:00:00Z
+UCL_2025088,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18727,Shakhtar ua,Manchester City,https://fbref.com/en/matches/bb125eda/Shakhtar-Donetsk-Manchester-City-October-23-2018-Champions-League
+UCL_2025088,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613816,FC Shakhtar Donetsk,Manchester City,2018-10-23T19:00:00Z
+UCL_2025111,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18750,Lyon,Hoffenheim,https://fbref.com/en/matches/7696c66f/Lyon-Hoffenheim-November-7-2018-Champions-League
+UCL_2025111,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613817,Lyon,TSG Hoffenheim,2018-11-07T20:00:00Z
+UCL_2025112,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18746,Manchester City,Shakhtar ua,https://fbref.com/en/matches/c7df13a4/Manchester-City-Shakhtar-Donetsk-November-7-2018-Champions-League
+UCL_2025112,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613818,Manchester City,FC Shakhtar Donetsk,2018-11-07T20:00:00Z
+UCL_2025119,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18756,Hoffenheim,Shakhtar ua,https://fbref.com/en/matches/b7d7ce7f/Hoffenheim-Shakhtar-Donetsk-November-27-2018-Champions-League
+UCL_2025119,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613819,TSG Hoffenheim,FC Shakhtar Donetsk,2018-11-27T20:00:00Z
+UCL_2025120,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18758,Lyon,Manchester City,https://fbref.com/en/matches/92ad7c2b/Lyon-Manchester-City-November-27-2018-Champions-League
+UCL_2025120,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613820,Lyon,Manchester City,2018-11-27T20:00:00Z
+UCL_2025143,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18783,Shakhtar ua,Lyon,https://fbref.com/en/matches/08489c7c/Shakhtar-Donetsk-Lyon-December-12-2018-Champions-League
+UCL_2025143,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613821,FC Shakhtar Donetsk,Lyon,2018-12-12T20:00:00Z
+UCL_2025144,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18779,Manchester City,Hoffenheim,https://fbref.com/en/matches/064b2235/Manchester-City-Hoffenheim-December-12-2018-Champions-League
+UCL_2025144,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613822,Manchester City,TSG Hoffenheim,2018-12-12T20:00:00Z
+UCL_2025065,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18700,Real Madrid,Roma,https://fbref.com/en/matches/4d9e8a49/Real-Madrid-Roma-September-19-2018-Champions-League
+UCL_2025065,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613823,Real Madrid,AS Roma,2018-09-19T19:00:00Z
+UCL_2025066,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18702,Viktoria Plzeň cz,CSKA Moscow ru,https://fbref.com/en/matches/8f08b9c6/Viktoria-Plzen-CSKA-Moscow-September-19-2018-Champions-League
+UCL_2025066,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613824,FC Viktoria Plzen,CSKA Moscow,2018-09-19T19:00:00Z
+UCL_2025073,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18711,CSKA Moscow ru,Real Madrid,https://fbref.com/en/matches/57fa9fa7/CSKA-Moscow-Real-Madrid-October-2-2018-Champions-League
+UCL_2025073,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613825,CSKA Moscow,Real Madrid,2018-10-02T19:00:00Z
+UCL_2025074,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18709,Roma,Viktoria Plzeň cz,https://fbref.com/en/matches/f4b4bb2c/Roma-Viktoria-Plzen-October-2-2018-Champions-League
+UCL_2025074,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613826,AS Roma,FC Viktoria Plzen,2018-10-02T19:00:00Z
+UCL_2025089,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18726,Roma,CSKA Moscow ru,https://fbref.com/en/matches/6fa09de4/Roma-CSKA-Moscow-October-23-2018-Champions-League
+UCL_2025089,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613827,AS Roma,CSKA Moscow,2018-10-23T19:00:00Z
+UCL_2025090,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18725,Real Madrid,Viktoria Plzeň cz,https://fbref.com/en/matches/39afa1dc/Real-Madrid-Viktoria-Plzen-October-23-2018-Champions-League
+UCL_2025090,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613828,Real Madrid,FC Viktoria Plzen,2018-10-23T19:00:00Z
+UCL_2025113,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18747,CSKA Moscow ru,Roma,https://fbref.com/en/matches/333f1060/CSKA-Moscow-Roma-November-7-2018-Champions-League
+UCL_2025113,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613829,CSKA Moscow,AS Roma,2018-11-07T17:55:00Z
+UCL_2025114,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18751,Viktoria Plzeň cz,Real Madrid,https://fbref.com/en/matches/4347ad92/Viktoria-Plzen-Real-Madrid-November-7-2018-Champions-League
+UCL_2025114,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613830,FC Viktoria Plzen,Real Madrid,2018-11-07T20:00:00Z
+UCL_2025122,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18754,CSKA Moscow ru,Viktoria Plzeň cz,https://fbref.com/en/matches/cdd497ed/CSKA-Moscow-Viktoria-Plzen-November-27-2018-Champions-League
+UCL_2025122,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613831,CSKA Moscow,FC Viktoria Plzen,2018-11-27T17:55:00Z
+UCL_2025121,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18759,Roma,Real Madrid,https://fbref.com/en/matches/71a2e596/Roma-Real-Madrid-November-27-2018-Champions-League
+UCL_2025121,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613832,AS Roma,Real Madrid,2018-11-27T20:00:00Z
+UCL_2025145,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18776,Real Madrid,CSKA Moscow ru,https://fbref.com/en/matches/f0614596/Real-Madrid-CSKA-Moscow-December-12-2018-Champions-League
+UCL_2025145,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613833,Real Madrid,CSKA Moscow,2018-12-12T17:55:00Z
+UCL_2025146,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18777,Viktoria Plzeň cz,Roma,https://fbref.com/en/matches/907a4911/Viktoria-Plzen-Roma-December-12-2018-Champions-League
+UCL_2025146,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613834,FC Viktoria Plzen,AS Roma,2018-12-12T17:55:00Z
+UCL_2025067,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18703,Young Boys ch,Manchester Utd,https://fbref.com/en/matches/6764f9f1/Young-Boys-Manchester-United-September-19-2018-Champions-League
+UCL_2025067,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613835,Young Boys,Manchester United,2018-09-19T19:00:00Z
+UCL_2025068,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18701,Valencia,Juventus,https://fbref.com/en/matches/181aaa4a/Valencia-Juventus-September-19-2018-Champions-League
+UCL_2025068,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613836,Valencia,Juventus,2018-09-19T19:00:00Z
+UCL_2025075,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18705,Juventus,Young Boys ch,https://fbref.com/en/matches/e353dd04/Juventus-Young-Boys-October-2-2018-Champions-League
+UCL_2025075,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613837,Juventus,Young Boys,2018-10-02T16:55:00Z
+UCL_2025076,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18706,Manchester Utd,Valencia,https://fbref.com/en/matches/3b67ebce/Manchester-United-Valencia-October-2-2018-Champions-League
+UCL_2025076,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613838,Manchester United,Valencia,2018-10-02T19:05:00Z
+UCL_2025092,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18720,Young Boys ch,Valencia,https://fbref.com/en/matches/c51bb670/Young-Boys-Valencia-October-23-2018-Champions-League
+UCL_2025092,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613839,Young Boys,Valencia,2018-10-23T16:55:00Z
+UCL_2025091,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18722,Manchester Utd,Juventus,https://fbref.com/en/matches/ed9d9d65/Manchester-United-Juventus-October-23-2018-Champions-League
+UCL_2025091,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613840,Manchester United,Juventus,2018-10-23T19:00:00Z
+UCL_2025116,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18744,Valencia,Young Boys ch,https://fbref.com/en/matches/a6362e20/Valencia-Young-Boys-November-7-2018-Champions-League
+UCL_2025116,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613841,Valencia,Young Boys,2018-11-07T17:55:00Z
+UCL_2025115,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18749,Juventus,Manchester Utd,https://fbref.com/en/matches/f12e329a/Juventus-Manchester-United-November-7-2018-Champions-League
+UCL_2025115,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613842,Juventus,Manchester United,2018-11-07T20:00:00Z
+UCL_2025123,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18753,Manchester Utd,Young Boys ch,https://fbref.com/en/matches/e24493ce/Manchester-United-Young-Boys-November-27-2018-Champions-League
+UCL_2025123,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613843,Manchester United,Young Boys,2018-11-27T20:00:00Z
+UCL_2025124,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18757,Juventus,Valencia,https://fbref.com/en/matches/91a96436/Juventus-Valencia-November-27-2018-Champions-League
+UCL_2025124,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613844,Juventus,Valencia,2018-11-27T20:00:00Z
+UCL_2025147,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18782,Young Boys ch,Juventus,https://fbref.com/en/matches/a2259571/Young-Boys-Juventus-December-12-2018-Champions-League
+UCL_2025147,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613845,Young Boys,Juventus,2018-12-12T20:00:00Z
+UCL_2025148,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18781,Valencia,Manchester Utd,https://fbref.com/en/matches/355d5763/Valencia-Manchester-United-December-12-2018-Champions-League
+UCL_2025148,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1613846,Valencia,Manchester United,2018-12-12T20:00:00Z
+UCL_2026845,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18803,Schalke 04,Manchester City,https://fbref.com/en/matches/b10e8387/Schalke-04-Manchester-City-February-20-2019-Champions-League
+UCL_2026845,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649248,Schalke 04,Manchester City,2019-02-20T20:00:00Z
+UCL_2026855,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18798,Manchester City,Schalke 04,https://fbref.com/en/matches/fd403ee9/Manchester-City-Schalke-04-March-12-2019-Champions-League
+UCL_2026855,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649307,Manchester City,Schalke 04,2019-03-12T20:00:00Z
+UCL_2026846,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18802,Atlético Madrid,Juventus,https://fbref.com/en/matches/e05e875d/Atletico-Madrid-Juventus-February-20-2019-Champions-League
+UCL_2026846,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649250,Atletico Madrid,Juventus,2019-02-20T20:00:00Z
+UCL_2026856,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18799,Juventus,Atlético Madrid,https://fbref.com/en/matches/26537cb0/Juventus-Atletico-Madrid-March-12-2019-Champions-League
+UCL_2026856,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649308,Juventus,Atletico Madrid,2019-03-12T20:00:00Z
+UCL_2026849,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18792,Manchester Utd,Paris S-G,https://fbref.com/en/matches/59a63af6/Manchester-United-Paris-Saint-Germain-February-12-2019-Champions-League
+UCL_2026849,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649249,Manchester United,Paris Saint Germain (PSG),2019-02-12T20:00:00Z
+UCL_2026859,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18805,Paris S-G,Manchester Utd,https://fbref.com/en/matches/bdb77399/Paris-Saint-Germain-Manchester-United-March-6-2019-Champions-League
+UCL_2026859,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649311,Paris Saint Germain (PSG),Manchester United,2019-03-06T20:00:00Z
+UCL_2026850,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18800,Tottenham,Dortmund,https://fbref.com/en/matches/0dc09268/Tottenham-Hotspur-Dortmund-February-13-2019-Champions-League
+UCL_2026850,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649253,Tottenham Hotspur,Borussia Dortmund,2019-02-13T20:00:00Z
+UCL_2026860,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18796,Dortmund,Tottenham,https://fbref.com/en/matches/48796bc8/Dortmund-Tottenham-Hotspur-March-5-2019-Champions-League
+UCL_2026860,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649312,Borussia Dortmund,Tottenham Hotspur,2019-03-05T20:00:00Z
+UCL_2026851,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18795,Lyon,Barcelona,https://fbref.com/en/matches/ab68aed2/Lyon-Barcelona-February-19-2019-Champions-League
+UCL_2026851,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649252,Lyon,FC Barcelona,2019-02-19T20:00:00Z
+UCL_2026857,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18806,Barcelona,Lyon,https://fbref.com/en/matches/b0f39178/Barcelona-Lyon-March-13-2019-Champions-League
+UCL_2026857,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649305,FC Barcelona,Lyon,2019-03-13T20:00:00Z
+UCL_2026852,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18793,Roma,Porto pt,https://fbref.com/en/matches/a24037f9/Roma-Porto-February-12-2019-Champions-League
+UCL_2026852,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649255,AS Roma,FC Porto,2019-02-12T20:00:00Z
+UCL_2026858,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18804,Porto pt,Roma,https://fbref.com/en/matches/5fcf551e/Porto-Roma-March-6-2019-Champions-League
+UCL_2026858,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649310,FC Porto,AS Roma,2019-03-06T20:00:00Z
+UCL_2026847,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18801,Ajax nl,Real Madrid,https://fbref.com/en/matches/ce83832e/Ajax-Real-Madrid-February-13-2019-Champions-League
+UCL_2026847,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649254,AFC Ajax,Real Madrid,2019-02-13T20:00:00Z
+UCL_2026853,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18797,Real Madrid,Ajax nl,https://fbref.com/en/matches/44e9ad70/Real-Madrid-Ajax-March-5-2019-Champions-League
+UCL_2026853,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649309,Real Madrid,AFC Ajax,2019-03-05T20:00:00Z
+UCL_2026848,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18794,Liverpool,Bayern Munich,https://fbref.com/en/matches/e6e9abca/Liverpool-Bayern-Munich-February-19-2019-Champions-League
+UCL_2026848,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649251,Liverpool,Bayern Munchen,2019-02-19T20:00:00Z
+UCL_2026854,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18807,Bayern Munich,Liverpool,https://fbref.com/en/matches/f180a417/Bayern-Munich-Liverpool-March-13-2019-Champions-League
+UCL_2026854,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1649306,Bayern Munchen,Liverpool,2019-03-13T20:00:00Z
+UCL_2027149,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18789,Ajax nl,Juventus,https://fbref.com/en/matches/7b2e2eab/Ajax-Juventus-April-10-2019-Champions-League
+UCL_2027149,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1686022,AFC Ajax,Juventus,2019-04-10T19:00:00Z
+UCL_2027155,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18787,Juventus,Ajax nl,https://fbref.com/en/matches/07c5bd3b/Juventus-Ajax-April-16-2019-Champions-League
+UCL_2027155,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1686034,Juventus,AFC Ajax,2019-04-16T19:00:00Z
+UCL_2027150,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18784,Liverpool,Porto pt,https://fbref.com/en/matches/1ff096ec/Liverpool-Porto-April-9-2019-Champions-League
+UCL_2027150,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1686021,Liverpool,FC Porto,2019-04-09T19:00:00Z
+UCL_2027156,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18791,Porto pt,Liverpool,https://fbref.com/en/matches/1ab1a0b0/Porto-Liverpool-April-17-2019-Champions-League
+UCL_2027156,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1686037,FC Porto,Liverpool,2019-04-17T19:00:00Z
+UCL_2027151,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18785,Tottenham,Manchester City,https://fbref.com/en/matches/ecf6dedc/Tottenham-Hotspur-Manchester-City-April-9-2019-Champions-League
+UCL_2027151,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1686020,Tottenham Hotspur,Manchester City,2019-04-09T19:00:00Z
+UCL_2027153,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18790,Manchester City,Tottenham,https://fbref.com/en/matches/5a2a056f/Manchester-City-Tottenham-Hotspur-April-17-2019-Champions-League
+UCL_2027153,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1686036,Manchester City,Tottenham Hotspur,2019-04-17T19:00:00Z
+UCL_2027152,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18788,Manchester Utd,Barcelona,https://fbref.com/en/matches/6aa43ab6/Manchester-United-Barcelona-April-10-2019-Champions-League
+UCL_2027152,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1686023,Manchester United,FC Barcelona,2019-04-10T19:00:00Z
+UCL_2027154,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18786,Barcelona,Manchester Utd,https://fbref.com/en/matches/e5b5ebd1/Barcelona-Manchester-United-April-16-2019-Champions-League
+UCL_2027154,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1686035,FC Barcelona,Manchester United,2019-04-16T19:00:00Z
+UCL_2027158,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18808,Tottenham,Ajax nl,https://fbref.com/en/matches/41848af6/Tottenham-Hotspur-Ajax-April-30-2019-Champions-League
+UCL_2027158,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1702575,Tottenham Hotspur,AFC Ajax,2019-04-30T19:00:00Z
+UCL_2027159,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18811,Ajax nl,Tottenham,https://fbref.com/en/matches/09773f5a/Ajax-Tottenham-Hotspur-May-8-2019-Champions-League
+UCL_2027159,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1702616,AFC Ajax,Tottenham Hotspur,2019-05-08T19:00:00Z
+UCL_2027157,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18810,Barcelona,Liverpool,https://fbref.com/en/matches/b45b35c3/Barcelona-Liverpool-May-1-2019-Champions-League
+UCL_2027157,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1702576,FC Barcelona,Liverpool,2019-05-01T19:00:00Z
+UCL_2027160,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18809,Liverpool,Barcelona,https://fbref.com/en/matches/20b882b6/Liverpool-Barcelona-May-7-2019-Champions-League
+UCL_2027160,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1702617,Liverpool,FC Barcelona,2019-05-07T19:00:00Z
+UCL_2025486,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18687,Tottenham,Liverpool,https://fbref.com/en/matches/96de6624/Tottenham-Hotspur-Liverpool-June-1-2019-Champions-League
+UCL_2025486,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,1710545,Tottenham Hotspur,Liverpool,2019-06-01T19:00:00Z

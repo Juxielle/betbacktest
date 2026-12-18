@@ -1,0 +1,13 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+FRA_L1_2017_PARIS_SAINT_GERMAIN__ESTAC_TROYES,PSH,Pinnacle,1X2,1,pre_closing,
+FRA_L1_2017_PARIS_SAINT_GERMAIN__ESTAC_TROYES,PSD,Pinnacle,1X2,X,pre_closing,
+FRA_L1_2017_PARIS_SAINT_GERMAIN__ESTAC_TROYES,PSA,Pinnacle,1X2,2,pre_closing,
+FRA_L1_2017_PARIS_SAINT_GERMAIN__FC_METZ,PSH,Pinnacle,1X2,1,pre_closing,
+FRA_L1_2017_PARIS_SAINT_GERMAIN__FC_METZ,PSD,Pinnacle,1X2,X,pre_closing,
+FRA_L1_2017_PARIS_SAINT_GERMAIN__FC_METZ,PSA,Pinnacle,1X2,2,pre_closing,
+FRA_L1_2017_ESTAC_TROYES__SM_CAEN,IWH,Interwetten,1X2,1,pre_closing,
+FRA_L1_2017_ESTAC_TROYES__SM_CAEN,IWD,Interwetten,1X2,X,pre_closing,
+FRA_L1_2017_ESTAC_TROYES__SM_CAEN,IWA,Interwetten,1X2,2,pre_closing,
+FRA_L1_2017_PARIS_SAINT_GERMAIN__EA_GUINGAMP,PSH,Pinnacle,1X2,1,pre_closing,
+FRA_L1_2017_PARIS_SAINT_GERMAIN__EA_GUINGAMP,PSD,Pinnacle,1X2,X,pre_closing,
+FRA_L1_2017_PARIS_SAINT_GERMAIN__EA_GUINGAMP,PSA,Pinnacle,1X2,2,pre_closing,

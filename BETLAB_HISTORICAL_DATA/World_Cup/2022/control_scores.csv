@@ -1,0 +1,65 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+WC_2022_400128082,Qatar,Ecuador,0,2,Al Khor,Qatar,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235449,Senegal,Netherlands,0,2,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235448,Qatar,Senegal,1,3,Doha,Qatar,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235452,Netherlands,Ecuador,1,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235451,Ecuador,Senegal,1,2,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235450,Qatar,Netherlands,0,2,Al Khor,Qatar,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235458,England,Iran,6,2,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235455,United States,Wales,1,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235453,Wales,Iran,0,2,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235457,England,United States,0,0,Al Khor,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235454,Wales,England,0,3,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235456,Iran,United States,0,1,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235461,Argentina,Saudi Arabia,1,2,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235463,Mexico,Poland,0,0,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235459,Poland,Saudi Arabia,2,0,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235462,Argentina,Mexico,2,0,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235464,Poland,Argentina,0,2,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235460,Saudi Arabia,Mexico,1,2,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235466,Denmark,Tunisia,0,0,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235470,France,Australia,4,1,Al Wakrah,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235469,Tunisia,Australia,0,1,Al Wakrah,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235467,France,Denmark,2,1,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235468,Australia,Denmark,1,0,Al Wakrah,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235465,Tunisia,France,1,0,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235476,Germany,Japan,1,2,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235472,Spain,Costa Rica,7,0,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235471,Japan,Costa Rica,0,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235474,Spain,Germany,1,1,Al Khor,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235475,Japan,Spain,2,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235473,Costa Rica,Germany,2,4,Al Khor,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235481,Morocco,Croatia,0,0,Al Khor,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235477,Belgium,Canada,1,0,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235480,Belgium,Morocco,0,2,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235482,Croatia,Canada,4,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235478,Croatia,Belgium,0,0,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235479,Canada,Morocco,1,2,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235488,Switzerland,Cameroon,1,0,Al Wakrah,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235484,Brazil,Serbia,2,0,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235487,Cameroon,Serbia,3,3,Al Wakrah,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235485,Brazil,Switzerland,1,0,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235486,Serbia,Switzerland,2,3,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235483,Cameroon,Brazil,1,0,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235491,Uruguay,South Korea,0,0,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235493,Portugal,Ghana,3,2,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235489,South Korea,Ghana,2,3,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235492,Portugal,Uruguay,2,0,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235494,Ghana,Uruguay,0,2,Al Wakrah,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400235490,South Korea,Portugal,2,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128136,Netherlands,United States,3,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128131,Argentina,Australia,2,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128135,France,Poland,3,1,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128134,England,Senegal,3,0,Al Khor,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128132,Japan,Croatia,1,1,Al Wakrah,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128133,Brazil,South Korea,4,1,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128137,Morocco,Spain,0,0,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128130,Portugal,Switzerland,6,1,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128141,Croatia,Brazil,1,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128139,Netherlands,Argentina,2,2,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128140,Morocco,Portugal,1,0,Doha,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128138,England,France,1,2,Al Khor,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128143,Argentina,Croatia,3,0,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128142,France,Morocco,2,0,Al Khor,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128144,Croatia,Morocco,2,1,Al Rayyan,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2022_400128145,Argentina,France,3,3,Lusail,Qatar,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

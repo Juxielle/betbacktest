@@ -1,0 +1,2 @@
+competition_id,country,competition_name,competition_type,source,external_id
+ESP_L1,Spain,La Liga,league,https://raw.githubusercontent.com/openfootball/football.json/master/2022-23/es.1.json,

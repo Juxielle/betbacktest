@@ -1,0 +1,7 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ESP_L1_2017_DEPORTIVO_ALAVES__REAL_SOCIEDAD,PSCH,Pinnacle,1X2,1,closing,
+ESP_L1_2017_DEPORTIVO_ALAVES__REAL_SOCIEDAD,PSCD,Pinnacle,1X2,X,closing,
+ESP_L1_2017_DEPORTIVO_ALAVES__REAL_SOCIEDAD,PSCA,Pinnacle,1X2,2,closing,
+ESP_L1_2017_ATLETICO_DE_MADRID__UD_LAS_PALMAS,LBH,Ladbrokes,1X2,1,pre_closing,
+ESP_L1_2017_ATLETICO_DE_MADRID__UD_LAS_PALMAS,LBD,Ladbrokes,1X2,X,pre_closing,
+ESP_L1_2017_ATLETICO_DE_MADRID__UD_LAS_PALMAS,LBA,Ladbrokes,1X2,2,pre_closing,

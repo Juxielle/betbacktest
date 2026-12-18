@@ -1,0 +1,4 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+FRA_L1_2013_SC_BASTIA__OLYMPIQUE_LYONNAIS,WHH,William Hill,1X2,1,pre_closing,
+FRA_L1_2013_SC_BASTIA__OLYMPIQUE_LYONNAIS,WHD,William Hill,1X2,X,pre_closing,
+FRA_L1_2013_SC_BASTIA__OLYMPIQUE_LYONNAIS,WHA,William Hill,1X2,2,pre_closing,

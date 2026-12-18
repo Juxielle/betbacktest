@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+FRA_L1_2015,FRA_L1,2015-2016,2015-08-07,2016-05-14,https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/fr.1.json

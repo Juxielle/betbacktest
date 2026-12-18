@@ -1,0 +1,214 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UCL_2002412,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454228,Tre Fiori,Rudar,closing_odds
+UCL_2002414,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454676,Rudar,Tre Fiori,closing_odds
+UCL_2002415,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454621,Birkirkara,FC Santa Coloma,closing_odds
+UCL_2002416,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455077,FK Liepaja,Sparta Prague,closing_odds
+UCL_2002433,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455830,Sparta Prague,FK Liepaja,closing_odds
+UCL_2002417,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455151,Aktobe,Rustavi Metalurgist,closing_odds
+UCL_2002434,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455823,Rustavi Metalurgist,Aktobe,closing_odds
+UCL_2002418,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455078,Levadia,Debrecen,closing_odds
+UCL_2002435,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455828,Debrecen,Levadia,closing_odds
+UCL_2002419,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455156,Partizan,Pyunik Yerevan,closing_odds
+UCL_2002436,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455825,Pyunik Yerevan,Partizan,closing_odds
+UCL_2002420,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455075,Inter Baku,Lech Poznan,closing_odds
+UCL_2002437,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455829,Lech Poznan,Inter Baku,closing_odds
+UCL_2002421,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455084,D. Zagreb,Koper,closing_odds
+UCL_2002438,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455775,Koper,D. Zagreb,closing_odds
+UCL_2002422,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455081,Litex Lovech,Rudar,closing_odds
+UCL_2002439,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455776,Rudar,Litex Lovech,closing_odds
+UCL_2002423,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455076,Birkirkara,Zilina,closing_odds
+UCL_2002440,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455827,Zilina,Birkirkara,closing_odds
+UCL_2002424,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455154,Sheriff Tiraspol,Dinamo Tirana,closing_odds
+UCL_2002441,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455772,Dinamo Tirana,Sheriff Tiraspol,closing_odds
+UCL_2002425,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455083,Hapoel Tel Aviv,Zeljeznicar,closing_odds
+UCL_2002442,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455831,Zeljeznicar,Hapoel Tel Aviv,closing_odds
+UCL_2002426,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455082,Omonia,Renova,closing_odds
+UCL_2002443,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455771,Renova,Omonia,closing_odds
+UCL_2002427,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455079,Salzburg,HB Torshavn,closing_odds
+UCL_2002444,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455773,HB Torshavn,Salzburg,closing_odds
+UCL_2002428,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455085,Bohemians,TNS,closing_odds
+UCL_2002445,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455774,TNS,Bohemians,closing_odds
+UCL_2002429,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455152,BATE,Hafnarfjordur,closing_odds
+UCL_2002446,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455833,Hafnarfjordur,BATE,closing_odds
+UCL_2002430,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455080,AIK,Jeunesse Esch,closing_odds
+UCL_2002447,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455824,Jeunesse Esch,AIK,closing_odds
+UCL_2002431,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455155,Linfield,Rosenborg,closing_odds
+UCL_2002448,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455832,Rosenborg,Linfield,closing_odds
+UCL_2002432,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455153,Ekranas,HJK,closing_odds
+UCL_2002449,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455826,HJK,Ekranas,closing_odds
+UCL_2002716,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456579,Sparta Prague,Lech Poznan,closing_odds
+UCL_2002731,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457585,Lech Poznan,Sparta Prague,closing_odds
+UCL_2002717,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456643,Aktobe,Hapoel Tel Aviv,closing_odds
+UCL_2002732,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457522,Hapoel Tel Aviv,Aktobe,closing_odds
+UCL_2002718,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456645,Sheriff Tiraspol,D. Zagreb,closing_odds
+UCL_2002733,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457584,D. Zagreb,Sheriff Tiraspol,closing_odds
+UCL_2002719,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456577,Litex Lovech,Zilina,closing_odds
+UCL_2002734,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457582,Zilina,Litex Lovech,closing_odds
+UCL_2002720,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456646,Debrecen,Basel,closing_odds
+UCL_2002735,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457583,Basel,Debrecen,closing_odds
+UCL_2002721,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456648,AIK,Rosenborg,closing_odds
+UCL_2002736,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457591,Rosenborg,AIK,closing_odds
+UCL_2002722,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456650,Partizan,HJK,closing_odds
+UCL_2002737,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457579,HJK,Partizan,closing_odds
+UCL_2002723,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456644,BATE,FC Copenhagen,closing_odds
+UCL_2002738,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457581,FC Copenhagen,BATE,closing_odds
+UCL_2002724,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456580,TNS,Anderlecht,closing_odds
+UCL_2002739,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457523,Anderlecht,TNS,closing_odds
+UCL_2002725,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456575,Omonia,Salzburg,closing_odds
+UCL_2002740,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457588,Salzburg,Omonia,closing_odds
+UCL_2002726,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456649,Ajax,PAOK,closing_odds
+UCL_2002741,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457590,PAOK,Ajax,closing_odds
+UCL_2002727,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456576,Dyn. Kiev,Gent,closing_odds
+UCL_2002742,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457587,Gent,Dyn. Kiev,closing_odds
+UCL_2002728,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456647,Young Boys,Fenerbahce,closing_odds
+UCL_2002743,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457586,Fenerbahce,Young Boys,closing_odds
+UCL_2002729,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456651,Braga,Celtic,closing_odds
+UCL_2002744,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457589,Celtic,Braga,closing_odds
+UCL_2002730,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456578,Unirea,Zenit Petersburg,closing_odds
+UCL_2002745,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457580,Zenit Petersburg,Unirea,closing_odds
+UCL_2002389,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460280,Salzburg,Hapoel Tel Aviv,closing_odds
+UCL_2002390,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461836,Hapoel Tel Aviv,Salzburg,closing_odds
+UCL_2002391,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460182,Rosenborg,FC Copenhagen,closing_odds
+UCL_2002392,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461990,FC Copenhagen,Rosenborg,closing_odds
+UCL_2002393,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460277,Basel,Sheriff Tiraspol,closing_odds
+UCL_2002394,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461839,Sheriff Tiraspol,Basel,closing_odds
+UCL_2002395,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460183,Sparta Prague,Zilina,closing_odds
+UCL_2002396,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461992,Zilina,Sparta Prague,closing_odds
+UCL_2002397,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460279,Partizan,Anderlecht,closing_odds
+UCL_2002398,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461835,Anderlecht,Partizan,closing_odds
+UCL_2002399,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460184,Young Boys,Tottenham,closing_odds
+UCL_2002400,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461991,Tottenham,Young Boys,closing_odds
+UCL_2002401,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460278,Braga,Sevilla,closing_odds
+UCL_2002402,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461838,Sevilla,Braga,closing_odds
+UCL_2002403,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460281,Werder Bremen,Sampdoria,closing_odds
+UCL_2002404,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461837,Sampdoria,Werder Bremen,closing_odds
+UCL_2002405,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460180,Zenit Petersburg,Auxerre,closing_odds
+UCL_2002406,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461989,Auxerre,Zenit Petersburg,closing_odds
+UCL_2002407,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460181,Dyn. Kiev,Ajax,closing_odds
+UCL_2002408,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461988,Ajax,Dyn. Kiev,closing_odds
+UCL_2002825,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466715,Twente,Inter,closing_odds
+UCL_2002826,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466716,Werder Bremen,Tottenham,closing_odds
+UCL_2002833,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470927,Tottenham,Twente,closing_odds
+UCL_2002834,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470923,Inter,Werder Bremen,closing_odds
+UCL_2002849,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475864,Inter,Tottenham,closing_odds
+UCL_2002850,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475870,Twente,Werder Bremen,closing_odds
+UCL_2002873,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479555,Tottenham,Inter,closing_odds
+UCL_2002874,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479557,Werder Bremen,Twente,closing_odds
+UCL_2002881,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484554,Inter,Twente,closing_odds
+UCL_2002882,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484558,Tottenham,Werder Bremen,closing_odds
+UCL_2002905,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486651,Twente,Tottenham,closing_odds
+UCL_2002906,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486652,Werder Bremen,Inter,closing_odds
+UCL_2002827,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466713,Lyon,Schalke,closing_odds
+UCL_2002828,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466710,Benfica,Hapoel Tel Aviv,closing_odds
+UCL_2002835,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470922,Hapoel Tel Aviv,Lyon,closing_odds
+UCL_2002836,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470926,Schalke,Benfica,closing_odds
+UCL_2002851,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475869,Schalke,Hapoel Tel Aviv,closing_odds
+UCL_2002852,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475865,Lyon,Benfica,closing_odds
+UCL_2002875,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479554,Hapoel Tel Aviv,Schalke,closing_odds
+UCL_2002876,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479551,Benfica,Lyon,closing_odds
+UCL_2002883,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484557,Schalke,Lyon,closing_odds
+UCL_2002884,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484553,Hapoel Tel Aviv,Benfica,closing_odds
+UCL_2002907,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486649,Lyon,Hapoel Tel Aviv,closing_odds
+UCL_2002908,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486646,Benfica,Schalke,closing_odds
+UCL_2002829,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466714,Manchester United,Rangers,closing_odds
+UCL_2002830,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466711,Bursaspor,Valencia,closing_odds
+UCL_2002837,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470928,Valencia,Manchester United,closing_odds
+UCL_2002838,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470925,Rangers,Bursaspor,closing_odds
+UCL_2002853,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475868,Rangers,Valencia,closing_odds
+UCL_2002854,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475866,Manchester United,Bursaspor,closing_odds
+UCL_2002877,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479556,Valencia,Rangers,closing_odds
+UCL_2002878,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479552,Bursaspor,Manchester United,closing_odds
+UCL_2002885,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484556,Rangers,Manchester United,closing_odds
+UCL_2002886,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484559,Valencia,Bursaspor,closing_odds
+UCL_2002909,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486650,Manchester United,Valencia,closing_odds
+UCL_2002910,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486647,Bursaspor,Rangers,closing_odds
+UCL_2002831,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466709,Barcelona,Panathinaikos,closing_odds
+UCL_2002832,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466712,FC Copenhagen,Rubin Kazan,closing_odds
+UCL_2002839,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470921,Rubin Kazan,Barcelona,closing_odds
+UCL_2002840,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470924,Panathinaikos,FC Copenhagen,closing_odds
+UCL_2002855,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475867,Panathinaikos,Rubin Kazan,closing_odds
+UCL_2002856,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475863,Barcelona,FC Copenhagen,closing_odds
+UCL_2002879,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479550,Rubin Kazan,Panathinaikos,closing_odds
+UCL_2002880,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479553,FC Copenhagen,Barcelona,closing_odds
+UCL_2002888,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484552,Rubin Kazan,FC Copenhagen,closing_odds
+UCL_2002887,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484555,Panathinaikos,Barcelona,closing_odds
+UCL_2002911,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486645,Barcelona,Rubin Kazan,closing_odds
+UCL_2002912,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486648,FC Copenhagen,Panathinaikos,closing_odds
+UCL_2002817,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466823,Bayern Munich,AS Roma,closing_odds
+UCL_2002818,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466824,CFR Cluj,Basel,closing_odds
+UCL_2002841,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470850,Basel,Bayern Munich,closing_odds
+UCL_2002842,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470848,AS Roma,CFR Cluj,closing_odds
+UCL_2002857,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475795,AS Roma,Basel,closing_odds
+UCL_2002858,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475796,Bayern Munich,CFR Cluj,closing_odds
+UCL_2002865,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479608,Basel,AS Roma,closing_odds
+UCL_2002866,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479609,CFR Cluj,Bayern Munich,closing_odds
+UCL_2002889,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484481,AS Roma,Bayern Munich,closing_odds
+UCL_2002890,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484483,Basel,CFR Cluj,closing_odds
+UCL_2002897,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486710,Bayern Munich,Basel,closing_odds
+UCL_2002898,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486711,CFR Cluj,AS Roma,closing_odds
+UCL_2002819,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466825,Marseille,Spartak Moscow,closing_odds
+UCL_2002820,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466828,Zilina,Chelsea,closing_odds
+UCL_2002844,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470846,Spartak Moscow,Zilina,closing_odds
+UCL_2002843,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470852,Chelsea,Marseille,closing_odds
+UCL_2002859,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475792,Spartak Moscow,Chelsea,closing_odds
+UCL_2002860,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475798,Marseille,Zilina,closing_odds
+UCL_2002867,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479610,Chelsea,Spartak Moscow,closing_odds
+UCL_2002868,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479613,Zilina,Marseille,closing_odds
+UCL_2002891,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484479,Spartak Moscow,Marseille,closing_odds
+UCL_2002892,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484485,Chelsea,Zilina,closing_odds
+UCL_2002899,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486712,Marseille,Chelsea,closing_odds
+UCL_2002900,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486715,Zilina,Spartak Moscow,closing_odds
+UCL_2002821,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466826,Real Madrid,Ajax,closing_odds
+UCL_2002822,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466821,AC Milan,Auxerre,closing_odds
+UCL_2002845,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470849,Auxerre,Real Madrid,closing_odds
+UCL_2002846,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470847,Ajax,AC Milan,closing_odds
+UCL_2002861,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475793,Ajax,Auxerre,closing_odds
+UCL_2002862,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475799,Real Madrid,AC Milan,closing_odds
+UCL_2002869,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479607,Auxerre,Ajax,closing_odds
+UCL_2002870,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479606,AC Milan,Real Madrid,closing_odds
+UCL_2002893,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484480,Ajax,Real Madrid,closing_odds
+UCL_2002894,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484482,Auxerre,AC Milan,closing_odds
+UCL_2002901,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486713,Real Madrid,Auxerre,closing_odds
+UCL_2002902,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486708,AC Milan,Ajax,closing_odds
+UCL_2002823,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466822,Arsenal,Braga,closing_odds
+UCL_2002824,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466827,Shakhtar,Partizan,closing_odds
+UCL_2002847,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470853,Partizan,Arsenal,closing_odds
+UCL_2002848,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,470851,Braga,Shakhtar,closing_odds
+UCL_2002863,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475797,Braga,Partizan,closing_odds
+UCL_2002864,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475794,Arsenal,Shakhtar,closing_odds
+UCL_2002871,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479611,Partizan,Braga,closing_odds
+UCL_2002872,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479612,Shakhtar,Arsenal,closing_odds
+UCL_2002895,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484484,Braga,Arsenal,closing_odds
+UCL_2002896,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,484486,Partizan,Shakhtar,closing_odds
+UCL_2002903,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486709,Arsenal,Partizan,closing_odds
+UCL_2002904,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,486714,Shakhtar,Braga,closing_odds
+UCL_2003751,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496139,AS Roma,Shakhtar,closing_odds
+UCL_2003761,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500568,Shakhtar,AS Roma,closing_odds
+UCL_2003752,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496058,AC Milan,Tottenham,closing_odds
+UCL_2003762,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500658,Tottenham,AC Milan,closing_odds
+UCL_2003755,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496059,Valencia,Schalke,closing_odds
+UCL_2003765,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500657,Schalke,Valencia,closing_odds
+UCL_2003756,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497483,Inter,Bayern Munich,closing_odds
+UCL_2003766,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502343,Bayern Munich,Inter,closing_odds
+UCL_2003757,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497403,Lyon,Real Madrid,closing_odds
+UCL_2003763,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502433,Real Madrid,Lyon,closing_odds
+UCL_2003758,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496138,Arsenal,Barcelona,closing_odds
+UCL_2003764,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500567,Barcelona,Arsenal,closing_odds
+UCL_2003753,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497484,Marseille,Manchester United,closing_odds
+UCL_2003759,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502344,Manchester United,Marseille,closing_odds
+UCL_2003754,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497402,FC Copenhagen,Chelsea,closing_odds
+UCL_2003760,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502432,Chelsea,FC Copenhagen,closing_odds
+UCL_2007730,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,507464,Real Madrid,Tottenham,closing_odds
+UCL_2007736,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,509683,Tottenham,Real Madrid,closing_odds
+UCL_2007731,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,507603,Chelsea,Manchester United,closing_odds
+UCL_2007737,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,509559,Manchester United,Chelsea,closing_odds
+UCL_2007732,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,507602,Barcelona,Shakhtar,closing_odds
+UCL_2007734,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,509560,Shakhtar,Barcelona,closing_odds
+UCL_2007733,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,507463,Inter,Schalke,closing_odds
+UCL_2007735,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,509682,Schalke,Inter,closing_odds
+UCL_2007743,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,513623,Schalke,Manchester United,closing_odds
+UCL_2007744,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,515742,Manchester United,Schalke,closing_odds
+UCL_2007742,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,513745,Real Madrid,Barcelona,closing_odds
+UCL_2007745,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,515613,Barcelona,Real Madrid,closing_odds
+UCL_2003352,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,521556,Barcelona,Manchester United,closing_odds
+UCL_2003352,https://tipsterarea.com/matches/date-28-05-2011,205141,Barcelona,Manchester United,https://tipsterarea.com/match/barcelona-manchester-united-champions-league-205141

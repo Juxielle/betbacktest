@@ -1,0 +1,26 @@
+MySQL Community 8.0.46 · lignes importées
+collection_report	1
+competitions	1
+discrepancies	4
+football_data_details	306
+match_sources	306
+matches	306
+matches_without_odds	0
+matches_without_results	0
+missing_data	20
+missing_odds	0
+missing_statistics	0
+odds	7344
+odds_aggregates	2142
+openligadb	306
+outcomes	306
+relegation_playoffs	2
+rounds	34
+seasons	1
+source_manifest	5
+statistics	1836
+teams	18
+time_conflicts	4
+
+Matchs joints, cotes distinctes, mi-temps vides, minimum, maximum
+306	7344	0	1.0600000	51.0000000

@@ -1,0 +1,33 @@
+team_id,team_name,country,external_id,source
+NAT_QATAR,Qatar,Qatar,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_ECUADOR,Ecuador,Ecuador,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_SENEGAL,Senegal,Senegal,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_NETHERLANDS,Netherlands,Netherlands,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_ENGLAND,England,England,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_IRAN,Iran,Iran,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_UNITED_STATES,United States,United States,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_WALES,Wales,Wales,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_ARGENTINA,Argentina,Argentina,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_SAUDI_ARABIA,Saudi Arabia,Saudi Arabia,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_MEXICO,Mexico,Mexico,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_POLAND,Poland,Poland,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_DENMARK,Denmark,Denmark,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_TUNISIA,Tunisia,Tunisia,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_FRANCE,France,France,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_AUSTRALIA,Australia,Australia,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_GERMANY,Germany,Germany,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_JAPAN,Japan,Japan,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_SPAIN,Spain,Spain,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_COSTA_RICA,Costa Rica,Costa Rica,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_MOROCCO,Morocco,Morocco,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_CROATIA,Croatia,Croatia,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_BELGIUM,Belgium,Belgium,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_CANADA,Canada,Canada,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_SWITZERLAND,Switzerland,Switzerland,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_CAMEROON,Cameroon,Cameroon,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_BRAZIL,Brazil,Brazil,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_SERBIA,Serbia,Serbia,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_URUGUAY,Uruguay,Uruguay,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_SOUTH_KOREA,South Korea,South Korea,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_PORTUGAL,Portugal,Portugal,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup
+NAT_GHANA,Ghana,Ghana,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup

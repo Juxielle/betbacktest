@@ -1,0 +1,21 @@
+team_id,team_name,country,external_id,source
+FRA_SC_BASTIA,SC Bastia,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_GIRONDINS_DE_BORDEAUX,Girondins de Bordeaux,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_SM_CAEN,SM Caen,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_EVIAN_THONON_GAILLARD,Évian Thonon Gaillard,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_EA_GUINGAMP,EA Guingamp,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_RC_LENS,RC Lens,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_LOSC_LILLE,LOSC Lille,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_FC_LORIENT,FC Lorient,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_OLYMPIQUE_LYONNAIS,Olympique Lyonnais,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_OLYMPIQUE_DE_MARSEILLE,Olympique de Marseille,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_FC_METZ,FC Metz,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_AS_MONACO,AS Monaco,Monaco,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_MONTPELLIER_HSC,Montpellier HSC,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_FC_NANTES,FC Nantes,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_OGC_NICE,OGC Nice,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_PARIS_SAINT_GERMAIN,Paris Saint-Germain,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_STADE_DE_REIMS,Stade de Reims,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_STADE_RENNAIS_FC,Stade Rennais FC,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_AS_SAINT_ETIENNE,AS Saint-Étienne,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json
+FRA_TOULOUSE_FC,Toulouse FC,France,,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json

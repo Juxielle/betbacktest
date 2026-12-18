@@ -1,0 +1,65 @@
+match_id,inverted,provider_id,tournament,stage,group,kickoff_utc,home_team,away_team,home_ht,home_ft,home_aet,home_pens,away_ht,away_ft,away_aet,away_pens,venue,venue_city,venue_country,attendance,has_prematch_odds,has_inplay_odds,has_match_stats
+WC_2018_300331503,0,193,2018,Group stage,A,2018-06-14T15:00:00Z,Russia,Saudi Arabia,2,5,,,0,0,,,Luzhniki Stadium,Moscow,Russia,78011,True,True,True
+WC_2018_300353632,0,194,2018,Group stage,A,2018-06-15T12:00:00Z,Egypt,Uruguay,0,0,,,0,1,,,Ekaterinburg Arena,Ekaterinburg,Russia,27015,True,True,True
+WC_2018_300331495,0,209,2018,Group stage,A,2018-06-19T18:00:00Z,Russia,Egypt,0,3,,,0,1,,,Gazprom Arena,Saint Petersburg,Russia,64468,True,True,True
+WC_2018_300331530,0,211,2018,Group stage,A,2018-06-20T15:00:00Z,Uruguay,Saudi Arabia,1,1,,,0,0,,,Rostov Arena,Rostov-on-Don,Russia,42678,True,True,True
+WC_2018_300331516,1,225,2018,Group stage,A,2018-06-25T14:00:00Z,Russia,Uruguay,0,0,,,2,3,,,Solidarnost Samara Arena,Samara,Russia,41970,True,True,True
+WC_2018_300331509,0,226,2018,Group stage,A,2018-06-25T14:00:00Z,Saudi Arabia,Egypt,1,2,,,1,1,,,Volgograd Arena,Volgograd,Russia,36823,True,True,True
+WC_2018_300331526,0,195,2018,Group stage,B,2018-06-15T15:00:00Z,Morocco,Iran,0,0,,,0,1,,,Gazprom Arena,Saint Petersburg,Russia,62548,True,True,True
+WC_2018_300331524,0,196,2018,Group stage,B,2018-06-15T18:00:00Z,Portugal,Spain,2,3,,,1,3,,,Fisht Olympic Stadium,Sochi,Russia,43866,True,True,True
+WC_2018_300331511,0,210,2018,Group stage,B,2018-06-20T12:00:00Z,Portugal,Morocco,1,1,,,0,0,,,Luzhniki Stadium,Moscow,Russia,,True,True,True
+WC_2018_300331496,0,212,2018,Group stage,B,2018-06-20T18:00:00Z,Iran,Spain,0,0,,,0,1,,,Ak Bars Arena,Kazan,Russia,,True,True,True
+WC_2018_300331500,0,227,2018,Group stage,B,2018-06-25T18:00:00Z,Iran,Portugal,0,1,,,1,1,,,Mordovia Arena,Saransk,Russia,41685,True,True,True
+WC_2018_300340184,0,228,2018,Group stage,B,2018-06-25T18:00:00Z,Spain,Morocco,1,2,,,1,2,,,Rostec Arena,Kaliningrad,Russia,33973,True,True,True
+WC_2018_300331533,0,197,2018,Group stage,C,2018-06-16T10:00:00Z,France,Australia,0,2,,,0,1,,,Ak Bars Arena,Kazan,Russia,41279,True,True,True
+WC_2018_300331528,0,199,2018,Group stage,C,2018-06-16T15:59:00Z,Peru,Denmark,0,0,,,0,1,,,Mordovia Arena,Saransk,Russia,40502,True,True,True
+WC_2018_300331518,0,213,2018,Group stage,C,2018-06-21T12:00:00Z,Denmark,Australia,1,1,,,1,1,,,Solidarnost Samara Arena,Samara,Russia,40727,True,True,True
+WC_2018_300331527,0,214,2018,Group stage,C,2018-06-21T15:00:00Z,France,Peru,1,1,,,0,0,,,Ekaterinburg Arena,Ekaterinburg,Russia,32789,True,True,True
+WC_2018_300331512,0,230,2018,Group stage,C,2018-06-26T14:00:00Z,Denmark,France,0,0,,,0,0,,,Luzhniki Stadium,Moscow,Russia,78011,True,True,True
+WC_2018_300331506,0,229,2018,Group stage,C,2018-06-26T14:00:00Z,Australia,Peru,0,0,,,1,2,,,Fisht Olympic Stadium,Sochi,Russia,44073,True,True,True
+WC_2018_300331515,0,198,2018,Group stage,D,2018-06-16T13:00:00Z,Argentina,Iceland,1,1,,,1,1,,,Lukoil Arena,Moscow,Russia,44190,True,True,True
+WC_2018_300331523,0,200,2018,Group stage,D,2018-06-16T19:00:00Z,Croatia,Nigeria,1,2,,,0,0,,,Rostec Arena,Kaliningrad,Russia,,True,True,True
+WC_2018_300331513,0,215,2018,Group stage,D,2018-06-21T18:00:00Z,Argentina,Croatia,0,0,,,0,3,,,Sovcombank Arena,Nizhny Novgorod,Russia,,True,True,True
+WC_2018_300331497,0,217,2018,Group stage,D,2018-06-22T15:00:00Z,Nigeria,Iceland,0,2,,,0,0,,,Volgograd Arena,Volgograd,Russia,,True,True,True
+WC_2018_300331519,0,232,2018,Group stage,D,2018-06-26T18:00:00Z,Nigeria,Argentina,0,1,,,1,2,,,Gazprom Arena,Saint Petersburg,Russia,64468,True,True,True
+WC_2018_300331510,0,231,2018,Group stage,D,2018-06-26T18:00:00Z,Iceland,Croatia,0,1,,,0,2,,,Rostov Arena,Rostov-on-Don,Russia,43472,True,True,True
+WC_2018_300331529,0,201,2018,Group stage,E,2018-06-17T12:00:00Z,Costa Rica,Serbia,0,0,,,0,1,,,Solidarnost Samara Arena,Samara,Russia,41432,True,True,True
+WC_2018_300331525,0,203,2018,Group stage,E,2018-06-17T18:00:00Z,Brazil,Switzerland,1,1,,,0,1,,,Rostov Arena,Rostov-on-Don,Russia,,True,True,True
+WC_2018_300331540,0,216,2018,Group stage,E,2018-06-22T12:00:00Z,Brazil,Costa Rica,0,2,,,0,0,,,Gazprom Arena,Saint Petersburg,Russia,,True,True,True
+WC_2018_300340183,0,218,2018,Group stage,E,2018-06-22T18:00:00Z,Serbia,Switzerland,1,1,,,0,2,,,Rostec Arena,Kaliningrad,Russia,33167,True,True,True
+WC_2018_300331521,0,235,2018,Group stage,E,2018-06-27T18:00:00Z,Serbia,Brazil,0,0,,,1,2,,,Lukoil Arena,Moscow,Russia,44190,True,True,True
+WC_2018_300331534,0,236,2018,Group stage,E,2018-06-27T18:00:00Z,Switzerland,Costa Rica,1,2,,,0,2,,,Sovcombank Arena,Nizhny Novgorod,Russia,43319,True,True,True
+WC_2018_300331502,0,202,2018,Group stage,F,2018-06-17T15:00:00Z,Germany,Mexico,0,0,,,1,1,,,Luzhniki Stadium,Moscow,Russia,,True,True,True
+WC_2018_300331499,0,204,2018,Group stage,F,2018-06-18T12:00:00Z,Sweden,South Korea,0,1,,,0,0,,,Sovcombank Arena,Nizhny Novgorod,Russia,,True,True,True
+WC_2018_300331549,0,220,2018,Group stage,F,2018-06-23T15:00:00Z,South Korea,Mexico,0,1,,,1,2,,,Rostov Arena,Rostov-on-Don,Russia,43472,True,True,True
+WC_2018_300331501,0,221,2018,Group stage,F,2018-06-23T18:00:00Z,Germany,Sweden,0,2,,,1,1,,,Fisht Olympic Stadium,Sochi,Russia,44287,True,True,True
+WC_2018_300331532,0,234,2018,Group stage,F,2018-06-27T14:00:00Z,South Korea,Germany,0,2,,,0,0,,,Ak Bars Arena,Kazan,Russia,41835,True,True,True
+WC_2018_300331548,0,233,2018,Group stage,F,2018-06-27T14:00:00Z,Mexico,Sweden,0,0,,,0,3,,,Ekaterinburg Arena,Ekaterinburg,Russia,33061,True,True,True
+WC_2018_300331539,0,205,2018,Group stage,G,2018-06-18T15:00:00Z,Belgium,Panama,0,3,,,0,0,,,Fisht Olympic Stadium,Sochi,Russia,,True,True,True
+WC_2018_300331554,0,206,2018,Group stage,G,2018-06-18T18:00:00Z,Tunisia,England,1,1,,,1,2,,,Volgograd Arena,Volgograd,Russia,,True,True,True
+WC_2018_300331547,0,219,2018,Group stage,G,2018-06-23T12:00:00Z,Belgium,Tunisia,3,5,,,1,2,,,Lukoil Arena,Moscow,Russia,44190,True,True,True
+WC_2018_300331546,0,222,2018,Group stage,G,2018-06-24T12:00:00Z,England,Panama,5,6,,,0,1,,,Sovcombank Arena,Nizhny Novgorod,Russia,43319,True,True,True
+WC_2018_300340182,0,239,2018,Group stage,G,2018-06-28T18:00:00Z,England,Belgium,0,0,,,0,1,,,Rostec Arena,Kaliningrad,Russia,33973,True,True,True
+WC_2018_300331520,0,240,2018,Group stage,G,2018-06-28T18:00:00Z,Panama,Tunisia,1,1,,,0,2,,,Mordovia Arena,Saransk,Russia,37168,True,True,True
+WC_2018_300331550,0,207,2018,Group stage,H,2018-06-19T12:00:00Z,Colombia,Japan,1,1,,,1,2,,,Mordovia Arena,Saransk,Russia,,True,True,True
+WC_2018_300331545,0,208,2018,Group stage,H,2018-06-19T15:00:00Z,Poland,Senegal,0,1,,,1,2,,,Lukoil Arena,Moscow,Russia,,True,True,True
+WC_2018_300331505,0,223,2018,Group stage,H,2018-06-24T15:00:00Z,Japan,Senegal,1,2,,,1,2,,,Ekaterinburg Arena,Ekaterinburg,Russia,32572,True,True,True
+WC_2018_300331508,0,224,2018,Group stage,H,2018-06-24T18:00:00Z,Poland,Colombia,0,0,,,1,3,,,Ak Bars Arena,Kazan,Russia,42873,True,True,True
+WC_2018_300331507,0,237,2018,Group stage,H,2018-06-28T14:00:00Z,Japan,Poland,0,0,,,0,1,,,Volgograd Arena,Volgograd,Russia,42189,True,True,True
+WC_2018_300331553,0,238,2018,Group stage,H,2018-06-28T14:00:00Z,Senegal,Colombia,0,0,,,0,1,,,Solidarnost Samara Arena,Samara,Russia,41970,True,True,True
+WC_2018_300331537,0,241,2018,Round of 16,,2018-06-30T14:00:00Z,France,Argentina,1,4,,,1,3,,,Ak Bars Arena,Kazan,Russia,42873,True,True,True
+WC_2018_300331544,0,242,2018,Round of 16,,2018-06-30T18:00:00Z,Uruguay,Portugal,1,2,,,0,1,,,Fisht Olympic Stadium,Sochi,Russia,44287,True,True,True
+WC_2018_300331517,1,243,2018,Round of 16,,2018-07-01T14:00:00Z,Russia,Spain,1,1,1,4,1,1,1,3,Luzhniki Stadium,Moscow,Russia,78011,True,True,True
+WC_2018_300331498,0,244,2018,Round of 16,,2018-07-01T18:00:00Z,Croatia,Denmark,1,1,1,3,1,1,1,2,Sovcombank Arena,Nizhny Novgorod,Russia,40851,True,True,True
+WC_2018_300331535,0,245,2018,Round of 16,,2018-07-02T14:00:00Z,Brazil,Mexico,0,2,,,0,0,,,Solidarnost Samara Arena,Samara,Russia,41970,True,True,True
+WC_2018_300331551,0,246,2018,Round of 16,,2018-07-02T18:00:00Z,Belgium,Japan,0,3,,,0,2,,,Rostov Arena,Rostov-on-Don,Russia,41466,True,True,True
+WC_2018_300331514,0,247,2018,Round of 16,,2018-07-03T14:00:00Z,Sweden,Switzerland,0,1,,,0,0,,,Gazprom Arena,Saint Petersburg,Russia,64042,True,True,True
+WC_2018_300331542,0,248,2018,Round of 16,,2018-07-03T18:00:00Z,Colombia,England,0,1,1,3,0,1,1,4,Lukoil Arena,Moscow,Russia,44190,True,True,True
+WC_2018_300331543,0,249,2018,Quarter-final,,2018-07-06T14:00:00Z,Uruguay,France,0,0,,,1,2,,,Sovcombank Arena,Nizhny Novgorod,Russia,43319,True,True,True
+WC_2018_300331538,0,250,2018,Quarter-final,,2018-07-06T18:00:00Z,Brazil,Belgium,0,1,,,2,2,,,Ak Bars Arena,Kazan,Russia,42873,True,True,True
+WC_2018_300331541,0,251,2018,Quarter-final,,2018-07-07T14:00:00Z,Sweden,England,0,0,,,1,2,,,Solidarnost Samara Arena,Samara,Russia,39991,True,True,True
+WC_2018_300331504,0,252,2018,Quarter-final,,2018-07-07T18:00:00Z,Russia,Croatia,1,1,2,3,1,1,2,4,Fisht Olympic Stadium,Sochi,Russia,44287,True,True,True
+WC_2018_300331531,0,253,2018,Semi-final,,2018-07-10T18:00:00Z,France,Belgium,0,1,,,0,0,,,Gazprom Arena,Saint Petersburg,Russia,64286,True,True,True
+WC_2018_300331522,0,254,2018,Semi-final,,2018-07-11T18:00:00Z,Croatia,England,0,1,2,,1,1,1,,Luzhniki Stadium,Moscow,Russia,78011,True,True,True
+WC_2018_300331536,0,255,2018,Third place,,2018-07-14T14:00:00Z,Belgium,England,1,2,,,0,0,,,Gazprom Arena,Saint Petersburg,Russia,64406,True,True,True
+WC_2018_300331552,0,256,2018,Final,,2018-07-15T15:00:00Z,France,Croatia,2,4,,,1,2,,,Luzhniki Stadium,Moscow,Russia,78011,True,True,True

@@ -1,0 +1,33 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+CAN_2015_20150117_EQUATORIAL_GUINEA__CONGO,Equatorial Guinea,Congo,1,1,Bata,Equatorial Guinea,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150117_BURKINA_FASO__GABON,Burkina Faso,Gabon,0,2,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150121_EQUATORIAL_GUINEA__BURKINA_FASO,Equatorial Guinea,Burkina Faso,0,0,Bata,Equatorial Guinea,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150121_GABON__CONGO,Gabon,Congo,0,1,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150125_GABON__EQUATORIAL_GUINEA,Equatorial Guinea,Gabon,2,0,Bata,Equatorial Guinea,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150125_CONGO__BURKINA_FASO,Congo,Burkina Faso,2,1,Ebebiyín,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150118_ZAMBIA__DR_CONGO,Zambia,DR Congo,1,1,Ebebiyín,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150118_TUNISIA__CAPE_VERDE,Tunisia,Cape Verde,1,1,Ebebiyín,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150122_ZAMBIA__TUNISIA,Zambia,Tunisia,1,2,Ebebiyín,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150122_CAPE_VERDE__DR_CONGO,Cape Verde,DR Congo,0,0,Ebebiyín,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150126_CAPE_VERDE__ZAMBIA,Cape Verde,Zambia,0,0,Ebebiyín,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150126_DR_CONGO__TUNISIA,DR Congo,Tunisia,1,1,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150119_GHANA__SENEGAL,Ghana,Senegal,1,2,Mongomo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150119_ALGERIA__SOUTH_AFRICA,Algeria,South Africa,3,1,Mongomo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150123_GHANA__ALGERIA,Ghana,Algeria,1,0,Mongomo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150123_SOUTH_AFRICA__SENEGAL,South Africa,Senegal,1,1,Mongomo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150127_SOUTH_AFRICA__GHANA,South Africa,Ghana,1,2,Mongomo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150127_SENEGAL__ALGERIA,Senegal,Algeria,0,2,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150120_IVORY_COAST__GUINEA,Ivory Coast,Guinea,1,1,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150120_MALI__CAMEROON,Mali,Cameroon,1,1,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150124_IVORY_COAST__MALI,Ivory Coast,Mali,1,1,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150124_CAMEROON__GUINEA,Cameroon,Guinea,1,1,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150128_CAMEROON__IVORY_COAST,Cameroon,Ivory Coast,0,1,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150128_GUINEA__MALI,Guinea,Mali,1,1,Mongomo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150131_CONGO__DR_CONGO,Congo,DR Congo,2,4,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150131_TUNISIA__EQUATORIAL_GUINEA,Equatorial Guinea,Tunisia,2,1,Bata,Equatorial Guinea,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150201_GHANA__GUINEA,Ghana,Guinea,3,0,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150201_IVORY_COAST__ALGERIA,Ivory Coast,Algeria,3,1,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150204_DR_CONGO__IVORY_COAST,DR Congo,Ivory Coast,1,3,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150205_GHANA__EQUATORIAL_GUINEA,Equatorial Guinea,Ghana,0,3,Malabo,Equatorial Guinea,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150207_DR_CONGO__EQUATORIAL_GUINEA,Equatorial Guinea,DR Congo,0,0,Malabo,Equatorial Guinea,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2015_20150208_IVORY_COAST__GHANA,Ivory Coast,Ghana,0,0,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

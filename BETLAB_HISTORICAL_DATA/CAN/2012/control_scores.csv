@@ -1,0 +1,33 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+CAN_2012_20120121_EQUATORIAL_GUINEA__LIBYA,Equatorial Guinea,Libya,1,0,Bata,Equatorial Guinea,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120121_SENEGAL__ZAMBIA,Senegal,Zambia,1,2,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120125_LIBYA__ZAMBIA,Libya,Zambia,2,2,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120125_EQUATORIAL_GUINEA__SENEGAL,Equatorial Guinea,Senegal,2,1,Bata,Equatorial Guinea,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120129_EQUATORIAL_GUINEA__ZAMBIA,Equatorial Guinea,Zambia,0,1,Malabo,Equatorial Guinea,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120129_LIBYA__SENEGAL,Libya,Senegal,2,1,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120122_IVORY_COAST__SUDAN,Ivory Coast,Sudan,1,0,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120122_BURKINA_FASO__ANGOLA,Burkina Faso,Angola,1,2,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120126_SUDAN__ANGOLA,Sudan,Angola,2,2,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120126_IVORY_COAST__BURKINA_FASO,Ivory Coast,Burkina Faso,2,0,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120130_SUDAN__BURKINA_FASO,Sudan,Burkina Faso,2,1,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120130_IVORY_COAST__ANGOLA,Ivory Coast,Angola,2,0,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120123_GABON__NIGER,Gabon,Niger,2,0,Libreville,Gabon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120123_MOROCCO__TUNISIA,Morocco,Tunisia,1,2,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120127_NIGER__TUNISIA,Niger,Tunisia,1,2,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120127_GABON__MOROCCO,Gabon,Morocco,3,2,Libreville,Gabon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120131_GABON__TUNISIA,Gabon,Tunisia,1,0,Franceville,Gabon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120131_NIGER__MOROCCO,Niger,Morocco,0,1,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120124_GHANA__BOTSWANA,Ghana,Botswana,1,0,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120124_MALI__GUINEA,Mali,Guinea,1,0,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120128_BOTSWANA__GUINEA,Botswana,Guinea,1,6,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120128_GHANA__MALI,Ghana,Mali,2,0,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120201_BOTSWANA__MALI,Botswana,Mali,1,2,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120201_GHANA__GUINEA,Ghana,Guinea,1,1,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120204_ZAMBIA__SUDAN,Zambia,Sudan,3,0,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120204_IVORY_COAST__EQUATORIAL_GUINEA,Equatorial Guinea,Ivory Coast,0,3,Malabo,Equatorial Guinea,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120205_GABON__MALI,Gabon,Mali,1,1,Libreville,Gabon,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120205_GHANA__TUNISIA,Ghana,Tunisia,2,1,Franceville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120208_ZAMBIA__GHANA,Zambia,Ghana,1,0,Bata,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120208_MALI__IVORY_COAST,Mali,Ivory Coast,0,1,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120211_GHANA__MALI,Ghana,Mali,0,2,Malabo,Equatorial Guinea,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2012_20120212_ZAMBIA__IVORY_COAST,Zambia,Ivory Coast,0,0,Libreville,Gabon,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

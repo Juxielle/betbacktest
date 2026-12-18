@@ -1,0 +1,307 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_HOFFENHEIM,2,Bayern Munich,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,1,0
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_AUGSBURG,3,Fortuna Dusseldorf,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,1,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_EIN_FRANKFURT,4,Freiburg,Ein Frankfurt,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,1
+DEU_BL1_2018_DEU_HERTHA__DEU_NURNBERG,5,Hertha,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,1,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_LEVERKUSEN,6,M'gladbach,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,0,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_HANNOVER,7,Werder Bremen,Hannover,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_SCHALKE_04,8,Wolfsburg,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_DORTMUND__DEU_RB_LEIPZIG,9,Dortmund,RB Leipzig,,3,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,1,3,1
+DEU_BL1_2018_DEU_MAINZ__DEU_STUTTGART,10,Mainz,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_DORTMUND,11,Hannover,Dortmund,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_MGLADBACH,12,Augsburg,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_WERDER_BREMEN,13,Ein Frankfurt,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,1
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_FREIBURG,14,Hoffenheim,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,0,1
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_WOLFSBURG,15,Leverkusen,Wolfsburg,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,1,1
+DEU_BL1_2018_DEU_NURNBERG__DEU_MAINZ,16,Nurnberg,Mainz,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,1
+DEU_BL1_2018_DEU_STUTTGART__DEU_BAYERN_MUNICH,17,Stuttgart,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,1
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_FORTUNA_DUSSELDORF,18,RB Leipzig,Fortuna Dusseldorf,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_HERTHA,19,Schalke 04,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,1
+DEU_BL1_2018_DEU_DORTMUND__DEU_EIN_FRANKFURT,20,Dortmund,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,1,0
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,21,Bayern Munich,Leverkusen,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,2,1
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_HOFFENHEIM,22,Fortuna Dusseldorf,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_MAINZ__DEU_AUGSBURG,23,Mainz,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,0,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_SCHALKE_04,24,M'gladbach,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_HANNOVER,25,RB Leipzig,Hannover,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,2,2,1
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_HERTHA,26,Wolfsburg,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,0,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_STUTTGART,27,Freiburg,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,3,1,1
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_NURNBERG,28,Werder Bremen,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_FORTUNA_DUSSELDORF,29,Stuttgart,Fortuna Dusseldorf,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_WERDER_BREMEN,30,Augsburg,Werder Bremen,,1,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,3,1,2
+DEU_BL1_2018_DEU_HERTHA__DEU_MGLADBACH,31,Hertha,M'gladbach,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,2,2,1
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_DORTMUND,32,Hoffenheim,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_NURNBERG__DEU_HANNOVER,33,Nurnberg,Hannover,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,0,0
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_BAYERN_MUNICH,34,Schalke 04,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,1
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_FREIBURG,35,Wolfsburg,Freiburg,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,0,2
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_RB_LEIPZIG,36,Ein Frankfurt,RB Leipzig,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_MAINZ,37,Leverkusen,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_AUGSBURG,38,Bayern Munich,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_SCHALKE_04,39,Freiburg,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_HOFFENHEIM,40,Hannover,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,0,1
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_HERTHA,41,Werder Bremen,Hertha,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,2,0
+DEU_BL1_2018_DEU_DORTMUND__DEU_NURNBERG,42,Dortmund,Nurnberg,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,7,0,2,0
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_LEVERKUSEN,43,Fortuna Dusseldorf,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,0
+DEU_BL1_2018_DEU_MAINZ__DEU_WOLFSBURG,44,Mainz,Wolfsburg,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_EIN_FRANKFURT,45,M'gladbach,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,0,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_STUTTGART,46,RB Leipzig,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,1,0
+DEU_BL1_2018_DEU_HERTHA__DEU_BAYERN_MUNICH,47,Hertha,Bayern Munich,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,2,0
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_RB_LEIPZIG,48,Hoffenheim,RB Leipzig,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_DORTMUND,49,Leverkusen,Dortmund,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,4,2,0
+DEU_BL1_2018_DEU_NURNBERG__DEU_FORTUNA_DUSSELDORF,50,Nurnberg,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,1,0
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_MAINZ,51,Schalke 04,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,1,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_WERDER_BREMEN,52,Stuttgart,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_MGLADBACH,53,Wolfsburg,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,1,1
+DEU_BL1_2018_DEU_AUGSBURG__DEU_FREIBURG,54,Augsburg,Freiburg,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,1,2,0
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_HANNOVER,55,Ein Frankfurt,Hannover,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,1,2,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_WOLFSBURG,56,Werder Bremen,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,1,0
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_MGLADBACH,57,Bayern Munich,M'gladbach,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,2
+DEU_BL1_2018_DEU_DORTMUND__DEU_AUGSBURG,58,Dortmund,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,3,0,1
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_SCHALKE_04,59,Fortuna Dusseldorf,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_STUTTGART,60,Hannover,Stuttgart,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,2,0
+DEU_BL1_2018_DEU_MAINZ__DEU_HERTHA,61,Mainz,Hertha,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_LEVERKUSEN,62,Freiburg,Leverkusen,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_EIN_FRANKFURT,63,Hoffenheim,Ein Frankfurt,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,1
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_NURNBERG,64,RB Leipzig,Nurnberg,,4,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,6,0,4,0
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_FORTUNA_DUSSELDORF,65,Ein Frankfurt,Fortuna Dusseldorf,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,7,1,3,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_RB_LEIPZIG,66,Augsburg,RB Leipzig,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_HANNOVER,67,Leverkusen,Hannover,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,1,1
+DEU_BL1_2018_DEU_NURNBERG__DEU_HOFFENHEIM,68,Nurnberg,Hoffenheim,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,1,0
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_WERDER_BREMEN,69,Schalke 04,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,1
+DEU_BL1_2018_DEU_STUTTGART__DEU_DORTMUND,70,Stuttgart,Dortmund,,0,3,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,4,0,3
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_BAYERN_MUNICH,71,Wolfsburg,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,0,1
+DEU_BL1_2018_DEU_HERTHA__DEU_FREIBURG,72,Hertha,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,1
+DEU_BL1_2018_DEU_MGLADBACH__DEU_MAINZ,73,M'gladbach,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,0,1,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_MGLADBACH,74,Freiburg,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,1,1
+DEU_BL1_2018_DEU_DORTMUND__DEU_HERTHA,75,Dortmund,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,1,1
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_WOLFSBURG,76,Fortuna Dusseldorf,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,1
+DEU_BL1_2018_DEU_HANNOVER__DEU_AUGSBURG,77,Hannover,Augsburg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,1
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_STUTTGART,78,Hoffenheim,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,0,0,0
+DEU_BL1_2018_DEU_MAINZ__DEU_BAYERN_MUNICH,79,Mainz,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,1
+DEU_BL1_2018_DEU_NURNBERG__DEU_EIN_FRANKFURT,80,Nurnberg,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_SCHALKE_04,81,RB Leipzig,Schalke 04,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_LEVERKUSEN,82,Werder Bremen,Leverkusen,,0,3,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,6,0,3
+DEU_BL1_2018_DEU_STUTTGART__DEU_EIN_FRANKFURT,83,Stuttgart,Ein Frankfurt,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,2
+DEU_BL1_2018_DEU_AUGSBURG__DEU_NURNBERG,84,Augsburg,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,1,0
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_FREIBURG,85,Bayern Munich,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_HERTHA__DEU_RB_LEIPZIG,86,Hertha,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,1
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_HOFFENHEIM,87,Leverkusen,Hoffenheim,,1,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,4,1,2
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_HANNOVER,88,Schalke 04,Hannover,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,0,0
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_DORTMUND,89,Wolfsburg,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,1
+DEU_BL1_2018_DEU_MAINZ__DEU_WERDER_BREMEN,90,Mainz,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_FORTUNA_DUSSELDORF,91,M'gladbach,Fortuna Dusseldorf,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,0,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_WOLFSBURG,92,Hannover,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_DORTMUND__DEU_BAYERN_MUNICH,93,Dortmund,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,2,0,1
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_HERTHA,94,Fortuna Dusseldorf,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,1,0,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_MAINZ,95,Freiburg,Mainz,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,0,2
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_AUGSBURG,96,Hoffenheim,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,0,0
+DEU_BL1_2018_DEU_NURNBERG__DEU_STUTTGART,97,Nurnberg,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_MGLADBACH,98,Werder Bremen,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,0,1
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_SCHALKE_04,99,Ein Frankfurt,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,0,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_LEVERKUSEN,100,RB Leipzig,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,1,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_STUTTGART,101,Leverkusen,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,0,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_EIN_FRANKFURT,102,Augsburg,Ein Frankfurt,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,0,1
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_FORTUNA_DUSSELDORF,103,Bayern Munich,Fortuna Dusseldorf,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,3,2,1
+DEU_BL1_2018_DEU_HERTHA__DEU_HOFFENHEIM,104,Hertha,Hoffenheim,,1,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,3,1,2
+DEU_BL1_2018_DEU_MAINZ__DEU_DORTMUND,105,Mainz,Dortmund,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,0
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_NURNBERG,106,Schalke 04,Nurnberg,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,2,2,1
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_RB_LEIPZIG,107,Wolfsburg,RB Leipzig,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_WERDER_BREMEN,108,Freiburg,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_HANNOVER,109,M'gladbach,Hannover,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,1,2,1
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_MAINZ,110,Fortuna Dusseldorf,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,0
+DEU_BL1_2018_DEU_DORTMUND__DEU_FREIBURG,111,Dortmund,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,1,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_HERTHA,112,Hannover,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,1
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_SCHALKE_04,113,Hoffenheim,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_AUGSBURG,114,Stuttgart,Augsburg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,1,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_BAYERN_MUNICH,115,Werder Bremen,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,1,1
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_WOLFSBURG,116,Ein Frankfurt,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,1
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_MGLADBACH,117,RB Leipzig,M'gladbach,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,2,0
+DEU_BL1_2018_DEU_NURNBERG__DEU_LEVERKUSEN,118,Nurnberg,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,1
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_FORTUNA_DUSSELDORF,119,Werder Bremen,Fortuna Dusseldorf,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,1,1
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_NURNBERG,120,Bayern Munich,Nurnberg,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,2,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_RB_LEIPZIG,121,Freiburg,RB Leipzig,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,2,0
+DEU_BL1_2018_DEU_HERTHA__DEU_EIN_FRANKFURT,122,Hertha,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,1,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_AUGSBURG,123,Leverkusen,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_DORTMUND,124,Schalke 04,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,1
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_HOFFENHEIM,125,Wolfsburg,Hoffenheim,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,2,1
+DEU_BL1_2018_DEU_MAINZ__DEU_HANNOVER,126,Mainz,Hannover,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,1
+DEU_BL1_2018_DEU_MGLADBACH__DEU_STUTTGART,127,M'gladbach,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,0,0
+DEU_BL1_2018_DEU_NURNBERG__DEU_WOLFSBURG,128,Nurnberg,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_SCHALKE_04,129,Augsburg,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_DORTMUND__DEU_WERDER_BREMEN,130,Dortmund,Werder Bremen,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,2,1
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_FREIBURG,131,Fortuna Dusseldorf,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,0,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_BAYERN_MUNICH,132,Hannover,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,4,0,2
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_MGLADBACH,133,Hoffenheim,M'gladbach,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_HERTHA,134,Stuttgart,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,0,1
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_LEVERKUSEN,135,Ein Frankfurt,Leverkusen,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_MAINZ,136,RB Leipzig,Mainz,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,1,2,1
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_DORTMUND,137,Fortuna Dusseldorf,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_HERTHA__DEU_AUGSBURG,138,Hertha,Augsburg,,2,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,2,2
+DEU_BL1_2018_DEU_MGLADBACH__DEU_NURNBERG,139,M'gladbach,Nurnberg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,0,0
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_STUTTGART,140,Wolfsburg,Stuttgart,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,2,0
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_RB_LEIPZIG,141,Bayern Munich,RB Leipzig,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_HANNOVER,142,Freiburg,Hannover,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,1
+DEU_BL1_2018_DEU_MAINZ__DEU_EIN_FRANKFURT,143,Mainz,Ein Frankfurt,,2,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,2,2
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_LEVERKUSEN,144,Schalke 04,Leverkusen,,1,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,1,2
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_HOFFENHEIM,145,Werder Bremen,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,1
+DEU_BL1_2018_DEU_DORTMUND__DEU_MGLADBACH,146,Dortmund,M'gladbach,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,1
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_BAYERN_MUNICH,147,Ein Frankfurt,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,1
+DEU_BL1_2018_DEU_HANNOVER__DEU_FORTUNA_DUSSELDORF,148,Hannover,Fortuna Dusseldorf,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_HERTHA,149,Leverkusen,Hertha,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,2,1
+DEU_BL1_2018_DEU_NURNBERG__DEU_FREIBURG,150,Nurnberg,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,1
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_WERDER_BREMEN,151,RB Leipzig,Werder Bremen,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,2,2,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_SCHALKE_04,152,Stuttgart,Schalke 04,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,0,1
+DEU_BL1_2018_DEU_AUGSBURG__DEU_WOLFSBURG,153,Augsburg,Wolfsburg,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,3,0,2
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_MAINZ,154,Hoffenheim,Mainz,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,1
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_BAYERN_MUNICH,155,Hoffenheim,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,0,2
+DEU_BL1_2018_DEU_AUGSBURG__DEU_FORTUNA_DUSSELDORF,156,Augsburg,Fortuna Dusseldorf,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,1
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_FREIBURG,157,Ein Frankfurt,Freiburg,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,3,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_WERDER_BREMEN,158,Hannover,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,1
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_MGLADBACH,159,Leverkusen,M'gladbach,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,1
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_DORTMUND,160,RB Leipzig,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,1
+DEU_BL1_2018_DEU_STUTTGART__DEU_MAINZ,161,Stuttgart,Mainz,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,3,0,2
+DEU_BL1_2018_DEU_NURNBERG__DEU_HERTHA,162,Nurnberg,Hertha,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,1,1
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_WOLFSBURG,163,Schalke 04,Wolfsburg,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,1
+DEU_BL1_2018_DEU_HERTHA__DEU_SCHALKE_04,164,Hertha,Schalke 04,,2,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,2,2
+DEU_BL1_2018_DEU_DORTMUND__DEU_HANNOVER,165,Dortmund,Hannover,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,1,1,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_HOFFENHEIM,166,Freiburg,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,4,1,1
+DEU_BL1_2018_DEU_MAINZ__DEU_NURNBERG,167,Mainz,Nurnberg,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,1
+DEU_BL1_2018_DEU_MGLADBACH__DEU_AUGSBURG,168,M'gladbach,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,0,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_EIN_FRANKFURT,169,Werder Bremen,Ein Frankfurt,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,1,1
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_LEVERKUSEN,170,Wolfsburg,Leverkusen,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,1
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_STUTTGART,171,Bayern Munich,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,1,1,1
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_RB_LEIPZIG,172,Fortuna Dusseldorf,RB Leipzig,,0,3,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,4,0,3
+DEU_BL1_2018_DEU_HANNOVER__DEU_RB_LEIPZIG,173,Hannover,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,1
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_DORTMUND,174,Ein Frankfurt,Dortmund,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,1
+DEU_BL1_2018_DEU_HERTHA__DEU_WOLFSBURG,175,Hertha,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,0
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_FORTUNA_DUSSELDORF,176,Hoffenheim,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_BAYERN_MUNICH,177,Leverkusen,Bayern Munich,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,0,1
+DEU_BL1_2018_DEU_NURNBERG__DEU_WERDER_BREMEN,178,Nurnberg,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_MGLADBACH,179,Schalke 04,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_MAINZ,180,Augsburg,Mainz,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,2,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_FREIBURG,181,Stuttgart,Freiburg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,0,1
+DEU_BL1_2018_DEU_MAINZ__DEU_LEVERKUSEN,182,Mainz,Leverkusen,,1,4,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,5,1,4
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_SCHALKE_04,183,Bayern Munich,Schalke 04,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,2,1
+DEU_BL1_2018_DEU_DORTMUND__DEU_HOFFENHEIM,184,Dortmund,Hoffenheim,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,3,2,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_WOLFSBURG,185,Freiburg,Wolfsburg,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,3,1,1
+DEU_BL1_2018_DEU_HANNOVER__DEU_NURNBERG,186,Hannover,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,1,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_HERTHA,187,M'gladbach,Hertha,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,1
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_EIN_FRANKFURT,188,RB Leipzig,Ein Frankfurt,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_STUTTGART,189,Fortuna Dusseldorf,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,1,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_AUGSBURG,190,Werder Bremen,Augsburg,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,0,3,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_BAYERN_MUNICH,191,Augsburg,Bayern Munich,,2,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,3,2,2
+DEU_BL1_2018_DEU_HERTHA__DEU_WERDER_BREMEN,192,Hertha,Werder Bremen,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_HANNOVER,193,Hoffenheim,Hannover,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,2,0
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_FREIBURG,194,Schalke 04,Freiburg,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_RB_LEIPZIG,195,Stuttgart,RB Leipzig,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,1,1
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_MAINZ,196,Wolfsburg,Mainz,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,1,0
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_MGLADBACH,197,Ein Frankfurt,M'gladbach,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_FORTUNA_DUSSELDORF,198,Leverkusen,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,1,0
+DEU_BL1_2018_DEU_NURNBERG__DEU_DORTMUND,199,Nurnberg,Dortmund,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_STUTTGART,200,Werder Bremen,Stuttgart,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,1
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_HERTHA,201,Bayern Munich,Hertha,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_NURNBERG,202,Fortuna Dusseldorf,Nurnberg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,0,1
+DEU_BL1_2018_DEU_FREIBURG__DEU_AUGSBURG,203,Freiburg,Augsburg,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,1,3,0
+DEU_BL1_2018_DEU_MAINZ__DEU_SCHALKE_04,204,Mainz,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,1,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_WOLFSBURG,205,M'gladbach,Wolfsburg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,1
+DEU_BL1_2018_DEU_DORTMUND__DEU_LEVERKUSEN,206,Dortmund,Leverkusen,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,2,2,1
+DEU_BL1_2018_DEU_HANNOVER__DEU_EIN_FRANKFURT,207,Hannover,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_HOFFENHEIM,208,RB Leipzig,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,1
+DEU_BL1_2018_DEU_AUGSBURG__DEU_DORTMUND,209,Augsburg,Dortmund,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_HOFFENHEIM,210,Ein Frankfurt,Hoffenheim,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,2,1,1
+DEU_BL1_2018_DEU_HERTHA__DEU_MAINZ,211,Hertha,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,0,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_FREIBURG,212,Leverkusen,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,1,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_BAYERN_MUNICH,213,M'gladbach,Bayern Munich,,1,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,5,1,2
+DEU_BL1_2018_DEU_NURNBERG__DEU_RB_LEIPZIG,214,Nurnberg,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,1
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_FORTUNA_DUSSELDORF,215,Schalke 04,Fortuna Dusseldorf,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,4,0,1
+DEU_BL1_2018_DEU_STUTTGART__DEU_HANNOVER,216,Stuttgart,Hannover,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,1,3,0
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_WERDER_BREMEN,217,Wolfsburg,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_SCHALKE_04,218,Werder Bremen,Schalke 04,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,2,1,1
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_WOLFSBURG,219,Bayern Munich,Wolfsburg,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,6,0,2,0
+DEU_BL1_2018_DEU_DORTMUND__DEU_STUTTGART,220,Dortmund,Stuttgart,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,0,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_HERTHA,221,Freiburg,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_MAINZ__DEU_MGLADBACH,222,Mainz,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_AUGSBURG,223,RB Leipzig,Augsburg,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_LEVERKUSEN,224,Hannover,Leverkusen,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,3,0,2
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_NURNBERG,225,Hoffenheim,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_EIN_FRANKFURT,226,Fortuna Dusseldorf,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,3,0,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_FREIBURG,227,M'gladbach,Freiburg,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,1
+DEU_BL1_2018_DEU_AUGSBURG__DEU_HANNOVER,228,Augsburg,Hannover,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,0,1
+DEU_BL1_2018_DEU_HERTHA__DEU_DORTMUND,229,Hertha,Dortmund,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,3,2,1
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_RB_LEIPZIG,230,Schalke 04,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,1
+DEU_BL1_2018_DEU_STUTTGART__DEU_HOFFENHEIM,231,Stuttgart,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,1
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_FORTUNA_DUSSELDORF,232,Wolfsburg,Fortuna Dusseldorf,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,2,1,1
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_MAINZ,233,Bayern Munich,Mainz,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,6,0,3,0
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_NURNBERG,234,Ein Frankfurt,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,1,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_WERDER_BREMEN,235,Leverkusen,Werder Bremen,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,0,2
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_LEVERKUSEN,236,Hoffenheim,Leverkusen,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,1,1,1
+DEU_BL1_2018_DEU_DORTMUND__DEU_WOLFSBURG,237,Dortmund,Wolfsburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,0,0
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_MGLADBACH,238,Fortuna Dusseldorf,M'gladbach,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,3,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_BAYERN_MUNICH,239,Freiburg,Bayern Munich,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,1
+DEU_BL1_2018_DEU_NURNBERG__DEU_AUGSBURG,240,Nurnberg,Augsburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,0,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_HERTHA,241,RB Leipzig,Hertha,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,0,2,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_MAINZ,242,Werder Bremen,Mainz,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,2,0
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_STUTTGART,243,Ein Frankfurt,Stuttgart,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,1,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_SCHALKE_04,244,Hannover,Schalke 04,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,1
+DEU_BL1_2018_DEU_MAINZ__DEU_FREIBURG,245,Mainz,Freiburg,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,0,3,0
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_DORTMUND,246,Bayern Munich,Dortmund,,4,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,0,4,0
+DEU_BL1_2018_DEU_HERTHA__DEU_FORTUNA_DUSSELDORF,247,Hertha,Fortuna Dusseldorf,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,1,1
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_RB_LEIPZIG,248,Leverkusen,RB Leipzig,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,4,2,1
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_EIN_FRANKFURT,249,Schalke 04,Ein Frankfurt,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,1,1
+DEU_BL1_2018_DEU_STUTTGART__DEU_NURNBERG,250,Stuttgart,Nurnberg,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,1
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_HANNOVER,251,Wolfsburg,Hannover,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,1,1
+DEU_BL1_2018_DEU_AUGSBURG__DEU_HOFFENHEIM,252,Augsburg,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,4,0,1
+DEU_BL1_2018_DEU_MGLADBACH__DEU_WERDER_BREMEN,253,M'gladbach,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_NURNBERG__DEU_SCHALKE_04,254,Nurnberg,Schalke 04,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_DORTMUND__DEU_MAINZ,255,Dortmund,Mainz,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,2,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_MGLADBACH,256,Hannover,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_WOLFSBURG,257,RB Leipzig,Wolfsburg,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,2,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_LEVERKUSEN,258,Stuttgart,Leverkusen,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_FREIBURG,259,Werder Bremen,Freiburg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,0,0
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_AUGSBURG,260,Ein Frankfurt,Augsburg,,1,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,3,1,2
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_BAYERN_MUNICH,261,Fortuna Dusseldorf,Bayern Munich,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,4,0,2
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_HERTHA,262,Hoffenheim,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,1,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_STUTTGART,263,Augsburg,Stuttgart,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,6,0,3,0
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_WERDER_BREMEN,264,Bayern Munich,Werder Bremen,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_NURNBERG,265,Leverkusen,Nurnberg,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,0,0
+DEU_BL1_2018_DEU_MAINZ__DEU_FORTUNA_DUSSELDORF,266,Mainz,Fortuna Dusseldorf,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,1,1
+DEU_BL1_2018_DEU_MGLADBACH__DEU_RB_LEIPZIG,267,M'gladbach,RB Leipzig,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,2,0,1
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_HOFFENHEIM,268,Schalke 04,Hoffenheim,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,5,0,2
+DEU_BL1_2018_DEU_FREIBURG__DEU_DORTMUND,269,Freiburg,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,4,0,1
+DEU_BL1_2018_DEU_HERTHA__DEU_HANNOVER,270,Hertha,Hannover,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_EIN_FRANKFURT,271,Wolfsburg,Ein Frankfurt,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_LEVERKUSEN,272,Augsburg,Leverkusen,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,4,1,1
+DEU_BL1_2018_DEU_DORTMUND__DEU_SCHALKE_04,273,Dortmund,Schalke 04,,1,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,4,1,2
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_HERTHA,274,Ein Frankfurt,Hertha,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_WERDER_BREMEN,275,Fortuna Dusseldorf,Werder Bremen,,2,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,1,2,1
+DEU_BL1_2018_DEU_HANNOVER__DEU_MAINZ,276,Hannover,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_FREIBURG,277,RB Leipzig,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_MGLADBACH,278,Stuttgart,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,0,0,0
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_WOLFSBURG,279,Hoffenheim,Wolfsburg,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,4,1,1
+DEU_BL1_2018_DEU_NURNBERG__DEU_BAYERN_MUNICH,280,Nurnberg,Bayern Munich,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,0,0
+DEU_BL1_2018_DEU_MAINZ__DEU_RB_LEIPZIG,281,Mainz,RB Leipzig,,1,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,3,1,2
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_HANNOVER,282,Bayern Munich,Hannover,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,2,0
+DEU_BL1_2018_DEU_HERTHA__DEU_STUTTGART,283,Hertha,Stuttgart,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,1,2,0
+DEU_BL1_2018_DEU_MGLADBACH__DEU_HOFFENHEIM,284,M'gladbach,Hoffenheim,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,0,1
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_DORTMUND,285,Werder Bremen,Dortmund,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,2,0,2
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_NURNBERG,286,Wolfsburg,Nurnberg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,0,1,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_FORTUNA_DUSSELDORF,287,Freiburg,Fortuna Dusseldorf,,1,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,1
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_EIN_FRANKFURT,288,Leverkusen,Ein Frankfurt,,6,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,6,1,6,1
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_AUGSBURG,289,Schalke 04,Augsburg,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_AUGSBURG__DEU_HERTHA,290,Augsburg,Hertha,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,4,1,0
+DEU_BL1_2018_DEU_DORTMUND__DEU_FORTUNA_DUSSELDORF,291,Dortmund,Fortuna Dusseldorf,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,2,1,0
+DEU_BL1_2018_DEU_HANNOVER__DEU_FREIBURG,292,Hannover,Freiburg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,1,0
+DEU_BL1_2018_DEU_HOFFENHEIM__DEU_WERDER_BREMEN,293,Hoffenheim,Werder Bremen,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,1,0,1
+DEU_BL1_2018_DEU_LEVERKUSEN__DEU_SCHALKE_04,294,Leverkusen,Schalke 04,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,1,1,0
+DEU_BL1_2018_DEU_NURNBERG__DEU_MGLADBACH,295,Nurnberg,M'gladbach,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,4,0,0
+DEU_BL1_2018_DEU_RB_LEIPZIG__DEU_BAYERN_MUNICH,296,RB Leipzig,Bayern Munich,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_STUTTGART__DEU_WOLFSBURG,297,Stuttgart,Wolfsburg,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,3,0,1,0
+DEU_BL1_2018_DEU_EIN_FRANKFURT__DEU_MAINZ,298,Ein Frankfurt,Mainz,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,0
+DEU_BL1_2018_DEU_BAYERN_MUNICH__DEU_EIN_FRANKFURT,299,Bayern Munich,Ein Frankfurt,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,1,1,0
+DEU_BL1_2018_DEU_FORTUNA_DUSSELDORF__DEU_HANNOVER,300,Fortuna Dusseldorf,Hannover,,0,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,0,0
+DEU_BL1_2018_DEU_FREIBURG__DEU_NURNBERG,301,Freiburg,Nurnberg,,2,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,5,1,2,0
+DEU_BL1_2018_DEU_HERTHA__DEU_LEVERKUSEN,302,Hertha,Leverkusen,,1,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,1,5,1,2
+DEU_BL1_2018_DEU_MAINZ__DEU_HOFFENHEIM,303,Mainz,Hoffenheim,,0,2,0,https://football-data.co.uk/mmz4281/1819/D1.csv,4,2,0,2
+DEU_BL1_2018_DEU_MGLADBACH__DEU_DORTMUND,304,M'gladbach,Dortmund,,0,1,0,https://football-data.co.uk/mmz4281/1819/D1.csv,0,2,0,1
+DEU_BL1_2018_DEU_SCHALKE_04__DEU_STUTTGART,305,Schalke 04,Stuttgart,,0,0,1,https://football-data.co.uk/mmz4281/1819/D1.csv,0,0,0,0
+DEU_BL1_2018_DEU_WERDER_BREMEN__DEU_RB_LEIPZIG,306,Werder Bremen,RB Leipzig,,1,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,2,1,1,0
+DEU_BL1_2018_DEU_WOLFSBURG__DEU_AUGSBURG,307,Wolfsburg,Augsburg,,3,0,0,https://football-data.co.uk/mmz4281/1819/D1.csv,8,1,3,0

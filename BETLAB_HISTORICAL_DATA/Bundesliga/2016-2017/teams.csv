@@ -1,0 +1,19 @@
+team_id,team_name,country,external_id,source
+DEU_AUGSBURG,FC Augsburg,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_BAYERN_MUNICH,Bayern München,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_DARMSTADT,SV Darmstadt 98,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_DORTMUND,Borussia Dortmund,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_EIN_FRANKFURT,Eintracht Frankfurt,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_FC_KOLN,1. FC Köln,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_FREIBURG,SC Freiburg,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_HAMBURG,Hamburger SV,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_HERTHA,Hertha BSC,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_HOFFENHEIM,1899 Hoffenheim,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_INGOLSTADT,FC Ingolstadt 04,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_LEVERKUSEN,Bayer Leverkusen,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_MGLADBACH,Bor. Mönchengladbach,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_MAINZ,1. FSV Mainz 05,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_RB_LEIPZIG,RB Leipzig,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_SCHALKE_04,FC Schalke 04,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_WERDER_BREMEN,Werder Bremen,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json
+DEU_WOLFSBURG,VfL Wolfsburg,Germany,,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json

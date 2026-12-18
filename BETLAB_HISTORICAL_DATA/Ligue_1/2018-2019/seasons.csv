@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+FRA_L1_2018,FRA_L1,2018-2019,2018-08-10,2019-05-24,https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/fr.1.json

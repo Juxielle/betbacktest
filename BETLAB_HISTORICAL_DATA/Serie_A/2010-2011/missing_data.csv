@@ -1,0 +1,25 @@
+field,missing_count,unit,scope
+stadium,380,match,"saison régulière, non fourni"
+possession,380,match,"saison régulière, non fourni"
+offsides,380,match,"saison régulière, non fourni"
+BTTS,380,match,"saison régulière, non fourni"
+external_id,380,match,non fourni
+double_chance,380,match,non fourni
+OU_0.5,380,match,non fourni
+OU_1.5,380,match,non fourni
+OU_3.5,380,match,non fourni
+OU_4.5,380,match,non fourni
+HT_1X2,380,match,non fourni
+HT_OU,380,match,non fourni
+european_handicap,380,match,non fourni
+halftime,380,match,compléments ou match non joué
+kickoff_time_utc,379,match,absence ou conflit
+published_at,11220,price,non fourni
+odds_value,180,price,colonnes individuelles de Football-Data
+external_id,20,team,non fourni
+external_id,1,competition,non fourni
+aggregates,0,row,lignes sans valeur
+statistics,0,pair,hors possession et hors-jeu
+asian_handicap,380,match,aucun prix individuel
+correct_score,380,match,aucun prix individuel
+total_goals,380,match,aucun prix individuel

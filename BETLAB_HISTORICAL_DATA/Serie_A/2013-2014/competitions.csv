@@ -1,0 +1,2 @@
+competition_id,country,competition_name,competition_type,source,external_id
+ITA_A,Italy,Serie A,league,https://raw.githubusercontent.com/openfootball/football.json/master/2013-14/it.1.json,

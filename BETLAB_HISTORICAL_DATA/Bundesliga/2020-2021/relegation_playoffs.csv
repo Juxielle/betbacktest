@@ -1,0 +1,3 @@
+match_id,season,leg,match_date,home,away,ht_h,ht_a,regulation_h,regulation_a,aet_h,aet_a,pens_h,pens_a,source
+DEU_BL1_2020_PO1,2020-2021,1,2021-05-26,1. FC Köln,Holstein Kiel,0,0,0,1,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2020/21#Relegation
+DEU_BL1_2020_PO2,2020-2021,2,2021-05-29,Holstein Kiel,1. FC Köln,1,4,1,5,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2020/21#Relegation

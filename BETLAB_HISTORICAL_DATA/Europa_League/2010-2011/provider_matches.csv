@@ -1,0 +1,959 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UEL_2002450,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,UE Santa Coloma,FK Mogren,HT et score concordants
+UEL_2002450,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454314,UE Santa Coloma,Mogren,closing_odds
+UEL_2002475,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Mogren,UE Santa Coloma,HT et score concordants
+UEL_2002475,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454724,Mogren,UE Santa Coloma,closing_odds
+UEL_2002451,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olimpija Ljubljana,Široki Brijeg,HT et score concordants
+UEL_2002451,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454319,O. Ljubljana,Siroki Brijeg,closing_odds
+UEL_2002476,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Široki Brijeg,Olimpija Ljubljana,HT et score concordants
+UEL_2002476,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454745,Siroki Brijeg,O. Ljubljana,closing_odds
+UEL_2002452,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Anorthosis Famagusta,Urartu,HT et score concordants
+UEL_2002452,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454312,Anorthosis,Banants Yerevan,closing_odds
+UEL_2002477,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Urartu,Anorthosis Famagusta,HT et score concordants
+UEL_2002477,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454721,Banants Yerevan,Anorthosis,closing_odds
+UEL_2002453,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olimpia Bălți,Xəzər Lənkəran,HT et score concordants
+UEL_2002453,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454309,Zaria Balti,Khazar Lenkoran,closing_odds
+UEL_2002478,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Xəzər Lənkəran,Olimpia Bălți,HT et score concordants
+UEL_2002478,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454728,Khazar Lenkoran,Zaria Balti,closing_odds
+UEL_2002454,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HNK Šibenik,Sliema Wanderers,HT et score concordants
+UEL_2002454,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454311,Sibenik,Sliema,closing_odds
+UEL_2002479,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sliema Wanderers,HNK Šibenik,HT et score concordants
+UEL_2002479,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454725,Sliema,Sibenik,closing_odds
+UEL_2002455,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Tobol Kostanay,Zrinjski Mostar,HT et score concordants
+UEL_2002455,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454297,Tobol,Zrinjski,closing_odds
+UEL_2002480,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zrinjski Mostar,Tobol Kostanay,HT et score concordants
+UEL_2002480,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454739,Zrinjski,Tobol,closing_odds
+UEL_2002456,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ulisses,Bnei Yehuda Tel Aviv,HT et score concordants
+UEL_2002456,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454298,Ulisses Yerevan,Yehuda,closing_odds
+UEL_2002481,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bnei Yehuda Tel Aviv,Ulisses,HT et score concordants
+UEL_2002481,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454731,Yehuda,Ulisses Yerevan,closing_odds
+UEL_2002457,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rabotnički,FC Lusitanos,HT et score concordants
+UEL_2002457,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454301,Rabotnicki,Lusitanos,closing_odds
+UEL_2002482,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Lusitanos,Rabotnički,HT et score concordants
+UEL_2002482,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454737,Lusitanos,Rabotnicki,closing_odds
+UEL_2002458,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KF Tirana,Zalaegerszegi TE,HT et score concordants
+UEL_2002458,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454303,KF Tirana,Zalaegerszegi,closing_odds
+UEL_2002483,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zalaegerszegi TE,KF Tirana,HT et score concordants
+UEL_2002483,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454736,Zalaegerszegi,KF Tirana,closing_odds
+UEL_2002459,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zestafoni,SC Faetano,HT et score concordants
+UEL_2002459,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454310,Zestafoni,Faetano,closing_odds
+UEL_2002484,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SC Faetano,Zestafoni,HT et score concordants
+UEL_2002484,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454742,Faetano,Zestafoni,closing_odds
+UEL_2002460,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,NSÍ Runavík,Gefle IF,HT et score concordants
+UEL_2002460,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454317,NSI Runavik,Gefle,closing_odds
+UEL_2002485,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Gefle IF,NSÍ Runavík,HT et score concordants
+UEL_2002485,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454735,Gefle,NSI Runavik,closing_odds
+UEL_2002461,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Torpedo Zhodino,Fylkir Reykjavík,HT et score concordants
+UEL_2002461,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454305,Zhodino,Fylkir,closing_odds
+UEL_2002486,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fylkir Reykjavík,Torpedo Zhodino,HT et score concordants
+UEL_2002486,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454746,Fylkir,Zhodino,closing_odds
+UEL_2002462,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Randers FC,F91 Dudelange,HT et score concordants
+UEL_2002462,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454313,Randers FC,Dudelange,closing_odds
+UEL_2002487,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,F91 Dudelange,Randers FC,HT et score concordants
+UEL_2002487,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454733,Dudelange,Randers FC,closing_odds
+UEL_2002463,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Portadown,Skonto Riga,HT et score concordants
+UEL_2002463,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454316,Portadown,Skonto,closing_odds
+UEL_2002488,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Skonto Riga,Portadown,HT et score concordants
+UEL_2002488,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454730,Skonto,Portadown,closing_odds
+UEL_2002464,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,TPS Turku,Port Talbot Town,HT et score concordants
+UEL_2002464,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454308,TPS,Port Talbot,closing_odds
+UEL_2002489,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Port Talbot Town,TPS Turku,HT et score concordants
+UEL_2002489,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454738,Port Talbot,TPS,closing_odds
+UEL_2002465,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KR Reykjavík,Glentoran,HT et score concordants
+UEL_2002465,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454321,KR Reykjavik,Glentoran,closing_odds
+UEL_2002490,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Glentoran,KR Reykjavík,HT et score concordants
+UEL_2002490,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454743,Glentoran,KR Reykjavik,closing_odds
+UEL_2002466,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CS Grevenmacher,Dundalk,HT et score concordants
+UEL_2002466,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454315,Grevenmacher,Dundalk,closing_odds
+UEL_2002491,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dundalk,CS Grevenmacher,HT et score concordants
+UEL_2002491,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454740,Dundalk,Grevenmacher,closing_odds
+UEL_2002467,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Kalmar FF,EB/Streymur,HT et score concordants
+UEL_2002467,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454320,Kalmar,Streymur,closing_odds
+UEL_2002492,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,EB/Streymur,Kalmar FF,HT et score concordants
+UEL_2002492,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454741,Streymur,Kalmar,closing_odds
+UEL_2002468,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Llanelli AFC,FK Tauras Tauragė,HT et score concordants
+UEL_2002468,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454318,Llanelli,Tauras Taurage,closing_odds
+UEL_2002493,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Tauras Tauragė,Llanelli AFC,HT et score concordants
+UEL_2002493,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454723,Tauras Taurage,Llanelli,closing_odds
+UEL_2002469,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454300,Narva,MyPa,closing_odds
+UEL_2002494,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454729,MyPa,Narva,closing_odds
+UEL_2002470,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Zeta Golubovci,Dacia Chișinău,HT et score concordants
+UEL_2002470,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454304,Zeta,Dacia Chisinau,closing_odds
+UEL_2002495,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dacia Chișinău,FK Zeta Golubovci,HT et score concordants
+UEL_2002495,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454732,Dacia Chisinau,Zeta,closing_odds
+UEL_2002471,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KF Laçi,Dnepr Mogilev,HT et score concordants
+UEL_2002471,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454299,Laci,Dnepr Mogilev,closing_odds
+UEL_2002496,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnepr Mogilev,KF Laçi,HT et score concordants
+UEL_2002496,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454727,Dnepr Mogilev,Laci,closing_odds
+UEL_2002472,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shakhter Karagandy,Ruch Chorzów,HT et score concordants
+UEL_2002472,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454302,Shakhtar Karagandy,Ruch,closing_odds
+UEL_2002497,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ruch Chorzów,Shakhter Karagandy,HT et score concordants
+UEL_2002497,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454744,Ruch,Shakhtar Karagandy,closing_odds
+UEL_2002473,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Tbilisi,Flora Tallinn,HT et score concordants
+UEL_2002473,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454296,Dinamo Tbilisi,Flora,closing_odds
+UEL_2002498,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Flora Tallinn,Dinamo Tbilisi,HT et score concordants
+UEL_2002498,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454726,Flora,Dinamo Tbilisi,closing_odds
+UEL_2002474,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Nitra,Győri ETO FC,HT et score concordants
+UEL_2002474,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454306,Nitra,Gyor,closing_odds
+UEL_2002499,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Győri ETO FC,FC Nitra,HT et score concordants
+UEL_2002499,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454734,Gyor,Nitra,closing_odds
+UEL_2002580,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Metalurg Skopje,HT et score concordants
+UEL_2002580,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454307,Qarabag,Met. Skopje,closing_odds
+UEL_2002581,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalurg Skopje,Qarabağ Ağdam,HT et score concordants
+UEL_2002581,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,454722,Met. Skopje,Qarabag,closing_odds
+UEL_2002500,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Cercle Brugge,TPS Turku,HT et score concordants
+UEL_2002500,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455255,Cercle Brugge,TPS,closing_odds
+UEL_2002540,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,TPS Turku,Cercle Brugge,HT et score concordants
+UEL_2002540,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455904,TPS,Cercle Brugge,closing_odds
+UEL_2002501,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Motherwell,Breiðablik UBK,HT et score concordants
+UEL_2002501,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455268,Motherwell,Breidablik,closing_odds
+UEL_2002541,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Breiðablik UBK,Motherwell,HT et score concordants
+UEL_2002541,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455930,Breidablik,Motherwell,closing_odds
+UEL_2002502,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Anorthosis Famagusta,HNK Šibenik,HT et score concordants
+UEL_2002502,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455248,Anorthosis,Sibenik,closing_odds
+UEL_2002542,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HNK Šibenik,Anorthosis Famagusta,HT et score concordants
+UEL_2002542,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455916,Sibenik,Anorthosis,closing_odds
+UEL_2002503,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lausanne Sports,Borac Banja Luka,HT et score concordants
+UEL_2002503,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455254,Lausanne,Borac Banja Luka,closing_odds
+UEL_2002543,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borac Banja Luka,Lausanne Sports,HT et score concordants
+UEL_2002543,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455926,Borac Banja Luka,Lausanne,closing_odds
+UEL_2002504,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Šiauliai,Wisła Kraków,HT et score concordants
+UEL_2002504,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455260,Siauliai,Wisla,closing_odds
+UEL_2002544,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Wisła Kraków,FK Šiauliai,HT et score concordants
+UEL_2002544,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455919,Wisla,Siauliai,closing_odds
+UEL_2002505,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Kalmar FF,Dacia Chișinău,HT et score concordants
+UEL_2002505,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455253,Kalmar,Dacia Chisinau,closing_odds
+UEL_2002545,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dacia Chișinău,Kalmar FF,HT et score concordants
+UEL_2002545,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455906,Dacia Chisinau,Kalmar,closing_odds
+UEL_2002506,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Utrecht,KF Tirana,HT et score concordants
+UEL_2002506,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455261,Utrecht,KF Tirana,closing_odds
+UEL_2002546,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KF Tirana,Utrecht,HT et score concordants
+UEL_2002546,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455911,KF Tirana,Utrecht,closing_odds
+UEL_2002507,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,ND Gorica,Randers FC,HT et score concordants
+UEL_2002507,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455244,ND Gorica,Randers FC,closing_odds
+UEL_2002547,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Randers FC,ND Gorica,HT et score concordants
+UEL_2002547,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455910,Randers FC,ND Gorica,closing_odds
+UEL_2002508,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Marítimo,Sporting Fingal,HT et score concordants
+UEL_2002508,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455267,Maritimo,Fingal,closing_odds
+UEL_2002548,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting Fingal,Marítimo,HT et score concordants
+UEL_2002548,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455928,Fingal,Maritimo,closing_odds
+UEL_2002509,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sūduva Marijampolė,Rapid Wien,HT et score concordants
+UEL_2002509,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455263,Suduva,Rapid Vienna,closing_odds
+UEL_2002549,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rapid Wien,Sūduva Marijampolė,HT et score concordants
+UEL_2002549,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455924,Rapid Vienna,Suduva,closing_odds
+UEL_2002510,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Ventspils,Teteks,HT et score concordants
+UEL_2002510,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455245,Ventspils,Teteks,closing_odds
+UEL_2002550,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Teteks,FC Ventspils,HT et score concordants
+UEL_2002550,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455894,Teteks,Ventspils,closing_odds
+UEL_2002511,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,OFK Beograd,Torpedo Zhodino,HT et score concordants
+UEL_2002511,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455238,OFK Beograd,Zhodino,closing_odds
+UEL_2002551,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Torpedo Zhodino,OFK Beograd,HT et score concordants
+UEL_2002551,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455896,Zhodino,OFK Beograd,closing_odds
+UEL_2002512,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olimpia Bălți,Dinamo București,HT et score concordants
+UEL_2002512,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455246,Zaria Balti,Din. Bucuresti,closing_odds
+UEL_2002552,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo București,Olimpia Bălți,HT et score concordants
+UEL_2002552,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455913,Din. Bucuresti,Zaria Balti,closing_odds
+UEL_2002513,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,MyPa Anjalankoski,UE Sant Julià,HT et score concordants
+UEL_2002513,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455243,MyPa,Sant Julia,closing_odds
+UEL_2002816,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,UE Sant Julià,MyPa Anjalankoski,HT et score concordants
+UEL_2002816,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455972,Sant Julia,MyPa,closing_odds
+UEL_2002514,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Videoton,Maribor,HT et score concordants
+UEL_2002514,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455265,Videoton,Maribor,closing_odds
+UEL_2002554,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Maribor,Videoton,HT et score concordants
+UEL_2002554,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455922,Maribor,Videoton,closing_odds
+UEL_2002515,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Brøndby IF,Vaduz,HT et score concordants
+UEL_2002515,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455258,Brondby,Vaduz,closing_odds
+UEL_2002555,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Vaduz,Brøndby IF,HT et score concordants
+UEL_2002555,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455917,Vaduz,Brondby,closing_odds
+UEL_2002516,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Stabæk,Dnepr Mogilev,HT et score concordants
+UEL_2002516,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455251,Stabaek,Dnepr Mogilev,closing_odds
+UEL_2002556,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnepr Mogilev,Stabæk,HT et score concordants
+UEL_2002556,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455899,Dnepr Mogilev,Stabaek,closing_odds
+UEL_2002517,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shamrock Rovers,Bnei Yehuda Tel Aviv,HT et score concordants
+UEL_2002517,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455270,Shamrock Rovers,Yehuda,closing_odds
+UEL_2002557,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bnei Yehuda Tel Aviv,Shamrock Rovers,HT et score concordants
+UEL_2002557,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455912,Yehuda,Shamrock Rovers,closing_odds
+UEL_2002518,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IF Elfsborg,Iskra Rîbnița,HT et score concordants
+UEL_2002518,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455240,Elfsborg,Iskra-Stal,closing_odds
+UEL_2002558,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Iskra Rîbnița,IF Elfsborg,HT et score concordants
+UEL_2002558,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455909,Iskra-Stal,Elfsborg,closing_odds
+UEL_2002519,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,KR Reykjavík,Karpaty Lviv,HT et score concordants
+UEL_2002519,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455271,KR Reykjavik,Karpaty,closing_odds
+UEL_2002559,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Karpaty Lviv,KR Reykjavík,HT et score concordants
+UEL_2002559,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455905,Karpaty,KR Reykjavik,closing_odds
+UEL_2002520,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Maccabi Tel Aviv,FK Mogren,HT et score concordants
+UEL_2002520,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455259,Maccabi Tel Aviv,Mogren,closing_odds
+UEL_2002560,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Mogren,Maccabi Tel Aviv,HT et score concordants
+UEL_2002560,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455897,Mogren,Maccabi Tel Aviv,closing_odds
+UEL_2002521,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Austria Wien,Široki Brijeg,HT et score concordants
+UEL_2002521,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455239,Austria Vienna,Siroki Brijeg,closing_odds
+UEL_2002561,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Široki Brijeg,Austria Wien,HT et score concordants
+UEL_2002561,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455903,Siroki Brijeg,Austria Vienna,closing_odds
+UEL_2002522,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Tauras Tauragė,APOEL,HT et score concordants
+UEL_2002522,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455236,Tauras Taurage,APOEL,closing_odds
+UEL_2002562,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,APOEL,FK Tauras Tauragė,HT et score concordants
+UEL_2002562,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455908,APOEL,Tauras Taurage,closing_odds
+UEL_2002523,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Molde,FK Jelgava,HT et score concordants
+UEL_2002523,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455250,Molde,Jelgava,closing_odds
+UEL_2002563,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Jelgava,Molde,HT et score concordants
+UEL_2002563,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455900,Jelgava,Molde,closing_odds
+UEL_2002524,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zestafoni,Dukla Banská Bystrica,HT et score concordants
+UEL_2002524,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455247,Zestafoni,B. Bystrica,closing_odds
+UEL_2002564,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dukla Banská Bystrica,Zestafoni,HT et score concordants
+UEL_2002564,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455895,B. Bystrica,Zestafoni,closing_odds
+UEL_2002525,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Honka Espoo,Bangor City,HT et score concordants
+UEL_2002525,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455242,Honka,Bangor,closing_odds
+UEL_2002565,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bangor City,Honka Espoo,HT et score concordants
+UEL_2002565,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455920,Bangor,Honka,closing_odds
+UEL_2002526,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Levski Sofia,Dundalk,HT et score concordants
+UEL_2002526,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455256,Levski,Dundalk,closing_odds
+UEL_2002566,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dundalk,Levski Sofia,HT et score concordants
+UEL_2002566,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455914,Dundalk,Levski,closing_odds
+UEL_2002527,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,WIT Georgia,Baník Ostrava,HT et score concordants
+UEL_2002527,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455234,WIT Georgia,Ostrava,closing_odds
+UEL_2002567,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Baník Ostrava,WIT Georgia,HT et score concordants
+UEL_2002567,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455901,Ostrava,WIT Georgia,closing_odds
+UEL_2002528,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rabotnički,Mika,HT et score concordants
+UEL_2002528,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455235,Rabotnicki,Mika,closing_odds
+UEL_2002568,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Mika,Rabotnički,HT et score concordants
+UEL_2002568,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455893,Mika,Rabotnicki,closing_odds
+UEL_2002529,https://tipsterarea.com/matches/date-15-07-2010,11577,Atyrau,Gyori ETO,https://tipsterarea.com/match/atyrau-gyori-eto-europa-league-11577
+UEL_2002569,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Győri ETO FC,Atyrau,HT et score concordants
+UEL_2002569,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455921,Gyor,Atyrau,closing_odds
+UEL_2002570,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Portadown,Qarabağ Ağdam,HT et score concordants
+UEL_2002570,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455269,Portadown,Qarabag,closing_odds
+UEL_2002530,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Portadown,HT et score concordants
+UEL_2002530,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455902,Qarabag,Portadown,closing_odds
+UEL_2002531,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,Víkingur Gøta,HT et score concordants
+UEL_2002531,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455257,Besiktas,Vikingur,closing_odds
+UEL_2002571,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Víkingur Gøta,Beşiktaş,HT et score concordants
+UEL_2002571,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455918,Vikingur,Besiktas,closing_odds
+UEL_2002532,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FC Differdange 03,Spartak Subotica,HT et score concordants
+UEL_2002532,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455252,Differdange,Sp. Subotica,closing_odds
+UEL_2002572,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Spartak Subotica,FC Differdange 03,HT et score concordants
+UEL_2002572,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455898,Sp. Subotica,Differdange,closing_odds
+UEL_2002533,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Minsk,Sillamäe Kalev,HT et score concordants
+UEL_2002533,https://tipsterarea.com/matches/date-15-07-2010,11485,Dinamo Minsk,Sillamae Kalev,https://tipsterarea.com/match/dinamo-minsk-sillamae-kalev-europa-league-11485
+UEL_2002573,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sillamäe Kalev,Dinamo Minsk,HT et score concordants
+UEL_2002573,https://tipsterarea.com/matches/date-22-07-2010,12013,Sillamae Kalev,Dinamo Minsk,https://tipsterarea.com/match/sillamae-kalev-dinamo-minsk-europa-league-12013
+UEL_2002534,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Valletta,Ruch Chorzów,HT et score concordants
+UEL_2002534,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455237,Valletta,Ruch,closing_odds
+UEL_2002574,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ruch Chorzów,Valletta,HT et score concordants
+UEL_2002574,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455915,Ruch,Valletta,closing_odds
+UEL_2002535,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455241,FK Baku,Buducnost,closing_odds
+UEL_2002575,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Budućnost Podgorica,FK Baku,HT et score concordants
+UEL_2002575,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455929,Buducnost,FK Baku,closing_odds
+UEL_2002536,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zrinjski Mostar,SP Tre Penne,HT et score concordants
+UEL_2002536,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455262,Zrinjski,Tre Penne,closing_odds
+UEL_2002576,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,SP Tre Penne,Zrinjski Mostar,HT et score concordants
+UEL_2002576,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455925,Tre Penne,Zrinjski,closing_odds
+UEL_2002577,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Gefle IF,Dinamo Tbilisi,HT et score concordants
+UEL_2002577,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455249,Gefle,Dinamo Tbilisi,closing_odds
+UEL_2002537,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455907,Dinamo Tbilisi,Gefle,closing_odds
+UEL_2002538,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Cliftonville,HNK Cibalia,HT et score concordants
+UEL_2002538,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455266,Cliftonville,Cibalia,closing_odds
+UEL_2002578,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HNK Cibalia,Cliftonville,HT et score concordants
+UEL_2002578,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455927,Cibalia,Cliftonville,closing_odds
+UEL_2002539,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Besa Kavajë,Olympiacos,HT et score concordants
+UEL_2002539,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455264,Besa Kavaje,Olympiakos Piraeus,closing_odds
+UEL_2002579,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympiacos,Besa Kavajë,HT et score concordants
+UEL_2002579,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,455923,Olympiakos Piraeus,Besa Kavaje,closing_odds
+UEL_2002746,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Odense BK,Zrinjski Mostar,HT et score concordants
+UEL_2002746,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456749,Odense,Zrinjski,closing_odds
+UEL_2002781,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zrinjski Mostar,Odense BK,HT et score concordants
+UEL_2002781,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457696,Zrinjski,Odense,closing_odds
+UEL_2002747,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnepr Mogilev,Baník Ostrava,HT et score concordants
+UEL_2002747,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456738,Dnepr Mogilev,Ostrava,closing_odds
+UEL_2002782,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Baník Ostrava,Dnepr Mogilev,HT et score concordants
+UEL_2002782,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457667,Ostrava,Dnepr Mogilev,closing_odds
+UEL_2002783,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rabotnički,Liverpool,HT et score concordants
+UEL_2002783,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456766,Rabotnicki,Liverpool,closing_odds
+UEL_2002748,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Liverpool,Rabotnički,HT et score concordants
+UEL_2002748,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457693,Liverpool,Rabotnicki,closing_odds
+UEL_2002749,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Marítimo,Bangor City,HT et score concordants
+UEL_2002749,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456765,Maritimo,Bangor,closing_odds
+UEL_2002784,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bangor City,Marítimo,HT et score concordants
+UEL_2002784,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457686,Bangor,Maritimo,closing_odds
+UEL_2002750,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beroe Stara Zagora,Rapid Wien,HT et score concordants
+UEL_2002750,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456737,Beroe,Rapid Vienna,closing_odds
+UEL_2002785,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rapid Wien,Beroe Stara Zagora,HT et score concordants
+UEL_2002785,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457524,Rapid Vienna,Beroe,closing_odds
+UEL_2002751,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,MyPa Anjalankoski,Timișoara,HT et score concordants
+UEL_2002751,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456740,MyPa,Timisoara,closing_odds
+UEL_2002786,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Timișoara,MyPa Anjalankoski,HT et score concordants
+UEL_2002786,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457677,Timisoara,MyPa,closing_odds
+UEL_2002752,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Sofia,Cliftonville,HT et score concordants
+UEL_2002752,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456581,CSKA Sofia,Cliftonville,closing_odds
+UEL_2002787,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Cliftonville,CSKA Sofia,HT et score concordants
+UEL_2002787,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457690,Cliftonville,CSKA Sofia,closing_odds
+UEL_2002753,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Karpaty Lviv,Zestafoni,HT et score concordants
+UEL_2002753,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456742,Karpaty,Zestafoni,closing_odds
+UEL_2002788,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zestafoni,Karpaty Lviv,HT et score concordants
+UEL_2002788,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457669,Zestafoni,Karpaty,closing_odds
+UEL_2002754,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Shamrock Rovers,Juventus,HT et score concordants
+UEL_2002754,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456767,Shamrock Rovers,Juventus,closing_odds
+UEL_2002789,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Juventus,Shamrock Rovers,HT et score concordants
+UEL_2002789,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457692,Juventus,Shamrock Rovers,closing_odds
+UEL_2002755,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IF Elfsborg,Teteks,HT et score concordants
+UEL_2002755,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456743,Elfsborg,Teteks,closing_odds
+UEL_2002790,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Teteks,IF Elfsborg,HT et score concordants
+UEL_2002790,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457665,Teteks,Elfsborg,closing_odds
+UEL_2002756,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Nordsjælland,Sporting CP,HT et score concordants
+UEL_2002756,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456759,Nordsjaelland,Sporting,closing_odds
+UEL_2002791,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,Nordsjælland,HT et score concordants
+UEL_2002791,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457697,Sporting,Nordsjaelland,closing_odds
+UEL_2002757,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Maribor,Hibernian,HT et score concordants
+UEL_2002757,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456758,Maribor,Hibernian,closing_odds
+UEL_2002792,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hibernian,Maribor,HT et score concordants
+UEL_2002792,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457691,Hibernian,Maribor,closing_odds
+UEL_2002758,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Crvena Zvezda,Slovan Bratislava,HT et score concordants
+UEL_2002758,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456756,Crvena Zvezda,Slovan Bratislava,closing_odds
+UEL_2002793,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Slovan Bratislava,Crvena Zvezda,HT et score concordants
+UEL_2002793,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457688,Slovan Bratislava,Crvena Zvezda,closing_odds
+UEL_2002759,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Inter Turku,Genk,HT et score concordants
+UEL_2002759,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456739,Inter Turku,Genk,closing_odds
+UEL_2002794,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Genk,Inter Turku,HT et score concordants
+UEL_2002794,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457682,Genk,Inter Turku,closing_odds
+UEL_2002760,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ruch Chorzów,Austria Wien,HT et score concordants
+UEL_2002760,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456741,Ruch,Austria Vienna,closing_odds
+UEL_2002795,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Austria Wien,Ruch Chorzów,HT et score concordants
+UEL_2002795,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457685,Austria Vienna,Ruch,closing_odds
+UEL_2002761,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Viktoria Plzeň,Beşiktaş,HT et score concordants
+UEL_2002761,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456761,Plzen,Besiktas,closing_odds
+UEL_2002796,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,Viktoria Plzeň,HT et score concordants
+UEL_2002796,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457681,Besiktas,Plzen,closing_odds
+UEL_2002762,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Olympiacos,Maccabi Tel Aviv,HT et score concordants
+UEL_2002762,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456760,Olympiakos Piraeus,Maccabi Tel Aviv,closing_odds
+UEL_2002797,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Maccabi Tel Aviv,Olympiacos,HT et score concordants
+UEL_2002797,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457684,Maccabi Tel Aviv,Olympiakos Piraeus,closing_odds
+UEL_2002763,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Wisła Kraków,Qarabağ Ağdam,HT et score concordants
+UEL_2002763,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456755,Wisla,Qarabag,closing_odds
+UEL_2002798,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Wisła Kraków,HT et score concordants
+UEL_2002798,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457668,Qarabag,Wisla,closing_odds
+UEL_2002764,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sturm Graz,Dinamo Tbilisi,HT et score concordants
+UEL_2002764,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456762,Sturm Graz,Dinamo Tbilisi,closing_odds
+UEL_2002799,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Tbilisi,Sturm Graz,HT et score concordants
+UEL_2002799,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457670,Dinamo Tbilisi,Sturm Graz,closing_odds
+UEL_2002765,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Cercle Brugge,Anorthosis Famagusta,HT et score concordants
+UEL_2002765,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456752,Cercle Brugge,Anorthosis,closing_odds
+UEL_2002800,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Anorthosis Famagusta,Cercle Brugge,HT et score concordants
+UEL_2002800,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457671,Anorthosis,Cercle Brugge,closing_odds
+UEL_2002766,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Budućnost Podgorica,Brøndby IF,HT et score concordants
+UEL_2002766,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456768,Buducnost,Brondby,closing_odds
+UEL_2002801,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Brøndby IF,Budućnost Podgorica,HT et score concordants
+UEL_2002801,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457675,Brondby,Buducnost,closing_odds
+UEL_2002767,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Molde,VfB Stuttgart,HT et score concordants
+UEL_2002767,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456744,Molde,VfB Stuttgart,closing_odds
+UEL_2002802,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfB Stuttgart,Molde,HT et score concordants
+UEL_2002802,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457689,VfB Stuttgart,Molde,closing_odds
+UEL_2002768,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Maccabi Haifa,Dinamo Minsk,HT et score concordants
+UEL_2002768,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456751,Maccabi Haifa,Din. Minsk,closing_odds
+UEL_2002803,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Minsk,Maccabi Haifa,HT et score concordants
+UEL_2002803,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457666,Din. Minsk,Maccabi Haifa,closing_odds
+UEL_2002769,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Utrecht,Luzern,HT et score concordants
+UEL_2002769,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456745,Utrecht,Luzern,closing_odds
+UEL_2002804,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Luzern,Utrecht,HT et score concordants
+UEL_2002804,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457680,Luzern,Utrecht,closing_odds
+UEL_2002770,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sibir Novosibirsk,Apollon Limassol,HT et score concordants
+UEL_2002770,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456735,Sibir,Apollon,closing_odds
+UEL_2002805,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Apollon Limassol,Sibir Novosibirsk,HT et score concordants
+UEL_2002805,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457672,Apollon,Sibir,closing_odds
+UEL_2002771,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Randers FC,Lausanne Sports,HT et score concordants
+UEL_2002771,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456748,Randers FC,Lausanne,closing_odds
+UEL_2002806,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lausanne Sports,Randers FC,HT et score concordants
+UEL_2002806,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457676,Lausanne,Randers FC,closing_odds
+UEL_2002772,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo București,Hajduk Split,HT et score concordants
+UEL_2002772,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456753,Din. Bucuresti,Hajduk Split,closing_odds
+UEL_2002807,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hajduk Split,Dinamo București,HT et score concordants
+UEL_2002807,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457687,Hajduk Split,Din. Bucuresti,closing_odds
+UEL_2002773,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AZ Alkmaar,IFK Göteborg,HT et score concordants
+UEL_2002773,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456763,AZ Alkmaar,Goteborg,closing_odds
+UEL_2002808,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IFK Göteborg,AZ Alkmaar,HT et score concordants
+UEL_2002808,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457674,Goteborg,AZ Alkmaar,closing_odds
+UEL_2002774,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Spartak Subotica,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2002774,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456736,Sp. Subotica,Dnipro,closing_odds
+UEL_2002809,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Spartak Subotica,HT et score concordants
+UEL_2002809,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457673,Dnipro,Sp. Subotica,closing_odds
+UEL_2002775,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Győri ETO FC,Montpellier,HT et score concordants
+UEL_2002775,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456757,Gyor,Montpellier,closing_odds
+UEL_2002810,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Montpellier,Győri ETO FC,HT et score concordants
+UEL_2002810,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457694,Montpellier,Gyor,closing_odds
+UEL_2002776,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aalesunds FK,Motherwell,HT et score concordants
+UEL_2002776,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456746,Aalesund,Motherwell,closing_odds
+UEL_2002811,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Motherwell,Aalesunds FK,HT et score concordants
+UEL_2002811,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457695,Motherwell,Aalesund,closing_odds
+UEL_2002777,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Kalmar FF,Levski Sofia,HT et score concordants
+UEL_2002777,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456750,Kalmar,Levski,closing_odds
+UEL_2002812,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Levski Sofia,Kalmar FF,HT et score concordants
+UEL_2002812,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457679,Levski,Kalmar,closing_odds
+UEL_2002778,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Galatasaray,OFK Beograd,HT et score concordants
+UEL_2002778,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456754,Galatasaray,OFK Beograd,closing_odds
+UEL_2002813,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,OFK Beograd,Galatasaray,HT et score concordants
+UEL_2002813,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457664,OFK Beograd,Galatasaray,closing_odds
+UEL_2002779,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Jagiellonia Białystok,Aris Thessaloniki,HT et score concordants
+UEL_2002779,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456764,Jagiellonia,Aris,closing_odds
+UEL_2002814,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aris Thessaloniki,Jagiellonia Białystok,HT et score concordants
+UEL_2002814,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457678,Aris,Jagiellonia,closing_odds
+UEL_2002780,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,APOEL,FK Jablonec,HT et score concordants
+UEL_2002780,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,456747,APOEL,Jablonec,closing_odds
+UEL_2002815,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,FK Jablonec,APOEL,HT et score concordants
+UEL_2002815,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,457683,Jablonec,APOEL,closing_odds
+UEL_2003059,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Paris Saint-Germain,Maccabi Tel Aviv,HT et score concordants
+UEL_2003059,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460406,Paris SG,Maccabi Tel Aviv,closing_odds
+UEL_2003096,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Maccabi Tel Aviv,Paris Saint-Germain,HT et score concordants
+UEL_2003096,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462159,Maccabi Tel Aviv,Paris SG,closing_odds
+UEL_2003060,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Tavriya Simferopol,HT et score concordants
+UEL_2003060,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460404,Bayer Leverkusen,Tavriya,closing_odds
+UEL_2003097,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Tavriya Simferopol,Bayer Leverkusen,HT et score concordants
+UEL_2003097,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462160,Tavriya,Bayer Leverkusen,closing_odds
+UEL_2003061,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Moskva,Anorthosis Famagusta,HT et score concordants
+UEL_2003061,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460405,CSKA Moscow,Anorthosis,closing_odds
+UEL_2003098,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Anorthosis Famagusta,CSKA Moskva,HT et score concordants
+UEL_2003098,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,461840,Anorthosis,CSKA Moscow,closing_odds
+UEL_2003062,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hajduk Split,Unirea Urziceni,HT et score concordants
+UEL_2003062,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460421,Hajduk Split,Unirea,closing_odds
+UEL_2003099,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Unirea Urziceni,Hajduk Split,HT et score concordants
+UEL_2003099,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462156,Unirea,Hajduk Split,closing_odds
+UEL_2003063,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Feyenoord,Gent,HT et score concordants
+UEL_2003063,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460415,Feyenoord,Gent,closing_odds
+UEL_2003100,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Gent,Feyenoord,HT et score concordants
+UEL_2003100,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462158,Gent,Feyenoord,closing_odds
+UEL_2003064,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Genk,Porto,HT et score concordants
+UEL_2003064,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460420,Genk,FC Porto,closing_odds
+UEL_2003101,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Porto,Genk,HT et score concordants
+UEL_2003101,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462175,FC Porto,Genk,closing_odds
+UEL_2003065,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Debreceni VSC,Litex Lovech,HT et score concordants
+UEL_2003065,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460410,Debrecen,Litex Lovech,closing_odds
+UEL_2003102,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Litex Lovech,Debreceni VSC,HT et score concordants
+UEL_2003102,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462153,Litex Lovech,Debrecen,closing_odds
+UEL_2003066,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aris Thessaloniki,Austria Wien,HT et score concordants
+UEL_2003066,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460185,Aris,Austria Vienna,closing_odds
+UEL_2003103,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Austria Wien,Aris Thessaloniki,HT et score concordants
+UEL_2003103,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462148,Austria Vienna,Aris,closing_odds
+UEL_2003067,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Galatasaray,Karpaty Lviv,HT et score concordants
+UEL_2003067,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460417,Galatasaray,Karpaty,closing_odds
+UEL_2003104,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Karpaty Lviv,Galatasaray,HT et score concordants
+UEL_2003104,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462169,Karpaty,Galatasaray,closing_odds
+UEL_2003068,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Palermo,Maribor,HT et score concordants
+UEL_2003068,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460423,Palermo,Maribor,closing_odds
+UEL_2003105,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Maribor,Palermo,HT et score concordants
+UEL_2003105,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462172,Maribor,Palermo,closing_odds
+UEL_2003069,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,Dinamo Minsk,HT et score concordants
+UEL_2003069,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460418,Club Brugge,Din. Minsk,closing_odds
+UEL_2003106,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Minsk,Club Brugge,HT et score concordants
+UEL_2003106,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462141,Din. Minsk,Club Brugge,closing_odds
+UEL_2003070,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Omonia,Metalist Kharkiv,HT et score concordants
+UEL_2003070,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460412,Omonia,Metalist Kharkiv,closing_odds
+UEL_2003107,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalist Kharkiv,Omonia,HT et score concordants
+UEL_2003107,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462150,Metalist Kharkiv,Omonia,closing_odds
+UEL_2003071,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Vaslui,Lille,HT et score concordants
+UEL_2003071,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460413,Vaslui,Lille,closing_odds
+UEL_2003108,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lille,Vaslui,HT et score concordants
+UEL_2003108,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462170,Lille,Vaslui,closing_odds
+UEL_2003072,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,IF Elfsborg,HT et score concordants
+UEL_2003072,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460431,Napoli,Elfsborg,closing_odds
+UEL_2003109,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,IF Elfsborg,Napoli,HT et score concordants
+UEL_2003109,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462166,Elfsborg,Napoli,closing_odds
+UEL_2003073,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,Brøndby IF,HT et score concordants
+UEL_2003073,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460435,Sporting,Brondby,closing_odds
+UEL_2003110,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Brøndby IF,Sporting CP,HT et score concordants
+UEL_2003110,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462149,Brondby,Sporting,closing_odds
+UEL_2003074,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Steaua București,Grasshopper,HT et score concordants
+UEL_2003074,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460416,Steaua Bucuresti,Grasshoppers,closing_odds
+UEL_2003111,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Grasshopper,Steaua București,HT et score concordants
+UEL_2003111,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462151,Grasshoppers,Steaua Bucuresti,closing_odds
+UEL_2003075,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Liverpool,Trabzonspor,HT et score concordants
+UEL_2003075,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460426,Liverpool,Trabzonspor,closing_odds
+UEL_2003112,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Trabzonspor,Liverpool,HT et score concordants
+UEL_2003112,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462155,Trabzonspor,Liverpool,closing_odds
+UEL_2003076,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Celtic,Utrecht,HT et score concordants
+UEL_2003076,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460425,Celtic,Utrecht,closing_odds
+UEL_2003113,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Utrecht,Celtic,HT et score concordants
+UEL_2003113,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462163,Utrecht,Celtic,closing_odds
+UEL_2003077,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borussia Dortmund,Qarabağ Ağdam,HT et score concordants
+UEL_2003077,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460433,Dortmund,Qarabag,closing_odds
+UEL_2003114,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Qarabağ Ağdam,Borussia Dortmund,HT et score concordants
+UEL_2003114,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462145,Qarabag,Dortmund,closing_odds
+UEL_2003078,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AIK Stockholm,Levski Sofia,HT et score concordants
+UEL_2003078,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460409,AIK,Levski,closing_odds
+UEL_2003115,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Levski Sofia,AIK Stockholm,HT et score concordants
+UEL_2003115,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462152,Levski,AIK,closing_odds
+UEL_2003079,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sturm Graz,Juventus,HT et score concordants
+UEL_2003079,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460434,Sturm Graz,Juventus,closing_odds
+UEL_2003116,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Juventus,Sturm Graz,HT et score concordants
+UEL_2003116,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462168,Juventus,Sturm Graz,closing_odds
+UEL_2003080,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Getafe,APOEL,HT et score concordants
+UEL_2003080,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460429,Getafe,APOEL,closing_odds
+UEL_2003117,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,APOEL,Getafe,HT et score concordants
+UEL_2003117,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462147,APOEL,Getafe,closing_odds
+UEL_2003081,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dundee United,AEK Athens,HT et score concordants
+UEL_2003081,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460428,Dundee Utd,AEK,closing_odds
+UEL_2003118,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEK Athens,Dundee United,HT et score concordants
+UEL_2003118,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462157,AEK,Dundee Utd,closing_odds
+UEL_2003082,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AZ Alkmaar,Aktobe,HT et score concordants
+UEL_2003082,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460427,AZ Alkmaar,Aktobe,closing_odds
+UEL_2003119,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aktobe,AZ Alkmaar,HT et score concordants
+UEL_2003119,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462140,Aktobe,AZ Alkmaar,closing_odds
+UEL_2003083,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnipro Dnipropetrovsk,Lech Poznań,HT et score concordants
+UEL_2003083,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460411,Dnipro,Lech Poznan,closing_odds
+UEL_2003120,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lech Poznań,Dnipro Dnipropetrovsk,HT et score concordants
+UEL_2003120,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462162,Lech Poznan,Dnipro,closing_odds
+UEL_2003084,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rapid Wien,Aston Villa,HT et score concordants
+UEL_2003084,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460407,Rapid Vienna,Aston Villa,closing_odds
+UEL_2003121,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aston Villa,Rapid Wien,HT et score concordants
+UEL_2003121,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462165,Aston Villa,Rapid Vienna,closing_odds
+UEL_2003085,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Sofia,The New Saints,HT et score concordants
+UEL_2003085,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460419,CSKA Sofia,TNS,closing_odds
+UEL_2003122,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,The New Saints,CSKA Sofia,HT et score concordants
+UEL_2003122,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462164,TNS,CSKA Sofia,closing_odds
+UEL_2003086,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,HJK Helsinki,HT et score concordants
+UEL_2003086,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460186,Besiktas,HJK,closing_odds
+UEL_2003123,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,HJK Helsinki,Beşiktaş,HT et score concordants
+UEL_2003123,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462146,HJK,Besiktas,closing_odds
+UEL_2003087,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Slovan Bratislava,VfB Stuttgart,HT et score concordants
+UEL_2003087,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460408,Slovan Bratislava,VfB Stuttgart,closing_odds
+UEL_2003124,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfB Stuttgart,Slovan Bratislava,HT et score concordants
+UEL_2003124,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462161,VfB Stuttgart,Slovan Bratislava,closing_odds
+UEL_2003088,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sibir Novosibirsk,PSV Eindhoven,HT et score concordants
+UEL_2003088,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460402,Sibir,PSV,closing_odds
+UEL_2003125,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Sibir Novosibirsk,HT et score concordants
+UEL_2003125,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462154,PSV,Sibir,closing_odds
+UEL_2003089,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,BATE Borisov,Marítimo,HT et score concordants
+UEL_2003089,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460403,BATE,Maritimo,closing_odds
+UEL_2003126,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Marítimo,BATE Borisov,HT et score concordants
+UEL_2003126,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462144,Maritimo,BATE,closing_odds
+UEL_2003090,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lausanne Sports,Lokomotiv Moskva,HT et score concordants
+UEL_2003090,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460422,Lausanne,Lokomotiv Moscow,closing_odds
+UEL_2003127,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lokomotiv Moskva,Lausanne Sports,HT et score concordants
+UEL_2003127,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462143,Lokomotiv Moscow,Lausanne,closing_odds
+UEL_2003091,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Győri ETO FC,Dinamo Zagreb,HT et score concordants
+UEL_2003091,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460430,Gyor,D. Zagreb,closing_odds
+UEL_2003128,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Zagreb,Győri ETO FC,HT et score concordants
+UEL_2003128,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462174,D. Zagreb,Gyor,closing_odds
+UEL_2003092,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Odense BK,Motherwell,HT et score concordants
+UEL_2003092,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460414,Odense,Motherwell,closing_odds
+UEL_2003129,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Motherwell,Odense BK,HT et score concordants
+UEL_2003129,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462173,Motherwell,Odense,closing_odds
+UEL_2003093,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PAOK,Fenerbahçe,HT et score concordants
+UEL_2003093,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460424,PAOK,Fenerbahce,closing_odds
+UEL_2003130,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Fenerbahçe,PAOK,HT et score concordants
+UEL_2003130,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462167,Fenerbahce,PAOK,closing_odds
+UEL_2003094,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Dnepr Mogilev,HT et score concordants
+UEL_2003094,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460436,Villarreal,Dnepr Mogilev,closing_odds
+UEL_2003131,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dnepr Mogilev,Villarreal,HT et score concordants
+UEL_2003131,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462142,Dnepr Mogilev,Villarreal,closing_odds
+UEL_2003095,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Timișoara,Manchester City,HT et score concordants
+UEL_2003095,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,460432,Timisoara,Manchester City,closing_odds
+UEL_2003132,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester City,Timișoara,HT et score concordants
+UEL_2003132,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,462171,Manchester City,Timisoara,closing_odds
+UEL_2002913,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Red Bull Salzburg,Manchester City,HT et score concordants
+UEL_2002913,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466940,Salzburg,Manchester City,closing_odds
+UEL_2002914,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Juventus,Lech Poznań,HT et score concordants
+UEL_2002914,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466936,Juventus,Lech Poznan,closing_odds
+UEL_2002937,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lech Poznań,Red Bull Salzburg,HT et score concordants
+UEL_2002937,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471031,Lech Poznan,Salzburg,closing_odds
+UEL_2002938,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester City,Juventus,HT et score concordants
+UEL_2002938,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471032,Manchester City,Juventus,closing_odds
+UEL_2002961,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester City,Lech Poznań,HT et score concordants
+UEL_2002961,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475972,Manchester City,Lech Poznan,closing_odds
+UEL_2002962,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Red Bull Salzburg,Juventus,HT et score concordants
+UEL_2002962,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475974,Salzburg,Juventus,closing_odds
+UEL_2002985,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lech Poznań,Manchester City,HT et score concordants
+UEL_2002985,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479718,Lech Poznan,Manchester City,closing_odds
+UEL_2002986,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Juventus,Red Bull Salzburg,HT et score concordants
+UEL_2002986,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479716,Juventus,Salzburg,closing_odds
+UEL_2003009,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester City,Red Bull Salzburg,HT et score concordants
+UEL_2003009,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485744,Manchester City,Salzburg,closing_odds
+UEL_2003010,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lech Poznań,Juventus,HT et score concordants
+UEL_2003010,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485743,Lech Poznan,Juventus,closing_odds
+UEL_2003045,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Red Bull Salzburg,Lech Poznań,HT et score concordants
+UEL_2003045,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487784,Salzburg,Lech Poznan,closing_odds
+UEL_2003046,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Juventus,Manchester City,HT et score concordants
+UEL_2003046,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487781,Juventus,Manchester City,closing_odds
+UEL_2002915,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aris Thessaloniki,Atlético Madrid,HT et score concordants
+UEL_2002915,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466930,Aris,Atl. Madrid,closing_odds
+UEL_2002916,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Rosenborg BK,HT et score concordants
+UEL_2002916,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466932,Bayer Leverkusen,Rosenborg,closing_odds
+UEL_2002939,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rosenborg BK,Aris Thessaloniki,HT et score concordants
+UEL_2002939,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471035,Rosenborg,Aris,closing_odds
+UEL_2002940,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Atlético Madrid,Bayer Leverkusen,HT et score concordants
+UEL_2002940,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471028,Atl. Madrid,Bayer Leverkusen,closing_odds
+UEL_2002963,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Atlético Madrid,Rosenborg BK,HT et score concordants
+UEL_2002963,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475968,Atl. Madrid,Rosenborg,closing_odds
+UEL_2002964,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aris Thessaloniki,Bayer Leverkusen,HT et score concordants
+UEL_2002964,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475967,Aris,Bayer Leverkusen,closing_odds
+UEL_2002987,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rosenborg BK,Atlético Madrid,HT et score concordants
+UEL_2002987,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479721,Rosenborg,Atl. Madrid,closing_odds
+UEL_2002988,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Aris Thessaloniki,HT et score concordants
+UEL_2002988,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479711,Bayer Leverkusen,Aris,closing_odds
+UEL_2003012,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Atlético Madrid,Aris Thessaloniki,HT et score concordants
+UEL_2003012,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485741,Atl. Madrid,Aris,closing_odds
+UEL_2003013,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rosenborg BK,Bayer Leverkusen,HT et score concordants
+UEL_2003013,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485745,Rosenborg,Bayer Leverkusen,closing_odds
+UEL_2003047,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aris Thessaloniki,Rosenborg BK,HT et score concordants
+UEL_2003047,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487779,Aris,Rosenborg,closing_odds
+UEL_2003048,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Atlético Madrid,HT et score concordants
+UEL_2003048,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487780,Bayer Leverkusen,Atl. Madrid,closing_odds
+UEL_2002917,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lille,Sporting CP,HT et score concordants
+UEL_2002917,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466939,Lille,Sporting,closing_odds
+UEL_2002918,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Levski Sofia,Gent,HT et score concordants
+UEL_2002918,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466938,Levski,Gent,closing_odds
+UEL_2002941,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Gent,Lille,HT et score concordants
+UEL_2002941,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471030,Gent,Lille,closing_odds
+UEL_2002942,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,Levski Sofia,HT et score concordants
+UEL_2002942,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471037,Sporting,Levski,closing_odds
+UEL_2002965,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,Gent,HT et score concordants
+UEL_2002965,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475977,Sporting,Gent,closing_odds
+UEL_2002966,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lille,Levski Sofia,HT et score concordants
+UEL_2002966,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475971,Lille,Levski,closing_odds
+UEL_2002989,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Gent,Sporting CP,HT et score concordants
+UEL_2002989,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479715,Gent,Sporting,closing_odds
+UEL_2002990,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Levski Sofia,Lille,HT et score concordants
+UEL_2002990,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479719,Levski,Lille,closing_odds
+UEL_2003014,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,Lille,HT et score concordants
+UEL_2003014,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485746,Sporting,Lille,closing_odds
+UEL_2003015,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Gent,Levski Sofia,HT et score concordants
+UEL_2003015,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485742,Gent,Levski,closing_odds
+UEL_2003049,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lille,Gent,HT et score concordants
+UEL_2003049,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487783,Lille,Gent,closing_odds
+UEL_2003050,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Levski Sofia,Sporting CP,HT et score concordants
+UEL_2003050,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487782,Levski,Sporting,closing_odds
+UEL_2002919,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Zagreb,Villarreal,HT et score concordants
+UEL_2002919,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466935,D. Zagreb,Villarreal,closing_odds
+UEL_2002920,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,PAOK,HT et score concordants
+UEL_2002920,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466933,Club Brugge,PAOK,closing_odds
+UEL_2002943,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PAOK,Dinamo Zagreb,HT et score concordants
+UEL_2002943,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471034,PAOK,D. Zagreb,closing_odds
+UEL_2002944,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Club Brugge,HT et score concordants
+UEL_2002944,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471038,Villarreal,Club Brugge,closing_odds
+UEL_2002967,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,PAOK,HT et score concordants
+UEL_2002967,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475978,Villarreal,PAOK,closing_odds
+UEL_2002968,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Zagreb,Club Brugge,HT et score concordants
+UEL_2002968,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475970,D. Zagreb,Club Brugge,closing_odds
+UEL_2002991,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PAOK,Villarreal,HT et score concordants
+UEL_2002991,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479720,PAOK,Villarreal,closing_odds
+UEL_2002992,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,Dinamo Zagreb,HT et score concordants
+UEL_2002992,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479712,Club Brugge,D. Zagreb,closing_odds
+UEL_2003016,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Dinamo Zagreb,HT et score concordants
+UEL_2003016,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485808,Villarreal,D. Zagreb,closing_odds
+UEL_2003017,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PAOK,Club Brugge,HT et score concordants
+UEL_2003017,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485806,PAOK,Club Brugge,closing_odds
+UEL_2003051,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dinamo Zagreb,PAOK,HT et score concordants
+UEL_2003051,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487723,D. Zagreb,PAOK,closing_odds
+UEL_2003052,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Club Brugge,Villarreal,HT et score concordants
+UEL_2003052,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487721,Club Brugge,Villarreal,closing_odds
+UEL_2002921,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AZ Alkmaar,Sheriff Tiraspol,HT et score concordants
+UEL_2002921,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466931,AZ Alkmaar,Sheriff Tiraspol,closing_odds
+UEL_2002922,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,BATE Borisov,HT et score concordants
+UEL_2002922,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466934,Dyn. Kiev,BATE,closing_odds
+UEL_2002945,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,BATE Borisov,AZ Alkmaar,HT et score concordants
+UEL_2002945,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471029,BATE,AZ Alkmaar,closing_odds
+UEL_2002946,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sheriff Tiraspol,Dynamo Kyiv,HT et score concordants
+UEL_2002946,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471036,Sheriff Tiraspol,Dyn. Kiev,closing_odds
+UEL_2002969,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sheriff Tiraspol,BATE Borisov,HT et score concordants
+UEL_2002969,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475975,Sheriff Tiraspol,BATE,closing_odds
+UEL_2002970,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AZ Alkmaar,Dynamo Kyiv,HT et score concordants
+UEL_2002970,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475969,AZ Alkmaar,Dyn. Kiev,closing_odds
+UEL_2002993,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,BATE Borisov,Sheriff Tiraspol,HT et score concordants
+UEL_2002993,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479710,BATE,Sheriff Tiraspol,closing_odds
+UEL_2002994,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,AZ Alkmaar,HT et score concordants
+UEL_2002994,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479714,Dyn. Kiev,AZ Alkmaar,closing_odds
+UEL_2003011,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sheriff Tiraspol,AZ Alkmaar,HT et score concordants
+UEL_2003011,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485807,Sheriff Tiraspol,AZ Alkmaar,closing_odds
+UEL_2003018,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,BATE Borisov,Dynamo Kyiv,HT et score concordants
+UEL_2003018,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485804,BATE,Dyn. Kiev,closing_odds
+UEL_2003053,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AZ Alkmaar,BATE Borisov,HT et score concordants
+UEL_2003053,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487720,AZ Alkmaar,BATE,closing_odds
+UEL_2003054,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Sheriff Tiraspol,HT et score concordants
+UEL_2003054,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487722,Dyn. Kiev,Sheriff Tiraspol,closing_odds
+UEL_2002923,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sparta Praha,Palermo,HT et score concordants
+UEL_2002923,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466941,Sparta Prague,Palermo,closing_odds
+UEL_2002924,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lausanne Sports,CSKA Moskva,HT et score concordants
+UEL_2002924,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466937,Lausanne,CSKA Moscow,closing_odds
+UEL_2002947,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Moskva,Sparta Praha,HT et score concordants
+UEL_2002947,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471015,CSKA Moscow,Sparta Prague,closing_odds
+UEL_2002948,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Palermo,Lausanne Sports,HT et score concordants
+UEL_2002948,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471033,Palermo,Lausanne,closing_odds
+UEL_2002971,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Palermo,CSKA Moskva,HT et score concordants
+UEL_2002971,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475973,Palermo,CSKA Moscow,closing_odds
+UEL_2002972,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sparta Praha,Lausanne Sports,HT et score concordants
+UEL_2002972,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475976,Sparta Prague,Lausanne,closing_odds
+UEL_2002995,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Moskva,Palermo,HT et score concordants
+UEL_2002995,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479713,CSKA Moscow,Palermo,closing_odds
+UEL_2002996,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lausanne Sports,Sparta Praha,HT et score concordants
+UEL_2002996,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479717,Lausanne,Sparta Prague,closing_odds
+UEL_2003020,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Moskva,Lausanne Sports,HT et score concordants
+UEL_2003020,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485797,CSKA Moscow,Lausanne,closing_odds
+UEL_2003019,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Palermo,Sparta Praha,HT et score concordants
+UEL_2003019,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485805,Palermo,Sparta Prague,closing_odds
+UEL_2003055,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sparta Praha,CSKA Moskva,HT et score concordants
+UEL_2003055,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487725,Sparta Prague,CSKA Moscow,closing_odds
+UEL_2003056,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lausanne Sports,Palermo,HT et score concordants
+UEL_2003056,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487724,Lausanne,Palermo,closing_odds
+UEL_2002925,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Anderlecht,Zenit Sankt Petersburg,HT et score concordants
+UEL_2002925,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466943,Anderlecht,Zenit Petersburg,closing_odds
+UEL_2002926,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEK Athens,Hajduk Split,HT et score concordants
+UEL_2002926,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466942,AEK,Hajduk Split,closing_odds
+UEL_2002949,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hajduk Split,Anderlecht,HT et score concordants
+UEL_2002949,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471018,Hajduk Split,Anderlecht,closing_odds
+UEL_2002950,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zenit Sankt Petersburg,AEK Athens,HT et score concordants
+UEL_2002950,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471027,Zenit Petersburg,AEK,closing_odds
+UEL_2002973,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zenit Sankt Petersburg,Hajduk Split,HT et score concordants
+UEL_2002973,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475966,Zenit Petersburg,Hajduk Split,closing_odds
+UEL_2002974,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Anderlecht,AEK Athens,HT et score concordants
+UEL_2002974,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475955,Anderlecht,AEK,closing_odds
+UEL_2002997,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hajduk Split,Zenit Sankt Petersburg,HT et score concordants
+UEL_2002997,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479725,Hajduk Split,Zenit Petersburg,closing_odds
+UEL_2002998,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEK Athens,Anderlecht,HT et score concordants
+UEL_2002998,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479722,AEK,Anderlecht,closing_odds
+UEL_2003021,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zenit Sankt Petersburg,Anderlecht,HT et score concordants
+UEL_2003021,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485739,Zenit Petersburg,Anderlecht,closing_odds
+UEL_2003022,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Hajduk Split,AEK Athens,HT et score concordants
+UEL_2003022,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485735,Hajduk Split,AEK,closing_odds
+UEL_2003033,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Anderlecht,Hajduk Split,HT et score concordants
+UEL_2003033,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487786,Anderlecht,Hajduk Split,closing_odds
+UEL_2003034,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,AEK Athens,Zenit Sankt Petersburg,HT et score concordants
+UEL_2003034,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487785,AEK,Zenit Petersburg,closing_odds
+UEL_2002927,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfB Stuttgart,Young Boys,HT et score concordants
+UEL_2002927,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466953,VfB Stuttgart,Young Boys,closing_odds
+UEL_2002928,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Getafe,Odense BK,HT et score concordants
+UEL_2002928,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466947,Getafe,Odense,closing_odds
+UEL_2002951,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Odense BK,VfB Stuttgart,HT et score concordants
+UEL_2002951,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471020,Odense,VfB Stuttgart,closing_odds
+UEL_2002952,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,Getafe,HT et score concordants
+UEL_2002952,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471026,Young Boys,Getafe,closing_odds
+UEL_2002975,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,Odense BK,HT et score concordants
+UEL_2002975,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475965,Young Boys,Odense,closing_odds
+UEL_2002976,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfB Stuttgart,Getafe,HT et score concordants
+UEL_2002976,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475964,VfB Stuttgart,Getafe,closing_odds
+UEL_2002999,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Odense BK,Young Boys,HT et score concordants
+UEL_2002999,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479727,Odense,Young Boys,closing_odds
+UEL_2003000,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Getafe,VfB Stuttgart,HT et score concordants
+UEL_2003000,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479724,Getafe,VfB Stuttgart,closing_odds
+UEL_2003023,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,VfB Stuttgart,HT et score concordants
+UEL_2003023,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485740,Young Boys,VfB Stuttgart,closing_odds
+UEL_2003024,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Odense BK,Getafe,HT et score concordants
+UEL_2003024,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485737,Odense,Getafe,closing_odds
+UEL_2003035,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfB Stuttgart,Odense BK,HT et score concordants
+UEL_2003035,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487790,VfB Stuttgart,Odense,closing_odds
+UEL_2003036,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Getafe,Young Boys,HT et score concordants
+UEL_2003036,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487788,Getafe,Young Boys,closing_odds
+UEL_2002929,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Debreceni VSC,Metalist Kharkiv,HT et score concordants
+UEL_2002929,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466945,Debrecen,Metalist Kharkiv,closing_odds
+UEL_2002930,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Sampdoria,HT et score concordants
+UEL_2002930,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466951,PSV,Sampdoria,closing_odds
+UEL_2002953,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sampdoria,Debreceni VSC,HT et score concordants
+UEL_2002953,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471023,Sampdoria,Debrecen,closing_odds
+UEL_2002954,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalist Kharkiv,PSV Eindhoven,HT et score concordants
+UEL_2002954,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471019,Metalist Kharkiv,PSV,closing_odds
+UEL_2002977,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalist Kharkiv,Sampdoria,HT et score concordants
+UEL_2002977,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475961,Metalist Kharkiv,Sampdoria,closing_odds
+UEL_2002978,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Debreceni VSC,PSV Eindhoven,HT et score concordants
+UEL_2002978,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475958,Debrecen,PSV,closing_odds
+UEL_2003001,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sampdoria,Metalist Kharkiv,HT et score concordants
+UEL_2003001,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479731,Sampdoria,Metalist Kharkiv,closing_odds
+UEL_2003002,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Debreceni VSC,HT et score concordants
+UEL_2003002,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479729,PSV,Debrecen,closing_odds
+UEL_2003025,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalist Kharkiv,Debreceni VSC,HT et score concordants
+UEL_2003025,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485736,Metalist Kharkiv,Debrecen,closing_odds
+UEL_2003026,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sampdoria,PSV Eindhoven,HT et score concordants
+UEL_2003026,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485738,Sampdoria,PSV,closing_odds
+UEL_2003037,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Debreceni VSC,Sampdoria,HT et score concordants
+UEL_2003037,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487787,Debrecen,Sampdoria,closing_odds
+UEL_2003038,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Metalist Kharkiv,HT et score concordants
+UEL_2003038,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487789,PSV,Metalist Kharkiv,closing_odds
+UEL_2002931,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Karpaty Lviv,Borussia Dortmund,HT et score concordants
+UEL_2002931,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466948,Karpaty,Dortmund,closing_odds
+UEL_2002932,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Paris Saint-Germain,HT et score concordants
+UEL_2002932,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466952,Sevilla,Paris SG,closing_odds
+UEL_2002955,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Paris Saint-Germain,Karpaty Lviv,HT et score concordants
+UEL_2002955,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471021,Paris SG,Karpaty,closing_odds
+UEL_2002956,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borussia Dortmund,Sevilla,HT et score concordants
+UEL_2002956,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471017,Dortmund,Sevilla,closing_odds
+UEL_2002979,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borussia Dortmund,Paris Saint-Germain,HT et score concordants
+UEL_2002979,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475959,Dortmund,Paris SG,closing_odds
+UEL_2002980,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Karpaty Lviv,Sevilla,HT et score concordants
+UEL_2002980,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475960,Karpaty,Sevilla,closing_odds
+UEL_2003003,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Paris Saint-Germain,Borussia Dortmund,HT et score concordants
+UEL_2003003,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479728,Paris SG,Dortmund,closing_odds
+UEL_2003004,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Karpaty Lviv,HT et score concordants
+UEL_2003004,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479732,Sevilla,Karpaty,closing_odds
+UEL_2003027,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Borussia Dortmund,Karpaty Lviv,HT et score concordants
+UEL_2003027,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485799,Dortmund,Karpaty,closing_odds
+UEL_2003028,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Paris Saint-Germain,Sevilla,HT et score concordants
+UEL_2003028,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485800,Paris SG,Sevilla,closing_odds
+UEL_2003039,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Karpaty Lviv,Paris Saint-Germain,HT et score concordants
+UEL_2003039,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487728,Karpaty,Paris SG,closing_odds
+UEL_2003040,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Borussia Dortmund,HT et score concordants
+UEL_2003040,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487731,Sevilla,Dortmund,closing_odds
+UEL_2002933,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Utrecht,HT et score concordants
+UEL_2002933,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466950,Napoli,Utrecht,closing_odds
+UEL_2002934,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Liverpool,Steaua București,HT et score concordants
+UEL_2002934,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466949,Liverpool,Steaua Bucuresti,closing_odds
+UEL_2002957,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Steaua București,Napoli,HT et score concordants
+UEL_2002957,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471024,Steaua Bucuresti,Napoli,closing_odds
+UEL_2002958,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Utrecht,Liverpool,HT et score concordants
+UEL_2002958,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471025,Utrecht,Liverpool,closing_odds
+UEL_2002981,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Utrecht,Steaua București,HT et score concordants
+UEL_2002981,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475963,Utrecht,Steaua Bucuresti,closing_odds
+UEL_2002982,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Liverpool,HT et score concordants
+UEL_2002982,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475962,Napoli,Liverpool,closing_odds
+UEL_2003005,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Steaua București,Utrecht,HT et score concordants
+UEL_2003005,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479733,Steaua Bucuresti,Utrecht,closing_odds
+UEL_2003006,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Liverpool,Napoli,HT et score concordants
+UEL_2003006,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479726,Liverpool,Napoli,closing_odds
+UEL_2003029,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Utrecht,Napoli,HT et score concordants
+UEL_2003029,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485803,Utrecht,Napoli,closing_odds
+UEL_2003030,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Steaua București,Liverpool,HT et score concordants
+UEL_2003030,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485802,Steaua Bucuresti,Liverpool,closing_odds
+UEL_2003041,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Steaua București,HT et score concordants
+UEL_2003041,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487730,Napoli,Steaua Bucuresti,closing_odds
+UEL_2003042,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Liverpool,Utrecht,HT et score concordants
+UEL_2003042,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487729,Liverpool,Utrecht,closing_odds
+UEL_2002935,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,CSKA Sofia,HT et score concordants
+UEL_2002935,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466944,Besiktas,CSKA Sofia,closing_odds
+UEL_2002936,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Porto,Rapid Wien,HT et score concordants
+UEL_2002936,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,466946,FC Porto,Rapid Vienna,closing_odds
+UEL_2002959,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rapid Wien,Beşiktaş,HT et score concordants
+UEL_2002959,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471022,Rapid Vienna,Besiktas,closing_odds
+UEL_2002960,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Sofia,Porto,HT et score concordants
+UEL_2002960,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,471016,CSKA Sofia,FC Porto,closing_odds
+UEL_2002983,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Sofia,Rapid Wien,HT et score concordants
+UEL_2002983,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475957,CSKA Sofia,Rapid Vienna,closing_odds
+UEL_2002984,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,Porto,HT et score concordants
+UEL_2002984,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,475956,Besiktas,FC Porto,closing_odds
+UEL_2003007,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rapid Wien,CSKA Sofia,HT et score concordants
+UEL_2003007,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479730,Rapid Vienna,CSKA Sofia,closing_odds
+UEL_2003008,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Porto,Beşiktaş,HT et score concordants
+UEL_2003008,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,479723,FC Porto,Besiktas,closing_odds
+UEL_2003031,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Sofia,Beşiktaş,HT et score concordants
+UEL_2003031,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485798,CSKA Sofia,Besiktas,closing_odds
+UEL_2003032,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rapid Wien,Porto,HT et score concordants
+UEL_2003032,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,485801,Rapid Vienna,FC Porto,closing_odds
+UEL_2003043,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,Rapid Wien,HT et score concordants
+UEL_2003043,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487726,Besiktas,Rapid Vienna,closing_odds
+UEL_2003044,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Porto,CSKA Sofia,HT et score concordants
+UEL_2003044,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,487727,FC Porto,CSKA Sofia,closing_odds
+UEL_2003767,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Napoli,Villarreal,HT et score concordants
+UEL_2003767,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496249,Napoli,Villarreal,closing_odds
+UEL_2003783,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Napoli,HT et score concordants
+UEL_2003783,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497587,Villarreal,Napoli,closing_odds
+UEL_2003768,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rangers,Sporting CP,HT et score concordants
+UEL_2003768,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496253,Rangers,Sporting,closing_odds
+UEL_2003784,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sporting CP,Rangers,HT et score concordants
+UEL_2003784,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497579,Sporting,Rangers,closing_odds
+UEL_2003769,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sparta Praha,Liverpool,HT et score concordants
+UEL_2003769,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496255,Sparta Prague,Liverpool,closing_odds
+UEL_2003785,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Liverpool,Sparta Praha,HT et score concordants
+UEL_2003785,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497576,Liverpool,Sparta Prague,closing_odds
+UEL_2003770,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Anderlecht,Ajax,HT et score concordants
+UEL_2003770,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496244,Anderlecht,Ajax,closing_odds
+UEL_2003786,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ajax,Anderlecht,HT et score concordants
+UEL_2003786,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497580,Ajax,Anderlecht,closing_odds
+UEL_2003771,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lech Poznań,Braga,HT et score concordants
+UEL_2003771,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496248,Lech Poznan,Braga,closing_odds
+UEL_2003787,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Braga,Lech Poznań,HT et score concordants
+UEL_2003787,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497581,Braga,Lech Poznan,closing_odds
+UEL_2003772,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Beşiktaş,Dynamo Kyiv,HT et score concordants
+UEL_2003772,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496247,Besiktas,Dyn. Kiev,closing_odds
+UEL_2003788,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Beşiktaş,HT et score concordants
+UEL_2003788,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497582,Dyn. Kiev,Besiktas,closing_odds
+UEL_2003773,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Basel,Spartak Moskva,HT et score concordants
+UEL_2003773,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496250,Basel,Spartak Moscow,closing_odds
+UEL_2003789,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Spartak Moskva,Basel,HT et score concordants
+UEL_2003789,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497578,Spartak Moscow,Basel,closing_odds
+UEL_2003774,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Young Boys,Zenit Sankt Petersburg,HT et score concordants
+UEL_2003774,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496256,Young Boys,Zenit Petersburg,closing_odds
+UEL_2003790,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zenit Sankt Petersburg,Young Boys,HT et score concordants
+UEL_2003790,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497574,Zenit Petersburg,Young Boys,closing_odds
+UEL_2003775,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Aris Thessaloniki,Manchester City,HT et score concordants
+UEL_2003775,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496060,Aris,Manchester City,closing_odds
+UEL_2003791,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester City,Aris Thessaloniki,HT et score concordants
+UEL_2003791,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497583,Manchester City,Aris,closing_odds
+UEL_2003776,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PAOK,CSKA Moskva,HT et score concordants
+UEL_2003776,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496252,PAOK,CSKA Moscow,closing_odds
+UEL_2003792,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Moskva,PAOK,HT et score concordants
+UEL_2003792,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497404,CSKA Moscow,PAOK,closing_odds
+UEL_2003777,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Sevilla,Porto,HT et score concordants
+UEL_2003777,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496254,Sevilla,FC Porto,closing_odds
+UEL_2003793,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Porto,Sevilla,HT et score concordants
+UEL_2003793,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497485,FC Porto,Sevilla,closing_odds
+UEL_2003778,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rubin Kazan,Twente,HT et score concordants
+UEL_2003778,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496242,Rubin Kazan,Twente,closing_odds
+UEL_2003794,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Twente,Rubin Kazan,HT et score concordants
+UEL_2003794,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497585,Twente,Rubin Kazan,closing_odds
+UEL_2003779,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Lille,PSV Eindhoven,HT et score concordants
+UEL_2003779,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496251,Lille,PSV,closing_odds
+UEL_2003795,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Lille,HT et score concordants
+UEL_2003795,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497577,PSV,Lille,closing_odds
+UEL_2003780,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Benfica,VfB Stuttgart,HT et score concordants
+UEL_2003780,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496246,Benfica,VfB Stuttgart,closing_odds
+UEL_2003796,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,VfB Stuttgart,Benfica,HT et score concordants
+UEL_2003796,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497586,VfB Stuttgart,Benfica,closing_odds
+UEL_2003781,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,BATE Borisov,Paris Saint-Germain,HT et score concordants
+UEL_2003781,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496245,BATE,Paris SG,closing_odds
+UEL_2003797,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Paris Saint-Germain,BATE Borisov,HT et score concordants
+UEL_2003797,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497584,Paris SG,BATE,closing_odds
+UEL_2003782,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Metalist Kharkiv,Bayer Leverkusen,HT et score concordants
+UEL_2003782,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,496243,Metalist Kharkiv,Bayer Leverkusen,closing_odds
+UEL_2003798,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Metalist Kharkiv,HT et score concordants
+UEL_2003798,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,497575,Bayer Leverkusen,Metalist Kharkiv,closing_odds
+UEL_2003799,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Benfica,Paris Saint-Germain,HT et score concordants
+UEL_2003799,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500762,Benfica,Paris SG,closing_odds
+UEL_2003807,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Paris Saint-Germain,Benfica,HT et score concordants
+UEL_2003807,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502566,Paris SG,Benfica,closing_odds
+UEL_2003800,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Manchester City,HT et score concordants
+UEL_2003800,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500763,Dyn. Kiev,Manchester City,closing_odds
+UEL_2003808,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Manchester City,Dynamo Kyiv,HT et score concordants
+UEL_2003808,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502565,Manchester City,Dyn. Kiev,closing_odds
+UEL_2003801,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Twente,Zenit Sankt Petersburg,HT et score concordants
+UEL_2003801,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500764,Twente,Zenit Petersburg,closing_odds
+UEL_2003809,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Zenit Sankt Petersburg,Twente,HT et score concordants
+UEL_2003809,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502568,Zenit Petersburg,Twente,closing_odds
+UEL_2003802,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,CSKA Moskva,Porto,HT et score concordants
+UEL_2003802,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500759,CSKA Moscow,FC Porto,closing_odds
+UEL_2003810,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Porto,CSKA Moskva,HT et score concordants
+UEL_2003810,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502569,FC Porto,CSKA Moscow,closing_odds
+UEL_2003803,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Rangers,HT et score concordants
+UEL_2003803,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500760,PSV,Rangers,closing_odds
+UEL_2003811,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Rangers,PSV Eindhoven,HT et score concordants
+UEL_2003811,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502571,Rangers,PSV,closing_odds
+UEL_2003804,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Bayer Leverkusen,Villarreal,HT et score concordants
+UEL_2003804,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500757,Bayer Leverkusen,Villarreal,closing_odds
+UEL_2003812,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Bayer Leverkusen,HT et score concordants
+UEL_2003812,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502572,Villarreal,Bayer Leverkusen,closing_odds
+UEL_2003805,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Ajax,Spartak Moskva,HT et score concordants
+UEL_2003805,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500761,Ajax,Spartak Moscow,closing_odds
+UEL_2003813,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Spartak Moskva,Ajax,HT et score concordants
+UEL_2003813,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502567,Spartak Moscow,Ajax,closing_odds
+UEL_2003806,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Braga,Liverpool,HT et score concordants
+UEL_2003806,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,500758,Braga,Liverpool,closing_odds
+UEL_2003814,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Liverpool,Braga,HT et score concordants
+UEL_2003814,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,502570,Liverpool,Braga,closing_odds
+UEL_2007722,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Porto,Spartak Moskva,HT et score concordants
+UEL_2007722,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,507818,FC Porto,Spartak Moscow,closing_odds
+UEL_2007726,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Spartak Moskva,Porto,HT et score concordants
+UEL_2007726,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,509819,Spartak Moscow,FC Porto,closing_odds
+UEL_2007723,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Benfica,PSV Eindhoven,HT et score concordants
+UEL_2007723,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,507816,Benfica,PSV,closing_odds
+UEL_2007727,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,PSV Eindhoven,Benfica,HT et score concordants
+UEL_2007727,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,509821,PSV,Benfica,closing_odds
+UEL_2007724,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Twente,HT et score concordants
+UEL_2007724,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,507819,Villarreal,Twente,closing_odds
+UEL_2007728,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Twente,Villarreal,HT et score concordants
+UEL_2007728,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,509822,Twente,Villarreal,closing_odds
+UEL_2007725,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Dynamo Kyiv,Braga,HT et score concordants
+UEL_2007725,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,507817,Dyn. Kiev,Braga,closing_odds
+UEL_2007729,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Braga,Dynamo Kyiv,HT et score concordants
+UEL_2007729,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,509820,Braga,Dyn. Kiev,closing_odds
+UEL_2007738,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Benfica,Braga,HT et score concordants
+UEL_2007738,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,513836,Benfica,Braga,closing_odds
+UEL_2007740,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Braga,Benfica,HT et score concordants
+UEL_2007740,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,515864,Braga,Benfica,closing_odds
+UEL_2007739,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Porto,Villarreal,HT et score concordants
+UEL_2007739,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,513837,FC Porto,Villarreal,closing_odds
+UEL_2007741,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Villarreal,Porto,HT et score concordants
+UEL_2007741,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,515865,Villarreal,FC Porto,closing_odds
+UEL_2006268,https://www.kaggle.com/datasets/rtx666x3/all-time-uefa-competitions-results,,Porto,Braga,HT et score concordants
+UEL_2006268,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,519481,FC Porto,Braga,closing_odds
+UEL_2006268,https://tipsterarea.com/matches/date-18-05-2011,203948,Porto,SC Braga,https://tipsterarea.com/match/porto-sc-braga-europa-league-203948

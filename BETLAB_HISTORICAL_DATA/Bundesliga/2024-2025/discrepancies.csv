@@ -1,0 +1,6 @@
+match_id,field,original,retained_value,verification_url
+DEU_BL1_2024_DEU_HOLSTEIN_KIEL__DEU_EIN_FRANKFURT,HT,"[0, 0]","[1, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/de.1.json
+DEU_BL1_2024_DEU_BAYERN_MUNICH__DEU_AUGSBURG,HT,"[1, 0]","[0, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/de.1.json
+DEU_BL1_2024_DEU_UNION_BERLIN__DEU_BOCHUM,HT,"[0, 2]","[1, 1]",https://www.iffhs.de/spiel/union-berlin-vfl-bochum-2024-12-14/
+DEU_BL1_2024_DEU_LEVERKUSEN__DEU_FREIBURG,HT,"[0, 0]","[1, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/de.1.json
+DEU_BL1_2024_DEU_DORTMUND__DEU_LEVERKUSEN,HT,"[0, 1]","[1, 3]",https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/de.1.json

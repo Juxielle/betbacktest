@@ -1,0 +1,3 @@
+match_id,season,leg,match_date,home,away,ht_h,ht_a,regulation_h,regulation_a,aet_h,aet_a,pens_h,pens_a,source
+DEU_BL1_2019_PO1,2019-2020,1,2020-07-02,Werder Bremen,1. FC Heidenheim,,,0,0,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2019/20#Relegation
+DEU_BL1_2019_PO2,2019-2020,2,2020-07-06,1. FC Heidenheim,Werder Bremen,0,1,2,2,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2019/20#Relegation

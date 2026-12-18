@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+FRA_L1_2015_LOSC_LILLE__PARIS_SAINT_GERMAIN,2,Lille,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_SC_BASTIA__STADE_RENNAIS_FC,3,Bastia,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,0,1
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__SM_CAEN,4,Marseille,Caen,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_MONTPELLIER_HSC__ANGERS_SCO,5,Montpellier,Angers,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,1
+FRA_L1_2015_FC_NANTES__EA_GUINGAMP,6,Nantes,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_OGC_NICE__AS_MONACO,7,Nice,Monaco,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,1,0
+FRA_L1_2015_ESTAC_TROYES__GAZELEC_FC_AJACCIO,8,Troyes,Ajaccio GFCO,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__STADE_DE_REIMS,9,Bordeaux,Reims,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,1,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__FC_LORIENT,10,Lyon,Lorient,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_TOULOUSE_FC__AS_SAINT_ETIENNE,11,Toulouse,St Etienne,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,1
+FRA_L1_2015_AS_MONACO__LOSC_LILLE,12,Monaco,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_ANGERS_SCO__FC_NANTES,13,Angers,Nantes,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_SM_CAEN__TOULOUSE_FC,14,Caen,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_EA_GUINGAMP__OLYMPIQUE_LYONNAIS,15,Guingamp,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_STADE_RENNAIS_FC__MONTPELLIER_HSC,16,Rennes,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_AS_SAINT_ETIENNE__GIRONDINS_DE_BORDEAUX,17,St Etienne,Bordeaux,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_ESTAC_TROYES__OGC_NICE,18,Troyes,Nice,,1,3,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,3,1,3
+FRA_L1_2015_FC_LORIENT__SC_BASTIA,19,Lorient,Bastia,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_PARIS_SAINT_GERMAIN__GAZELEC_FC_AJACCIO,20,Paris SG,Ajaccio GFCO,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,2,0
+FRA_L1_2015_STADE_DE_REIMS__OLYMPIQUE_DE_MARSEILLE,21,Reims,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_MONTPELLIER_HSC__PARIS_SAINT_GERMAIN,22,Montpellier,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__ANGERS_SCO,23,Ajaccio GFCO,Angers,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,2
+FRA_L1_2015_SC_BASTIA__EA_GUINGAMP,24,Bastia,Guingamp,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,2,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__STADE_RENNAIS_FC,25,Lyon,Rennes,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,1,1
+FRA_L1_2015_FC_NANTES__STADE_DE_REIMS,26,Nantes,Reims,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_OGC_NICE__SM_CAEN,27,Nice,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,0,0
+FRA_L1_2015_TOULOUSE_FC__AS_MONACO,28,Toulouse,Monaco,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_LOSC_LILLE__GIRONDINS_DE_BORDEAUX,29,Lille,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_FC_LORIENT__AS_SAINT_ETIENNE,30,Lorient,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__ESTAC_TROYES,31,Marseille,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,6,0,1,0
+FRA_L1_2015_EA_GUINGAMP__OLYMPIQUE_DE_MARSEILLE,32,Guingamp,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,0,0
+FRA_L1_2015_ANGERS_SCO__OGC_NICE,33,Angers,Nice,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_SM_CAEN__OLYMPIQUE_LYONNAIS,34,Caen,Lyon,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,4,0,2
+FRA_L1_2015_LOSC_LILLE__GAZELEC_FC_AJACCIO,35,Lille,Ajaccio GFCO,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_STADE_DE_REIMS__FC_LORIENT,36,Reims,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,1,0
+FRA_L1_2015_STADE_RENNAIS_FC__TOULOUSE_FC,37,Rennes,Toulouse,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,1,1
+FRA_L1_2015_ESTAC_TROYES__MONTPELLIER_HSC,38,Troyes,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__FC_NANTES,39,Bordeaux,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_AS_MONACO__PARIS_SAINT_GERMAIN,40,Monaco,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,3,0,0
+FRA_L1_2015_AS_SAINT_ETIENNE__SC_BASTIA,41,St Etienne,Bastia,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,1
+FRA_L1_2015_PARIS_SAINT_GERMAIN__GIRONDINS_DE_BORDEAUX,42,Paris SG,Bordeaux,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,2,1
+FRA_L1_2015_FC_LORIENT__ANGERS_SCO,43,Lorient,Angers,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,0,1
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__LOSC_LILLE,44,Lyon,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_MONTPELLIER_HSC__AS_SAINT_ETIENNE,45,Montpellier,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_OGC_NICE__EA_GUINGAMP,46,Nice,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_TOULOUSE_FC__STADE_DE_REIMS,47,Toulouse,Reims,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,2,0
+FRA_L1_2015_ESTAC_TROYES__SM_CAEN,48,Troyes,Caen,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,3,0,2
+FRA_L1_2015_GAZELEC_FC_AJACCIO__AS_MONACO,49,Ajaccio GFCO,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__SC_BASTIA,50,Marseille,Bastia,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,1,0
+FRA_L1_2015_FC_NANTES__STADE_RENNAIS_FC,51,Nantes,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,0
+FRA_L1_2015_STADE_RENNAIS_FC__LOSC_LILLE,52,Rennes,Lille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_ANGERS_SCO__ESTAC_TROYES,53,Angers,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_SC_BASTIA__OGC_NICE,54,Bastia,Nice,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,3,1,2
+FRA_L1_2015_SM_CAEN__MONTPELLIER_HSC,55,Caen,Montpellier,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,1
+FRA_L1_2015_EA_GUINGAMP__GAZELEC_FC_AJACCIO,56,Guingamp,Ajaccio GFCO,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,1
+FRA_L1_2015_STADE_DE_REIMS__PARIS_SAINT_GERMAIN,57,Reims,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__TOULOUSE_FC,58,Bordeaux,Toulouse,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__OLYMPIQUE_LYONNAIS,59,Marseille,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_AS_MONACO__FC_LORIENT,60,Monaco,Lorient,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,3,1,2
+FRA_L1_2015_AS_SAINT_ETIENNE__FC_NANTES,61,St Etienne,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_ANGERS_SCO__STADE_DE_REIMS,62,Angers,Reims,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__EA_GUINGAMP,63,Paris SG,Guingamp,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,1,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__STADE_RENNAIS_FC,64,Ajaccio GFCO,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_FC_LORIENT__SM_CAEN,65,Lorient,Caen,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,2,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__SC_BASTIA,66,Lyon,Bastia,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_OGC_NICE__GIRONDINS_DE_BORDEAUX,67,Nice,Bordeaux,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,6,1,2,1
+FRA_L1_2015_TOULOUSE_FC__OLYMPIQUE_DE_MARSEILLE,68,Toulouse,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_ESTAC_TROYES__AS_SAINT_ETIENNE,69,Troyes,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_MONTPELLIER_HSC__AS_MONACO,70,Montpellier,Monaco,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,3,2,0
+FRA_L1_2015_STADE_DE_REIMS__LOSC_LILLE,71,Reims,Lille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_SC_BASTIA__TOULOUSE_FC,72,Bastia,Toulouse,,3,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,3,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__OLYMPIQUE_LYONNAIS,73,Bordeaux,Lyon,,3,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,3,0
+FRA_L1_2015_SM_CAEN__GAZELEC_FC_AJACCIO,74,Caen,Ajaccio GFCO,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_FC_NANTES__PARIS_SAINT_GERMAIN,75,Nantes,Paris SG,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,4,1,0
+FRA_L1_2015_STADE_RENNAIS_FC__ESTAC_TROYES,76,Rennes,Troyes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_EA_GUINGAMP__AS_MONACO,77,Guingamp,Monaco,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,3,1,2
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__ANGERS_SCO,78,Marseille,Angers,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_MONTPELLIER_HSC__FC_LORIENT,79,Montpellier,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,0
+FRA_L1_2015_AS_SAINT_ETIENNE__OGC_NICE,80,St Etienne,Nice,,1,3,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,4,1,3
+FRA_L1_2015_LOSC_LILLE__FC_NANTES,81,Lille,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_LOSC_LILLE__MONTPELLIER_HSC,82,Lille,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__TOULOUSE_FC,83,Ajaccio GFCO,Toulouse,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,2,1
+FRA_L1_2015_ANGERS_SCO__SC_BASTIA,84,Angers,Bastia,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__STADE_DE_REIMS,85,Lyon,Reims,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_ESTAC_TROYES__EA_GUINGAMP,86,Troyes,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_SM_CAEN__AS_SAINT_ETIENNE,87,Caen,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_FC_LORIENT__GIRONDINS_DE_BORDEAUX,88,Lorient,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,2,0,1
+FRA_L1_2015_AS_MONACO__STADE_RENNAIS_FC,89,Monaco,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_PARIS_SAINT_GERMAIN__OLYMPIQUE_DE_MARSEILLE,90,Paris SG,Marseille,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,2,1
+FRA_L1_2015_AS_MONACO__OLYMPIQUE_LYONNAIS,91,Monaco,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_SC_BASTIA__PARIS_SAINT_GERMAIN,92,Bastia,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,0
+FRA_L1_2015_EA_GUINGAMP__LOSC_LILLE,93,Guingamp,Lille,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,1
+FRA_L1_2015_FC_NANTES__ESTAC_TROYES,94,Nantes,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,1,0
+FRA_L1_2015_STADE_DE_REIMS__SM_CAEN,95,Reims,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_AS_SAINT_ETIENNE__GAZELEC_FC_AJACCIO,96,St Etienne,Ajaccio GFCO,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_TOULOUSE_FC__ANGERS_SCO,97,Toulouse,Angers,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,1,2
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__MONTPELLIER_HSC,98,Bordeaux,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__FC_LORIENT,99,Marseille,Lorient,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,1
+FRA_L1_2015_STADE_RENNAIS_FC__OGC_NICE,100,Rennes,Nice,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,4,0,1
+FRA_L1_2015_SM_CAEN__FC_NANTES,101,Caen,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,1
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__TOULOUSE_FC,102,Lyon,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,1,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__OGC_NICE,103,Ajaccio GFCO,Nice,,3,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,3,1
+FRA_L1_2015_ANGERS_SCO__EA_GUINGAMP,104,Angers,Guingamp,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_FC_LORIENT__STADE_RENNAIS_FC,105,Lorient,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_MONTPELLIER_HSC__SC_BASTIA,106,Montpellier,Bastia,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__ESTAC_TROYES,107,Bordeaux,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_LOSC_LILLE__OLYMPIQUE_DE_MARSEILLE,108,Lille,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_PARIS_SAINT_GERMAIN__AS_SAINT_ETIENNE,109,Paris SG,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,1,0
+FRA_L1_2015_STADE_DE_REIMS__AS_MONACO,110,Reims,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_STADE_RENNAIS_FC__PARIS_SAINT_GERMAIN,111,Rennes,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__GIRONDINS_DE_BORDEAUX,112,Ajaccio GFCO,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_SC_BASTIA__SM_CAEN,113,Bastia,Caen,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_EA_GUINGAMP__FC_LORIENT,114,Guingamp,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,1,0
+FRA_L1_2015_AS_SAINT_ETIENNE__STADE_DE_REIMS,115,St Etienne,Reims,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,0,0
+FRA_L1_2015_TOULOUSE_FC__MONTPELLIER_HSC,116,Toulouse,Montpellier,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,1
+FRA_L1_2015_ESTAC_TROYES__OLYMPIQUE_LYONNAIS,117,Troyes,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_AS_MONACO__ANGERS_SCO,118,Monaco,Angers,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_FC_NANTES__OLYMPIQUE_DE_MARSEILLE,119,Nantes,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_OGC_NICE__LOSC_LILLE,120,Nice,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_OGC_NICE__FC_NANTES,121,Nice,Nantes,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,1,1
+FRA_L1_2015_ANGERS_SCO__STADE_RENNAIS_FC,122,Angers,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,1
+FRA_L1_2015_SM_CAEN__EA_GUINGAMP,123,Caen,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,0,0
+FRA_L1_2015_LOSC_LILLE__SC_BASTIA,124,Lille,Bastia,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_FC_LORIENT__ESTAC_TROYES,125,Lorient,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,1,0
+FRA_L1_2015_MONTPELLIER_HSC__FC_NANTES,126,Montpellier,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__TOULOUSE_FC,127,Paris SG,Toulouse,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,5,0,2,0
+FRA_L1_2015_STADE_DE_REIMS__GAZELEC_FC_AJACCIO,128,Reims,Ajaccio GFCO,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__AS_MONACO,129,Bordeaux,Monaco,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,2,1
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__AS_SAINT_ETIENNE,130,Lyon,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,1,0
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__OGC_NICE,131,Marseille,Nice,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_OGC_NICE__OLYMPIQUE_LYONNAIS,132,Nice,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,1,0
+FRA_L1_2015_EA_GUINGAMP__TOULOUSE_FC,133,Guingamp,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,0,0
+FRA_L1_2015_FC_LORIENT__PARIS_SAINT_GERMAIN,134,Lorient,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,2
+FRA_L1_2015_AS_MONACO__FC_NANTES,135,Monaco,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_MONTPELLIER_HSC__STADE_DE_REIMS,136,Montpellier,Reims,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,1,1
+FRA_L1_2015_ESTAC_TROYES__LOSC_LILLE,137,Troyes,Lille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_SC_BASTIA__GAZELEC_FC_AJACCIO,138,Bastia,Ajaccio GFCO,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,1,1
+FRA_L1_2015_SM_CAEN__ANGERS_SCO,139,Caen,Angers,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_STADE_RENNAIS_FC__GIRONDINS_DE_BORDEAUX,140,Rennes,Bordeaux,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,1,1
+FRA_L1_2015_AS_SAINT_ETIENNE__OLYMPIQUE_DE_MARSEILLE,141,St Etienne,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,1
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__MONTPELLIER_HSC,142,Lyon,Montpellier,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,4,1,2
+FRA_L1_2015_GAZELEC_FC_AJACCIO__FC_LORIENT,143,Ajaccio GFCO,Lorient,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,1
+FRA_L1_2015_ANGERS_SCO__LOSC_LILLE,144,Angers,Lille,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,2,0
+FRA_L1_2015_FC_NANTES__SC_BASTIA,145,Nantes,Bastia,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__ESTAC_TROYES,146,Paris SG,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,1,0
+FRA_L1_2015_STADE_DE_REIMS__STADE_RENNAIS_FC,147,Reims,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,0,1
+FRA_L1_2015_TOULOUSE_FC__OGC_NICE,148,Toulouse,Nice,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__SM_CAEN,149,Bordeaux,Caen,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,4,0,1
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__AS_MONACO,150,Marseille,Monaco,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,3,1,2
+FRA_L1_2015_AS_SAINT_ETIENNE__EA_GUINGAMP,151,St Etienne,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,0,0
+FRA_L1_2015_ANGERS_SCO__PARIS_SAINT_GERMAIN,152,Angers,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_FC_LORIENT__OGC_NICE,153,Lorient,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_FC_NANTES__OLYMPIQUE_LYONNAIS,154,Nantes,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_SC_BASTIA__GIRONDINS_DE_BORDEAUX,155,Bastia,Bordeaux,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_EA_GUINGAMP__STADE_DE_REIMS,156,Guingamp,Reims,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,1,1
+FRA_L1_2015_LOSC_LILLE__AS_SAINT_ETIENNE,157,Lille,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_AS_MONACO__SM_CAEN,158,Monaco,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_MONTPELLIER_HSC__GAZELEC_FC_AJACCIO,159,Montpellier,Ajaccio GFCO,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,1
+FRA_L1_2015_ESTAC_TROYES__TOULOUSE_FC,160,Troyes,Toulouse,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,3,0,1
+FRA_L1_2015_STADE_RENNAIS_FC__OLYMPIQUE_DE_MARSEILLE,161,Rennes,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_OGC_NICE__PARIS_SAINT_GERMAIN,162,Nice,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,3,0,2
+FRA_L1_2015_GAZELEC_FC_AJACCIO__FC_NANTES,163,Ajaccio GFCO,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_SC_BASTIA__AS_MONACO,164,Bastia,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,0
+FRA_L1_2015_SM_CAEN__LOSC_LILLE,165,Caen,Lille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__ANGERS_SCO,166,Lyon,Angers,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,1
+FRA_L1_2015_STADE_DE_REIMS__ESTAC_TROYES,167,Reims,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_TOULOUSE_FC__FC_LORIENT,168,Toulouse,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,3,1,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__EA_GUINGAMP,169,Bordeaux,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__MONTPELLIER_HSC,170,Marseille,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,0,1
+FRA_L1_2015_AS_SAINT_ETIENNE__STADE_RENNAIS_FC,171,St Etienne,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_STADE_RENNAIS_FC__SM_CAEN,172,Rennes,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_LOSC_LILLE__FC_LORIENT,173,Lille,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,1,0
+FRA_L1_2015_MONTPELLIER_HSC__EA_GUINGAMP,174,Montpellier,Guingamp,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,0,1
+FRA_L1_2015_FC_NANTES__TOULOUSE_FC,175,Nantes,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_STADE_DE_REIMS__OGC_NICE,176,Reims,Nice,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_ESTAC_TROYES__SC_BASTIA,177,Troyes,Bastia,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_ANGERS_SCO__GIRONDINS_DE_BORDEAUX,178,Angers,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__GAZELEC_FC_AJACCIO,179,Marseille,Ajaccio GFCO,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,1
+FRA_L1_2015_AS_MONACO__AS_SAINT_ETIENNE,180,Monaco,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__OLYMPIQUE_LYONNAIS,181,Paris SG,Lyon,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,5,1,2,1
+FRA_L1_2015_OGC_NICE__MONTPELLIER_HSC,182,Nice,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_SC_BASTIA__STADE_DE_REIMS,183,Bastia,Reims,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_SM_CAEN__PARIS_SAINT_GERMAIN,184,Caen,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,3,0,2
+FRA_L1_2015_EA_GUINGAMP__STADE_RENNAIS_FC,185,Guingamp,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,0
+FRA_L1_2015_FC_LORIENT__FC_NANTES,186,Lorient,Nantes,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_TOULOUSE_FC__LOSC_LILLE,187,Toulouse,Lille,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_ESTAC_TROYES__AS_MONACO,188,Troyes,Monaco,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__OLYMPIQUE_LYONNAIS,189,Ajaccio GFCO,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__OLYMPIQUE_DE_MARSEILLE,190,Bordeaux,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_AS_SAINT_ETIENNE__ANGERS_SCO,191,St Etienne,Angers,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__SC_BASTIA,192,Paris SG,Bastia,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,2,0
+FRA_L1_2015_ANGERS_SCO__SM_CAEN,193,Angers,Caen,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__ESTAC_TROYES,194,Lyon,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,1,0
+FRA_L1_2015_AS_MONACO__GAZELEC_FC_AJACCIO,195,Monaco,Ajaccio GFCO,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,0,2
+FRA_L1_2015_MONTPELLIER_HSC__GIRONDINS_DE_BORDEAUX,196,Montpellier,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_STADE_DE_REIMS__TOULOUSE_FC,197,Reims,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,3,1,0
+FRA_L1_2015_STADE_RENNAIS_FC__FC_LORIENT,198,Rennes,Lorient,,2,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,2,2
+FRA_L1_2015_LOSC_LILLE__OGC_NICE,199,Lille,Nice,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,1
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__EA_GUINGAMP,200,Marseille,Guingamp,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_FC_NANTES__AS_SAINT_ETIENNE,201,Nantes,St Etienne,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,1
+FRA_L1_2015_OGC_NICE__ANGERS_SCO,202,Nice,Angers,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,0,1
+FRA_L1_2015_GAZELEC_FC_AJACCIO__STADE_DE_REIMS,203,Ajaccio GFCO,Reims,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,1,2
+FRA_L1_2015_SC_BASTIA__MONTPELLIER_HSC,204,Bastia,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__LOSC_LILLE,205,Bordeaux,Lille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_EA_GUINGAMP__FC_NANTES,206,Guingamp,Nantes,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,2,0
+FRA_L1_2015_TOULOUSE_FC__PARIS_SAINT_GERMAIN,207,Toulouse,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_ESTAC_TROYES__STADE_RENNAIS_FC,208,Troyes,Rennes,,2,3,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,4,2,3
+FRA_L1_2015_SM_CAEN__OLYMPIQUE_DE_MARSEILLE,209,Caen,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,3,0,1
+FRA_L1_2015_FC_LORIENT__AS_MONACO,210,Lorient,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,0
+FRA_L1_2015_AS_SAINT_ETIENNE__OLYMPIQUE_LYONNAIS,211,St Etienne,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_STADE_RENNAIS_FC__GAZELEC_FC_AJACCIO,212,Rennes,Ajaccio GFCO,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_EA_GUINGAMP__SC_BASTIA,213,Guingamp,Bastia,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_LOSC_LILLE__ESTAC_TROYES,214,Lille,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,3,1,0
+FRA_L1_2015_MONTPELLIER_HSC__SM_CAEN,215,Montpellier,Caen,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,1,1
+FRA_L1_2015_FC_NANTES__GIRONDINS_DE_BORDEAUX,216,Nantes,Bordeaux,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,2,0
+FRA_L1_2015_OGC_NICE__FC_LORIENT,217,Nice,Lorient,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,2,1
+FRA_L1_2015_PARIS_SAINT_GERMAIN__ANGERS_SCO,218,Paris SG,Angers,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,5,1,2,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__OLYMPIQUE_DE_MARSEILLE,219,Lyon,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_AS_MONACO__TOULOUSE_FC,220,Monaco,Toulouse,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,0,2,0
+FRA_L1_2015_STADE_DE_REIMS__AS_SAINT_ETIENNE,221,Reims,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__LOSC_LILLE,222,Marseille,Lille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__MONTPELLIER_HSC,223,Ajaccio GFCO,Montpellier,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,4,0,2
+FRA_L1_2015_ANGERS_SCO__AS_MONACO,224,Angers,Monaco,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,2,0
+FRA_L1_2015_SC_BASTIA__OLYMPIQUE_LYONNAIS,225,Bastia,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_FC_LORIENT__STADE_DE_REIMS,226,Lorient,Reims,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_TOULOUSE_FC__EA_GUINGAMP,227,Toulouse,Guingamp,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_ESTAC_TROYES__FC_NANTES,228,Troyes,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__STADE_RENNAIS_FC,229,Bordeaux,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,0,1,0
+FRA_L1_2015_SM_CAEN__OGC_NICE,230,Caen,Nice,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,2,0
+FRA_L1_2015_AS_SAINT_ETIENNE__PARIS_SAINT_GERMAIN,231,St Etienne,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,0
+FRA_L1_2015_AS_MONACO__SC_BASTIA,232,Monaco,Bastia,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_MONTPELLIER_HSC__OLYMPIQUE_DE_MARSEILLE,233,Montpellier,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_EA_GUINGAMP__ESTAC_TROYES,234,Guingamp,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,0,1,0
+FRA_L1_2015_LOSC_LILLE__SM_CAEN,235,Lille,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__GIRONDINS_DE_BORDEAUX,236,Lyon,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,1,0
+FRA_L1_2015_FC_NANTES__GAZELEC_FC_AJACCIO,237,Nantes,Ajaccio GFCO,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,2,1
+FRA_L1_2015_OGC_NICE__TOULOUSE_FC,238,Nice,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__FC_LORIENT,239,Paris SG,Lorient,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,1,1
+FRA_L1_2015_STADE_DE_REIMS__ANGERS_SCO,240,Reims,Angers,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,1
+FRA_L1_2015_STADE_RENNAIS_FC__AS_SAINT_ETIENNE,241,Rennes,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__EA_GUINGAMP,242,Ajaccio GFCO,Guingamp,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_ANGERS_SCO__OLYMPIQUE_LYONNAIS,243,Angers,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,3,0,1
+FRA_L1_2015_SC_BASTIA__ESTAC_TROYES,244,Bastia,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_SM_CAEN__STADE_DE_REIMS,245,Caen,Reims,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,1
+FRA_L1_2015_FC_LORIENT__MONTPELLIER_HSC,246,Lorient,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_AS_MONACO__OGC_NICE,247,Monaco,Nice,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_TOULOUSE_FC__FC_NANTES,248,Toulouse,Nantes,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__AS_SAINT_ETIENNE,249,Bordeaux,St Etienne,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,4,1,2
+FRA_L1_2015_LOSC_LILLE__STADE_RENNAIS_FC,250,Lille,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__PARIS_SAINT_GERMAIN,251,Marseille,Paris SG,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,1,1
+FRA_L1_2015_STADE_RENNAIS_FC__ANGERS_SCO,252,Rennes,Angers,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__ESTAC_TROYES,253,Ajaccio GFCO,Troyes,,1,3,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,3,1,3
+FRA_L1_2015_EA_GUINGAMP__GIRONDINS_DE_BORDEAUX,254,Guingamp,Bordeaux,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,4,1,2
+FRA_L1_2015_MONTPELLIER_HSC__TOULOUSE_FC,255,Montpellier,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_FC_NANTES__FC_LORIENT,256,Nantes,Lorient,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,2,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__LOSC_LILLE,257,Paris SG,Lille,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_STADE_DE_REIMS__SC_BASTIA,258,Reims,Bastia,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__SM_CAEN,259,Lyon,Caen,,3,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,3,0
+FRA_L1_2015_OGC_NICE__OLYMPIQUE_DE_MARSEILLE,260,Nice,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_AS_SAINT_ETIENNE__AS_MONACO,261,St Etienne,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__OGC_NICE,262,Bordeaux,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_ANGERS_SCO__MONTPELLIER_HSC,263,Angers,Montpellier,,0,3,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,3,0,3
+FRA_L1_2015_FC_LORIENT__EA_GUINGAMP,264,Lorient,Guingamp,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,3,1,2
+FRA_L1_2015_AS_MONACO__ESTAC_TROYES,265,Monaco,Troyes,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,2,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__STADE_DE_REIMS,266,Paris SG,Reims,,3,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,3,1
+FRA_L1_2015_TOULOUSE_FC__GAZELEC_FC_AJACCIO,267,Toulouse,Ajaccio GFCO,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_SM_CAEN__STADE_RENNAIS_FC,268,Caen,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_LOSC_LILLE__OLYMPIQUE_LYONNAIS,269,Lille,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__AS_SAINT_ETIENNE,270,Marseille,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_OGC_NICE__SC_BASTIA,271,Nice,Bastia,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,0
+FRA_L1_2015_EA_GUINGAMP__ANGERS_SCO,272,Guingamp,Angers,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,1,1
+FRA_L1_2015_MONTPELLIER_HSC__LOSC_LILLE,273,Montpellier,Lille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,0,0
+FRA_L1_2015_STADE_DE_REIMS__GIRONDINS_DE_BORDEAUX,274,Reims,Bordeaux,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,2,0
+FRA_L1_2015_TOULOUSE_FC__STADE_RENNAIS_FC,275,Toulouse,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,0
+FRA_L1_2015_ESTAC_TROYES__FC_LORIENT,276,Troyes,Lorient,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__PARIS_SAINT_GERMAIN,277,Lyon,Paris SG,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,2,0
+FRA_L1_2015_FC_NANTES__AS_MONACO,278,Nantes,Monaco,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_AS_SAINT_ETIENNE__SM_CAEN,279,St Etienne,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,0
+FRA_L1_2015_SM_CAEN__AS_MONACO,280,Caen,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,0,0
+FRA_L1_2015_ANGERS_SCO__AS_SAINT_ETIENNE,281,Angers,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_SC_BASTIA__FC_LORIENT,282,Bastia,Lorient,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__GAZELEC_FC_AJACCIO,283,Bordeaux,Ajaccio GFCO,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_LOSC_LILLE__STADE_DE_REIMS,284,Lille,Reims,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,0,0
+FRA_L1_2015_OGC_NICE__ESTAC_TROYES,285,Nice,Troyes,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,1
+FRA_L1_2015_PARIS_SAINT_GERMAIN__MONTPELLIER_HSC,286,Paris SG,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__EA_GUINGAMP,287,Lyon,Guingamp,,3,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,5,1,3,1
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__TOULOUSE_FC,288,Marseille,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_STADE_RENNAIS_FC__FC_NANTES,289,Rennes,Nantes,,4,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,4,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__OLYMPIQUE_DE_MARSEILLE,290,Ajaccio GFCO,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_SC_BASTIA__FC_NANTES,291,Bastia,Nantes,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_AS_MONACO__STADE_DE_REIMS,292,Monaco,Reims,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,2,1
+FRA_L1_2015_GAZELEC_FC_AJACCIO__SM_CAEN,293,Ajaccio GFCO,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_SC_BASTIA__LOSC_LILLE,294,Bastia,Lille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_EA_GUINGAMP__AS_SAINT_ETIENNE,295,Guingamp,St Etienne,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,2,0
+FRA_L1_2015_FC_LORIENT__OLYMPIQUE_DE_MARSEILLE,296,Lorient,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0
+FRA_L1_2015_MONTPELLIER_HSC__OGC_NICE,297,Montpellier,Nice,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,0
+FRA_L1_2015_TOULOUSE_FC__GIRONDINS_DE_BORDEAUX,298,Toulouse,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,0,1,0
+FRA_L1_2015_FC_NANTES__ANGERS_SCO,299,Nantes,Angers,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,0,0
+FRA_L1_2015_STADE_RENNAIS_FC__OLYMPIQUE_LYONNAIS,300,Rennes,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,0,1
+FRA_L1_2015_ESTAC_TROYES__PARIS_SAINT_GERMAIN,301,Troyes,Paris SG,,0,3,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,9,0,3
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__STADE_RENNAIS_FC,302,Marseille,Rennes,,1,3,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,5,1,3
+FRA_L1_2015_ANGERS_SCO__FC_LORIENT,303,Angers,Lorient,,3,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,5,1,3,1
+FRA_L1_2015_SM_CAEN__ESTAC_TROYES,304,Caen,Troyes,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,1
+FRA_L1_2015_LOSC_LILLE__TOULOUSE_FC,305,Lille,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__FC_NANTES,306,Lyon,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,0,0
+FRA_L1_2015_STADE_DE_REIMS__EA_GUINGAMP,307,Reims,Guingamp,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_AS_SAINT_ETIENNE__MONTPELLIER_HSC,308,St Etienne,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__SC_BASTIA,309,Bordeaux,Bastia,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_OGC_NICE__GAZELEC_FC_AJACCIO,310,Nice,Ajaccio GFCO,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,1,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__AS_MONACO,311,Paris SG,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,0
+FRA_L1_2015_AS_MONACO__GIRONDINS_DE_BORDEAUX,312,Monaco,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_GAZELEC_FC_AJACCIO__AS_SAINT_ETIENNE,313,Ajaccio GFCO,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,1
+FRA_L1_2015_EA_GUINGAMP__MONTPELLIER_HSC,314,Guingamp,Montpellier,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,2,1,1
+FRA_L1_2015_PARIS_SAINT_GERMAIN__OGC_NICE,315,Paris SG,Nice,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,2,1
+FRA_L1_2015_STADE_RENNAIS_FC__STADE_DE_REIMS,316,Rennes,Reims,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,1,2,0
+FRA_L1_2015_TOULOUSE_FC__SM_CAEN,317,Toulouse,Caen,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_ESTAC_TROYES__ANGERS_SCO,318,Troyes,Angers,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_SC_BASTIA__OLYMPIQUE_DE_MARSEILLE,319,Bastia,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,0,0
+FRA_L1_2015_FC_LORIENT__OLYMPIQUE_LYONNAIS,320,Lorient,Lyon,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,3,1,1
+FRA_L1_2015_FC_NANTES__LOSC_LILLE,321,Nantes,Lille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,3,0,1
+FRA_L1_2015_MONTPELLIER_HSC__OLYMPIQUE_LYONNAIS,322,Montpellier,Lyon,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,2
+FRA_L1_2015_ANGERS_SCO__GAZELEC_FC_AJACCIO,323,Angers,Ajaccio GFCO,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_SM_CAEN__FC_LORIENT,324,Caen,Lorient,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_EA_GUINGAMP__PARIS_SAINT_GERMAIN,325,Guingamp,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,0
+FRA_L1_2015_STADE_DE_REIMS__FC_NANTES,326,Reims,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,1,0
+FRA_L1_2015_AS_SAINT_ETIENNE__ESTAC_TROYES,327,St Etienne,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_TOULOUSE_FC__SC_BASTIA,328,Toulouse,Bastia,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,0,0,0
+FRA_L1_2015_LOSC_LILLE__AS_MONACO,329,Lille,Monaco,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,1,0
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__GIRONDINS_DE_BORDEAUX,330,Marseille,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_OGC_NICE__STADE_RENNAIS_FC,331,Nice,Rennes,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,2,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__OGC_NICE,332,Lyon,Nice,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_GAZELEC_FC_AJACCIO__LOSC_LILLE,333,Ajaccio GFCO,Lille,,1,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,4,1,1
+FRA_L1_2015_SC_BASTIA__AS_SAINT_ETIENNE,334,Bastia,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__ANGERS_SCO,335,Bordeaux,Angers,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,3,0,0
+FRA_L1_2015_FC_LORIENT__TOULOUSE_FC,336,Lorient,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__SM_CAEN,337,Paris SG,Caen,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,6,0,2,0
+FRA_L1_2015_ESTAC_TROYES__STADE_DE_REIMS,338,Troyes,Reims,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,0,0
+FRA_L1_2015_AS_MONACO__OLYMPIQUE_DE_MARSEILLE,339,Monaco,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,0,0
+FRA_L1_2015_FC_NANTES__MONTPELLIER_HSC,340,Nantes,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,2,0,1
+FRA_L1_2015_STADE_RENNAIS_FC__EA_GUINGAMP,341,Rennes,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,3,0,0
+FRA_L1_2015_OGC_NICE__STADE_DE_REIMS,342,Nice,Reims,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,1,0
+FRA_L1_2015_TOULOUSE_FC__OLYMPIQUE_LYONNAIS,343,Toulouse,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,3,0,0
+FRA_L1_2015_GAZELEC_FC_AJACCIO__SC_BASTIA,344,Ajaccio GFCO,Bastia,,2,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,2,2,1
+FRA_L1_2015_EA_GUINGAMP__SM_CAEN,345,Guingamp,Caen,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__FC_NANTES,346,Marseille,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_MONTPELLIER_HSC__ESTAC_TROYES,347,Montpellier,Troyes,,3,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,3,1
+FRA_L1_2015_STADE_RENNAIS_FC__AS_MONACO,348,Rennes,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,1
+FRA_L1_2015_AS_SAINT_ETIENNE__FC_LORIENT,349,St Etienne,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,0,0
+FRA_L1_2015_LOSC_LILLE__ANGERS_SCO,350,Lille,Angers,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__STADE_RENNAIS_FC,351,Paris SG,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,0,0,0
+FRA_L1_2015_SM_CAEN__SC_BASTIA,352,Caen,Bastia,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_FC_LORIENT__LOSC_LILLE,353,Lorient,Lille,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__GAZELEC_FC_AJACCIO,354,Lyon,Ajaccio GFCO,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,1,2,0
+FRA_L1_2015_AS_MONACO__EA_GUINGAMP,355,Monaco,Guingamp,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,2,2,0
+FRA_L1_2015_FC_NANTES__OGC_NICE,356,Nantes,Nice,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_STADE_DE_REIMS__MONTPELLIER_HSC,357,Reims,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,3,0,1
+FRA_L1_2015_AS_SAINT_ETIENNE__TOULOUSE_FC,358,St Etienne,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_ESTAC_TROYES__GIRONDINS_DE_BORDEAUX,359,Troyes,Bordeaux,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,4,0,2
+FRA_L1_2015_ANGERS_SCO__OLYMPIQUE_DE_MARSEILLE,360,Angers,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_GAZELEC_FC_AJACCIO__PARIS_SAINT_GERMAIN,361,Ajaccio GFCO,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,4,0,1
+FRA_L1_2015_SC_BASTIA__ANGERS_SCO,362,Bastia,Angers,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__FC_LORIENT,363,Bordeaux,Lorient,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,3,0,2,0
+FRA_L1_2015_LOSC_LILLE__EA_GUINGAMP,364,Lille,Guingamp,,0,0,1,https://football-data.co.uk/mmz4281/1516/F1.csv,0,0,0,0
+FRA_L1_2015_OLYMPIQUE_LYONNAIS__AS_MONACO,365,Lyon,Monaco,,4,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,6,1,4,1
+FRA_L1_2015_OLYMPIQUE_DE_MARSEILLE__STADE_DE_REIMS,366,Marseille,Reims,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_MONTPELLIER_HSC__STADE_RENNAIS_FC,367,Montpellier,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,0,0
+FRA_L1_2015_FC_NANTES__SM_CAEN,368,Nantes,Caen,,0,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,2
+FRA_L1_2015_OGC_NICE__AS_SAINT_ETIENNE,369,Nice,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,0,0
+FRA_L1_2015_TOULOUSE_FC__ESTAC_TROYES,370,Toulouse,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,0,0
+FRA_L1_2015_GIRONDINS_DE_BORDEAUX__PARIS_SAINT_GERMAIN,371,Bordeaux,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,0,0
+FRA_L1_2015_ANGERS_SCO__TOULOUSE_FC,372,Angers,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,3,1,0
+FRA_L1_2015_SM_CAEN__GIRONDINS_DE_BORDEAUX,373,Caen,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_EA_GUINGAMP__OGC_NICE,374,Guingamp,Nice,,1,2,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,3,1,2
+FRA_L1_2015_FC_LORIENT__GAZELEC_FC_AJACCIO,375,Lorient,Ajaccio GFCO,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,0,1,0
+FRA_L1_2015_AS_MONACO__MONTPELLIER_HSC,376,Monaco,Montpellier,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,2,0,2,0
+FRA_L1_2015_PARIS_SAINT_GERMAIN__FC_NANTES,377,Paris SG,Nantes,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,0,2,0
+FRA_L1_2015_STADE_DE_REIMS__OLYMPIQUE_LYONNAIS,378,Reims,Lyon,,2,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,4,1,2,0
+FRA_L1_2015_STADE_RENNAIS_FC__SC_BASTIA,379,Rennes,Bastia,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,2,0,1
+FRA_L1_2015_AS_SAINT_ETIENNE__LOSC_LILLE,380,St Etienne,Lille,,0,1,0,https://football-data.co.uk/mmz4281/1516/F1.csv,0,1,0,1
+FRA_L1_2015_ESTAC_TROYES__OLYMPIQUE_DE_MARSEILLE,381,Troyes,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/1516/F1.csv,1,1,1,0

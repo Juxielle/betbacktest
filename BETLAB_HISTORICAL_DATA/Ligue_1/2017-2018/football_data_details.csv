@@ -1,0 +1,381 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+FRA_L1_2017_AS_MONACO__TOULOUSE_FC,2,Monaco,Toulouse,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,1,1
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__RC_STRASBOURG_ALSACE,3,Lyon,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,4,0,1,0
+FRA_L1_2017_FC_METZ__EA_GUINGAMP,4,Metz,Guingamp,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,3,1,1
+FRA_L1_2017_MONTPELLIER_HSC__SM_CAEN,5,Montpellier,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__AMIENS_SC,6,Paris SG,Amiens,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_AS_SAINT_ETIENNE__OGC_NICE,7,St Etienne,Nice,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_ESTAC_TROYES__STADE_RENNAIS_FC,8,Troyes,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,0
+FRA_L1_2017_ANGERS_SCO__GIRONDINS_DE_BORDEAUX,9,Angers,Bordeaux,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,1
+FRA_L1_2017_LOSC_LILLE__FC_NANTES,10,Lille,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,0,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__DIJON_FCO,11,Marseille,Dijon,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,0,0
+FRA_L1_2017_OGC_NICE__ESTAC_TROYES,12,Nice,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,0,0
+FRA_L1_2017_STADE_RENNAIS_FC__OLYMPIQUE_LYONNAIS,13,Rennes,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,0,0
+FRA_L1_2017_AMIENS_SC__ANGERS_SCO,14,Amiens,Angers,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,1
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__FC_METZ,15,Bordeaux,Metz,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_SM_CAEN__AS_SAINT_ETIENNE,16,Caen,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_FC_NANTES__OLYMPIQUE_DE_MARSEILLE,17,Nantes,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_TOULOUSE_FC__MONTPELLIER_HSC,18,Toulouse,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_DIJON_FCO__AS_MONACO,19,Dijon,Monaco,,1,3,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,4,1,3
+FRA_L1_2017_EA_GUINGAMP__PARIS_SAINT_GERMAIN,20,Guingamp,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,3,0,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__LOSC_LILLE,21,Strasbourg,Lille,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,0,0
+FRA_L1_2017_FC_METZ__AS_MONACO,22,Metz,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__GIRONDINS_DE_BORDEAUX,23,Lyon,Bordeaux,,2,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,3,2,1
+FRA_L1_2017_MONTPELLIER_HSC__RC_STRASBOURG_ALSACE,24,Montpellier,Strasbourg,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_OGC_NICE__EA_GUINGAMP,25,Nice,Guingamp,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_STADE_RENNAIS_FC__DIJON_FCO,26,Rennes,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,0
+FRA_L1_2017_AS_SAINT_ETIENNE__AMIENS_SC,27,St Etienne,Amiens,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_ESTAC_TROYES__FC_NANTES,28,Troyes,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_LOSC_LILLE__SM_CAEN,29,Lille,Caen,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,1
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__ANGERS_SCO,30,Marseille,Angers,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__TOULOUSE_FC,31,Paris SG,Toulouse,,2,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,6,2,2,1
+FRA_L1_2017_PARIS_SAINT_GERMAIN__AS_SAINT_ETIENNE,32,Paris SG,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,1,0
+FRA_L1_2017_AMIENS_SC__OGC_NICE,33,Amiens,Nice,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__ESTAC_TROYES,34,Bordeaux,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_SM_CAEN__FC_METZ,35,Caen,Metz,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_DIJON_FCO__MONTPELLIER_HSC,36,Dijon,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_FC_NANTES__OLYMPIQUE_LYONNAIS,37,Nantes,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_TOULOUSE_FC__STADE_RENNAIS_FC,38,Toulouse,Rennes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,1,1
+FRA_L1_2017_ANGERS_SCO__LOSC_LILLE,39,Angers,Lille,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,0
+FRA_L1_2017_EA_GUINGAMP__RC_STRASBOURG_ALSACE,40,Guingamp,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,0,0
+FRA_L1_2017_AS_MONACO__OLYMPIQUE_DE_MARSEILLE,41,Monaco,Marseille,,4,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,6,1,4,0
+FRA_L1_2017_LOSC_LILLE__GIRONDINS_DE_BORDEAUX,42,Lille,Bordeaux,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_FC_METZ__PARIS_SAINT_GERMAIN,43,Metz,Paris SG,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,5,1,1
+FRA_L1_2017_SM_CAEN__DIJON_FCO,44,Caen,Dijon,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_MONTPELLIER_HSC__FC_NANTES,45,Montpellier,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_OGC_NICE__AS_MONACO,46,Nice,Monaco,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,4,0,2,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__AMIENS_SC,47,Strasbourg,Amiens,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_ESTAC_TROYES__TOULOUSE_FC,48,Troyes,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__EA_GUINGAMP,49,Lyon,Guingamp,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__STADE_RENNAIS_FC,50,Marseille,Rennes,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,3,0,2
+FRA_L1_2017_AS_SAINT_ETIENNE__ANGERS_SCO,51,St Etienne,Angers,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_TOULOUSE_FC__GIRONDINS_DE_BORDEAUX,52,Toulouse,Bordeaux,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_DIJON_FCO__AS_SAINT_ETIENNE,53,Dijon,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_EA_GUINGAMP__LOSC_LILLE,54,Guingamp,Lille,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_AS_MONACO__RC_STRASBOURG_ALSACE,55,Monaco,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,1,0
+FRA_L1_2017_FC_NANTES__SM_CAEN,56,Nantes,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_ESTAC_TROYES__MONTPELLIER_HSC,57,Troyes,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_AMIENS_SC__OLYMPIQUE_DE_MARSEILLE,58,Amiens,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_ANGERS_SCO__FC_METZ,59,Angers,Metz,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__OLYMPIQUE_LYONNAIS,60,Paris SG,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,0,0
+FRA_L1_2017_STADE_RENNAIS_FC__OGC_NICE,61,Rennes,Nice,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_LOSC_LILLE__AS_MONACO,62,Lille,Monaco,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,4,0,2
+FRA_L1_2017_OGC_NICE__ANGERS_SCO,63,Nice,Angers,,1,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,2
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__EA_GUINGAMP,64,Bordeaux,Guingamp,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,0
+FRA_L1_2017_SM_CAEN__AMIENS_SC,65,Caen,Amiens,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__DIJON_FCO,66,Lyon,Dijon,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,3,1,1
+FRA_L1_2017_FC_METZ__ESTAC_TROYES,67,Metz,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_MONTPELLIER_HSC__PARIS_SAINT_GERMAIN,68,Montpellier,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__TOULOUSE_FC,69,Marseille,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_AS_SAINT_ETIENNE__STADE_RENNAIS_FC,70,St Etienne,Rennes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,1
+FRA_L1_2017_RC_STRASBOURG_ALSACE__FC_NANTES,71,Strasbourg,Nantes,,1,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,2
+FRA_L1_2017_AS_MONACO__MONTPELLIER_HSC,72,Monaco,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_DIJON_FCO__RC_STRASBOURG_ALSACE,73,Dijon,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,0
+FRA_L1_2017_EA_GUINGAMP__TOULOUSE_FC,74,Guingamp,Toulouse,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_FC_NANTES__FC_METZ,75,Nantes,Metz,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__GIRONDINS_DE_BORDEAUX,76,Paris SG,Bordeaux,,5,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,6,2,5,1
+FRA_L1_2017_STADE_RENNAIS_FC__SM_CAEN,77,Rennes,Caen,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_ANGERS_SCO__OLYMPIQUE_LYONNAIS,78,Angers,Lyon,,1,3,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,3,1,3
+FRA_L1_2017_OGC_NICE__OLYMPIQUE_DE_MARSEILLE,79,Nice,Marseille,,2,3,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,4,2,3
+FRA_L1_2017_ESTAC_TROYES__AS_SAINT_ETIENNE,80,Troyes,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__AS_MONACO,81,Lyon,Monaco,,2,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,2,2
+FRA_L1_2017_SM_CAEN__ANGERS_SCO,82,Caen,Angers,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_DIJON_FCO__PARIS_SAINT_GERMAIN,83,Dijon,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,0,0
+FRA_L1_2017_EA_GUINGAMP__STADE_RENNAIS_FC,84,Guingamp,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,0,0
+FRA_L1_2017_LOSC_LILLE__ESTAC_TROYES,85,Lille,Troyes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,1
+FRA_L1_2017_AS_SAINT_ETIENNE__FC_METZ,86,St Etienne,Metz,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,0,1
+FRA_L1_2017_TOULOUSE_FC__AMIENS_SC,87,Toulouse,Amiens,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__FC_NANTES,88,Bordeaux,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_MONTPELLIER_HSC__OGC_NICE,89,Montpellier,Nice,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,0,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__OLYMPIQUE_DE_MARSEILLE,90,Strasbourg,Marseille,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,3,1,1
+FRA_L1_2017_AS_SAINT_ETIENNE__MONTPELLIER_HSC,91,St Etienne,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_AMIENS_SC__GIRONDINS_DE_BORDEAUX,92,Amiens,Bordeaux,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_ANGERS_SCO__TOULOUSE_FC,93,Angers,Toulouse,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_FC_METZ__DIJON_FCO,94,Metz,Dijon,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,1
+FRA_L1_2017_AS_MONACO__SM_CAEN,95,Monaco,Caen,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_FC_NANTES__EA_GUINGAMP,96,Nantes,Guingamp,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_STADE_RENNAIS_FC__LOSC_LILLE,97,Rennes,Lille,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__PARIS_SAINT_GERMAIN,98,Marseille,Paris SG,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,1
+FRA_L1_2017_OGC_NICE__RC_STRASBOURG_ALSACE,99,Nice,Strasbourg,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,0,1
+FRA_L1_2017_ESTAC_TROYES__OLYMPIQUE_LYONNAIS,100,Troyes,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,5,0,1
+FRA_L1_2017_PARIS_SAINT_GERMAIN__OGC_NICE,101,Paris SG,Nice,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__AS_MONACO,102,Bordeaux,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_SM_CAEN__ESTAC_TROYES,103,Caen,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_DIJON_FCO__FC_NANTES,104,Dijon,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_EA_GUINGAMP__AMIENS_SC,105,Guingamp,Amiens,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_MONTPELLIER_HSC__STADE_RENNAIS_FC,106,Montpellier,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__ANGERS_SCO,107,Strasbourg,Angers,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,0
+FRA_L1_2017_LOSC_LILLE__OLYMPIQUE_DE_MARSEILLE,108,Lille,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__FC_METZ,109,Lyon,Metz,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,2,0
+FRA_L1_2017_TOULOUSE_FC__AS_SAINT_ETIENNE,110,Toulouse,St Etienne,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_STADE_RENNAIS_FC__GIRONDINS_DE_BORDEAUX,111,Rennes,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_ANGERS_SCO__PARIS_SAINT_GERMAIN,112,Angers,Paris SG,,0,3,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,5,0,3
+FRA_L1_2017_AS_MONACO__EA_GUINGAMP,113,Monaco,Guingamp,,4,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,6,0,4,0
+FRA_L1_2017_MONTPELLIER_HSC__AMIENS_SC,114,Montpellier,Amiens,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,0
+FRA_L1_2017_FC_NANTES__TOULOUSE_FC,115,Nantes,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_ESTAC_TROYES__RC_STRASBOURG_ALSACE,116,Troyes,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,0,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__SM_CAEN,117,Marseille,Caen,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,5,0,1,0
+FRA_L1_2017_FC_METZ__LOSC_LILLE,118,Metz,Lille,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,3,0,1
+FRA_L1_2017_OGC_NICE__DIJON_FCO,119,Nice,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_AS_SAINT_ETIENNE__OLYMPIQUE_LYONNAIS,120,St Etienne,Lyon,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,5,0,2
+FRA_L1_2017_AMIENS_SC__AS_MONACO,121,Amiens,Monaco,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_LOSC_LILLE__AS_SAINT_ETIENNE,122,Lille,St Etienne,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,1
+FRA_L1_2017_DIJON_FCO__ESTAC_TROYES,123,Dijon,Troyes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,1
+FRA_L1_2017_EA_GUINGAMP__ANGERS_SCO,124,Guingamp,Angers,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_PARIS_SAINT_GERMAIN__FC_NANTES,125,Paris SG,Nantes,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,4,1,2,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__STADE_RENNAIS_FC,126,Strasbourg,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_TOULOUSE_FC__FC_METZ,127,Toulouse,Metz,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__OLYMPIQUE_DE_MARSEILLE,128,Bordeaux,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_SM_CAEN__OGC_NICE,129,Caen,Nice,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__MONTPELLIER_HSC,130,Lyon,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_AMIENS_SC__LOSC_LILLE,131,Amiens,Lille,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,1,0
+FRA_L1_2017_AS_SAINT_ETIENNE__RC_STRASBOURG_ALSACE,132,St Etienne,Strasbourg,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,1
+FRA_L1_2017_SM_CAEN__GIRONDINS_DE_BORDEAUX,133,Caen,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_DIJON_FCO__TOULOUSE_FC,134,Dijon,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,0
+FRA_L1_2017_FC_METZ__AMIENS_SC,135,Metz,Amiens,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,1
+FRA_L1_2017_MONTPELLIER_HSC__LOSC_LILLE,136,Montpellier,Lille,,3,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,3,0
+FRA_L1_2017_STADE_RENNAIS_FC__FC_NANTES,137,Rennes,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,0,0
+FRA_L1_2017_ESTAC_TROYES__ANGERS_SCO,138,Troyes,Angers,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__EA_GUINGAMP,139,Marseille,Guingamp,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_AS_MONACO__PARIS_SAINT_GERMAIN,140,Monaco,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,0,1
+FRA_L1_2017_OGC_NICE__OLYMPIQUE_LYONNAIS,141,Nice,Lyon,,0,4,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,5,0,4
+FRA_L1_2017_AMIENS_SC__DIJON_FCO,142,Amiens,Dijon,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__AS_SAINT_ETIENNE,143,Bordeaux,St Etienne,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__SM_CAEN,144,Strasbourg,Caen,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_ANGERS_SCO__STADE_RENNAIS_FC,145,Angers,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,0
+FRA_L1_2017_EA_GUINGAMP__MONTPELLIER_HSC,146,Guingamp,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__LOSC_LILLE,147,Lyon,Lille,,1,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,2
+FRA_L1_2017_FC_METZ__OLYMPIQUE_DE_MARSEILLE,148,Metz,Marseille,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,3,0,2
+FRA_L1_2017_FC_NANTES__AS_MONACO,149,Nantes,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__ESTAC_TROYES,150,Paris SG,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,0,0
+FRA_L1_2017_TOULOUSE_FC__OGC_NICE,151,Toulouse,Nice,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,0
+FRA_L1_2017_DIJON_FCO__GIRONDINS_DE_BORDEAUX,152,Dijon,Bordeaux,,1,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,1,2
+FRA_L1_2017_LOSC_LILLE__TOULOUSE_FC,153,Lille,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_AS_MONACO__ANGERS_SCO,154,Monaco,Angers,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_OGC_NICE__FC_METZ,155,Nice,Metz,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,1
+FRA_L1_2017_STADE_RENNAIS_FC__AMIENS_SC,156,Rennes,Amiens,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,0,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__PARIS_SAINT_GERMAIN,157,Strasbourg,Paris SG,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_ESTAC_TROYES__EA_GUINGAMP,158,Troyes,Guingamp,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_SM_CAEN__OLYMPIQUE_LYONNAIS,159,Caen,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,0,1
+FRA_L1_2017_MONTPELLIER_HSC__OLYMPIQUE_DE_MARSEILLE,160,Montpellier,Marseille,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_AS_SAINT_ETIENNE__FC_NANTES,161,St Etienne,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__RC_STRASBOURG_ALSACE,162,Bordeaux,Strasbourg,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,3,0,2
+FRA_L1_2017_ANGERS_SCO__MONTPELLIER_HSC,163,Angers,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,0
+FRA_L1_2017_EA_GUINGAMP__DIJON_FCO,164,Guingamp,Dijon,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,4,0,2,0
+FRA_L1_2017_FC_METZ__STADE_RENNAIS_FC,165,Metz,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_AS_MONACO__ESTAC_TROYES,166,Monaco,Troyes,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,0,1
+FRA_L1_2017_PARIS_SAINT_GERMAIN__LOSC_LILLE,167,Paris SG,Lille,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,0
+FRA_L1_2017_TOULOUSE_FC__SM_CAEN,168,Toulouse,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,0,0
+FRA_L1_2017_AMIENS_SC__OLYMPIQUE_LYONNAIS,169,Amiens,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__AS_SAINT_ETIENNE,170,Marseille,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,1,0
+FRA_L1_2017_FC_NANTES__OGC_NICE,171,Nantes,Nice,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,1
+FRA_L1_2017_AS_SAINT_ETIENNE__AS_MONACO,172,St Etienne,Monaco,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,4,0,2
+FRA_L1_2017_SM_CAEN__EA_GUINGAMP,173,Caen,Guingamp,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_DIJON_FCO__LOSC_LILLE,174,Dijon,Lille,,3,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,3,0
+FRA_L1_2017_MONTPELLIER_HSC__FC_METZ,175,Montpellier,Metz,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,3,1,1
+FRA_L1_2017_STADE_RENNAIS_FC__PARIS_SAINT_GERMAIN,176,Rennes,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,4,0,2
+FRA_L1_2017_RC_STRASBOURG_ALSACE__TOULOUSE_FC,177,Strasbourg,Toulouse,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_ESTAC_TROYES__AMIENS_SC,178,Troyes,Amiens,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__OLYMPIQUE_DE_MARSEILLE,179,Lyon,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_FC_NANTES__ANGERS_SCO,180,Nantes,Angers,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_OGC_NICE__GIRONDINS_DE_BORDEAUX,181,Nice,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_AMIENS_SC__FC_NANTES,182,Amiens,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_ANGERS_SCO__DIJON_FCO,183,Angers,Dijon,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__MONTPELLIER_HSC,184,Bordeaux,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_EA_GUINGAMP__AS_SAINT_ETIENNE,185,Guingamp,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,0,0
+FRA_L1_2017_LOSC_LILLE__OGC_NICE,186,Lille,Nice,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__ESTAC_TROYES,187,Marseille,Troyes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,1
+FRA_L1_2017_FC_METZ__RC_STRASBOURG_ALSACE,188,Metz,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,0,0
+FRA_L1_2017_AS_MONACO__STADE_RENNAIS_FC,189,Monaco,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__SM_CAEN,190,Paris SG,Caen,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,0
+FRA_L1_2017_TOULOUSE_FC__OLYMPIQUE_LYONNAIS,191,Toulouse,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,0,1
+FRA_L1_2017_RC_STRASBOURG_ALSACE__EA_GUINGAMP,192,Strasbourg,Guingamp,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,2
+FRA_L1_2017_SM_CAEN__LOSC_LILLE,193,Caen,Lille,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_DIJON_FCO__FC_METZ,194,Dijon,Metz,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_MONTPELLIER_HSC__AS_MONACO,195,Montpellier,Monaco,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_OGC_NICE__AMIENS_SC,196,Nice,Amiens,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_STADE_RENNAIS_FC__OLYMPIQUE_DE_MARSEILLE,197,Rennes,Marseille,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,3,0,2
+FRA_L1_2017_ESTAC_TROYES__GIRONDINS_DE_BORDEAUX,198,Troyes,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__ANGERS_SCO,199,Lyon,Angers,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_FC_NANTES__PARIS_SAINT_GERMAIN,200,Nantes,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_AS_SAINT_ETIENNE__TOULOUSE_FC,201,St Etienne,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__SM_CAEN,202,Bordeaux,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__RC_STRASBOURG_ALSACE,203,Marseille,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,0,0
+FRA_L1_2017_AS_MONACO__OGC_NICE,204,Monaco,Nice,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,0
+FRA_L1_2017_AMIENS_SC__MONTPELLIER_HSC,205,Amiens,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_ANGERS_SCO__ESTAC_TROYES,206,Angers,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,0
+FRA_L1_2017_EA_GUINGAMP__OLYMPIQUE_LYONNAIS,207,Guingamp,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,1
+FRA_L1_2017_LOSC_LILLE__STADE_RENNAIS_FC,208,Lille,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,0
+FRA_L1_2017_FC_METZ__AS_SAINT_ETIENNE,209,Metz,St Etienne,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__DIJON_FCO,210,Paris SG,Dijon,,4,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,8,0,4,0
+FRA_L1_2017_TOULOUSE_FC__FC_NANTES,211,Toulouse,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_SM_CAEN__OLYMPIQUE_DE_MARSEILLE,212,Caen,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_AMIENS_SC__EA_GUINGAMP,213,Amiens,Guingamp,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,1
+FRA_L1_2017_MONTPELLIER_HSC__TOULOUSE_FC,214,Montpellier,Toulouse,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_FC_NANTES__GIRONDINS_DE_BORDEAUX,215,Nantes,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_STADE_RENNAIS_FC__ANGERS_SCO,216,Rennes,Angers,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__DIJON_FCO,217,Strasbourg,Dijon,,2,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,2,2
+FRA_L1_2017_ESTAC_TROYES__LOSC_LILLE,218,Troyes,Lille,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__PARIS_SAINT_GERMAIN,219,Lyon,Paris SG,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_AS_MONACO__FC_METZ,220,Monaco,Metz,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,0
+FRA_L1_2017_OGC_NICE__AS_SAINT_ETIENNE,221,Nice,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_DIJON_FCO__STADE_RENNAIS_FC,222,Dijon,Rennes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_ANGERS_SCO__AMIENS_SC,223,Angers,Amiens,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_EA_GUINGAMP__FC_NANTES,224,Guingamp,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,3,0,0
+FRA_L1_2017_FC_METZ__OGC_NICE,225,Metz,Nice,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,0,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__MONTPELLIER_HSC,226,Paris SG,Montpellier,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,4,0,2,0
+FRA_L1_2017_AS_SAINT_ETIENNE__SM_CAEN,227,St Etienne,Caen,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_TOULOUSE_FC__ESTAC_TROYES,228,Toulouse,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__OLYMPIQUE_LYONNAIS,229,Bordeaux,Lyon,,3,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,3,1
+FRA_L1_2017_LOSC_LILLE__RC_STRASBOURG_ALSACE,230,Lille,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,0,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__AS_MONACO,231,Marseille,Monaco,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,1
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__FC_METZ,232,Marseille,Metz,,3,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,6,3,3,0
+FRA_L1_2017_AMIENS_SC__AS_SAINT_ETIENNE,233,Amiens,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_LOSC_LILLE__PARIS_SAINT_GERMAIN,234,Lille,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,3,0,1
+FRA_L1_2017_MONTPELLIER_HSC__ANGERS_SCO,235,Montpellier,Angers,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_OGC_NICE__TOULOUSE_FC,236,Nice,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__GIRONDINS_DE_BORDEAUX,237,Strasbourg,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,1
+FRA_L1_2017_SM_CAEN__FC_NANTES,238,Caen,Nantes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,1,1
+FRA_L1_2017_AS_MONACO__OLYMPIQUE_LYONNAIS,239,Monaco,Lyon,,2,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,2,2
+FRA_L1_2017_STADE_RENNAIS_FC__EA_GUINGAMP,240,Rennes,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_AS_SAINT_ETIENNE__OLYMPIQUE_DE_MARSEILLE,241,St Etienne,Marseille,,1,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,2
+FRA_L1_2017_ANGERS_SCO__AS_MONACO,242,Angers,Monaco,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,4,0,2
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__AMIENS_SC,243,Bordeaux,Amiens,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,2,0
+FRA_L1_2017_DIJON_FCO__OGC_NICE,244,Dijon,Nice,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,0,0
+FRA_L1_2017_EA_GUINGAMP__SM_CAEN,245,Guingamp,Caen,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_FC_METZ__MONTPELLIER_HSC,246,Metz,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_TOULOUSE_FC__PARIS_SAINT_GERMAIN,247,Toulouse,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__STADE_RENNAIS_FC,248,Lyon,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,1
+FRA_L1_2017_FC_NANTES__LOSC_LILLE,249,Nantes,Lille,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__ESTAC_TROYES,250,Strasbourg,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,0,0
+FRA_L1_2017_AS_MONACO__DIJON_FCO,251,Monaco,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,4,0,1,0
+FRA_L1_2017_AMIENS_SC__TOULOUSE_FC,252,Amiens,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_ANGERS_SCO__AS_SAINT_ETIENNE,253,Angers,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_SM_CAEN__STADE_RENNAIS_FC,254,Caen,Rennes,,1,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,2
+FRA_L1_2017_MONTPELLIER_HSC__EA_GUINGAMP,255,Montpellier,Guingamp,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_PARIS_SAINT_GERMAIN__RC_STRASBOURG_ALSACE,256,Paris SG,Strasbourg,,3,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,5,2,3,1
+FRA_L1_2017_ESTAC_TROYES__FC_METZ,257,Troyes,Metz,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_LOSC_LILLE__OLYMPIQUE_LYONNAIS,258,Lille,Lyon,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,0,2
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__GIRONDINS_DE_BORDEAUX,259,Marseille,Bordeaux,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_OGC_NICE__FC_NANTES,260,Nice,Nantes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_ESTAC_TROYES__DIJON_FCO,261,Troyes,Dijon,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__MONTPELLIER_HSC,262,Strasbourg,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_DIJON_FCO__SM_CAEN,263,Dijon,Caen,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_EA_GUINGAMP__FC_METZ,264,Guingamp,Metz,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,1
+FRA_L1_2017_LOSC_LILLE__ANGERS_SCO,265,Lille,Angers,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,0,0
+FRA_L1_2017_FC_NANTES__AMIENS_SC,266,Nantes,Amiens,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_STADE_RENNAIS_FC__ESTAC_TROYES,267,Rennes,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,0,0
+FRA_L1_2017_TOULOUSE_FC__AS_MONACO,268,Toulouse,Monaco,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,3,1,1
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__OGC_NICE,269,Bordeaux,Nice,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__AS_SAINT_ETIENNE,270,Lyon,St Etienne,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__OLYMPIQUE_DE_MARSEILLE,271,Paris SG,Marseille,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_AS_MONACO__GIRONDINS_DE_BORDEAUX,272,Monaco,Bordeaux,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_OGC_NICE__LOSC_LILLE,273,Nice,Lille,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_AMIENS_SC__STADE_RENNAIS_FC,274,Amiens,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,1
+FRA_L1_2017_ANGERS_SCO__EA_GUINGAMP,275,Angers,Guingamp,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,1,0
+FRA_L1_2017_FC_METZ__TOULOUSE_FC,276,Metz,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_AS_SAINT_ETIENNE__DIJON_FCO,277,St Etienne,Dijon,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,1
+FRA_L1_2017_ESTAC_TROYES__PARIS_SAINT_GERMAIN,278,Troyes,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_SM_CAEN__RC_STRASBOURG_ALSACE,279,Caen,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__FC_NANTES,280,Marseille,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_MONTPELLIER_HSC__OLYMPIQUE_LYONNAIS,281,Montpellier,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__AS_MONACO,282,Strasbourg,Monaco,,1,3,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,3,1,3
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__ANGERS_SCO,283,Bordeaux,Angers,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_DIJON_FCO__AMIENS_SC,284,Dijon,Amiens,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_LOSC_LILLE__MONTPELLIER_HSC,285,Lille,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_FC_NANTES__ESTAC_TROYES,286,Nantes,Troyes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__FC_METZ,287,Paris SG,Metz,,4,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,5,0,4,0
+FRA_L1_2017_STADE_RENNAIS_FC__AS_SAINT_ETIENNE,288,Rennes,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_EA_GUINGAMP__OGC_NICE,289,Guingamp,Nice,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,5,1,1
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__SM_CAEN,290,Lyon,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_TOULOUSE_FC__OLYMPIQUE_DE_MARSEILLE,291,Toulouse,Marseille,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,1
+FRA_L1_2017_PARIS_SAINT_GERMAIN__ANGERS_SCO,292,Paris SG,Angers,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,2,0
+FRA_L1_2017_AS_MONACO__LOSC_LILLE,293,Monaco,Lille,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_AMIENS_SC__ESTAC_TROYES,294,Amiens,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_ANGERS_SCO__SM_CAEN,295,Angers,Caen,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__STADE_RENNAIS_FC,296,Bordeaux,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_MONTPELLIER_HSC__DIJON_FCO,297,Montpellier,Dijon,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,0,1
+FRA_L1_2017_TOULOUSE_FC__RC_STRASBOURG_ALSACE,298,Toulouse,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,0,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__OLYMPIQUE_LYONNAIS,299,Marseille,Lyon,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,3,1,1
+FRA_L1_2017_FC_METZ__FC_NANTES,300,Metz,Nantes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_OGC_NICE__PARIS_SAINT_GERMAIN,301,Nice,Paris SG,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,1
+FRA_L1_2017_AS_SAINT_ETIENNE__EA_GUINGAMP,302,St Etienne,Guingamp,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_DIJON_FCO__OLYMPIQUE_DE_MARSEILLE,303,Dijon,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,3,0,1
+FRA_L1_2017_SM_CAEN__MONTPELLIER_HSC,304,Caen,Montpellier,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,3,0,2
+FRA_L1_2017_EA_GUINGAMP__GIRONDINS_DE_BORDEAUX,305,Guingamp,Bordeaux,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,0,0
+FRA_L1_2017_LOSC_LILLE__AMIENS_SC,306,Lille,Amiens,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__TOULOUSE_FC,307,Lyon,Toulouse,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,2,0
+FRA_L1_2017_FC_NANTES__AS_SAINT_ETIENNE,308,Nantes,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,3,0,1
+FRA_L1_2017_RC_STRASBOURG_ALSACE__FC_METZ,309,Strasbourg,Metz,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,1,1
+FRA_L1_2017_ESTAC_TROYES__OGC_NICE,310,Troyes,Nice,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,1
+FRA_L1_2017_STADE_RENNAIS_FC__AS_MONACO,311,Rennes,Monaco,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_AS_SAINT_ETIENNE__PARIS_SAINT_GERMAIN,312,St Etienne,Paris SG,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_AMIENS_SC__SM_CAEN,313,Amiens,Caen,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_ANGERS_SCO__RC_STRASBOURG_ALSACE,314,Angers,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__LOSC_LILLE,315,Bordeaux,Lille,,2,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,2,1
+FRA_L1_2017_EA_GUINGAMP__ESTAC_TROYES,316,Guingamp,Troyes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,4,0,1,0
+FRA_L1_2017_AS_MONACO__FC_NANTES,317,Monaco,Nantes,,2,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,2,1
+FRA_L1_2017_TOULOUSE_FC__DIJON_FCO,318,Toulouse,Dijon,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__MONTPELLIER_HSC,319,Marseille,Montpellier,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_FC_METZ__OLYMPIQUE_LYONNAIS,320,Metz,Lyon,,0,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,5,0,2
+FRA_L1_2017_OGC_NICE__STADE_RENNAIS_FC,321,Nice,Rennes,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_ANGERS_SCO__OGC_NICE,322,Angers,Nice,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,0
+FRA_L1_2017_LOSC_LILLE__EA_GUINGAMP,323,Lille,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,0,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__AMIENS_SC,324,Lyon,Amiens,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,1,0
+FRA_L1_2017_FC_NANTES__DIJON_FCO,325,Nantes,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_STADE_RENNAIS_FC__FC_METZ,326,Rennes,Metz,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__AS_SAINT_ETIENNE,327,Strasbourg,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_MONTPELLIER_HSC__GIRONDINS_DE_BORDEAUX,328,Montpellier,Bordeaux,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,3,0,1
+FRA_L1_2017_PARIS_SAINT_GERMAIN__AS_MONACO,329,Paris SG,Monaco,,4,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,7,1,4,1
+FRA_L1_2017_ESTAC_TROYES__OLYMPIQUE_DE_MARSEILLE,330,Troyes,Marseille,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,3,1,1
+FRA_L1_2017_DIJON_FCO__OLYMPIQUE_LYONNAIS,331,Dijon,Lyon,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,5,1,1
+FRA_L1_2017_FC_NANTES__STADE_RENNAIS_FC,332,Nantes,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_AMIENS_SC__RC_STRASBOURG_ALSACE,333,Amiens,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,0
+FRA_L1_2017_EA_GUINGAMP__AS_MONACO,334,Guingamp,Monaco,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,2,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__LOSC_LILLE,335,Marseille,Lille,,4,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,5,1,4,0
+FRA_L1_2017_FC_METZ__SM_CAEN,336,Metz,Caen,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,0
+FRA_L1_2017_TOULOUSE_FC__ANGERS_SCO,337,Toulouse,Angers,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__PARIS_SAINT_GERMAIN,338,Bordeaux,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,0
+FRA_L1_2017_OGC_NICE__MONTPELLIER_HSC,339,Nice,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_AS_SAINT_ETIENNE__ESTAC_TROYES,340,St Etienne,Troyes,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,0,1
+FRA_L1_2017_SM_CAEN__TOULOUSE_FC,341,Caen,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_MONTPELLIER_HSC__AS_SAINT_ETIENNE,342,Montpellier,St Etienne,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,1,0,1
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__DIJON_FCO,343,Bordeaux,Dijon,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,0
+FRA_L1_2017_LOSC_LILLE__FC_METZ,344,Lille,Metz,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,2,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__FC_NANTES,345,Lyon,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_AS_MONACO__AMIENS_SC,346,Monaco,Amiens,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__OGC_NICE,347,Strasbourg,Nice,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,0
+FRA_L1_2017_ESTAC_TROYES__SM_CAEN,348,Troyes,Caen,,2,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,2,1
+FRA_L1_2017_ANGERS_SCO__OLYMPIQUE_DE_MARSEILLE,349,Angers,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_PARIS_SAINT_GERMAIN__EA_GUINGAMP,350,Paris SG,Guingamp,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,0,1
+FRA_L1_2017_STADE_RENNAIS_FC__TOULOUSE_FC,351,Rennes,Toulouse,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_AMIENS_SC__PARIS_SAINT_GERMAIN,352,Amiens,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,2,0,1
+FRA_L1_2017_SM_CAEN__AS_MONACO,353,Caen,Monaco,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,1
+FRA_L1_2017_DIJON_FCO__EA_GUINGAMP,354,Dijon,Guingamp,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,1,1,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__ESTAC_TROYES,355,Lyon,Troyes,,2,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,0,2,0
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__OGC_NICE,356,Marseille,Nice,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,1
+FRA_L1_2017_FC_METZ__ANGERS_SCO,357,Metz,Angers,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,2,1,0
+FRA_L1_2017_FC_NANTES__MONTPELLIER_HSC,358,Nantes,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_STADE_RENNAIS_FC__RC_STRASBOURG_ALSACE,359,Rennes,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_AS_SAINT_ETIENNE__GIRONDINS_DE_BORDEAUX,360,St Etienne,Bordeaux,,1,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,3,1,2
+FRA_L1_2017_TOULOUSE_FC__LOSC_LILLE,361,Toulouse,Lille,,2,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,3,2,1
+FRA_L1_2017_EA_GUINGAMP__OLYMPIQUE_DE_MARSEILLE,362,Guingamp,Marseille,,1,2,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,3,1,2
+FRA_L1_2017_AMIENS_SC__FC_METZ,363,Amiens,Metz,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,0,1,0
+FRA_L1_2017_ANGERS_SCO__FC_NANTES,364,Angers,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_GIRONDINS_DE_BORDEAUX__TOULOUSE_FC,365,Bordeaux,Toulouse,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,4,2,1,1
+FRA_L1_2017_LOSC_LILLE__DIJON_FCO,366,Lille,Dijon,,2,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,2,1
+FRA_L1_2017_AS_MONACO__AS_SAINT_ETIENNE,367,Monaco,St Etienne,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,0,0
+FRA_L1_2017_MONTPELLIER_HSC__ESTAC_TROYES,368,Montpellier,Troyes,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,0,1
+FRA_L1_2017_OGC_NICE__SM_CAEN,369,Nice,Caen,,3,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,4,1,3,0
+FRA_L1_2017_PARIS_SAINT_GERMAIN__STADE_RENNAIS_FC,370,Paris SG,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,2,0,0
+FRA_L1_2017_RC_STRASBOURG_ALSACE__OLYMPIQUE_LYONNAIS,371,Strasbourg,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,1,0
+FRA_L1_2017_SM_CAEN__PARIS_SAINT_GERMAIN,372,Caen,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/1718/F1.csv,0,0,0,0
+FRA_L1_2017_DIJON_FCO__ANGERS_SCO,373,Dijon,Angers,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,1,0
+FRA_L1_2017_OLYMPIQUE_LYONNAIS__OGC_NICE,374,Lyon,Nice,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,3,2,0,1
+FRA_L1_2017_OLYMPIQUE_DE_MARSEILLE__AMIENS_SC,375,Marseille,Amiens,,2,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,2,1
+FRA_L1_2017_FC_METZ__GIRONDINS_DE_BORDEAUX,376,Metz,Bordeaux,,0,3,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,4,0,3
+FRA_L1_2017_FC_NANTES__RC_STRASBOURG_ALSACE,377,Nantes,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,0,1,0
+FRA_L1_2017_STADE_RENNAIS_FC__MONTPELLIER_HSC,378,Rennes,Montpellier,,1,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,1,1,1,1
+FRA_L1_2017_AS_SAINT_ETIENNE__LOSC_LILLE,379,St Etienne,Lille,,3,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,5,0,3,0
+FRA_L1_2017_TOULOUSE_FC__EA_GUINGAMP,380,Toulouse,Guingamp,,0,0,0,https://football-data.co.uk/mmz4281/1718/F1.csv,2,1,0,0
+FRA_L1_2017_ESTAC_TROYES__AS_MONACO,381,Troyes,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/1718/F1.csv,0,3,0,1

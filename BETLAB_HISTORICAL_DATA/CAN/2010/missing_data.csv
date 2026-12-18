@@ -1,0 +1,16 @@
+field,missing_count,unit
+result,0,match
+1X2,0,match
+same_named_bookmaker,29,match
+statistics,174,pair
+external_id,25,match
+published_at,87,price
+excluded_price,0,price
+total_goals,29,match
+asian_handicap,29,match
+BTTS,29,match
+double_chance,29,match
+draw_no_bet,29,match
+correct_score,29,match
+european_handicap,29,match
+HT_1X2,29,match

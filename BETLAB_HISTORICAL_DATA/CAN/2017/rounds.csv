@@ -1,0 +1,17 @@
+round_id,season_id,stage,group_name,round_name,round_number
+CAN_2017_A1,CAN_2017,Group stage,A,Matchday 1,1
+CAN_2017_A2,CAN_2017,Group stage,A,Matchday 2,2
+CAN_2017_A3,CAN_2017,Group stage,A,Matchday 3,3
+CAN_2017_B1,CAN_2017,Group stage,B,Matchday 1,1
+CAN_2017_B2,CAN_2017,Group stage,B,Matchday 2,2
+CAN_2017_B3,CAN_2017,Group stage,B,Matchday 3,3
+CAN_2017_C1,CAN_2017,Group stage,C,Matchday 1,1
+CAN_2017_C2,CAN_2017,Group stage,C,Matchday 2,2
+CAN_2017_C3,CAN_2017,Group stage,C,Matchday 3,3
+CAN_2017_D1,CAN_2017,Group stage,D,Matchday 1,1
+CAN_2017_D2,CAN_2017,Group stage,D,Matchday 2,2
+CAN_2017_D3,CAN_2017,Group stage,D,Matchday 3,3
+CAN_2017_QUARTER_FINALS,CAN_2017,Quarter-finals,,Quarter-finals,
+CAN_2017_SEMI_FINALS,CAN_2017,Semi-finals,,Semi-finals,
+CAN_2017_THIRD_PLACE_PLAY_OFF,CAN_2017,Third place play-off,,Third place play-off,
+CAN_2017_FINAL,CAN_2017,Final,,Final,

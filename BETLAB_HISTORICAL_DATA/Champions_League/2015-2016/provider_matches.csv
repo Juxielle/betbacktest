@@ -1,0 +1,348 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UCL_2015571,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,876750,Lincoln Red Imps,FC Santa Coloma,closing_odds
+UCL_2015574,https://tipsterarea.com/matches/date-07-07-2015,383858,FC Santa Coloma,Lincoln Red Imps,https://tipsterarea.com/match/fc-santa-coloma-lincoln-red-imps-champions-league-qualification-383858
+UCL_2015572,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,876751,Crusaders,Levadia,closing_odds
+UCL_2015575,https://tipsterarea.com/matches/date-07-07-2015,383857,FCI Levadia Tallinn,Crusaders,https://tipsterarea.com/match/fci-levadia-tallinn-crusaders-champions-league-qualification-383857
+UCL_2015573,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,876749,Pyunik Yerevan,Folgore,closing_odds
+UCL_2015576,https://tipsterarea.com/matches/date-07-07-2015,383860,SS Folgore Falciano,Pyunik,https://tipsterarea.com/match/ss-folgore-falciano-pyunik-champions-league-qualification-383860
+UCL_2016702,https://tipsterarea.com/matches/date-01-07-2015,383423,B36 Torshavn,The New Saints,https://tipsterarea.com/match/b36-torshavn-the-new-saints-champions-league-qualification-383423
+UCL_2016703,https://tipsterarea.com/matches/date-07-07-2015,383859,The New Saints,B36 Torshavn,https://tipsterarea.com/match/the-new-saints-b36-torshavn-champions-league-qualification-383859
+UCL_2015581,https://tipsterarea.com/matches/date-14-07-2015,384489,Hibernians,Maccabi Tel Aviv,https://tipsterarea.com/match/hibernians-maccabi-tel-aviv-champions-league-qualification-384489
+UCL_2015598,https://tipsterarea.com/matches/date-21-07-2015,385149,Maccabi Tel Aviv,Hibernians,https://tipsterarea.com/match/maccabi-tel-aviv-hibernians-champions-league-qualification-385149
+UCL_2015582,https://tipsterarea.com/matches/date-14-07-2015,384486,APOEL Nicosia,Vardar Skopje,https://tipsterarea.com/match/apoel-nicosia-vardar-skopje-champions-league-qualification-384486
+UCL_2015599,https://tipsterarea.com/matches/date-21-07-2015,385150,Vardar Skopje,APOEL Nicosia,https://tipsterarea.com/match/vardar-skopje-apoel-nicosia-champions-league-qualification-385150
+UCL_2015583,https://tipsterarea.com/matches/date-15-07-2015,384528,Qarabag Agdam,Rudar Pljevlja,https://tipsterarea.com/match/qarabag-agdam-rudar-pljevlja-champions-league-qualification-384528
+UCL_2015600,https://tipsterarea.com/matches/date-22-07-2015,385204,Rudar Pljevlja,Qarabag Agdam,https://tipsterarea.com/match/rudar-pljevlja-qarabag-agdam-champions-league-qualification-385204
+UCL_2015584,https://tipsterarea.com/matches/date-14-07-2015,384496,FK Sarajevo,Lech Poznan,https://tipsterarea.com/match/fk-sarajevo-lech-poznan-champions-league-qualification-384496
+UCL_2015601,https://tipsterarea.com/matches/date-22-07-2015,385203,Lech Poznan,FK Sarajevo,https://tipsterarea.com/match/lech-poznan-fk-sarajevo-champions-league-qualification-385203
+UCL_2015585,https://tipsterarea.com/matches/date-14-07-2015,384493,NK Maribor,Astana,https://tipsterarea.com/match/nk-maribor-astana-champions-league-qualification-384493
+UCL_2015602,https://tipsterarea.com/matches/date-22-07-2015,385198,Astana,NK Maribor,https://tipsterarea.com/match/astana-nk-maribor-champions-league-qualification-385198
+UCL_2015586,https://tipsterarea.com/matches/date-15-07-2015,384530,BATE Borisov,Dundalk,https://tipsterarea.com/match/bate-borisov-dundalk-champions-league-qualification-384530
+UCL_2015603,https://tipsterarea.com/matches/date-22-07-2015,385202,Dundalk,BATE Borisov,https://tipsterarea.com/match/dundalk-bate-borisov-champions-league-qualification-385202
+UCL_2015587,https://tipsterarea.com/matches/date-14-07-2015,384485,FK Ventspils,HJK Helsinki,https://tipsterarea.com/match/fk-ventspils-hjk-helsinki-champions-league-qualification-384485
+UCL_2015604,https://tipsterarea.com/matches/date-21-07-2015,385148,HJK Helsinki,FK Ventspils,https://tipsterarea.com/match/hjk-helsinki-fk-ventspils-champions-league-qualification-385148
+UCL_2015588,https://tipsterarea.com/matches/date-14-07-2015,384487,FC Midtjylland,Lincoln Red Imps,https://tipsterarea.com/match/fc-midtjylland-lincoln-red-imps-champions-league-qualification-384487
+UCL_2015605,https://tipsterarea.com/matches/date-21-07-2015,385151,Lincoln Red Imps,FC Midtjylland,https://tipsterarea.com/match/lincoln-red-imps-fc-midtjylland-champions-league-qualification-385151
+UCL_2015589,https://tipsterarea.com/matches/date-14-07-2015,384490,Molde,Pyunik,https://tipsterarea.com/match/molde-pyunik-champions-league-qualification-384490
+UCL_2015606,https://tipsterarea.com/matches/date-21-07-2015,385146,Pyunik,Molde,https://tipsterarea.com/match/pyunik-molde-champions-league-qualification-385146
+UCL_2015590,https://tipsterarea.com/matches/date-15-07-2015,384529,Malmo,Zalgiris Vilnius,https://tipsterarea.com/match/malmo-zalgiris-vilnius-champions-league-qualification-384529
+UCL_2015607,https://tipsterarea.com/matches/date-21-07-2015,385152,Zalgiris Vilnius,Malmo,https://tipsterarea.com/match/zalgiris-vilnius-malmo-champions-league-qualification-385152
+UCL_2015591,https://tipsterarea.com/matches/date-15-07-2015,384531,Celtic,Stjarnan Gardabaer,https://tipsterarea.com/match/celtic-stjarnan-gardabaer-champions-league-qualification-384531
+UCL_2015608,https://tipsterarea.com/matches/date-22-07-2015,385205,Stjarnan Gardabaer,Celtic,https://tipsterarea.com/match/stjarnan-gardabaer-celtic-champions-league-qualification-385205
+UCL_2015592,https://tipsterarea.com/matches/date-14-07-2015,384494,AS Trencin,FC FCSB,https://tipsterarea.com/match/as-trencin-fc-fcsb-champions-league-qualification-384494
+UCL_2015609,https://tipsterarea.com/matches/date-22-07-2015,385200,FC FCSB,AS Trencin,https://tipsterarea.com/match/fc-fcsb-as-trencin-champions-league-qualification-385200
+UCL_2015593,https://tipsterarea.com/matches/date-14-07-2015,384495,Partizan Belgrade,Dila Gori,https://tipsterarea.com/match/partizan-belgrade-dila-gori-champions-league-qualification-384495
+UCL_2015610,https://tipsterarea.com/matches/date-21-07-2015,385145,Dila Gori,Partizan Belgrade,https://tipsterarea.com/match/dila-gori-partizan-belgrade-champions-league-qualification-385145
+UCL_2015594,https://tipsterarea.com/matches/date-14-07-2015,384488,Ludogorets Razgrad,Milsami Orhei,https://tipsterarea.com/match/ludogorets-razgrad-milsami-orhei-champions-league-qualification-384488
+UCL_2015611,https://tipsterarea.com/matches/date-21-07-2015,385147,Milsami Orhei,Ludogorets Razgrad,https://tipsterarea.com/match/milsami-orhei-ludogorets-razgrad-champions-league-qualification-385147
+UCL_2015595,https://tipsterarea.com/matches/date-15-07-2015,384532,Dinamo Zagreb,Fola Esch,https://tipsterarea.com/match/dinamo-zagreb-fola-esch-champions-league-qualification-384532
+UCL_2015612,https://tipsterarea.com/matches/date-22-07-2015,385199,Fola Esch,Dinamo Zagreb,https://tipsterarea.com/match/fola-esch-dinamo-zagreb-champions-league-qualification-385199
+UCL_2015596,https://tipsterarea.com/matches/date-14-07-2015,384491,Skenderbeu Korce,Crusaders,https://tipsterarea.com/match/skenderbeu-korce-crusaders-champions-league-qualification-384491
+UCL_2015613,https://tipsterarea.com/matches/date-21-07-2015,385153,Crusaders,Skenderbeu Korce,https://tipsterarea.com/match/crusaders-skenderbeu-korce-champions-league-qualification-385153
+UCL_2015597,https://tipsterarea.com/matches/date-14-07-2015,384492,The New Saints,Fehervar,https://tipsterarea.com/match/the-new-saints-fehervar-champions-league-qualification-384492
+UCL_2015614,https://tipsterarea.com/matches/date-22-07-2015,385201,Fehervar,The New Saints,https://tipsterarea.com/match/fehervar-the-new-saints-champions-league-qualification-385201
+UCL_2015615,https://tipsterarea.com/matches/date-29-07-2015,386013,Lech Poznan,Basel,https://tipsterarea.com/match/lech-poznan-basel-champions-league-qualification-386013
+UCL_2015630,https://tipsterarea.com/matches/date-05-08-2015,386725,Basel,Lech Poznan,https://tipsterarea.com/match/basel-lech-poznan-champions-league-qualification-386725
+UCL_2015616,https://tipsterarea.com/matches/date-28-07-2015,385928,Milsami Orhei,Skenderbeu Korce,https://tipsterarea.com/match/milsami-orhei-skenderbeu-korce-champions-league-qualification-385928
+UCL_2015631,https://tipsterarea.com/matches/date-05-08-2015,386730,Skenderbeu Korce,Milsami Orhei,https://tipsterarea.com/match/skenderbeu-korce-milsami-orhei-champions-league-qualification-386730
+UCL_2015617,https://tipsterarea.com/matches/date-29-07-2015,386009,HJK Helsinki,Astana,https://tipsterarea.com/match/hjk-helsinki-astana-champions-league-qualification-386009
+UCL_2015632,https://tipsterarea.com/matches/date-05-08-2015,386721,Astana,HJK Helsinki,https://tipsterarea.com/match/astana-hjk-helsinki-champions-league-qualification-386721
+UCL_2015618,https://tipsterarea.com/matches/date-29-07-2015,386012,Celtic,Qarabag Agdam,https://tipsterarea.com/match/celtic-qarabag-agdam-champions-league-qualification-386012
+UCL_2015633,https://tipsterarea.com/matches/date-05-08-2015,386722,Qarabag Agdam,Celtic,https://tipsterarea.com/match/qarabag-agdam-celtic-champions-league-qualification-386722
+UCL_2015619,https://tipsterarea.com/matches/date-29-07-2015,386011,FC FCSB,Partizan Belgrade,https://tipsterarea.com/match/fc-fcsb-partizan-belgrade-champions-league-qualification-386011
+UCL_2015634,https://tipsterarea.com/matches/date-05-08-2015,386728,Partizan Belgrade,FC FCSB,https://tipsterarea.com/match/partizan-belgrade-fc-fcsb-champions-league-qualification-386728
+UCL_2015620,https://tipsterarea.com/matches/date-28-07-2015,385927,FC Midtjylland,APOEL Nicosia,https://tipsterarea.com/match/fc-midtjylland-apoel-nicosia-champions-league-qualification-385927
+UCL_2015635,https://tipsterarea.com/matches/date-04-08-2015,386700,APOEL Nicosia,FC Midtjylland,https://tipsterarea.com/match/apoel-nicosia-fc-midtjylland-champions-league-qualification-386700
+UCL_2015621,https://tipsterarea.com/matches/date-28-07-2015,385929,Maccabi Tel Aviv,Viktoria Plzen,https://tipsterarea.com/match/maccabi-tel-aviv-viktoria-plzen-champions-league-qualification-385929
+UCL_2015636,https://tipsterarea.com/matches/date-05-08-2015,386731,Viktoria Plzen,Maccabi Tel Aviv,https://tipsterarea.com/match/viktoria-plzen-maccabi-tel-aviv-champions-league-qualification-386731
+UCL_2015622,https://tipsterarea.com/matches/date-28-07-2015,385934,Dinamo Zagreb,Molde,https://tipsterarea.com/match/dinamo-zagreb-molde-champions-league-qualification-385934
+UCL_2015637,https://tipsterarea.com/matches/date-04-08-2015,386701,Molde,Dinamo Zagreb,https://tipsterarea.com/match/molde-dinamo-zagreb-champions-league-qualification-386701
+UCL_2015623,https://tipsterarea.com/matches/date-28-07-2015,385933,Fehervar,BATE Borisov,https://tipsterarea.com/match/fehervar-bate-borisov-champions-league-qualification-385933
+UCL_2015638,https://tipsterarea.com/matches/date-05-08-2015,386724,BATE Borisov,Fehervar,https://tipsterarea.com/match/bate-borisov-fehervar-champions-league-qualification-386724
+UCL_2015624,https://tipsterarea.com/matches/date-29-07-2015,386010,Red Bull Salzburg,Malmo,https://tipsterarea.com/match/red-bull-salzburg-malmo-champions-league-qualification-386010
+UCL_2015639,https://tipsterarea.com/matches/date-05-08-2015,386727,Malmo,Red Bull Salzburg,https://tipsterarea.com/match/malmo-red-bull-salzburg-champions-league-qualification-386727
+UCL_2015625,https://tipsterarea.com/matches/date-28-07-2015,385931,Panathinaikos,Club Brugge,https://tipsterarea.com/match/panathinaikos-club-brugge-champions-league-qualification-385931
+UCL_2015640,https://tipsterarea.com/matches/date-05-08-2015,386726,Club Brugge,Panathinaikos,https://tipsterarea.com/match/club-brugge-panathinaikos-champions-league-qualification-386726
+UCL_2015626,https://tipsterarea.com/matches/date-28-07-2015,385932,Young Boys,Monaco,https://tipsterarea.com/match/young-boys-monaco-champions-league-qualification-385932
+UCL_2015641,https://tipsterarea.com/matches/date-04-08-2015,386703,Monaco,Young Boys,https://tipsterarea.com/match/monaco-young-boys-champions-league-qualification-386703
+UCL_2015627,https://tipsterarea.com/matches/date-28-07-2015,385926,CSKA Moskva,Sparta Prague,https://tipsterarea.com/match/cska-moskva-sparta-prague-champions-league-qualification-385926
+UCL_2015642,https://tipsterarea.com/matches/date-05-08-2015,386723,Sparta Prague,CSKA Moskva,https://tipsterarea.com/match/sparta-prague-cska-moskva-champions-league-qualification-386723
+UCL_2015628,https://tipsterarea.com/matches/date-29-07-2015,386014,Rapid Wien,Ajax Amsterdam,https://tipsterarea.com/match/rapid-wien-ajax-amsterdam-champions-league-qualification-386014
+UCL_2015643,https://tipsterarea.com/matches/date-04-08-2015,386702,Ajax Amsterdam,Rapid Wien,https://tipsterarea.com/match/ajax-amsterdam-rapid-wien-champions-league-qualification-386702
+UCL_2015629,https://tipsterarea.com/matches/date-28-07-2015,385930,Fenerbahce,Shakhtar Donetsk,https://tipsterarea.com/match/fenerbahce-shakhtar-donetsk-champions-league-qualification-385930
+UCL_2015644,https://tipsterarea.com/matches/date-05-08-2015,386729,Shakhtar Donetsk,Fenerbahce,https://tipsterarea.com/match/shakhtar-donetsk-fenerbahce-champions-league-qualification-386729
+UCL_2015645,https://tipsterarea.com/matches/date-18-08-2015,388921,Astana,APOEL Nicosia,https://tipsterarea.com/match/astana-apoel-nicosia-champions-league-qualification-388921
+UCL_2015660,https://tipsterarea.com/matches/date-26-08-2015,390264,APOEL Nicosia,Astana,https://tipsterarea.com/match/apoel-nicosia-astana-champions-league-qualification-390264
+UCL_2015646,https://tipsterarea.com/matches/date-19-08-2015,388996,Skenderbeu Korce,Dinamo Zagreb,https://tipsterarea.com/match/skenderbeu-korce-dinamo-zagreb-champions-league-qualification-388996
+UCL_2015661,https://tipsterarea.com/matches/date-25-08-2015,390197,Dinamo Zagreb,Skenderbeu Korce,https://tipsterarea.com/match/dinamo-zagreb-skenderbeu-korce-champions-league-qualification-390197
+UCL_2015647,https://tipsterarea.com/matches/date-19-08-2015,388994,Celtic,Malmo,https://tipsterarea.com/match/celtic-malmo-champions-league-qualification-388994
+UCL_2015662,https://tipsterarea.com/matches/date-25-08-2015,390199,Malmo,Celtic,https://tipsterarea.com/match/malmo-celtic-champions-league-qualification-390199
+UCL_2015648,https://tipsterarea.com/matches/date-19-08-2015,388993,Basel,Maccabi Tel Aviv,https://tipsterarea.com/match/basel-maccabi-tel-aviv-champions-league-qualification-388993
+UCL_2015663,https://tipsterarea.com/matches/date-25-08-2015,390198,Maccabi Tel Aviv,Basel,https://tipsterarea.com/match/maccabi-tel-aviv-basel-champions-league-qualification-390198
+UCL_2015649,https://tipsterarea.com/matches/date-18-08-2015,388922,BATE Borisov,Partizan Belgrade,https://tipsterarea.com/match/bate-borisov-partizan-belgrade-champions-league-qualification-388922
+UCL_2015664,https://tipsterarea.com/matches/date-26-08-2015,390268,Partizan Belgrade,BATE Borisov,https://tipsterarea.com/match/partizan-belgrade-bate-borisov-champions-league-qualification-390268
+UCL_2015650,https://tipsterarea.com/matches/date-18-08-2015,388923,Lazio,Bayer Leverkusen,https://tipsterarea.com/match/lazio-bayer-leverkusen-champions-league-qualification-388923
+UCL_2015655,https://tipsterarea.com/matches/date-26-08-2015,390265,Bayer Leverkusen,Lazio,https://tipsterarea.com/match/bayer-leverkusen-lazio-champions-league-qualification-390265
+UCL_2015651,https://tipsterarea.com/matches/date-18-08-2015,388924,Manchester United,Club Brugge,https://tipsterarea.com/match/manchester-united-club-brugge-champions-league-qualification-388924
+UCL_2015656,https://tipsterarea.com/matches/date-26-08-2015,390267,Club Brugge,Manchester United,https://tipsterarea.com/match/club-brugge-manchester-united-champions-league-qualification-390267
+UCL_2015652,https://tipsterarea.com/matches/date-18-08-2015,388925,Sporting CP,CSKA Moskva,https://tipsterarea.com/match/sporting-cp-cska-moskva-champions-league-qualification-388925
+UCL_2015657,https://tipsterarea.com/matches/date-26-08-2015,390266,CSKA Moskva,Sporting CP,https://tipsterarea.com/match/cska-moskva-sporting-cp-champions-league-qualification-390266
+UCL_2015653,https://tipsterarea.com/matches/date-19-08-2015,388995,Rapid Wien,Shakhtar Donetsk,https://tipsterarea.com/match/rapid-wien-shakhtar-donetsk-champions-league-qualification-388995
+UCL_2015658,https://tipsterarea.com/matches/date-25-08-2015,390201,Shakhtar Donetsk,Rapid Wien,https://tipsterarea.com/match/shakhtar-donetsk-rapid-wien-champions-league-qualification-390201
+UCL_2015654,https://tipsterarea.com/matches/date-19-08-2015,388997,Valencia,Monaco,https://tipsterarea.com/match/valencia-monaco-champions-league-qualification-388997
+UCL_2015659,https://tipsterarea.com/matches/date-25-08-2015,390200,Monaco,Valencia,https://tipsterarea.com/match/monaco-valencia-champions-league-qualification-390200
+UCL_2015665,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18315,Paris S-G,Malmö se,https://fbref.com/en/matches/9e0a9f32/Paris-Saint-Germain-Malmo-September-15-2015-Champions-League
+UCL_2015665,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,936382,Paris SG,Malmo FF,odds_series
+UCL_2015666,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18317,Real Madrid,Shakhtar ua,https://fbref.com/en/matches/f814492d/Real-Madrid-Shakhtar-Donetsk-September-15-2015-Champions-League
+UCL_2015666,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,936384,Real Madrid,Shakhtar,odds_series
+UCL_2015689,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18343,Shakhtar ua,Paris S-G,https://fbref.com/en/matches/8c1f0062/Shakhtar-Donetsk-Paris-Saint-Germain-September-30-2015-Champions-League
+UCL_2015689,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1046941,Shakhtar,Paris SG,odds_series
+UCL_2015690,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18341,Malmö se,Real Madrid,https://fbref.com/en/matches/58ef1135/Malmo-Real-Madrid-September-30-2015-Champions-League
+UCL_2015690,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1046939,Malmo FF,Real Madrid,odds_series
+UCL_2015705,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18356,Malmö se,Shakhtar ua,https://fbref.com/en/matches/4eb75d4c/Malmo-Shakhtar-Donetsk-October-21-2015-Champions-League
+UCL_2015705,https://tipsterarea.com/matches/date-21-10-2015,398915,Malmo,Shakhtar Donetsk,https://tipsterarea.com/match/malmo-shakhtar-donetsk-champions-league-group-stage-398915
+UCL_2015706,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18357,Paris S-G,Real Madrid,https://fbref.com/en/matches/18a6793f/Paris-Saint-Germain-Real-Madrid-October-21-2015-Champions-League
+UCL_2015706,https://tipsterarea.com/matches/date-21-10-2015,398916,Paris Saint Germain,Real Madrid,https://tipsterarea.com/match/paris-saint-germain-real-madrid-champions-league-group-stage-398916
+UCL_2015713,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18368,Shakhtar ua,Malmö se,https://fbref.com/en/matches/147f7053/Shakhtar-Donetsk-Malmo-November-3-2015-Champions-League
+UCL_2015713,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1212864,Shakhtar,Malmo FF,odds_series
+UCL_2015714,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18365,Real Madrid,Paris S-G,https://fbref.com/en/matches/4f7ff82a/Real-Madrid-Paris-Saint-Germain-November-3-2015-Champions-League
+UCL_2015714,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1212862,Real Madrid,Paris SG,odds_series
+UCL_2015737,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18390,Malmö se,Paris S-G,https://fbref.com/en/matches/e9e79c57/Malmo-Paris-Saint-Germain-November-25-2015-Champions-League
+UCL_2015737,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1360152,Malmo FF,Paris SG,odds_series
+UCL_2015738,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18392,Shakhtar ua,Real Madrid,https://fbref.com/en/matches/d36cf897/Shakhtar-Donetsk-Real-Madrid-November-25-2015-Champions-League
+UCL_2015738,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1360154,Shakhtar,Real Madrid,odds_series
+UCL_2015745,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18395,Paris S-G,Shakhtar ua,https://fbref.com/en/matches/8528c097/Paris-Saint-Germain-Shakhtar-Donetsk-December-8-2015-Champions-League
+UCL_2015745,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1438217,Paris SG,Shakhtar,odds_series
+UCL_2015746,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18397,Real Madrid,Malmö se,https://fbref.com/en/matches/1b2aa32a/Real-Madrid-Malmo-December-8-2015-Champions-League
+UCL_2015746,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1438219,Real Madrid,Malmo FF,odds_series
+UCL_2015667,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18319,Wolfsburg,CSKA Moscow ru,https://fbref.com/en/matches/76683ead/Wolfsburg-CSKA-Moscow-September-15-2015-Champions-League
+UCL_2015667,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,936386,Wolfsburg,CSKA Moscow,odds_series
+UCL_2015668,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18316,PSV Eindhoven nl,Manchester Utd,https://fbref.com/en/matches/7e52bca4/PSV-Eindhoven-Manchester-United-September-15-2015-Champions-League
+UCL_2015668,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,936383,PSV,Manchester United,odds_series
+UCL_2015691,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18337,Manchester Utd,Wolfsburg,https://fbref.com/en/matches/198441cd/Manchester-United-Wolfsburg-September-30-2015-Champions-League
+UCL_2015691,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1046940,Manchester United,Wolfsburg,odds_series
+UCL_2015692,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18342,CSKA Moscow ru,PSV Eindhoven nl,https://fbref.com/en/matches/7aef8b86/CSKA-Moscow-PSV-Eindhoven-September-30-2015-Champions-League
+UCL_2015692,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1046937,CSKA Moscow,PSV,odds_series
+UCL_2015707,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18359,CSKA Moscow ru,Manchester Utd,https://fbref.com/en/matches/9b89a7e4/CSKA-Moscow-Manchester-United-October-21-2015-Champions-League
+UCL_2015707,https://tipsterarea.com/matches/date-21-10-2015,398917,CSKA Moskva,Manchester United,https://tipsterarea.com/match/cska-moskva-manchester-united-champions-league-group-stage-398917
+UCL_2015708,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18358,Wolfsburg,PSV Eindhoven nl,https://fbref.com/en/matches/667ab7dc/Wolfsburg-PSV-Eindhoven-October-21-2015-Champions-League
+UCL_2015708,https://tipsterarea.com/matches/date-21-10-2015,398918,Wolfsburg,PSV Eindhoven,https://tipsterarea.com/match/wolfsburg-psv-eindhoven-champions-league-group-stage-398918
+UCL_2015715,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18362,Manchester Utd,CSKA Moscow ru,https://fbref.com/en/matches/fd5f4c85/Manchester-United-CSKA-Moscow-November-3-2015-Champions-League
+UCL_2015715,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1212860,Manchester United,CSKA Moscow,odds_series
+UCL_2015716,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18364,PSV Eindhoven nl,Wolfsburg,https://fbref.com/en/matches/67117430/PSV-Eindhoven-Wolfsburg-November-3-2015-Champions-League
+UCL_2015716,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1212861,PSV,Wolfsburg,odds_series
+UCL_2015739,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18386,CSKA Moscow ru,Wolfsburg,https://fbref.com/en/matches/d14d414c/CSKA-Moscow-Wolfsburg-November-25-2015-Champions-League
+UCL_2015739,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1360128,CSKA Moscow,Wolfsburg,odds_series
+UCL_2015740,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18385,Manchester Utd,PSV Eindhoven nl,https://fbref.com/en/matches/1fcfd5df/Manchester-United-PSV-Eindhoven-November-25-2015-Champions-League
+UCL_2015740,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1360153,Manchester United,PSV,odds_series
+UCL_2015747,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18399,Wolfsburg,Manchester Utd,https://fbref.com/en/matches/684fe059/Wolfsburg-Manchester-United-December-8-2015-Champions-League
+UCL_2015747,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1438221,Wolfsburg,Manchester United,odds_series
+UCL_2015748,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18396,PSV Eindhoven nl,CSKA Moscow ru,https://fbref.com/en/matches/37bfff55/PSV-Eindhoven-CSKA-Moscow-December-8-2015-Champions-League
+UCL_2015748,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1438218,PSV,CSKA Moscow,odds_series
+UCL_2015669,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18320,Galatasaray tr,Atlético Madrid,https://fbref.com/en/matches/b2e9f83d/Galatasaray-Atletico-Madrid-September-15-2015-Champions-League
+UCL_2015669,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,936380,Galatasaray,Atl. Madrid,odds_series
+UCL_2015670,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18313,Benfica pt,FC Astana kz,https://fbref.com/en/matches/f6ede825/Benfica-FC-Astana-September-15-2015-Champions-League
+UCL_2015670,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,936379,Benfica,FC Astana,odds_series
+UCL_2015693,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18344,FC Astana kz,Galatasaray tr,https://fbref.com/en/matches/0e08e511/FC-Astana-Galatasaray-September-30-2015-Champions-League
+UCL_2015693,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1046901,FC Astana,Galatasaray,odds_series
+UCL_2015694,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18338,Atlético Madrid,Benfica pt,https://fbref.com/en/matches/3e096c25/Atletico-Madrid-Benfica-September-30-2015-Champions-League
+UCL_2015694,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1046935,Atl. Madrid,Benfica,odds_series
+UCL_2015709,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18354,Atlético Madrid,FC Astana kz,https://fbref.com/en/matches/158c4979/Atletico-Madrid-FC-Astana-October-21-2015-Champions-League
+UCL_2015709,https://tipsterarea.com/matches/date-21-10-2015,398919,Atletico Madrid,Astana,https://tipsterarea.com/match/atletico-madrid-astana-champions-league-group-stage-398919
+UCL_2015710,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18360,Galatasaray tr,Benfica pt,https://fbref.com/en/matches/132f7871/Galatasaray-Benfica-October-21-2015-Champions-League
+UCL_2015710,https://tipsterarea.com/matches/date-21-10-2015,398920,Galatasaray,Benfica,https://tipsterarea.com/match/galatasaray-benfica-champions-league-group-stage-398920
+UCL_2015717,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18367,FC Astana kz,Atlético Madrid,https://fbref.com/en/matches/b4c08124/FC-Astana-Atletico-Madrid-November-3-2015-Champions-League
+UCL_2015717,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1212792,FC Astana,Atl. Madrid,odds_series
+UCL_2015718,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18361,Benfica pt,Galatasaray tr,https://fbref.com/en/matches/2a3572e4/Benfica-Galatasaray-November-3-2015-Champions-League
+UCL_2015718,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1212858,Benfica,Galatasaray,odds_series
+UCL_2015742,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18391,FC Astana kz,Benfica pt,https://fbref.com/en/matches/5dc795da/FC-Astana-Benfica-November-25-2015-Champions-League
+UCL_2015742,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1360106,FC Astana,Benfica,odds_series
+UCL_2015741,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18387,Atlético Madrid,Galatasaray tr,https://fbref.com/en/matches/f625cd6b/Atletico-Madrid-Galatasaray-November-25-2015-Champions-League
+UCL_2015741,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1360149,Atl. Madrid,Galatasaray,odds_series
+UCL_2015749,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18400,Galatasaray tr,FC Astana kz,https://fbref.com/en/matches/502c9016/Galatasaray-FC-Astana-December-8-2015-Champions-League
+UCL_2015749,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1438215,Galatasaray,FC Astana,odds_series
+UCL_2015750,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18393,Benfica pt,Atlético Madrid,https://fbref.com/en/matches/9078fa6d/Benfica-Atletico-Madrid-December-8-2015-Champions-League
+UCL_2015750,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1438214,Benfica,Atl. Madrid,odds_series
+UCL_2015671,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18314,Manchester City,Juventus,https://fbref.com/en/matches/7386abf5/Manchester-City-Juventus-September-15-2015-Champions-League
+UCL_2015671,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,936381,Manchester City,Juventus,odds_series
+UCL_2015672,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18318,Sevilla,M'Gladbach,https://fbref.com/en/matches/281d164e/Sevilla-Monchengladbach-September-15-2015-Champions-League
+UCL_2015672,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,936385,Sevilla,B. Monchengladbach,odds_series
+UCL_2015695,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18340,M'Gladbach,Manchester City,https://fbref.com/en/matches/288d255c/Monchengladbach-Manchester-City-September-30-2015-Champions-League
+UCL_2015695,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1046936,B. Monchengladbach,Manchester City,odds_series
+UCL_2015696,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18339,Juventus,Sevilla,https://fbref.com/en/matches/7e5b046e/Juventus-Sevilla-September-30-2015-Champions-League
+UCL_2015696,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1046938,Juventus,Sevilla,odds_series
+UCL_2015711,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18355,Juventus,M'Gladbach,https://fbref.com/en/matches/4aa07a8b/Juventus-Monchengladbach-October-21-2015-Champions-League
+UCL_2015711,https://tipsterarea.com/matches/date-21-10-2015,398921,Juventus,Borussia M'gladbach,https://tipsterarea.com/match/juventus-borussia-m-gladbach-champions-league-group-stage-398921
+UCL_2015712,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18353,Manchester City,Sevilla,https://fbref.com/en/matches/751ed4a7/Manchester-City-Sevilla-October-21-2015-Champions-League
+UCL_2015712,https://tipsterarea.com/matches/date-21-10-2015,398922,Manchester City,Sevilla,https://tipsterarea.com/match/manchester-city-sevilla-champions-league-group-stage-398922
+UCL_2015719,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18363,M'Gladbach,Juventus,https://fbref.com/en/matches/52fdfd1c/Monchengladbach-Juventus-November-3-2015-Champions-League
+UCL_2015719,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1212859,B. Monchengladbach,Juventus,odds_series
+UCL_2015720,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18366,Sevilla,Manchester City,https://fbref.com/en/matches/0bd07ee0/Sevilla-Manchester-City-November-3-2015-Champions-League
+UCL_2015720,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1212863,Sevilla,Manchester City,odds_series
+UCL_2015743,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18388,Juventus,Manchester City,https://fbref.com/en/matches/d79c7b8d/Juventus-Manchester-City-November-25-2015-Champions-League
+UCL_2015743,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1360151,Juventus,Manchester City,odds_series
+UCL_2015744,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18389,M'Gladbach,Sevilla,https://fbref.com/en/matches/e904fbe2/Monchengladbach-Sevilla-November-25-2015-Champions-League
+UCL_2015744,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1360150,B. Monchengladbach,Sevilla,odds_series
+UCL_2015751,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18394,Manchester City,M'Gladbach,https://fbref.com/en/matches/3a754e22/Manchester-City-Monchengladbach-December-8-2015-Champions-League
+UCL_2015751,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1438216,Manchester City,B. Monchengladbach,odds_series
+UCL_2015752,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18398,Sevilla,Juventus,https://fbref.com/en/matches/d8f8bd95/Sevilla-Juventus-December-8-2015-Champions-League
+UCL_2015752,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1438220,Sevilla,Juventus,odds_series
+UCL_2015673,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18324,Leverkusen,BATE Borisov by,https://fbref.com/en/matches/a3308f50/Bayer-Leverkusen-BATE-Borisov-September-16-2015-Champions-League
+UCL_2015673,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,939777,Bayer Leverkusen,BATE,odds_series
+UCL_2015674,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18325,Roma,Barcelona,https://fbref.com/en/matches/b5c3ab35/Roma-Barcelona-September-16-2015-Champions-League
+UCL_2015674,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,939776,AS Roma,Barcelona,odds_series
+UCL_2015681,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18331,Barcelona,Leverkusen,https://fbref.com/en/matches/2caa45b8/Barcelona-Bayer-Leverkusen-September-29-2015-Champions-League
+UCL_2015681,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1038176,Barcelona,Bayer Leverkusen,odds_series
+UCL_2015682,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18334,BATE Borisov by,Roma,https://fbref.com/en/matches/58c2d1d7/BATE-Borisov-Roma-September-29-2015-Champions-League
+UCL_2015682,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1038177,BATE,AS Roma,odds_series
+UCL_2015697,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18350,BATE Borisov by,Barcelona,https://fbref.com/en/matches/3c4e1bc7/BATE-Borisov-Barcelona-October-20-2015-Champions-League
+UCL_2015697,https://tipsterarea.com/matches/date-20-10-2015,398840,BATE Borisov,Barcelona,https://tipsterarea.com/match/bate-borisov-barcelona-champions-league-group-stage-398840
+UCL_2015698,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18348,Leverkusen,Roma,https://fbref.com/en/matches/44fceec3/Bayer-Leverkusen-Roma-October-20-2015-Champions-League
+UCL_2015698,https://tipsterarea.com/matches/date-20-10-2015,398841,Bayer Leverkusen,Roma,https://tipsterarea.com/match/bayer-leverkusen-roma-champions-league-group-stage-398841
+UCL_2015721,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18370,Barcelona,BATE Borisov by,https://fbref.com/en/matches/077c7684/Barcelona-BATE-Borisov-November-4-2015-Champions-League
+UCL_2015721,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1216379,Barcelona,BATE,odds_series
+UCL_2015722,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18374,Roma,Leverkusen,https://fbref.com/en/matches/5d606a9c/Roma-Bayer-Leverkusen-November-4-2015-Champions-League
+UCL_2015722,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1216378,AS Roma,Bayer Leverkusen,odds_series
+UCL_2015729,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18379,BATE Borisov by,Leverkusen,https://fbref.com/en/matches/be25d8cc/BATE-Borisov-Bayer-Leverkusen-November-24-2015-Champions-League
+UCL_2015729,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1353858,BATE,Bayer Leverkusen,odds_series
+UCL_2015730,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18381,Barcelona,Roma,https://fbref.com/en/matches/0487b8d7/Barcelona-Roma-November-24-2015-Champions-League
+UCL_2015730,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1353923,Barcelona,AS Roma,odds_series
+UCL_2015753,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18404,Leverkusen,Barcelona,https://fbref.com/en/matches/d2c241e8/Bayer-Leverkusen-Barcelona-December-9-2015-Champions-League
+UCL_2015753,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1444798,Bayer Leverkusen,Barcelona,odds_series
+UCL_2015754,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18405,Roma,BATE Borisov by,https://fbref.com/en/matches/2dcef202/Roma-BATE-Borisov-December-9-2015-Champions-League
+UCL_2015754,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1444797,AS Roma,BATE,odds_series
+UCL_2015675,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18322,Dinamo Zagreb hr,Arsenal,https://fbref.com/en/matches/d85195d8/Dinamo-Zagreb-Arsenal-September-16-2015-Champions-League
+UCL_2015675,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,939780,D. Zagreb,Arsenal,odds_series
+UCL_2015676,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18328,Olympiacos gr,Bayern Munich,https://fbref.com/en/matches/fbfa21aa/Olympiacos-Bayern-Munich-September-16-2015-Champions-League
+UCL_2015676,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,939782,Olympiakos Piraeus,Bayern Munich,odds_series
+UCL_2015683,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18332,Bayern Munich,Dinamo Zagreb hr,https://fbref.com/en/matches/348b3a8c/Bayern-Munich-Dinamo-Zagreb-September-29-2015-Champions-League
+UCL_2015683,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1038178,Bayern Munich,D. Zagreb,odds_series
+UCL_2015684,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18329,Arsenal,Olympiacos gr,https://fbref.com/en/matches/aa34bf9e/Arsenal-Olympiacos-September-29-2015-Champions-League
+UCL_2015684,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1038175,Arsenal,Olympiakos Piraeus,odds_series
+UCL_2015699,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18345,Arsenal,Bayern Munich,https://fbref.com/en/matches/27e514a0/Arsenal-Bayern-Munich-October-20-2015-Champions-League
+UCL_2015699,https://tipsterarea.com/matches/date-20-10-2015,398842,Arsenal,Bayern Munchen,https://tipsterarea.com/match/arsenal-bayern-munchen-champions-league-group-stage-398842
+UCL_2015700,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18347,Dinamo Zagreb hr,Olympiacos gr,https://fbref.com/en/matches/df13b2e2/Dinamo-Zagreb-Olympiacos-October-20-2015-Champions-League
+UCL_2015700,https://tipsterarea.com/matches/date-20-10-2015,398843,Dinamo Zagreb,Olympiacos Piraeus,https://tipsterarea.com/match/dinamo-zagreb-olympiacos-piraeus-champions-league-group-stage-398843
+UCL_2015723,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18371,Bayern Munich,Arsenal,https://fbref.com/en/matches/dc66c889/Bayern-Munich-Arsenal-November-4-2015-Champions-League
+UCL_2015723,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1216380,Bayern Munich,Arsenal,odds_series
+UCL_2015724,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18376,Olympiacos gr,Dinamo Zagreb hr,https://fbref.com/en/matches/db9b38f6/Olympiacos-Dinamo-Zagreb-November-4-2015-Champions-League
+UCL_2015724,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1216385,Olympiakos Piraeus,D. Zagreb,odds_series
+UCL_2015731,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18377,Arsenal,Dinamo Zagreb hr,https://fbref.com/en/matches/4599439d/Arsenal-Dinamo-Zagreb-November-24-2015-Champions-League
+UCL_2015731,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1353922,Arsenal,D. Zagreb,odds_series
+UCL_2015732,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18382,Bayern Munich,Olympiacos gr,https://fbref.com/en/matches/e218fb3f/Bayern-Munich-Olympiacos-November-24-2015-Champions-League
+UCL_2015732,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1353924,Bayern Munich,Olympiakos Piraeus,odds_series
+UCL_2015755,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18402,Dinamo Zagreb hr,Bayern Munich,https://fbref.com/en/matches/14153b64/Dinamo-Zagreb-Bayern-Munich-December-9-2015-Champions-League
+UCL_2015755,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1444801,D. Zagreb,Bayern Munich,odds_series
+UCL_2015756,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18408,Olympiacos gr,Arsenal,https://fbref.com/en/matches/e78a48ce/Olympiacos-Arsenal-December-9-2015-Champions-League
+UCL_2015756,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1444803,Olympiakos Piraeus,Arsenal,odds_series
+UCL_2015677,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18327,Dynamo Kyiv ua,Porto pt,https://fbref.com/en/matches/4bf71aa9/Dynamo-Kyiv-Porto-September-16-2015-Champions-League
+UCL_2015677,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,939779,Dyn. Kiev,FC Porto,odds_series
+UCL_2015678,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18321,Chelsea,Maccabi Tel Aviv il,https://fbref.com/en/matches/24c7c964/Chelsea-Maccabi-Tel-Aviv-September-16-2015-Champions-League
+UCL_2015678,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,939778,Chelsea,Maccabi Tel Aviv,odds_series
+UCL_2015685,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18335,Maccabi Tel Aviv il,Dynamo Kyiv ua,https://fbref.com/en/matches/045bbfb2/Maccabi-Tel-Aviv-Dynamo-Kyiv-September-29-2015-Champions-League
+UCL_2015685,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1038181,Maccabi Tel Aviv,Dyn. Kiev,odds_series
+UCL_2015686,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18330,Porto pt,Chelsea,https://fbref.com/en/matches/0538b5a5/Porto-Chelsea-September-29-2015-Champions-League
+UCL_2015686,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1038179,FC Porto,Chelsea,odds_series
+UCL_2015701,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18346,Porto pt,Maccabi Tel Aviv il,https://fbref.com/en/matches/2abc3f6c/Porto-Maccabi-Tel-Aviv-October-20-2015-Champions-League
+UCL_2015701,https://tipsterarea.com/matches/date-20-10-2015,398845,Porto,Maccabi Tel Aviv,https://tipsterarea.com/match/porto-maccabi-tel-aviv-champions-league-group-stage-398845
+UCL_2015702,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18351,Dynamo Kyiv ua,Chelsea,https://fbref.com/en/matches/95edb875/Dynamo-Kyiv-Chelsea-October-20-2015-Champions-League
+UCL_2015702,https://tipsterarea.com/matches/date-20-10-2015,398844,Dinamo Kiev,Chelsea,https://tipsterarea.com/match/dinamo-kiev-chelsea-champions-league-group-stage-398844
+UCL_2015725,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18375,Maccabi Tel Aviv il,Porto pt,https://fbref.com/en/matches/0af91e32/Maccabi-Tel-Aviv-Porto-November-4-2015-Champions-League
+UCL_2015725,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1216384,Maccabi Tel Aviv,FC Porto,odds_series
+UCL_2015726,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18369,Chelsea,Dynamo Kyiv ua,https://fbref.com/en/matches/0e68e9c3/Chelsea-Dynamo-Kyiv-November-4-2015-Champions-League
+UCL_2015726,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1216381,Chelsea,Dyn. Kiev,odds_series
+UCL_2015733,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18378,Porto pt,Dynamo Kyiv ua,https://fbref.com/en/matches/81f9b43c/Porto-Dynamo-Kyiv-November-24-2015-Champions-League
+UCL_2015733,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1353925,FC Porto,Dyn. Kiev,odds_series
+UCL_2015734,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18384,Maccabi Tel Aviv il,Chelsea,https://fbref.com/en/matches/ab435a1d/Maccabi-Tel-Aviv-Chelsea-November-24-2015-Champions-League
+UCL_2015734,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1353927,Maccabi Tel Aviv,Chelsea,odds_series
+UCL_2015757,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18407,Dynamo Kyiv ua,Maccabi Tel Aviv il,https://fbref.com/en/matches/b7f1f54c/Dynamo-Kyiv-Maccabi-Tel-Aviv-December-9-2015-Champions-League
+UCL_2015757,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1444800,Dyn. Kiev,Maccabi Tel Aviv,odds_series
+UCL_2015758,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18401,Chelsea,Porto pt,https://fbref.com/en/matches/a5596e60/Chelsea-Porto-December-9-2015-Champions-League
+UCL_2015758,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1444799,Chelsea,FC Porto,odds_series
+UCL_2015679,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18326,Valencia,Zenit ru,https://fbref.com/en/matches/dbb72295/Valencia-Zenit-September-16-2015-Champions-League
+UCL_2015679,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,939783,Valencia,Zenit Petersburg,odds_series
+UCL_2015680,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18323,Gent be,Lyon,https://fbref.com/en/matches/6421efae/Gent-Lyon-September-16-2015-Champions-League
+UCL_2015680,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,939781,Gent,Lyon,odds_series
+UCL_2015687,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18333,Lyon,Valencia,https://fbref.com/en/matches/476d99a4/Lyon-Valencia-September-29-2015-Champions-League
+UCL_2015687,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1038180,Lyon,Valencia,odds_series
+UCL_2015688,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18336,Zenit ru,Gent be,https://fbref.com/en/matches/2e5e83cb/Zenit-Gent-September-29-2015-Champions-League
+UCL_2015688,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1038182,Zenit Petersburg,Gent,odds_series
+UCL_2015703,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18352,Zenit ru,Lyon,https://fbref.com/en/matches/d6904c89/Zenit-Lyon-October-20-2015-Champions-League
+UCL_2015703,https://tipsterarea.com/matches/date-20-10-2015,398847,Zenit Sankt Peterburg,Lyonnais,https://tipsterarea.com/match/zenit-sankt-peterburg-lyonnais-champions-league-group-stage-398847
+UCL_2015704,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18349,Valencia,Gent be,https://fbref.com/en/matches/ef150513/Valencia-Gent-October-20-2015-Champions-League
+UCL_2015704,https://tipsterarea.com/matches/date-20-10-2015,398846,Valencia,KAA Gent,https://tipsterarea.com/match/valencia-kaa-gent-champions-league-group-stage-398846
+UCL_2015727,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18373,Lyon,Zenit ru,https://fbref.com/en/matches/7389b13c/Lyon-Zenit-November-4-2015-Champions-League
+UCL_2015727,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1216383,Lyon,Zenit Petersburg,odds_series
+UCL_2015728,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18372,Gent be,Valencia,https://fbref.com/en/matches/b707ff6a/Gent-Valencia-November-4-2015-Champions-League
+UCL_2015728,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1216382,Gent,Valencia,odds_series
+UCL_2015735,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18380,Zenit ru,Valencia,https://fbref.com/en/matches/ea96a48e/Zenit-Valencia-November-24-2015-Champions-League
+UCL_2015735,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1353859,Zenit Petersburg,Valencia,odds_series
+UCL_2015736,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18383,Lyon,Gent be,https://fbref.com/en/matches/8df5f7ac/Lyon-Gent-November-24-2015-Champions-League
+UCL_2015736,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1353926,Lyon,Gent,odds_series
+UCL_2015759,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18406,Valencia,Lyon,https://fbref.com/en/matches/e04e2843/Valencia-Lyon-December-9-2015-Champions-League
+UCL_2015759,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1444804,Valencia,Lyon,odds_series
+UCL_2015760,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18403,Gent be,Zenit ru,https://fbref.com/en/matches/fcaff866/Gent-Zenit-December-9-2015-Champions-League
+UCL_2015760,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1444802,Gent,Zenit Petersburg,odds_series
+UCL_2015761,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18425,Gent be,Wolfsburg,https://fbref.com/en/matches/849e644c/Gent-Wolfsburg-February-17-2016-Champions-League
+UCL_2015761,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,2071433,Gent,Wolfsburg,odds_series
+UCL_2015771,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18422,Wolfsburg,Gent be,https://fbref.com/en/matches/ca148907/Wolfsburg-Gent-March-8-2016-Champions-League
+UCL_2015771,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,3170830,Wolfsburg,Gent,odds_series
+UCL_2015762,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18426,Roma,Real Madrid,https://fbref.com/en/matches/12b3ec91/Roma-Real-Madrid-February-17-2016-Champions-League
+UCL_2015762,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,2071432,AS Roma,Real Madrid,odds_series
+UCL_2015772,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18421,Real Madrid,Roma,https://fbref.com/en/matches/389ffaea/Real-Madrid-Roma-March-8-2016-Champions-League
+UCL_2015772,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,3170829,Real Madrid,AS Roma,odds_series
+UCL_2015765,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18418,Paris S-G,Chelsea,https://fbref.com/en/matches/778abb62/Paris-Saint-Germain-Chelsea-February-16-2016-Champions-League
+UCL_2015765,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1893885,Paris SG,Chelsea,odds_series
+UCL_2015775,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18429,Chelsea,Paris S-G,https://fbref.com/en/matches/d877be95/Chelsea-Paris-Saint-Germain-March-9-2016-Champions-League
+UCL_2015775,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,3316008,Chelsea,Paris SG,odds_series
+UCL_2015766,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18419,Arsenal,Barcelona,https://fbref.com/en/matches/b045230d/Arsenal-Barcelona-February-23-2016-Champions-League
+UCL_2015766,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,2115345,Arsenal,Barcelona,odds_series
+UCL_2015776,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18431,Barcelona,Arsenal,https://fbref.com/en/matches/7f1594ed/Barcelona-Arsenal-March-16-2016-Champions-League
+UCL_2015776,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,4371025,Barcelona,Arsenal,odds_series
+UCL_2015776,https://tipsterarea.com/matches/date-16-03-2016,416233,Barcelona,Arsenal,https://tipsterarea.com/match/barcelona-arsenal-champions-league-final-stage-416233
+UCL_2015767,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18420,Juventus,Bayern Munich,https://fbref.com/en/matches/66f62a80/Juventus-Bayern-Munich-February-23-2016-Champions-League
+UCL_2015767,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,2115346,Juventus,Bayern Munich,odds_series
+UCL_2015773,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18432,Bayern Munich,Juventus,https://fbref.com/en/matches/b2d86c82/Bayern-Munich-Juventus-March-16-2016-Champions-League
+UCL_2015773,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,4371026,Bayern Munich,Juventus,odds_series
+UCL_2015773,https://tipsterarea.com/matches/date-16-03-2016,416234,Bayern Munchen,Juventus,https://tipsterarea.com/match/bayern-munchen-juventus-champions-league-final-stage-416234
+UCL_2015768,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18427,PSV Eindhoven nl,Atlético Madrid,https://fbref.com/en/matches/21a25bd6/PSV-Eindhoven-Atletico-Madrid-February-24-2016-Champions-League
+UCL_2015768,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,2120519,PSV,Atl. Madrid,odds_series
+UCL_2015774,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18424,Atlético Madrid,PSV Eindhoven nl,https://fbref.com/en/matches/3fca8691/Atletico-Madrid-PSV-Eindhoven-March-15-2016-Champions-League
+UCL_2015774,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,4239154,Atl. Madrid,PSV,odds_series
+UCL_2015774,https://tipsterarea.com/matches/date-15-03-2016,416146,Atletico Madrid,PSV Eindhoven,https://tipsterarea.com/match/atletico-madrid-psv-eindhoven-champions-league-final-stage-416146
+UCL_2015763,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18417,Benfica pt,Zenit ru,https://fbref.com/en/matches/eb2e2f34/Benfica-Zenit-February-16-2016-Champions-League
+UCL_2015763,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,1893884,Benfica,Zenit Petersburg,odds_series
+UCL_2015769,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18430,Zenit ru,Benfica pt,https://fbref.com/en/matches/a55feb70/Zenit-Benfica-March-9-2016-Champions-League
+UCL_2015769,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,3315979,Zenit Petersburg,Benfica,odds_series
+UCL_2015764,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18428,Dynamo Kyiv ua,Manchester City,https://fbref.com/en/matches/8b31fee8/Dynamo-Kyiv-Manchester-City-February-24-2016-Champions-League
+UCL_2015764,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,2120518,Dyn. Kiev,Manchester City,odds_series
+UCL_2015770,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18423,Manchester City,Dynamo Kyiv ua,https://fbref.com/en/matches/bb36786d/Manchester-City-Dynamo-Kyiv-March-15-2016-Champions-League
+UCL_2015770,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,4239155,Manchester City,Dyn. Kiev,odds_series
+UCL_2015770,https://tipsterarea.com/matches/date-15-03-2016,416147,Manchester City,Dinamo Kiev,https://tipsterarea.com/match/manchester-city-dinamo-kiev-champions-league-final-stage-416147
+UCL_2015777,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18414,Wolfsburg,Real Madrid,https://fbref.com/en/matches/4951dedb/Wolfsburg-Real-Madrid-April-6-2016-Champions-League
+UCL_2015777,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,7599933,Wolfsburg,Real Madrid,odds_series
+UCL_2015783,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18412,Real Madrid,Wolfsburg,https://fbref.com/en/matches/c51ac50e/Real-Madrid-Wolfsburg-April-12-2016-Champions-League
+UCL_2015783,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,8544890,Real Madrid,Wolfsburg,odds_series
+UCL_2015778,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18410,Bayern Munich,Benfica pt,https://fbref.com/en/matches/8680355f/Bayern-Munich-Benfica-April-5-2016-Champions-League
+UCL_2015778,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,7470953,Bayern Munich,Benfica,odds_series
+UCL_2015784,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18415,Benfica pt,Bayern Munich,https://fbref.com/en/matches/8b7a896b/Benfica-Bayern-Munich-April-13-2016-Champions-League
+UCL_2015784,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,8684571,Benfica,Bayern Munich,odds_series
+UCL_2015779,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18409,Barcelona,Atlético Madrid,https://fbref.com/en/matches/5a971f31/Barcelona-Atletico-Madrid-April-5-2016-Champions-League
+UCL_2015779,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,7470952,Barcelona,Atl. Madrid,odds_series
+UCL_2015781,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18416,Atlético Madrid,Barcelona,https://fbref.com/en/matches/858996ab/Atletico-Madrid-Barcelona-April-13-2016-Champions-League
+UCL_2015781,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,8684570,Atl. Madrid,Barcelona,odds_series
+UCL_2015780,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18413,Paris S-G,Manchester City,https://fbref.com/en/matches/dbb8a16b/Paris-Saint-Germain-Manchester-City-April-6-2016-Champions-League
+UCL_2015780,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,7599932,Paris SG,Manchester City,odds_series
+UCL_2015782,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18411,Manchester City,Paris S-G,https://fbref.com/en/matches/d39170e6/Manchester-City-Paris-Saint-Germain-April-12-2016-Champions-League
+UCL_2015782,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,8544889,Manchester City,Paris SG,odds_series
+UCL_2015785,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18433,Manchester City,Real Madrid,https://fbref.com/en/matches/97119a3f/Manchester-City-Real-Madrid-April-26-2016-Champions-League
+UCL_2015785,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,10723664,Manchester City,Real Madrid,odds_series
+UCL_2015788,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18436,Real Madrid,Manchester City,https://fbref.com/en/matches/7938ed4b/Real-Madrid-Manchester-City-May-4-2016-Champions-League
+UCL_2015788,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,12004265,Real Madrid,Manchester City,odds_series
+UCL_2015786,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18435,Atlético Madrid,Bayern Munich,https://fbref.com/en/matches/987006a1/Atletico-Madrid-Bayern-Munich-April-27-2016-Champions-League
+UCL_2015786,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,10875388,Atl. Madrid,Bayern Munich,odds_series
+UCL_2015787,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18434,Bayern Munich,Atlético Madrid,https://fbref.com/en/matches/14615ae3/Bayern-Munich-Atletico-Madrid-May-3-2016-Champions-League
+UCL_2015787,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,11856461,Bayern Munich,Atl. Madrid,odds_series
+UCL_2015789,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,18312,Real Madrid,Atlético Madrid,https://fbref.com/en/matches/0d02ed49/El-Derbi-Madrileno-Real-Madrid-Atletico-Madrid-May-28-2016-Champions-League
+UCL_2015789,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,15897203,Real Madrid,Atl. Madrid,odds_series
+UCL_2015789,https://tipsterarea.com/matches/date-28-05-2016,426941,Real Madrid,Atletico Madrid,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-426941

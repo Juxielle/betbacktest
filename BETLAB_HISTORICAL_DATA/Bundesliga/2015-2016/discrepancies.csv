@@ -1,0 +1,5 @@
+match_id,field,original,retained_value,verification_url
+DEU_BL1_2015_DEU_DARMSTADT__DEU_MAINZ,HT,"[0, 2]","[1, 2]",https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/de.1.json
+DEU_BL1_2015_DEU_BAYERN_MUNICH__DEU_STUTTGART,HT,"[1, 0]","[4, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/de.1.json
+DEU_BL1_2015_DEU_LEVERKUSEN__DEU_FC_KOLN,HT,"[0, 1]","[1, 1]",https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/de.1.json
+DEU_BL1_2015_DEU_DORTMUND__DEU_WERDER_BREMEN,HT,"[1, 0]","[0, 0]",https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/de.1.json

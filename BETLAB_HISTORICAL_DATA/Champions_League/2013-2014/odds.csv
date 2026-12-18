@@ -1,0 +1,658 @@
+odds_id,match_id,bookmaker,market,selection,line,odds_value,odds_type,collected_at,published_at,source
+UCL_2011669_be8e9f4b3ce81e9f,UCL_2011669,Betway,1X2,1,,1.0500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011669_b0fb6b927b8dd886,UCL_2011669,Betclic,1X2,X,,16.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011669_eada0a3ae92c9ab9,UCL_2011669,bwin,1X2,2,,51.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011672_9542c8dacb9c6b8c,UCL_2011672,Sportingbet,1X2,1,,15.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011672_df44a8dec4604d42,UCL_2011672,bet365,1X2,X,,7.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011672_475843819858e07f,UCL_2011672,bet-at-home,1X2,2,,1.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011670_a0aa56a4f330aec7,UCL_2011670,Pinnacle Sports,1X2,1,,5.8700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011670_f182612fa1cd0741,UCL_2011670,Betclic,1X2,X,,4.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011670_59ead652ea1569d2,UCL_2011670,BetVictor,1X2,2,,1.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011673_a1b2c9204909800a,UCL_2011673,Betway,1X2,1,,1.3500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011673_923fcab632c44981,UCL_2011673,Pinnacle Sports,1X2,X,,5.6500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011673_ca3744c3234cbd97,UCL_2011673,Expekt,1X2,2,,9.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011675_d20b553a6a8cbdb0,UCL_2011675,Pinnacle Sports,1X2,1,,1.4300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011675_58f08e9b25b95b6b,UCL_2011675,888sport,1X2,X,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011675_16e236f6ab945620,UCL_2011675,888sport,1X2,2,,10.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011692_072c3371b64085fd,UCL_2011692,DOXXbet,1X2,1,,4.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011692_e9977778a1568103,UCL_2011692,Betsafe,1X2,X,,3.5500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011692_225e58bb1d51c733,UCL_2011692,188BET,1X2,2,,2.1700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011676_62d428bf9874840c,UCL_2011676,bet365,1X2,1,,1.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011676_c35c39dc369b0d5f,UCL_2011676,DOXXbet,1X2,X,,7.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011676_7ec8574ff23ab876,UCL_2011676,Coral,1X2,2,,17.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011693_0e796a16bc4a446c,UCL_2011693,BetVictor,1X2,1,,7.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011693_fce79353ad545623,UCL_2011693,Pinnacle Sports,1X2,X,,4.4600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011693_2808eda09001779b,UCL_2011693,bet365,1X2,2,,1.5700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011677_489c8ef994526e9d,UCL_2011677,Pinnacle Sports,1X2,1,,1.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011677_32b71084324a3e29,UCL_2011677,Pinnacle Sports,1X2,X,,8.7200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011677_fe20d0c264c56088,UCL_2011677,bet365,1X2,2,,25.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011694_42f7cb54c4e1e3ac,UCL_2011694,Sportingbet,1X2,1,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011694_418bd8cb70e906e5,UCL_2011694,Pinnacle Sports,1X2,X,,4.5500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011694_935c4a32911c4dec,UCL_2011694,Titanbet,1X2,2,,1.5500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011678_ad9f65f6e25db982,UCL_2011678,BetVictor,1X2,1,,1.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011678_d83707a27e61a40a,UCL_2011678,Sportingbet,1X2,X,,4.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011678_c38b99207462f3c6,UCL_2011678,Expekt,1X2,2,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011695_4c73282dbb4198ee,UCL_2011695,bwin,1X2,1,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011695_4ee1bc4dcc70241f,UCL_2011695,Betclic,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011695_fed95acbfcdd6b09,UCL_2011695,188BET,1X2,2,,2.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011679_3787a228084e6ef4,UCL_2011679,888sport,1X2,1,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011679_2911d29a9aa97154,UCL_2011679,bet365,1X2,X,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011679_599620ef0678976b,UCL_2011679,Pinnacle Sports,1X2,2,,1.4300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011696_52cc0c6613bc371b,UCL_2011696,Pinnacle Sports,1X2,1,,1.2100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011696_baa4f9f59da3c27c,UCL_2011696,bet365,1X2,X,,7.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011696_10b8bb334a3bc62f,UCL_2011696,BetVictor,1X2,2,,17.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011680_9d5a2c4204b3ccef,UCL_2011680,Expekt,1X2,1,,3.9500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011680_a7733f53057d99ad,UCL_2011680,Pinnacle Sports,1X2,X,,3.4600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011680_2c9959f0adbdc7c6,UCL_2011680,10Bet,1X2,2,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011697_0bfa5d1a7fe3d098,UCL_2011697,188BET,1X2,1,,1.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011697_d2d0de622bb5a09b,UCL_2011697,Betsafe,1X2,X,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011697_f87b99cc8e4db2a4,UCL_2011697,Sportingbet,1X2,2,,8.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011681_ac40bacb8ee1c500,UCL_2011681,Interwetten,1X2,1,,1.1400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011681_a8bb2cbe22c95000,UCL_2011681,Betclic,1X2,X,,14.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011681_0170377344a9ca23,UCL_2011681,BetVictor,1X2,2,,31.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011698_ceea1d51d2b95b53,UCL_2011698,bet-at-home,1X2,1,,17.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011698_6fc84cc5c773746d,UCL_2011698,888sport,1X2,X,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011698_d151ebaa708e7579,UCL_2011698,Interwetten,1X2,2,,1.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011682_bc1857da7b7d32d8,UCL_2011682,Betway,1X2,1,,1.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011682_3b212ea64db697d6,UCL_2011682,Betclic,1X2,X,,7.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011682_5d7d270461592302,UCL_2011682,BetVictor,1X2,2,,20.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011699_4a175a936cf80867,UCL_2011699,BetVictor,1X2,1,,5.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011699_ff48a022901d7227,UCL_2011699,Pinnacle Sports,1X2,X,,3.8600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011699_49c9c610b93dae8f,UCL_2011699,Tipico,1X2,2,,1.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011683_5c18a2d8d3c685fc,UCL_2011683,Pinnacle Sports,1X2,1,,2.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011683_3124fac36bb864e8,UCL_2011683,Expekt,1X2,X,,3.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011683_fbd1112427b3bdc5,UCL_2011683,Interwetten,1X2,2,,2.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011700_da7534c2a38fcb90,UCL_2011700,DOXXbet,1X2,1,,1.8600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011700_1f661f37e179885e,UCL_2011700,bet-at-home,1X2,X,,3.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011700_dea003320c201a26,UCL_2011700,BetVictor,1X2,2,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011684_a221674b833a4e8e,UCL_2011684,Expekt,1X2,1,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011684_ed7f2e15368f8895,UCL_2011684,Expekt,1X2,X,,4.9500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011684_3029062475eb6b93,UCL_2011684,BetVictor,1X2,2,,1.5700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011701_1ceabf994e6a9557,UCL_2011701,Pinnacle Sports,1X2,1,,1.2100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011701_73309fd3aaa8608b,UCL_2011701,Paddy Power,1X2,X,,8.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011701_a3f2b449f9c99aed,UCL_2011701,Pinnacle Sports,1X2,2,,15.2600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011685_73927558bcdf09a7,UCL_2011685,Expekt,1X2,1,,15.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011685_b5446198fe4c41c4,UCL_2011685,Expekt,1X2,X,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011685_0fd69a88d6714dd9,UCL_2011685,bet365,1X2,2,,1.2900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011702_3b661bcf4463b622,UCL_2011702,Betway,1X2,1,,1.0500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011702_5def31d56537e82f,UCL_2011702,Tipico,1X2,X,,15.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011702_ce114d968ead5c2c,UCL_2011702,bet365,1X2,2,,41.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011686_29f6978845a69870,UCL_2011686,Betclic,1X2,1,,18.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011686_1fa304412a62795c,UCL_2011686,Expekt,1X2,X,,7.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011686_2491d97750c8e567,UCL_2011686,Pinnacle Sports,1X2,2,,1.2600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011703_c3c2256017c270d5,UCL_2011703,bet365,1X2,1,,1.0500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011703_164183eb1488d476,UCL_2011703,BetVictor,1X2,X,,15.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011703_3dae4345a89a72bc,UCL_2011703,BetVictor,1X2,2,,41.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011687_fee954f1da4a6c01,UCL_2011687,Interwetten,1X2,1,,2.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011687_200e3a3525a88148,UCL_2011687,bet365,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011687_baf97d88d1e423fc,UCL_2011687,BetVictor,1X2,2,,3.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011704_169780789020e4c5,UCL_2011704,Interwetten,1X2,1,,1.3500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011704_49cf9e5640bf2f4f,UCL_2011704,BetVictor,1X2,X,,5.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011704_2f20dcd58a30cdfb,UCL_2011704,bet365,1X2,2,,13.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011688_8413d6c73cc3f453,UCL_2011688,Pinnacle Sports,1X2,1,,1.3300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011688_69a8505927177783,UCL_2011688,Expekt,1X2,X,,5.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011688_0a7b0deebe085b10,UCL_2011688,Expekt,1X2,2,,14.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011705_6d3d35ded759f98e,UCL_2011705,ComeOn,1X2,1,,5.1100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011705_b4362c26e850f365,UCL_2011705,bet365,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011705_f2ca8cd9221b0b3d,UCL_2011705,BetVictor,1X2,2,,1.9000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011689_98617886d7fbcf90,UCL_2011689,Expekt,1X2,1,,7.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011689_297bfdde5bdc1c0c,UCL_2011689,Expekt,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011689_48a14db3a7d1ccd7,UCL_2011689,Pinnacle Sports,1X2,2,,1.6600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011706_3c5ce96b4c490b74,UCL_2011706,Pinnacle Sports,1X2,1,,1.2600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011706_35d47884f3d16268,UCL_2011706,bet365,1X2,X,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011706_1137756c9a693676,UCL_2011706,BetVictor,1X2,2,,13.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011690_af458f0744ff014b,UCL_2011690,BetVictor,1X2,1,,2.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011690_a69788b5049f0617,UCL_2011690,Expekt,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011690_151cd9e8c6551c31,UCL_2011690,bet365,1X2,2,,3.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011707_26be3cf5305232e1,UCL_2011707,Titanbet,1X2,1,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011707_d79f6f263dd4bb44,UCL_2011707,Sportingbet,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011707_352afe903ff985c8,UCL_2011707,Interwetten,1X2,2,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011691_008184b359bc693c,UCL_2011691,Betway,1X2,1,,1.1200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011691_2313a619dfe2cb6b,UCL_2011691,Pinnacle Sports,1X2,X,,11.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011691_3b57296e001e7e5b,UCL_2011691,Paddy Power,1X2,2,,29.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011708_4ac8d767fe2426b8,UCL_2011708,Pinnacle Sports,1X2,1,,6.0700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011708_1ef7f3bac4413aed,UCL_2011708,Betsafe,1X2,X,,4.6500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011708_b136d13b0e2c6f99,UCL_2011708,BetVictor,1X2,2,,1.6200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011709_60b02425f4a37390,UCL_2011709,bet365,1X2,1,,1.5700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011709_658e2c9a924605cd,UCL_2011709,Pinnacle Sports,1X2,X,,4.4200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011709_6874bc15c84b41e1,UCL_2011709,Pinnacle Sports,1X2,2,,6.5400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011724_1d240b1e22136224,UCL_2011724,Pinnacle Sports,1X2,1,,2.9800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011724_b9e02ae77d4b1b9c,UCL_2011724,Tipico,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011724_1583954a9f2b119e,UCL_2011724,BetVictor,1X2,2,,2.6300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011710_a5459e65885212f0,UCL_2011710,ComeOn,1X2,1,,3.1100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011710_2014472c3628df2b,UCL_2011710,Pinnacle Sports,1X2,X,,3.3300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011710_ba0f630a66993f0e,UCL_2011710,myBet,1X2,2,,2.5400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011725_677c7d8b5ad838fb,UCL_2011725,Interwetten,1X2,1,,1.6500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011725_fe16e1eb5198bee1,UCL_2011725,Pinnacle Sports,1X2,X,,4.5500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011725_a957b8b93c75976f,UCL_2011725,188BET,1X2,2,,6.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011711_60106d26a685d564,UCL_2011711,188BET,1X2,1,,1.8300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011711_e053752623d2ba20,UCL_2011711,bet-at-home,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011711_c941cde5fde52f64,UCL_2011711,Pinnacle Sports,1X2,2,,5.3100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011726_aa57d416e105f6d7,UCL_2011726,BetVictor,1X2,1,,2.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011726_2dfaebfe7a80f6ba,UCL_2011726,bet365,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011726_26b74ab50bc9b814,UCL_2011726,Pinnacle Sports,1X2,2,,3.8900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011712_031b4015afa3f2f2,UCL_2011712,Pinnacle Sports,1X2,1,,3.3400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011712_435e34e93603fe3d,UCL_2011712,Betclic,1X2,X,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011712_5149d33a30f221f5,UCL_2011712,bet365,1X2,2,,2.2900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011727_cb4fafd510a205a3,UCL_2011727,Coral,1X2,1,,1.3600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011727_d9c4501f80bfef70,UCL_2011727,Pinnacle Sports,1X2,X,,5.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011727_c6dd4c81251b9cd6,UCL_2011727,Pinnacle Sports,1X2,2,,12.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011713_62da5c23fe848ff3,UCL_2011713,188BET,1X2,1,,1.7800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011713_3ba3b7a4ce3a6400,UCL_2011713,bet365,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011713_5436729aa89a8d1d,UCL_2011713,Pinnacle Sports,1X2,2,,5.4800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011728_f117d1fe6e77a408,UCL_2011728,Pinnacle Sports,1X2,1,,2.5200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011728_f59aa7ad5f34bb9d,UCL_2011728,bet365,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011728_deba2abc8ff29261,UCL_2011728,888sport,1X2,2,,3.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011714_efb42a87b59b748f,UCL_2011714,12BET,1X2,1,,1.6900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011714_99b1333cac203042,UCL_2011714,Pinnacle Sports,1X2,X,,3.9300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011714_16e54cc9ee4c411f,UCL_2011714,Pinnacle Sports,1X2,2,,5.6900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011729_95658480f975644f,UCL_2011729,BetVictor,1X2,1,,3.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011729_853ca5a49d607727,UCL_2011729,William Hill,1X2,X,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011729_e29dd698b95f9b3e,UCL_2011729,Interwetten,1X2,2,,2.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011715_1ad64f9831eda4b0,UCL_2011715,Coral,1X2,1,,1.5700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011715_b3971b3d23c83eda,UCL_2011715,Pinnacle Sports,1X2,X,,4.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011715_dbaff500a365ca82,UCL_2011715,Pinnacle Sports,1X2,2,,7.4400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011730_0dfb8422e2370fee,UCL_2011730,Pinnacle Sports,1X2,1,,3.3700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011730_1b18aa5ca72a3f15,UCL_2011730,Betclic,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011730_211a99d26bbd2177,UCL_2011730,bet365,1X2,2,,2.2900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011716_ffe0e24ba40f2379,UCL_2011716,188BET,1X2,1,,1.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011716_f461f7ba59e20945,UCL_2011716,Pinnacle Sports,1X2,X,,6.2900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011716_ee64a5afba8031b9,UCL_2011716,Pinnacle Sports,1X2,2,,14.1600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011731_6c5cd36319ef402c,UCL_2011731,Pinnacle Sports,1X2,1,,4.8700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011731_f2de26164fb340fd,UCL_2011731,Pinnacle Sports,1X2,X,,3.8400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011731_0453a5f478e54ced,UCL_2011731,William Hill,1X2,2,,1.9100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011717_2033511d401f106c,UCL_2011717,Pinnacle Sports,1X2,1,,11.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011717_3357ed8c554c35ee,UCL_2011717,Pinnacle Sports,1X2,X,,5.5200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011717_e209a88717d494c6,UCL_2011717,888sport,1X2,2,,1.3600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011732_b0191881f686786b,UCL_2011732,Coral,1X2,1,,1.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011732_f13b66a5532f356f,UCL_2011732,888sport,1X2,X,,12.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011732_7dfc5db59527b180,UCL_2011732,BetVictor,1X2,2,,31.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011718_96f55c05092dedfc,UCL_2011718,Betway,1X2,1,,1.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011718_dd77a1b31e736c06,UCL_2011718,myBet,1X2,X,,5.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011718_b4a318c9e1bbde56,UCL_2011718,BetVictor,1X2,2,,13.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011733_75f6e41a24ff0f35,UCL_2011733,Titanbet,1X2,1,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011733_e1d7ca3a9749f01b,UCL_2011733,Pinnacle Sports,1X2,X,,3.6500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011733_ebdc6879140880e5,UCL_2011733,bwin,1X2,2,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011719_fa71224086237ea2,UCL_2011719,myBet,1X2,1,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011719_d9a3eefab57b69ae,UCL_2011719,BetVictor,1X2,X,,4.0900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011719_162cf4677c9a4829,UCL_2011719,Interwetten,1X2,2,,1.6500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011734_a5b8285f91abb6b7,UCL_2011734,BetVictor,1X2,1,,1.2900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011734_9852c6e5ab856627,UCL_2011734,Coral,1X2,X,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011734_cf0787f93b4a814c,UCL_2011734,Pinnacle Sports,1X2,2,,13.9300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011720_f4b9ad2fb96cae03,UCL_2011720,Interwetten,1X2,1,,2.2900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011720_ba66d20a1b7c63d9,UCL_2011720,Pinnacle Sports,1X2,X,,3.6700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011720_2383feea73406602,UCL_2011720,Pinnacle Sports,1X2,2,,3.9500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011735_5af5b7bccd05da75,UCL_2011735,Pinnacle Sports,1X2,1,,2.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011735_2f2e5ec35afcf82a,UCL_2011735,Coral,1X2,X,,3.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011735_e58d49437123d6ee,UCL_2011735,Interwetten,1X2,2,,4.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011721_b219387c794da699,UCL_2011721,10Bet,1X2,1,,3.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011721_5f9f89a406198914,UCL_2011721,bwin,1X2,X,,3.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011721_5ebe363fe7985618,UCL_2011721,Pinnacle Sports,1X2,2,,2.4700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011736_245268676a2f2861,UCL_2011736,Pinnacle Sports,1X2,1,,1.5400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011736_8200e1dd4b449376,UCL_2011736,Betway,1X2,X,,4.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011736_ba086b1ad80b2a78,UCL_2011736,Pinnacle Sports,1X2,2,,7.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011722_27b102fa679d863e,UCL_2011722,bet365,1X2,1,,1.3600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011722_fa959583e680c469,UCL_2011722,Tipico,1X2,X,,5.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011722_2dfd18504f588a2f,UCL_2011722,Pinnacle Sports,1X2,2,,9.2200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011737_25b4fb19ab672fe3,UCL_2011737,Pinnacle Sports,1X2,1,,5.4500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011737_55e385d6bd05bb7c,UCL_2011737,BetVictor,1X2,X,,4.0900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011737_15eaf7fc9e15af9b,UCL_2011737,10Bet,1X2,2,,2.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011723_2bdd67089cfa34e9,UCL_2011723,Titanbet,1X2,1,,1.6100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011723_09756d8bd812aaf7,UCL_2011723,Betway,1X2,X,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011723_e8d3d61a32891999,UCL_2011723,Paddy Power,1X2,2,,8.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011738_c64ace5ee0dabf92,UCL_2011738,Betsafe,1X2,1,,2.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011738_bb893e4b1ced69bb,UCL_2011738,888sport,1X2,X,,3.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011738_89e280fc6fefac64,UCL_2011738,Pinnacle Sports,1X2,2,,3.0700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011739_acde8895860cd3a0,UCL_2011739,Interwetten,1X2,1,,1.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011739_08cf63440a82e268,UCL_2011739,Pinnacle Sports,1X2,X,,3.8500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011739_3c9762b10e37d323,UCL_2011739,Pinnacle Sports,1X2,2,,6.4200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011749_b0d619ebecef4cff,UCL_2011749,Pinnacle Sports,1X2,1,,2.9600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011749_339fab495ef5bd39,UCL_2011749,bwin,1X2,X,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011749_31da69ae3b6db14a,UCL_2011749,Interwetten,1X2,2,,3.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011740_571a7f00c4b2f1fa,UCL_2011740,Ladbrokes,1X2,1,,3.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011740_cbb9b7882b23847b,UCL_2011740,BetVictor,1X2,X,,3.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011740_92258bdc2ce32244,UCL_2011740,Pinnacle Sports,1X2,2,,2.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011750_a13c4085251d7963,UCL_2011750,William Hill,1X2,1,,1.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011750_027128160461caa7,UCL_2011750,Coral,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011750_ab041aade955cefb,UCL_2011750,Paddy Power,1X2,2,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011741_19d742342f7250ba,UCL_2011741,Interwetten,1X2,1,,1.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011741_a09f3b2c2c4d18ef,UCL_2011741,Pinnacle Sports,1X2,X,,5.0800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011741_047635b0ddc7319b,UCL_2011741,bet365,1X2,2,,10.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011751_24b2563a30064f98,UCL_2011751,Pinnacle Sports,1X2,1,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011751_36214b3a877dc853,UCL_2011751,Pinnacle Sports,1X2,X,,3.7400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011751_e881a79d779e1e69,UCL_2011751,Interwetten,1X2,2,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011742_259d62c69c7ae67e,UCL_2011742,Pinnacle Sports,1X2,1,,5.0400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011742_cbe3a532663f33c4,UCL_2011742,Pinnacle Sports,1X2,X,,3.5400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011742_b87a6e947a0227e3,UCL_2011742,Interwetten,1X2,2,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011752_783d6ac30889ec64,UCL_2011752,Interwetten,1X2,1,,1.2700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011752_c07365ffc83e944b,UCL_2011752,188BET,1X2,X,,7.3500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011752_b3008095f6bf4e01,UCL_2011752,Pinnacle Sports,1X2,2,,17.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011743_6e7a0555911dd22a,UCL_2011743,BetVictor,1X2,1,,1.8500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011743_09eb5c9e99e1c375,UCL_2011743,BetVictor,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011743_6d8150fb5fd63f51,UCL_2011743,Coral,1X2,2,,5.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011753_b8b6af867cef6661,UCL_2011753,Coral,1X2,1,,2.4500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011753_968ee9ad47dc856f,UCL_2011753,888sport,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011753_58f1ce33c2088182,UCL_2011753,10Bet,1X2,2,,3.3500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011744_e504a3984c41cd01,UCL_2011744,BetVictor,1X2,1,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011744_ba59dc08d03ab5c4,UCL_2011744,bwin,1X2,X,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011744_67759c90bbb0a762,UCL_2011744,bwin,1X2,2,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011754_e6dac3ae0018741a,UCL_2011754,Interwetten,1X2,1,,2.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011754_1d0d8e4ddbad4d79,UCL_2011754,Pinnacle Sports,1X2,X,,3.9000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011754_0cf8556ccf89db67,UCL_2011754,Pinnacle Sports,1X2,2,,4.5700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011745_62642c134cf063fe,UCL_2011745,12BET,1X2,1,,1.5100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011745_f88fed1c6092b962,UCL_2011745,myBet,1X2,X,,4.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011745_0c1d76ee5718448d,UCL_2011745,Ladbrokes,1X2,2,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011755_8abc778bc9cde5ea,UCL_2011755,Pinnacle Sports,1X2,1,,4.3400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011755_0fa3c99b69780c77,UCL_2011755,Pinnacle Sports,1X2,X,,3.5700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011755_9940bdfe72ab62b0,UCL_2011755,Interwetten,1X2,2,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011746_0856d7f00db40cd6,UCL_2011746,ComeOn,1X2,1,,5.5500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011746_a0a8f6287bad3e6c,UCL_2011746,Titanbet,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011746_2e096d6384cb78fd,UCL_2011746,188BET,1X2,2,,1.7700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011756_d402d408fc9f70b2,UCL_2011756,188BET,1X2,1,,1.4200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011756_24c47359809eb3bb,UCL_2011756,Tipico,1X2,X,,5.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011756_72a4fb8d3a9c67f8,UCL_2011756,Sportingbet,1X2,2,,9.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011747_2f9ffb54a55e6679,UCL_2011747,bwin,1X2,1,,2.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011747_3714b2ced7b34c8c,UCL_2011747,Pinnacle Sports,1X2,X,,3.5300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011747_e8c292d3818ef1ec,UCL_2011747,Pinnacle Sports,1X2,2,,2.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011757_26c3d53bf3bbe4bb,UCL_2011757,BetVictor,1X2,1,,1.6700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011757_a4674f32146ed023,UCL_2011757,Pinnacle Sports,1X2,X,,4.2100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011757_9caa61b30840fcb7,UCL_2011757,Pinnacle Sports,1X2,2,,5.9500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011748_cdab1f0132ebedb4,UCL_2011748,BetVictor,1X2,1,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011748_c73988fbe0dfb813,UCL_2011748,188BET,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011748_5c22e36f2838ff69,UCL_2011748,Interwetten,1X2,2,,2.5400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011758_4e97dae53e2c7234,UCL_2011758,Coral,1X2,1,,1.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011758_a2a70e6b2011474d,UCL_2011758,Pinnacle Sports,1X2,X,,5.4200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011758_1d4388bf66960763,UCL_2011758,bet365,1X2,2,,10.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011767_be159b30925f06f9,UCL_2011767,William Hill,1X2,1,,1.9100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011767_9a6baf3189b73a0e,UCL_2011767,Pinnacle Sports,1X2,X,,3.9500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011767_ff20435bcad3640a,UCL_2011767,Ladbrokes,1X2,2,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011768_0f164100b52516a3,UCL_2011768,Interwetten,1X2,1,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011768_28bd944a2cf766f6,UCL_2011768,SBOBET,1X2,X,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011768_571d77ba22b68e70,UCL_2011768,bet365,1X2,2,,3.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011775_ec8873a1ac514fb2,UCL_2011775,Interwetten,1X2,1,,2.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011775_3071729c4c58ec4f,UCL_2011775,myBet,1X2,X,,3.4500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011775_0f232bee27870dc3,UCL_2011775,bet365,1X2,2,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011776_ec36e3695017118b,UCL_2011776,Interwetten,1X2,1,,1.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011776_e7e31ba74ae0d5f4,UCL_2011776,youwin,1X2,X,,4.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011776_8de48925480ba3d9,UCL_2011776,youwin,1X2,2,,7.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011791_0641d534796006fb,UCL_2011791,188BET,1X2,1,,2.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011791_2c0ac45bbf552a48,UCL_2011791,bwin,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011791_1c2e6249cd240356,UCL_2011791,Interwetten,1X2,2,,3.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011792_95d28f5696119148,UCL_2011792,William Hill,1X2,1,,1.6700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011792_9d19e4d32ed81b13,UCL_2011792,myBet,1X2,X,,4.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011792_546d121968a0d5f2,UCL_2011792,Tipico,1X2,2,,6.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011815_43a6b8bb9e6341de,UCL_2011815,BetVictor,1X2,1,,2.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011815_23f96919de84ec51,UCL_2011815,bet365,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011815_c848ea2c2f1ef381,UCL_2011815,Unibet,1X2,2,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011816_88063b293c2723ea,UCL_2011816,Unibet,1X2,1,,3.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011816_d5d4f16384d84816,UCL_2011816,bet365,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011816_2c5f032c6898d569,UCL_2011816,Pinnacle Sports,1X2,2,,2.8500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011823_6b926a4504b86a4c,UCL_2011823,bet365,1X2,1,,2.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011823_b6ce323e2cd1ab0d,UCL_2011823,bwin,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011823_fd93f052f1a7ba03,UCL_2011823,Pinnacle Sports,1X2,2,,3.4100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011824_0ec88a6a2bbfc8da,UCL_2011824,Interwetten,1X2,1,,1.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011824_bcc23a1456b163f1,UCL_2011824,12BET,1X2,X,,4.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011824_9be224a8e8abe4cf,UCL_2011824,188BET,1X2,2,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011847_09ff88cf14ea50e5,UCL_2011847,888sport,1X2,1,,2.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011847_a8411013653f8a79,UCL_2011847,youwin,1X2,X,,3.5500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011847_723d3443479f7876,UCL_2011847,youwin,1X2,2,,3.9000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011848_43d321a7dbbb243c,UCL_2011848,Tipico,1X2,1,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011848_b4d3ea808a71565f,UCL_2011848,Tipico,1X2,X,,3.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011848_bd3d1573417a8be7,UCL_2011848,BetVictor,1X2,2,,2.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011769_0df96f192d95676a,UCL_2011769,Paddy Power,1X2,1,,5.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011769_4c9bb13f29dd59f3,UCL_2011769,myBet,1X2,X,,4.3500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011769_3938cdee0efec903,UCL_2011769,William Hill,1X2,2,,1.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011770_ce040b9d7c2e548d,UCL_2011770,Coral,1X2,1,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011770_f013d263e21ae170,UCL_2011770,bet-at-home,1X2,X,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011770_5d9a66bc0b5ba3e7,UCL_2011770,12BET,1X2,2,,1.5300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011777_af5a872ce9329ff3,UCL_2011777,Betway,1X2,1,,1.3300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011777_b0e57b784a3b468f,UCL_2011777,BetVictor,1X2,X,,6.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011777_7222692b23b9b874,UCL_2011777,Pinnacle Sports,1X2,2,,12.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011778_2231844d80407423,UCL_2011778,William Hill,1X2,1,,1.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011778_b3bdaaf6e27716a1,UCL_2011778,Pinnacle Sports,1X2,X,,16.8400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011778_db20a49dce092da8,UCL_2011778,Pinnacle Sports,1X2,2,,37.7700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011793_37f2727791fd1493,UCL_2011793,Jetbull,1X2,1,,1.7700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011793_4c95a5cf131fb184,UCL_2011793,bet365,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011793_9eb5b0aa3c79a6ed,UCL_2011793,BetVictor,1X2,2,,5.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011794_3b8bbd357d6bb4da,UCL_2011794,BetVictor,1X2,1,,1.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011794_5790d7272c0612c6,UCL_2011794,BetVictor,1X2,X,,4.3300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011794_af1363243197704c,UCL_2011794,Interwetten,1X2,2,,6.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011817_7298cfc411476420,UCL_2011817,Interwetten,1X2,1,,2.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011817_ea1aa05e3c5e6f6e,UCL_2011817,bwin,1X2,X,,3.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011817_a9df0f92d8139f68,UCL_2011817,Pinnacle Sports,1X2,2,,3.2900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011818_937ed44d3119447e,UCL_2011818,Unibet,1X2,1,,3.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011818_37cfa10734ccb6bd,UCL_2011818,bwin,1X2,X,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011818_c57a2507e086a2f6,UCL_2011818,BetVictor,1X2,2,,2.4500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011825_ced1dd028651fcf1,UCL_2011825,BetVictor,1X2,1,,1.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011825_2a30d1c7a241f1af,UCL_2011825,188BET,1X2,X,,6.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011825_0018ee0613ca7bb8,UCL_2011825,Pinnacle Sports,1X2,2,,12.5500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011826_1807de4614df2b5f,UCL_2011826,Paddy Power,1X2,1,,1.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011826_95f14547403d50f5,UCL_2011826,Pinnacle Sports,1X2,X,,10.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011826_e501542718cbf6bf,UCL_2011826,bet365,1X2,2,,23.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011849_a2e04c775e3fb01a,UCL_2011849,Titanbet,1X2,1,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011849_cd4f26b5000496ae,UCL_2011849,888sport,1X2,X,,3.6500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011849_40a91acbb5f96cdf,UCL_2011849,Pinnacle Sports,1X2,2,,2.2800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011850_176aec528ed4c34e,UCL_2011850,BetVictor,1X2,1,,10.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011850_52a28df070e5aa41,UCL_2011850,Betclic,1X2,X,,5.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011850_ef06c236fa6c6d58,UCL_2011850,Interwetten,1X2,2,,1.4500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011771_f7eb797814668eb0,UCL_2011771,Interwetten,1X2,1,,1.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011771_c3fd3b51d3df9ab7,UCL_2011771,12BET,1X2,X,,4.6900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011771_5896218cf735b751,UCL_2011771,Betsson,1X2,2,,8.9500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011772_6c30277fd5b6825b,UCL_2011772,Coral,1X2,1,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011772_a3c2bcd17a88a425,UCL_2011772,bwin,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011772_7bc4d76ff14bf915,UCL_2011772,BetVictor,1X2,2,,2.3800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011779_4117629b6039b0cf,UCL_2011779,Interwetten,1X2,1,,1.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011779_252aeb26f7a22b89,UCL_2011779,youwin,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011779_4d7db61b62b4997d,UCL_2011779,BetVictor,1X2,2,,6.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011780_a10e3769bc9a4680,UCL_2011780,Pinnacle Sports,1X2,1,,3.0200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011780_f95204ef156c2d2d,UCL_2011780,Pinnacle Sports,1X2,X,,3.4400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011780_c6fde8f4b856c22e,UCL_2011780,Interwetten,1X2,2,,2.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011795_f2babd80969892c4,UCL_2011795,youwin,1X2,1,,9.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011795_6f57a492c21a3b8a,UCL_2011795,bet365,1X2,X,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011795_9a89211ab20ef160,UCL_2011795,Coral,1X2,2,,1.4400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011796_86f82551fd35b759,UCL_2011796,Betway,1X2,1,,1.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011796_4ac00244ed97eabb,UCL_2011796,bet365,1X2,X,,3.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011796_c9bfe40c1a818c9f,UCL_2011796,BetVictor,1X2,2,,5.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011819_0a1390b87d9f1906,UCL_2011819,Betway,1X2,1,,1.1400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011819_926d716f39522265,UCL_2011819,Pinnacle Sports,1X2,X,,10.1200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011819_aae859230f36ec3b,UCL_2011819,Pinnacle Sports,1X2,2,,34.0500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011820_24ee32ff816d340a,UCL_2011820,Pinnacle Sports,1X2,1,,2.4300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011820_30275c963e8d32c6,UCL_2011820,Pinnacle Sports,1X2,X,,3.4100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011820_de3b5cfbd9243ca9,UCL_2011820,Coral,1X2,2,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011827_d9ad593c59461973,UCL_2011827,Pinnacle Sports,1X2,1,,4.2600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011827_27bce4efcc97cab0,UCL_2011827,Pinnacle Sports,1X2,X,,3.6700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011827_f232f8ce71ebf9aa,UCL_2011827,Interwetten,1X2,2,,2.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011828_645849ca92832fa8,UCL_2011828,BetVictor,1X2,1,,1.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011828_d31921315f02006e,UCL_2011828,bet365,1X2,X,,5.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011828_a4a0ad004989d29c,UCL_2011828,bet365,1X2,2,,10.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011851_19d991790f3c42a2,UCL_2011851,BetVictor,1X2,1,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011851_dcac917a763c72cc,UCL_2011851,youwin,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011851_7d62ab3cafaec5ce,UCL_2011851,Pinnacle Sports,1X2,2,,3.6300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011852_c634ec7e2359d935,UCL_2011852,BetVictor,1X2,1,,1.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011852_86067e6a4eaab40e,UCL_2011852,youwin,1X2,X,,5.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011852_e94df019166fd936,UCL_2011852,bet365,1X2,2,,9.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011773_c0b77e562d9eb28d,UCL_2011773,Titanbet,1X2,1,,1.2200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011773_fa11d0706b9b4dfc,UCL_2011773,youwin,1X2,X,,8.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011773_58da7e0e0be6d6c8,UCL_2011773,BetVictor,1X2,2,,20.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011774_858df6463dd8dc81,UCL_2011774,188BET,1X2,1,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011774_6771fad3334c4c39,UCL_2011774,10Bet,1X2,X,,3.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011774_d149cb1be95a9e88,UCL_2011774,BetVictor,1X2,2,,1.8500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011782_6bc58fa32c37e5a2,UCL_2011782,William Hill,1X2,1,,1.9500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011782_a6e77adb05d8d28e,UCL_2011782,bet365,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011782_4f9b0d0631c935e8,UCL_2011782,Tipico,1X2,2,,4.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011781_3c6a6aac514736ab,UCL_2011781,Pinnacle Sports,1X2,1,,3.2600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011781_0d7255ba58a03e6b,UCL_2011781,Pinnacle Sports,1X2,X,,3.4600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011781_64aa67dd569bc873,UCL_2011781,William Hill,1X2,2,,2.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011797_96c4c736aa8a2248,UCL_2011797,youwin,1X2,1,,5.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011797_d922ab411e8cc9e5,UCL_2011797,BetVictor,1X2,X,,3.9000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011797_8e4c59e8eed7049e,UCL_2011797,Interwetten,1X2,2,,1.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011798_e595a311414a83c7,UCL_2011798,William Hill,1X2,1,,1.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011798_b7a567370c1bdd0b,UCL_2011798,888sport,1X2,X,,14.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011798_951caee41111b78a,UCL_2011798,BetVictor,1X2,2,,36.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011821_74938355b981a17c,UCL_2011821,12BET,1X2,1,,1.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011821_0d5dc087a078ac36,UCL_2011821,bet365,1X2,X,,8.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011821_110b57990659a35c,UCL_2011821,Titanbet,1X2,2,,23.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011822_5ec04079874c5ab2,UCL_2011822,Pinnacle Sports,1X2,1,,27.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011822_ee1bf1cdc111bcd0,UCL_2011822,bet365,1X2,X,,9.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011822_a632dbe8f5ebc906,UCL_2011822,Coral,1X2,2,,1.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011829_003d6136b31c3614,UCL_2011829,bet365,1X2,1,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011829_e2a3e999146db6d2,UCL_2011829,Pinnacle Sports,1X2,X,,5.0700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011829_07634a7e149f16a8,UCL_2011829,Interwetten,1X2,2,,1.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011830_9428e282c9598347,UCL_2011830,Titanbet,1X2,1,,1.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011830_685428b64f4c7378,UCL_2011830,Pinnacle Sports,1X2,X,,8.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011830_0b63e1608fd3b1ce,UCL_2011830,youwin,1X2,2,,23.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011853_60eb562e32d214a0,UCL_2011853,Interwetten,1X2,1,,1.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011853_bbe03ed81b750297,UCL_2011853,188BET,1X2,X,,5.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011853_acce189b6ea01c2e,UCL_2011853,Sportingbet,1X2,2,,8.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011854_6751e90e0fc70ce9,UCL_2011854,Interwetten,1X2,1,,2.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011854_a76779c9566fb6b7,UCL_2011854,Pinnacle Sports,1X2,X,,3.5200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011854_0ff5f3c31fbe3ab0,UCL_2011854,Pinnacle Sports,1X2,2,,3.4600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011759_d66077988083c6c7,UCL_2011759,12BET,1X2,1,,1.5700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011759_6e69e3854017990f,UCL_2011759,Betway,1X2,X,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011759_22314d8210b762fc,UCL_2011759,William Hill,1X2,2,,8.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011760_2939528ccf9a22cf,UCL_2011760,188BET,1X2,1,,1.3800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011760_a5b69753be3cd576,UCL_2011760,Interwetten,1X2,X,,5.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011760_d0c464c63a23303f,UCL_2011760,youwin,1X2,2,,11.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011783_531c0b23d1acdd4c,UCL_2011783,10Bet,1X2,1,,2.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011783_e5673cd0e9c41e54,UCL_2011783,Pinnacle Sports,1X2,X,,3.5100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011783_ab5b547dff9ba782,UCL_2011783,bet365,1X2,2,,2.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011784_fe640a4ab6af97ad,UCL_2011784,bet365,1X2,1,,6.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011784_6b5fb83fff591fa2,UCL_2011784,youwin,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011784_a4cffaf0f2e02ba1,UCL_2011784,William Hill,1X2,2,,1.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011799_30875474748c734b,UCL_2011799,bet365,1X2,1,,3.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011799_ac92195897b2a3fc,UCL_2011799,bet365,1X2,X,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011799_9ba016dc54c0e4f0,UCL_2011799,BetVictor,1X2,2,,2.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011800_b4453db870b44b49,UCL_2011800,10Bet,1X2,1,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011800_be65fa46bfb2c6c4,UCL_2011800,12BET,1X2,X,,3.6500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011800_ad9c4683d6c54c2b,UCL_2011800,Coral,1X2,2,,2.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011807_a5ebdd152bad159d,UCL_2011807,Pinnacle Sports,1X2,1,,1.6800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011807_9570e7bf8bcf2bab,UCL_2011807,bet365,1X2,X,,4.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011807_03add6f6a0126366,UCL_2011807,888sport,1X2,2,,6.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011808_f5f56b83ad32ce8c,UCL_2011808,Pinnacle Sports,1X2,1,,1.4800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011808_eab23f1e5e03d6db,UCL_2011808,888sport,1X2,X,,4.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011808_bc212c8b7ac26a25,UCL_2011808,bet365,1X2,2,,8.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011831_927eae597ac12fbe,UCL_2011831,Tipico,1X2,1,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011831_b3314b863bb77544,UCL_2011831,Pinnacle Sports,1X2,X,,3.6700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011831_05679e3a7733e727,UCL_2011831,12BET,1X2,2,,2.1600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011832_80a2c6d10da77536,UCL_2011832,Tipico,1X2,1,,5.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011832_ee2563aa14b5ea14,UCL_2011832,Interwetten,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011832_adf658a8f76056e5,UCL_2011832,BetVictor,1X2,2,,1.9100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011839_62fc53b25b826698,UCL_2011839,Pinnacle Sports,1X2,1,,1.8100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011839_ac7eb9e54f3a5979,UCL_2011839,BetVictor,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011839_42e4d3ed88594297,UCL_2011839,Tipico,1X2,2,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011840_1a515aea3999ac38,UCL_2011840,bet365,1X2,1,,1.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011840_bf50e54f878b6eca,UCL_2011840,12BET,1X2,X,,8.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011840_0c1faffb474d7999,UCL_2011840,BetVictor,1X2,2,,19.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011761_32cbf32c74e2399f,UCL_2011761,bwin,1X2,1,,3.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011761_b1476dca0836d8e2,UCL_2011761,Pinnacle Sports,1X2,X,,3.4100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011761_37e9f8b6a32099b1,UCL_2011761,BetVictor,1X2,2,,2.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011762_3d4cd8b330499d98,UCL_2011762,Jetbull,1X2,1,,3.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011762_c51648e90368ddda,UCL_2011762,Jetbull,1X2,X,,3.4500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011762_51a841f36c0eadf3,UCL_2011762,BetVictor,1X2,2,,2.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011785_2e2f206d49b7fead,UCL_2011785,Pinnacle Sports,1X2,1,,1.3600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011785_fe0de01196a204c5,UCL_2011785,Betsson,1X2,X,,6.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011785_e8e905fc0ecc3145,UCL_2011785,bet-at-home,1X2,2,,11.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011786_e95bc5a19a6eda50,UCL_2011786,Interwetten,1X2,1,,2.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011786_edf12f30027d7f9e,UCL_2011786,888sport,1X2,X,,3.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011786_99519cc8064d3abc,UCL_2011786,Pinnacle Sports,1X2,2,,4.8400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011801_af67e3bf657f5078,UCL_2011801,Pinnacle Sports,1X2,1,,2.7100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011801_14349813e0aa60a8,UCL_2011801,bwin,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011801_a377d596667ff949,UCL_2011801,Interwetten,1X2,2,,3.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011802_4621fbba067a4970,UCL_2011802,Interwetten,1X2,1,,2.9000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011802_2983f4e22ef900a3,UCL_2011802,bet365,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011802_79940f9b733c7944,UCL_2011802,888sport,1X2,2,,2.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011809_c827eaa8702cc2a5,UCL_2011809,Interwetten,1X2,1,,1.7700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011809_1f0157fa9f6b92c4,UCL_2011809,bet365,1X2,X,,4.3300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011809_042ea52c2b3c1361,UCL_2011809,12BET,1X2,2,,4.9100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011810_cb6528c7aad4190a,UCL_2011810,888sport,1X2,1,,1.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011810_d78752224e9906d2,UCL_2011810,bet365,1X2,X,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011810_87d2bdf2198fbb79,UCL_2011810,BetVictor,1X2,2,,10.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011833_e94685604addddfb,UCL_2011833,188BET,1X2,1,,1.2900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011833_ee33c944b52046bb,UCL_2011833,Tipico,1X2,X,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011833_3144d1299a923cbe,UCL_2011833,William Hill,1X2,2,,15.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011834_6255887e4036e4bb,UCL_2011834,Interwetten,1X2,1,,1.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011834_8089fa7c3ca600fa,UCL_2011834,Pinnacle Sports,1X2,X,,4.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011834_ccd9c6757939406a,UCL_2011834,Pinnacle Sports,1X2,2,,7.2600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011841_8b5ad4c32690a154,UCL_2011841,bet365,1X2,1,,8.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011841_3a5db22ccbdd286c,UCL_2011841,12BET,1X2,X,,5.4800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011841_899eabed47068731,UCL_2011841,Interwetten,1X2,2,,1.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011842_8de8c3cd4208790d,UCL_2011842,youwin,1X2,1,,2.9000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011842_f3921fe67ef6b8e2,UCL_2011842,Pinnacle Sports,1X2,X,,3.5100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011842_960524bebc519ef7,UCL_2011842,Interwetten,1X2,2,,2.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011763_d81276b8c1fa00e3,UCL_2011763,Betway,1X2,1,,8.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011763_34a13c91a8d6d407,UCL_2011763,Titanbet,1X2,X,,4.3300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011763_4c7b680aa3e20e06,UCL_2011763,188BET,1X2,2,,1.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011764_192eddad5eff0089,UCL_2011764,Interwetten,1X2,1,,1.5300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011764_b204b9f9f2e0a897,UCL_2011764,12BET,1X2,X,,4.8100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011764_1a8955ba04c5c3e5,UCL_2011764,12BET,1X2,2,,8.5100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011787_5fe40c71b259efd3,UCL_2011787,BetVictor,1X2,1,,1.2900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011787_830207007bc9bd55,UCL_2011787,bet365,1X2,X,,6.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011787_db47b39b1c5162fa,UCL_2011787,bet365,1X2,2,,15.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011788_41dc0b021ade60fb,UCL_2011788,Paddy Power,1X2,1,,2.6200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011788_6b499e74fd14fbfe,UCL_2011788,Betway,1X2,X,,3.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011788_5fb0e222153ff41e,UCL_2011788,Pinnacle Sports,1X2,2,,3.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011803_a8daee820057114b,UCL_2011803,888sport,1X2,1,,1.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011803_393e09152a278b22,UCL_2011803,bwin,1X2,X,,3.9000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011803_4152947079228588,UCL_2011803,Ladbrokes,1X2,2,,6.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011804_219b6d80691161cf,UCL_2011804,888sport,1X2,1,,11.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011804_3795da6c2592efe1,UCL_2011804,888sport,1X2,X,,5.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011804_5f1c3040ab52bba0,UCL_2011804,Pinnacle Sports,1X2,2,,1.4100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011811_f9608b037bcfe207,UCL_2011811,Pinnacle Sports,1X2,1,,2.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011811_2e05aa01888c0bf2,UCL_2011811,888sport,1X2,X,,3.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011811_8785fb63df5e2e0e,UCL_2011811,bwin,1X2,2,,2.9500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011812_67758e36a9a96907,UCL_2011812,bet365,1X2,1,,1.1300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011812_d9400f001285f09e,UCL_2011812,youwin,1X2,X,,10.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011812_4c1432995aa3f4bb,UCL_2011812,youwin,1X2,2,,31.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011836_c8a3186656fabe74,UCL_2011836,188BET,1X2,1,,2.4700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011836_ddda392fbb4ca04c,UCL_2011836,bet365,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011836_1ac06b664d0de0be,UCL_2011836,Coral,1X2,2,,3.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011835_5977414acc3829f0,UCL_2011835,188BET,1X2,1,,1.1800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011835_c0bfdecb7127e2bf,UCL_2011835,Sportingbet,1X2,X,,8.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011835_7b01a94535daec6f,UCL_2011835,BetVictor,1X2,2,,23.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011843_a19d93dc6767b046,UCL_2011843,Betsson,1X2,1,,6.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011843_b753ede8a4e5efd5,UCL_2011843,bet365,1X2,X,,4.3300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011843_7abae39478c35a36,UCL_2011843,bet365,1X2,2,,1.6700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011844_1235606c07380ec2,UCL_2011844,Pinnacle Sports,1X2,1,,2.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011844_b07b34b86f2f61cd,UCL_2011844,Interwetten,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011844_06be11461ceddfb8,UCL_2011844,Betsafe,1X2,2,,3.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011765_a9640e3f6198a2df,UCL_2011765,Coral,1X2,1,,1.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011765_2560b8493134c5c6,UCL_2011765,bet365,1X2,X,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011765_09bca4e93ae66ced,UCL_2011765,Pinnacle Sports,1X2,2,,8.7300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011766_c67c3a37af39883f,UCL_2011766,Betway,1X2,1,,1.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011766_aa16c3d81c710638,UCL_2011766,Pinnacle Sports,1X2,X,,11.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011766_581e946f10137526,UCL_2011766,Pinnacle Sports,1X2,2,,23.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011789_b6ea99976f211f91,UCL_2011789,bet365,1X2,1,,2.8800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011789_50611749f8be83b5,UCL_2011789,Pinnacle Sports,1X2,X,,3.4200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011789_573af650a80f51a6,UCL_2011789,BetVictor,1X2,2,,2.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011790_c4cf6329ab201e48,UCL_2011790,888sport,1X2,1,,10.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011790_24d170ee5a25de1e,UCL_2011790,Coral,1X2,X,,5.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011790_45c34397fa5359db,UCL_2011790,Betway,1X2,2,,1.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011805_f3d75b1b4cf23110,UCL_2011805,Pinnacle Sports,1X2,1,,2.5100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011805_8cb1e16e7361ef50,UCL_2011805,Pinnacle Sports,1X2,X,,3.4500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011805_f9c9c14822c30d52,UCL_2011805,Pinnacle Sports,1X2,2,,3.0400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011806_e73e503e7f45b35e,UCL_2011806,ComeOn,1X2,1,,6.6600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011806_cd27bc145aeaba57,UCL_2011806,Pinnacle Sports,1X2,X,,4.3200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011806_5c8600a2bf1b4f88,UCL_2011806,Interwetten,1X2,2,,1.6500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011813_f593254adada00d3,UCL_2011813,SBOBET,1X2,1,,1.9200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011813_2fa9470bfd3f8d13,UCL_2011813,Betway,1X2,X,,3.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011813_8715e852e0b2d3d8,UCL_2011813,888sport,1X2,2,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011814_e5f54ebeb816e59e,UCL_2011814,Interwetten,1X2,1,,1.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011814_3709c318af19189f,UCL_2011814,Pinnacle Sports,1X2,X,,7.1400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011814_9ccb747cd1e2831d,UCL_2011814,Pinnacle Sports,1X2,2,,19.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011837_f514ce26fd7c1976,UCL_2011837,bet365,1X2,1,,3.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011837_2d3a25e3985720c8,UCL_2011837,bet365,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011837_a9863e731ff9656d,UCL_2011837,Coral,1X2,2,,2.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011838_d1de3ab393d8827a,UCL_2011838,888sport,1X2,1,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011838_25ebf8880ed59d89,UCL_2011838,Pinnacle Sports,1X2,X,,4.3600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011838_f613b85ad9bc4cbc,UCL_2011838,Interwetten,1X2,2,,1.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011845_1b9440ebcdd992b5,UCL_2011845,BetVictor,1X2,1,,1.7300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011845_22ef2c1793890fe4,UCL_2011845,bet365,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011845_dbb9b7a9549b6f26,UCL_2011845,youwin,1X2,2,,5.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011846_7e01c9e29d3a2c26,UCL_2011846,SBOBET,1X2,1,,1.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011846_c039d8d0dc46ae73,UCL_2011846,bet365,1X2,X,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011846_59754d703f969f11,UCL_2011846,bet365,1X2,2,,19.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011855_b4746490be32eb63,UCL_2011855,BetVictor,1X2,1,,3.1000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011855_e01c964cf70a1da4,UCL_2011855,bet365,1X2,X,,3.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011855_65360ea68f916184,UCL_2011855,Tipico,1X2,2,,2.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011865_d00b2901b24c1747,UCL_2011865,10Bet,1X2,1,,1.7700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011865_fff41f2621dd23e6,UCL_2011865,bet365,1X2,X,,4.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011865_6b57ac280c118f37,UCL_2011865,BetVictor,1X2,2,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011856_9d5681009d4eb75a,UCL_2011856,Interwetten,1X2,1,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011856_2c6545fa76de1b1d,UCL_2011856,Interwetten,1X2,X,,3.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011856_d438118bb54ec608,UCL_2011856,Pinnacle Sports,1X2,2,,2.4800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011866_8cbda9d78661a277,UCL_2011866,ComeOn,1X2,1,,1.5200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011866_0e098d7fdd794d59,UCL_2011866,bet365,1X2,X,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011866_9cd86d78df6f5f2e,UCL_2011866,BetVictor,1X2,2,,8.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011859_1f85483e56757cdb,UCL_2011859,bet365,1X2,1,,4.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011859_55fe5bdbe688493c,UCL_2011859,BetVictor,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011859_c9747fe78d663ed3,UCL_2011859,Tipico,1X2,2,,2.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011869_9a7f980f21ec7bbe,UCL_2011869,Interwetten,1X2,1,,1.5500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011869_4a4973bf6fdeb289,UCL_2011869,Pinnacle Sports,1X2,X,,4.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011869_12034d1851201b83,UCL_2011869,Pinnacle Sports,1X2,2,,7.5500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011860_ea83ab2f0a87fb49,UCL_2011860,bet365,1X2,1,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011860_faf4b7c457c3430c,UCL_2011860,bet365,1X2,X,,3.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011860_3a34f71817d9f934,UCL_2011860,Tipico,1X2,2,,2.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011870_de1fc8fc4c04674f,UCL_2011870,bet365,1X2,1,,1.4400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011870_c527c59d87ed43ce,UCL_2011870,12BET,1X2,X,,5.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011870_a87cc9206a823e2d,UCL_2011870,Titanbet,1X2,2,,8.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011861_15348316a702dd56,UCL_2011861,Tipico,1X2,1,,3.7000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011861_3b5f11b77cb3a589,UCL_2011861,Tipico,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011861_a550aa7db6a61d35,UCL_2011861,12BET,1X2,2,,2.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011867_2f687add9ddd1874,UCL_2011867,Pinnacle Sports,1X2,1,,1.4700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011867_6db83648b883d0a3,UCL_2011867,888sport,1X2,X,,4.9000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011867_10a798a19e1645db,UCL_2011867,bet365,1X2,2,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011862_c697551c09b64f28,UCL_2011862,Tipico,1X2,1,,6.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011862_b1d1c448f0845dc8,UCL_2011862,myBet,1X2,X,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011862_656e397f299a01d6,UCL_2011862,188BET,1X2,2,,1.6300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011868_3b15e4f304e6a86d,UCL_2011868,188BET,1X2,1,,1.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011868_37feb6eab2ced548,UCL_2011868,Betway,1X2,X,,7.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011868_462f101fa7d15165,UCL_2011868,Betclic,1X2,2,,12.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011857_d951039e7e6ffdec,UCL_2011857,188BET,1X2,1,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011857_a2a634a56b329e43,UCL_2011857,Pinnacle Sports,1X2,X,,4.0900,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011857_8b5ca5ac2b125e73,UCL_2011857,Tipico,1X2,2,,2.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011863_e8018be70c9c2bf9,UCL_2011863,ComeOn,1X2,1,,1.3700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011863_d1b6a0a278c67692,UCL_2011863,Pinnacle Sports,1X2,X,,6.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011863_b1c774f6dc1a9698,UCL_2011863,SBOBET,1X2,2,,9.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011858_dfc6f058c9320656,UCL_2011858,BetVictor,1X2,1,,5.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011858_ffe3bd706303bf1d,UCL_2011858,Pinnacle Sports,1X2,X,,4.3800,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011858_763ec050bffc9b59,UCL_2011858,Tipico,1X2,2,,1.9000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011864_e9684acf58b614d7,UCL_2011864,Paddy Power,1X2,1,,1.3600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011864_d2d9bda3da12bfe4,UCL_2011864,Titanbet,1X2,X,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011864_93f9b74e386e6ab0,UCL_2011864,888sport,1X2,2,,9.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011871_e78fec45ca2f5b88,UCL_2011871,Paddy Power,1X2,1,,1.6200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011871_1cf6526cd70cb6de,UCL_2011871,bet365,1X2,X,,4.3300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011871_5e83ec4d0c536256,UCL_2011871,Pinnacle Sports,1X2,2,,6.5200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011877_12ac84aa396667f6,UCL_2011877,youwin,1X2,1,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011877_d844f5ee0c571d61,UCL_2011877,youwin,1X2,X,,3.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011877_48e5b204dd5cd95b,UCL_2011877,Interwetten,1X2,2,,2.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011872_6f5cc2ed4e7d126e,UCL_2011872,William Hill,1X2,1,,1.4400,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011872_dbc4662a37037e00,UCL_2011872,Pinnacle Sports,1X2,X,,5.4700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011872_85862831965883a7,UCL_2011872,Betway,1X2,2,,8.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011878_9a9c834c4098fc7f,UCL_2011878,Pinnacle Sports,1X2,1,,3.0600,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011878_8a5dc8c5489017ba,UCL_2011878,bet365,1X2,X,,4.2000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011878_c46b6455443ac71c,UCL_2011878,Interwetten,1X2,2,,2.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011873_3f85840303fcad6b,UCL_2011873,Ladbrokes,1X2,1,,2.1500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011873_d6f36364d3122222,UCL_2011873,bet365,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011873_2529e23daf21ecf6,UCL_2011873,bet365,1X2,2,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011875_b917dca7ab7a30fd,UCL_2011875,BetVictor,1X2,1,,1.9100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011875_97f1b3f6aa86b87f,UCL_2011875,bet365,1X2,X,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011875_ec80ec8983515260,UCL_2011875,888sport,1X2,2,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011874_493ac78781219635,UCL_2011874,Pinnacle Sports,1X2,1,,6.8700,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011874_d2823db469d9dd55,UCL_2011874,bet365,1X2,X,,5.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011874_e7185cee7c6180af,UCL_2011874,BetVictor,1X2,2,,1.5300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011876_ffa5b04263c3dc31,UCL_2011876,Coral,1X2,1,,1.3300,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011876_0d0119dd8af745cb,UCL_2011876,bet365,1X2,X,,6.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011876_92c54e1441834c1d,UCL_2011876,bet365,1X2,2,,10.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011880_bd6596a8ed64e817,UCL_2011880,888sport,1X2,1,,2.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011880_d45e4d3e098cf062,UCL_2011880,bet365,1X2,X,,3.7500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011880_57894185c536b6ae,UCL_2011880,BetVictor,1X2,2,,3.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011881_56cd864b73591927,UCL_2011881,Coral,1X2,1,,1.8000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011881_888771333a6f8885,UCL_2011881,Pinnacle Sports,1X2,X,,4.6200,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011881_5a5d9508c25dc3e0,UCL_2011881,bet365,1X2,2,,4.5000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011879_78986e15a68a9b42,UCL_2011879,Interwetten,1X2,1,,1.8500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011879_21fc6086059f71e0,UCL_2011879,bet365,1X2,X,,3.6000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011879_5605d8ae2ab7c0d1,UCL_2011879,bet365,1X2,2,,6.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011882_1172341ab4624f8e,UCL_2011882,12BET,1X2,1,,2.5100,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011882_78d52edf3d98a8b9,UCL_2011882,10Bet,1X2,X,,3.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011882_e2c23aa766f407af,UCL_2011882,bet365,1X2,2,,3.3000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011883_9ece3e543f1fccc5,UCL_2011883,Titanbet,1X2,1,,2.2500,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011883_a27b291f23b5ec10,UCL_2011883,bwin,1X2,X,,3.4000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011883_943c7f0c0af443f7,UCL_2011883,Coral,1X2,2,,4.0000,closing_max,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+UCL_2011883_23d1d6d5f6953957,UCL_2011883,bet-at-home,1X2,1,,2.05,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_667d5b887cc8ce2d,UCL_2011883,bet-at-home,1X2,X,,3.30,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_7a87d198d7e7c1c8,UCL_2011883,bet-at-home,1X2,2,,3.55,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_3eec59b6eadfe049,UCL_2011883,bwin,1X2,1,,2.10,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_92fc839356aec541,UCL_2011883,bwin,1X2,X,,3.40,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_20443ea730e5abdd,UCL_2011883,bwin,1X2,2,,3.50,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_4847ba9a4104357b,UCL_2011883,unibet,1X2,1,,2.15,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_0a51731490abf35c,UCL_2011883,unibet,1X2,X,,3.30,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_5cc3a903d3abb708,UCL_2011883,unibet,1X2,2,,3.75,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_6b2eb330a9831481,UCL_2011883,bet-at-home,double_chance,1X,,1.28,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_d1c58c72c12a41d0,UCL_2011883,bet-at-home,double_chance,12,,1.30,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_ff25b3a86cc82079,UCL_2011883,bet-at-home,double_chance,X2,,1.70,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_e6780b7f49de4d6b,UCL_2011883,bwin,double_chance,1X,,1.30,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_2a13c785d87c2ff3,UCL_2011883,bwin,double_chance,12,,1.25,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_ea4d9fccb14a4dee,UCL_2011883,bwin,double_chance,X2,,1.70,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_a92dd071ec1a26c6,UCL_2011883,unibet,double_chance,1X,,1.30,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_04d529dbef86ae95,UCL_2011883,unibet,double_chance,12,,1.37,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261
+UCL_2011883_3a0d70ec75b01f51,UCL_2011883,unibet,double_chance,X2,,1.76,pre_match,2026-12-17 09:57:11,,https://tipsterarea.com/match/real-madrid-atletico-madrid-champions-league-final-stage-335261

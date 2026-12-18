@@ -1,0 +1,2 @@
+competition,season,expected_matches,collected_matches,missing_matches,matches_with_odds,odds_coverage_percentage,source,collection_status,comments
+Bundesliga,2011-2012,306,306,0,306,100.00,https://football-data.co.uk/mmz4281/1112/D1.csv | https://raw.githubusercontent.com/openfootball/football.json/master/2011-12/de.1.json | https://api.openligadb.de/getmatchdata/bl1/2011,complete_results_partial_enrichment,Barrages séparés. Résultats officiels dans outcomes.csv.

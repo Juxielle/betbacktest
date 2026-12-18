@@ -1,0 +1,65 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+WC_2006_97410001,Germany,Costa Rica,4,2,Munich,Germany,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410002,Poland,Ecuador,0,2,Gelsenkirchen,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410017,Germany,Poland,1,0,Dortmund,Germany,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410018,Ecuador,Costa Rica,3,0,Hamburg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410033,Germany,Ecuador,3,0,Berlin,Germany,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410034,Costa Rica,Poland,1,2,Hanover,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410003,England,Paraguay,1,0,Frankfurt,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410004,Trinidad and Tobago,Sweden,0,0,Dortmund,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410019,England,Trinidad and Tobago,2,0,Nuremberg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410020,Sweden,Paraguay,1,0,Berlin,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410035,Sweden,England,2,2,Cologne,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410036,Paraguay,Trinidad and Tobago,2,0,Kaiserslautern,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410005,Argentina,Ivory Coast,2,1,Hamburg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410006,Serbia,Netherlands,0,1,Leipzig,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410021,Argentina,Serbia,6,0,Gelsenkirchen,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410022,Netherlands,Ivory Coast,2,1,Stuttgart,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410037,Netherlands,Argentina,0,0,Frankfurt,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410038,Ivory Coast,Serbia,3,2,Munich,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410007,Mexico,Iran,3,1,Nuremberg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410008,Angola,Portugal,0,1,Cologne,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410023,Mexico,Angola,0,0,Hanover,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410024,Portugal,Iran,2,0,Frankfurt,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410039,Portugal,Mexico,2,1,Gelsenkirchen,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410040,Iran,Angola,1,1,Leipzig,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410010,United States,Czech Republic,0,3,Gelsenkirchen,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410009,Italy,Ghana,2,0,Hanover,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410026,Czech Republic,Ghana,0,2,Cologne,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410025,Italy,United States,1,1,Kaiserslautern,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410041,Czech Republic,Italy,0,2,Hamburg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410042,Ghana,United States,2,1,Nuremberg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410012,Australia,Japan,3,1,Kaiserslautern,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410011,Brazil,Croatia,1,0,Berlin,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410028,Japan,Croatia,0,0,Nuremberg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410027,Brazil,Australia,2,0,Munich,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410043,Japan,Brazil,1,4,Dortmund,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410044,Croatia,Australia,2,2,Stuttgart,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410014,South Korea,Togo,2,1,Frankfurt,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410013,France,Switzerland,0,0,Stuttgart,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410029,France,South Korea,1,1,Leipzig,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410030,Togo,Switzerland,0,2,Dortmund,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410045,Togo,France,0,2,Cologne,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410046,Switzerland,South Korea,2,0,Hanover,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410015,Spain,Ukraine,4,0,Leipzig,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410016,Tunisia,Saudi Arabia,2,2,Munich,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410032,Saudi Arabia,Ukraine,0,4,Hamburg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410031,Spain,Tunisia,3,1,Stuttgart,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410047,Saudi Arabia,Spain,0,1,Kaiserslautern,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410048,Ukraine,Tunisia,1,0,Berlin,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410049,Germany,Sweden,2,0,Munich,Germany,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410050,Argentina,Mexico,2,1,Leipzig,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410051,England,Ecuador,1,0,Stuttgart,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410052,Portugal,Netherlands,1,0,Nuremberg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410053,Italy,Australia,1,0,Kaiserslautern,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410054,Switzerland,Ukraine,0,0,Cologne,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410055,Brazil,Ghana,3,0,Dortmund,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410056,Spain,France,1,3,Hanover,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410057,Germany,Argentina,1,1,Berlin,Germany,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410058,Italy,Ukraine,3,0,Hamburg,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410059,England,Portugal,0,0,Gelsenkirchen,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410060,Brazil,France,0,1,Frankfurt,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410061,Germany,Italy,0,2,Dortmund,Germany,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410062,Portugal,France,0,1,Munich,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410063,Germany,Portugal,3,1,Stuttgart,Germany,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+WC_2006_97410064,Italy,France,1,1,Berlin,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

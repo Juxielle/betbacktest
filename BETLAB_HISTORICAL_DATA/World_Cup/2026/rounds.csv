@@ -1,0 +1,43 @@
+round_id,season_id,stage,group_name,round_name,round_number
+WC_2026_A1,WC_2026,Group stage,A,Matchday 1,1
+WC_2026_A2,WC_2026,Group stage,A,Matchday 2,2
+WC_2026_A3,WC_2026,Group stage,A,Matchday 3,3
+WC_2026_B1,WC_2026,Group stage,B,Matchday 1,1
+WC_2026_B2,WC_2026,Group stage,B,Matchday 2,2
+WC_2026_B3,WC_2026,Group stage,B,Matchday 3,3
+WC_2026_C1,WC_2026,Group stage,C,Matchday 1,1
+WC_2026_C2,WC_2026,Group stage,C,Matchday 2,2
+WC_2026_C3,WC_2026,Group stage,C,Matchday 3,3
+WC_2026_D1,WC_2026,Group stage,D,Matchday 1,1
+WC_2026_D2,WC_2026,Group stage,D,Matchday 2,2
+WC_2026_D3,WC_2026,Group stage,D,Matchday 3,3
+WC_2026_E1,WC_2026,Group stage,E,Matchday 1,1
+WC_2026_E2,WC_2026,Group stage,E,Matchday 2,2
+WC_2026_E3,WC_2026,Group stage,E,Matchday 3,3
+WC_2026_F1,WC_2026,Group stage,F,Matchday 1,1
+WC_2026_F2,WC_2026,Group stage,F,Matchday 2,2
+WC_2026_F3,WC_2026,Group stage,F,Matchday 3,3
+WC_2026_G1,WC_2026,Group stage,G,Matchday 1,1
+WC_2026_G2,WC_2026,Group stage,G,Matchday 2,2
+WC_2026_G3,WC_2026,Group stage,G,Matchday 3,3
+WC_2026_H1,WC_2026,Group stage,H,Matchday 1,1
+WC_2026_H2,WC_2026,Group stage,H,Matchday 2,2
+WC_2026_H3,WC_2026,Group stage,H,Matchday 3,3
+WC_2026_I1,WC_2026,Group stage,I,Matchday 1,1
+WC_2026_I2,WC_2026,Group stage,I,Matchday 2,2
+WC_2026_I3,WC_2026,Group stage,I,Matchday 3,3
+WC_2026_J1,WC_2026,Group stage,J,Matchday 1,1
+WC_2026_J2,WC_2026,Group stage,J,Matchday 2,2
+WC_2026_J3,WC_2026,Group stage,J,Matchday 3,3
+WC_2026_K1,WC_2026,Group stage,K,Matchday 1,1
+WC_2026_K2,WC_2026,Group stage,K,Matchday 2,2
+WC_2026_K3,WC_2026,Group stage,K,Matchday 3,3
+WC_2026_L1,WC_2026,Group stage,L,Matchday 1,1
+WC_2026_L2,WC_2026,Group stage,L,Matchday 2,2
+WC_2026_L3,WC_2026,Group stage,L,Matchday 3,3
+WC_2026_ROUND_OF_32,WC_2026,Round of 32,,Round of 32,
+WC_2026_ROUND_OF_16,WC_2026,Round of 16,,Round of 16,
+WC_2026_QUARTERFINALS,WC_2026,Quarterfinals,,Quarterfinals,
+WC_2026_SEMIFINALS,WC_2026,Semifinals,,Semifinals,
+WC_2026_BRONZE_FINAL,WC_2026,Bronze final,,Bronze final,
+WC_2026_FINAL,WC_2026,Final,,Final,

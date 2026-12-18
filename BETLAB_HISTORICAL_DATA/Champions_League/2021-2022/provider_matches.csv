@@ -1,0 +1,526 @@
+match_id,source,external_id,provider_home,provider_away,detail
+UCL_2032545,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028170,Folgore/Falciano,Prishtina,2021-06-22T18:00:00Z
+UCL_2032546,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028171,HB Torshavn,Inter Club Escaldes,2021-06-22T18:00:00Z
+UCL_2032547,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2032093,Prishtina,Inter Club Escaldes,2021-06-25T18:00:00Z
+UCL_2032548,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028777,Fola Esch,Lincoln Red Imps FC,2021-07-06T17:30:00Z
+UCL_2032564,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028791,Lincoln Red Imps FC,Fola Esch,2021-07-13T15:59:00Z
+UCL_2032549,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028783,Slovan Bratislava,Shamrock Rovers,2021-07-07T16:30:00Z
+UCL_2032565,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028797,Shamrock Rovers,Slovan Bratislava,2021-07-13T19:00:00Z
+UCL_2032550,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028781,Malmo FF,Riga FC,2021-07-07T17:00:00Z
+UCL_2032566,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028795,Riga FC,Malmo FF,2021-07-13T15:59:00Z
+UCL_2032551,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2030658,Bodo Glimt,Legia Warszawa,2021-07-07T15:59:00Z
+UCL_2032567,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2030657,Legia Warszawa,Bodo Glimt,2021-07-14T18:00:00Z
+UCL_2032552,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028773,Connahs Quay Nomads FC,Alashkert,2021-07-07T18:00:00Z
+UCL_2032568,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028787,Alashkert,Connahs Quay Nomads FC,2021-07-14T15:00:00Z
+UCL_2032553,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028778,HJK Helsinki,FK Buducnost Podgorica,2021-07-06T15:59:00Z
+UCL_2032569,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028792,FK Buducnost Podgorica,HJK Helsinki,2021-07-13T18:30:00Z
+UCL_2032554,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028772,CFR Cluj,Borac Banja Luka,2021-07-06T17:00:00Z
+UCL_2032570,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028786,Borac Banja Luka,CFR Cluj,2021-07-13T18:00:00Z
+UCL_2032555,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028782,FK Shkendija 79,NK Mura 05,2021-07-06T18:00:00Z
+UCL_2032571,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028796,NK Mura 05,FK Shkendija 79,2021-07-13T18:00:00Z
+UCL_2032556,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028784,Teuta Durres,Sheriff Tiraspol,2021-07-07T17:00:00Z
+UCL_2032572,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028798,Sheriff Tiraspol,Teuta Durres,2021-07-13T17:00:00Z
+UCL_2032557,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028775,Dinamo Tbilisi,FC Neftci Baku,2021-07-07T15:59:00Z
+UCL_2032573,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028789,FC Neftci Baku,Dinamo Tbilisi,2021-07-14T17:00:00Z
+UCL_2032558,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028780,Maccabi Haifa,FC Kairat Almaty,2021-07-07T17:00:00Z
+UCL_2032574,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028794,FC Kairat Almaty,Maccabi Haifa,2021-07-14T14:00:00Z
+UCL_2032559,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028779,Ludogorets Razgrad,Shakhter Soligorsk,2021-07-07T17:00:00Z
+UCL_2032575,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028793,Shakhter Soligorsk,Ludogorets Razgrad,2021-07-13T19:30:00Z
+UCL_2032560,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2035926,Ferencvarosi TC,Prishtina,2021-07-06T15:59:00Z
+UCL_2032576,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2035927,Prishtina,Ferencvarosi TC,2021-07-13T18:00:00Z
+UCL_2032561,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028785,FK Zalgiris Vilnius,Linfield FC,2021-07-06T17:00:00Z
+UCL_2032577,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028799,Linfield FC,FK Zalgiris Vilnius,2021-07-13T18:45:00Z
+UCL_2032562,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028776,FC Flora Tallinn,Hibernians FC,2021-07-06T15:59:00Z
+UCL_2032578,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028790,Hibernians FC,FC Flora Tallinn,2021-07-13T15:59:00Z
+UCL_2032563,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028774,Dinamo Zagreb,Valur Reykjavik,2021-07-07T17:00:00Z
+UCL_2032579,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028788,Valur Reykjavik,Dinamo Zagreb,2021-07-13T20:00:00Z
+UCL_2032582,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643316,GNK Dinamo Zagreb,Omonia Nicosia,
+UCL_2032582,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053769,Dinamo Zagreb,Omonia Nicosia FC,2021-07-20T18:00:00Z
+UCL_2032594,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643323,Omonia Nicosia,GNK Dinamo Zagreb,
+UCL_2032594,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053778,Omonia Nicosia FC,Dinamo Zagreb,2021-07-27T15:59:00Z
+UCL_2032583,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643319,ŠK Slovan Bratislava,BSC Young Boys,
+UCL_2032583,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053773,Slovan Bratislava,Young Boys,2021-07-21T18:30:00Z
+UCL_2032595,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643320,BSC Young Boys,ŠK Slovan Bratislava,
+UCL_2032595,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053785,Young Boys,Slovan Bratislava,2021-07-28T18:15:00Z
+UCL_2032584,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9645831,Legia Warszawa,Flora Tallinn,
+UCL_2032584,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053777,Legia Warszawa,FC Flora Tallinn,2021-07-21T19:00:00Z
+UCL_2032596,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9645830,Flora Tallinn,Legia Warszawa,
+UCL_2032596,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053780,FC Flora Tallinn,Legia Warszawa,2021-07-27T15:59:00Z
+UCL_2032585,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9645196,FC Alashkert,Sheriff Tiraspol,
+UCL_2032585,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053767,Alashkert,Sheriff Tiraspol,2021-07-20T15:00:00Z
+UCL_2032597,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9645195,Sheriff Tiraspol,FC Alashkert,
+UCL_2032597,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053782,Sheriff Tiraspol,Alashkert,2021-07-28T17:00:00Z
+UCL_2032586,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9645754,Olympiacos FC,Neftçi PFK,
+UCL_2032586,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053776,Olympiakos Piraeus,FC Neftci Baku,2021-07-21T19:00:00Z
+UCL_2032598,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9645753,Neftçi PFK,Olympiacos FC,
+UCL_2032598,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053783,FC Neftci Baku,Olympiakos Piraeus,2021-07-28T17:00:00Z
+UCL_2032587,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9644751,FC Kairat Almaty,FK Crvena Zvezda,
+UCL_2032587,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053771,FC Kairat Almaty,Crvena Zvezda,2021-07-21T14:00:00Z
+UCL_2032599,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9644752,FK Crvena Zvezda,FC Kairat Almaty,
+UCL_2032599,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053786,Crvena Zvezda,FC Kairat Almaty,2021-07-28T18:30:00Z
+UCL_2032588,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643325,Lincoln Red Imps,CFR 1907 Cluj,
+UCL_2032588,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053768,Lincoln Red Imps FC,CFR Cluj,2021-07-20T15:59:00Z
+UCL_2032600,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643314,CFR 1907 Cluj,Lincoln Red Imps,
+UCL_2032600,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2056268,CFR Cluj,Lincoln Red Imps FC,2021-07-28T17:30:00Z
+UCL_2032589,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643322,Malmö FF,HJK,
+UCL_2032589,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053290,Malmo FF,HJK Helsinki,2021-07-21T17:00:00Z
+UCL_2032601,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643315,HJK,Malmö FF,
+UCL_2032601,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053779,HJK Helsinki,Malmo FF,2021-07-27T15:59:00Z
+UCL_2032590,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643326,Ferencváros TC,FK Žalgiris,
+UCL_2032590,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053770,Ferencvarosi TC,FK Zalgiris Vilnius,2021-07-20T18:00:00Z
+UCL_2032602,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643317,FK Žalgiris,Ferencváros TC,
+UCL_2032602,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053781,FK Zalgiris Vilnius,Ferencvarosi TC,2021-07-27T17:00:00Z
+UCL_2032591,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643321,NŠ Mura,Ludogorets,
+UCL_2032591,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053772,NK Mura 05,Ludogorets Razgrad,2021-07-21T18:00:00Z
+UCL_2032603,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9643324,Ludogorets,NŠ Mura,
+UCL_2032603,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2053784,Ludogorets Razgrad,NK Mura 05,2021-07-28T18:00:00Z
+UCL_2032592,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9590681,SK Rapid Wien,AC Sparta Praha,
+UCL_2032592,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028768,Rapid Wien,AC Sparta Prague,2021-07-20T18:30:00Z
+UCL_2032604,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9590684,AC Sparta Praha,SK Rapid Wien,
+UCL_2032604,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028771,AC Sparta Prague,Rapid Wien,2021-07-28T18:30:00Z
+UCL_2032593,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9590682,Celtic,FC Midtjylland,
+UCL_2032593,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028766,Celtic FC,Midtjylland,2021-07-20T18:45:00Z
+UCL_2032605,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9590685,FC Midtjylland,Celtic,
+UCL_2032605,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028769,Midtjylland,Celtic FC,2021-07-28T17:45:00Z
+UCL_2032606,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9590683,PSV Eindhoven,Galatasaray,
+UCL_2032606,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028767,PSV Eindhoven,Galatasaray,2021-07-21T19:00:00Z
+UCL_2032607,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9590686,Galatasaray,PSV Eindhoven,
+UCL_2032607,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2028770,Galatasaray,PSV Eindhoven,2021-07-28T18:00:00Z
+UCL_2032608,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9679520,GNK Dinamo Zagreb,Legia Warszawa,
+UCL_2032608,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2067492,Dinamo Zagreb,Legia Warszawa,2021-08-04T18:00:00Z
+UCL_2032618,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9679519,Legia Warszawa,GNK Dinamo Zagreb,
+UCL_2032618,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2067491,Legia Warszawa,Dinamo Zagreb,2021-08-10T19:00:00Z
+UCL_2032609,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9685256,CFR 1907 Cluj,BSC Young Boys,
+UCL_2032609,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068587,CFR Cluj,Young Boys,2021-08-03T18:00:00Z
+UCL_2032619,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9685253,BSC Young Boys,CFR 1907 Cluj,
+UCL_2032619,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068586,Young Boys,CFR Cluj,2021-08-10T18:30:00Z
+UCL_2032610,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9685254,Olympiacos FC,Ludogorets,
+UCL_2032610,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068595,Olympiakos Piraeus,Ludogorets Razgrad,2021-08-03T19:00:00Z
+UCL_2032620,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068594,Ludogorets Razgrad,Olympiakos Piraeus,2021-08-10T18:00:00Z
+UCL_2032611,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9685437,FK Crvena Zvezda,Sheriff Tiraspol,
+UCL_2032611,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068589,Crvena Zvezda,Sheriff Tiraspol,2021-08-03T19:00:00Z
+UCL_2032621,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9685435,Sheriff Tiraspol,FK Crvena Zvezda,
+UCL_2032621,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068588,Sheriff Tiraspol,Crvena Zvezda,2021-08-10T17:00:00Z
+UCL_2032612,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9679518,Malmö FF,Rangers,
+UCL_2032612,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2067494,Malmo FF,Glasgow Rangers,2021-08-03T17:00:00Z
+UCL_2032622,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9679521,Rangers,Malmö FF,
+UCL_2032622,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2067493,Glasgow Rangers,Malmo FF,2021-08-10T19:00:00Z
+UCL_2032613,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9679628,Ferencváros TC,SK Slavia Praha,
+UCL_2032613,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2067496,Ferencvarosi TC,Slavia Praha,2021-08-04T18:00:00Z
+UCL_2032623,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9679627,SK Slavia Praha,Ferencváros TC,
+UCL_2032623,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2067495,Slavia Praha,Ferencvarosi TC,2021-08-10T17:00:00Z
+UCL_2032614,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9685257,PSV Eindhoven,FC Midtjylland,
+UCL_2032614,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068593,PSV Eindhoven,Midtjylland,2021-08-03T18:00:00Z
+UCL_2032624,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9685258,FC Midtjylland,PSV Eindhoven,
+UCL_2032624,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068592,Midtjylland,PSV Eindhoven,2021-08-10T18:00:00Z
+UCL_2032615,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9652382,FC Spartak Moscow,Benfica,
+UCL_2032615,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2062094,Spartak Moscow,Benfica,2021-08-04T17:00:00Z
+UCL_2032625,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9652379,Benfica,FC Spartak Moscow,
+UCL_2032625,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2062093,Benfica,Spartak Moscow,2021-08-10T19:00:00Z
+UCL_2032616,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9652380,KRC Genk,Shakhtar Donetsk,
+UCL_2032616,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2062091,Racing Genk,FC Shakhtar Donetsk,2021-08-03T18:00:00Z
+UCL_2032626,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9652436,Shakhtar Donetsk,KRC Genk,
+UCL_2032626,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2062092,FC Shakhtar Donetsk,Racing Genk,2021-08-10T17:30:00Z
+UCL_2032617,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9685438,AC Sparta Praha,AS Monaco,
+UCL_2032617,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068591,AC Sparta Prague,Monaco,2021-08-03T17:00:00Z
+UCL_2032627,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9685436,AS Monaco,AC Sparta Praha,
+UCL_2032627,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2068590,Monaco,AC Sparta Prague,2021-08-10T18:00:00Z
+UCL_2032628,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9692313,Red Bull Salzburg,Brøndby IF,
+UCL_2032628,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2071237,Red Bull Salzburg,Brondby IF,2021-08-17T19:00:00Z
+UCL_2032634,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9692314,Brøndby IF,Red Bull Salzburg,
+UCL_2032634,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2071236,Brondby IF,Red Bull Salzburg,2021-08-25T19:00:00Z
+UCL_2032629,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711746,BSC Young Boys,Ferencváros TC,
+UCL_2032629,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079155,Young Boys,Ferencvarosi TC,2021-08-18T19:00:00Z
+UCL_2032635,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711744,Ferencváros TC,BSC Young Boys,
+UCL_2032635,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079152,Ferencvarosi TC,Young Boys,2021-08-24T19:00:00Z
+UCL_2032630,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711748,Malmö FF,Ludogorets,
+UCL_2032630,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079156,Malmo FF,Ludogorets Razgrad,2021-08-18T19:00:00Z
+UCL_2032636,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711751,Ludogorets,Malmö FF,
+UCL_2032636,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079151,Ludogorets Razgrad,Malmo FF,2021-08-24T19:00:00Z
+UCL_2032631,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711851,Sheriff Tiraspol,GNK Dinamo Zagreb,
+UCL_2032631,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079158,Sheriff Tiraspol,Dinamo Zagreb,2021-08-17T19:00:00Z
+UCL_2032637,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711852,GNK Dinamo Zagreb,Sheriff Tiraspol,
+UCL_2032637,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079153,Dinamo Zagreb,Sheriff Tiraspol,2021-08-25T19:00:00Z
+UCL_2032632,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711743,AS Monaco,Shakhtar Donetsk,
+UCL_2032632,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079157,Monaco,FC Shakhtar Donetsk,2021-08-17T19:00:00Z
+UCL_2032638,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711745,Shakhtar Donetsk,AS Monaco,
+UCL_2032638,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079150,FC Shakhtar Donetsk,Monaco,2021-08-25T19:00:00Z
+UCL_2032633,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711750,Benfica,PSV Eindhoven,
+UCL_2032633,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079159,Benfica,PSV Eindhoven,2021-08-18T19:00:00Z
+UCL_2032639,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9711749,PSV Eindhoven,Benfica,
+UCL_2032639,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2079154,PSV Eindhoven,Benfica,2021-08-24T19:00:00Z
+UCL_2032688,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19068,Manchester City,Leipzig RB,https://fbref.com/en/matches/c188c958/Manchester-City-RB-Leipzig-September-15-2021-Champions-League
+UCL_2032688,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757769,Manchester City,RB Leipzig,
+UCL_2032688,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091170,Manchester City,RB Leipzig,2021-09-15T19:00:00Z
+UCL_2032689,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19071,Club Brugge be,Paris S-G,https://fbref.com/en/matches/d27dff51/Club-Brugge-Paris-Saint-Germain-September-15-2021-Champions-League
+UCL_2032689,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757772,Club Brugge KV,Paris Saint-Germain,
+UCL_2032689,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091171,Club Brugge,Paris Saint Germain (PSG),2021-09-15T19:00:00Z
+UCL_2032665,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19079,RB Leipzig,Club Brugge be,https://fbref.com/en/matches/6602bedc/RB-Leipzig-Club-Brugge-September-28-2021-Champions-League
+UCL_2032665,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757770,RB Leipzig,Club Brugge KV,
+UCL_2032665,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091173,RB Leipzig,Club Brugge,2021-09-28T19:00:00Z
+UCL_2032720,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19078,Paris S-G,Manchester City,https://fbref.com/en/matches/9aa65428/Paris-Saint-Germain-Manchester-City-September-28-2021-Champions-League
+UCL_2032720,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757768,Paris Saint-Germain,Manchester City,
+UCL_2032720,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091172,Paris Saint Germain (PSG),Manchester City,2021-09-28T19:00:00Z
+UCL_2032641,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19089,Club Brugge be,Manchester City,https://fbref.com/en/matches/a39621f2/Club-Brugge-Manchester-City-October-19-2021-Champions-League
+UCL_2032641,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757761,Club Brugge KV,Manchester City,
+UCL_2032641,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091174,Club Brugge,Manchester City,2021-10-19T16:45:00Z
+UCL_2032640,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19095,Paris S-G,Leipzig RB,https://fbref.com/en/matches/44b57816/Paris-Saint-Germain-RB-Leipzig-October-19-2021-Champions-League
+UCL_2032640,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757757,Paris Saint-Germain,RB Leipzig,
+UCL_2032640,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091175,Paris Saint Germain (PSG),RB Leipzig,2021-10-19T19:00:00Z
+UCL_2032712,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19119,RB Leipzig,Paris S-G,https://fbref.com/en/matches/a0f25b92/RB-Leipzig-Paris-Saint-Germain-November-3-2021-Champions-League
+UCL_2032712,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757764,RB Leipzig,Paris Saint-Germain,
+UCL_2032712,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091177,RB Leipzig,Paris Saint Germain (PSG),2021-11-03T20:00:00Z
+UCL_2032713,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19116,Manchester City,Club Brugge be,https://fbref.com/en/matches/7e276b93/Manchester-City-Club-Brugge-November-3-2021-Champions-League
+UCL_2032713,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757762,Manchester City,Club Brugge KV,
+UCL_2032713,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091176,Manchester City,Club Brugge,2021-11-03T20:00:00Z
+UCL_2032664,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19131,Manchester City,Paris S-G,https://fbref.com/en/matches/52e983e7/Manchester-City-Paris-Saint-Germain-November-24-2021-Champions-League
+UCL_2032664,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757811,Manchester City,Paris Saint-Germain,
+UCL_2032664,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091179,Manchester City,Paris Saint Germain (PSG),2021-11-24T20:00:00Z
+UCL_2032721,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19135,Club Brugge be,Leipzig RB,https://fbref.com/en/matches/e26db5b0/Club-Brugge-RB-Leipzig-November-24-2021-Champions-League
+UCL_2032721,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757813,Club Brugge KV,RB Leipzig,
+UCL_2032721,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091178,Club Brugge,RB Leipzig,2021-11-24T20:00:00Z
+UCL_2032680,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19139,RB Leipzig,Manchester City,https://fbref.com/en/matches/cccff79c/RB-Leipzig-Manchester-City-December-7-2021-Champions-League
+UCL_2032680,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757814,RB Leipzig,Manchester City,
+UCL_2032680,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091181,RB Leipzig,Manchester City,2021-12-07T17:45:00Z
+UCL_2032681,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19138,Paris S-G,Club Brugge be,https://fbref.com/en/matches/0e09d997/Paris-Saint-Germain-Club-Brugge-December-7-2021-Champions-League
+UCL_2032681,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757809,Paris Saint-Germain,Club Brugge KV,
+UCL_2032681,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091180,Paris Saint Germain (PSG),Club Brugge,2021-12-07T17:45:00Z
+UCL_2032683,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19067,Liverpool,Milan,https://fbref.com/en/matches/ff3e4ae2/Liverpool-Milan-September-15-2021-Champions-League
+UCL_2032683,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757755,Liverpool FC,AC Milan,
+UCL_2032683,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091183,Liverpool,AC Milan,2021-09-15T19:00:00Z
+UCL_2032690,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19070,Atlético Madrid,Porto pt,https://fbref.com/en/matches/f6116bb9/Atletico-Madrid-Porto-September-15-2021-Champions-League
+UCL_2032690,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757754,Atlético Madrid,FC Porto,
+UCL_2032690,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091182,Atletico Madrid,FC Porto,2021-09-15T19:00:00Z
+UCL_2032643,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19077,Milan,Atlético Madrid,https://fbref.com/en/matches/e87aa3a4/Milan-Atletico-Madrid-September-28-2021-Champions-League
+UCL_2032643,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757753,AC Milan,Atlético Madrid,
+UCL_2032643,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091184,AC Milan,Atletico Madrid,2021-09-28T19:00:00Z
+UCL_2032714,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19075,Porto pt,Liverpool,https://fbref.com/en/matches/1c876d93/Porto-Liverpool-September-28-2021-Champions-League
+UCL_2032714,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757759,FC Porto,Liverpool FC,
+UCL_2032714,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091185,FC Porto,Liverpool,2021-09-28T19:00:00Z
+UCL_2032666,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19093,Atlético Madrid,Liverpool,https://fbref.com/en/matches/0f05c98d/Atletico-Madrid-Liverpool-October-19-2021-Champions-League
+UCL_2032666,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757741,Atlético Madrid,Liverpool FC,
+UCL_2032666,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091186,Atletico Madrid,Liverpool,2021-10-19T19:00:00Z
+UCL_2032667,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19091,Porto pt,Milan,https://fbref.com/en/matches/747d7304/Porto-Milan-October-19-2021-Champions-League
+UCL_2032667,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757746,FC Porto,AC Milan,
+UCL_2032667,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091187,FC Porto,AC Milan,2021-10-19T19:00:00Z
+UCL_2032723,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19113,Milan,Porto pt,https://fbref.com/en/matches/5dfde5e7/Milan-Porto-November-3-2021-Champions-League
+UCL_2032723,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757752,AC Milan,FC Porto,
+UCL_2032723,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091188,AC Milan,FC Porto,2021-11-03T17:45:00Z
+UCL_2032722,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19115,Liverpool,Atlético Madrid,https://fbref.com/en/matches/d1319048/Liverpool-Atletico-Madrid-November-3-2021-Champions-League
+UCL_2032722,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757751,Liverpool FC,Atlético Madrid,
+UCL_2032722,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091189,Liverpool,Atletico Madrid,2021-11-03T20:00:00Z
+UCL_2032642,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19130,Liverpool,Porto pt,https://fbref.com/en/matches/a8898813/Liverpool-Porto-November-24-2021-Champions-League
+UCL_2032642,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757798,Liverpool FC,FC Porto,
+UCL_2032642,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091191,Liverpool,FC Porto,2021-11-24T20:00:00Z
+UCL_2032715,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19134,Atlético Madrid,Milan,https://fbref.com/en/matches/34f0c83f/Atletico-Madrid-Milan-November-24-2021-Champions-League
+UCL_2032715,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757792,Atlético Madrid,AC Milan,
+UCL_2032715,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091190,Atletico Madrid,AC Milan,2021-11-24T20:00:00Z
+UCL_2032682,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19140,Porto pt,Atlético Madrid,https://fbref.com/en/matches/59e9e4f2/Porto-Atletico-Madrid-December-7-2021-Champions-League
+UCL_2032682,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757805,FC Porto,Atlético Madrid,
+UCL_2032682,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091193,FC Porto,Atletico Madrid,2021-12-07T20:00:00Z
+UCL_2032691,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19143,Milan,Liverpool,https://fbref.com/en/matches/dd8d2903/Milan-Liverpool-December-7-2021-Champions-League
+UCL_2032691,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757800,AC Milan,Liverpool FC,
+UCL_2032691,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091192,AC Milan,Liverpool,2021-12-07T20:00:00Z
+UCL_2032693,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19065,Beşiktaş tr,Dortmund,https://fbref.com/en/matches/7252c1e3/Besiktas-Dortmund-September-15-2021-Champions-League
+UCL_2032693,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757737,Beşiktaş JK,Borussia Dortmund,
+UCL_2032693,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091194,Besiktas JK,Borussia Dortmund,2021-09-15T16:45:00Z
+UCL_2032692,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19069,Sporting CP pt,Ajax nl,https://fbref.com/en/matches/8319ee0e/Sporting-CP-Ajax-September-15-2021-Champions-League
+UCL_2032692,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757744,Sporting CP,AFC Ajax,
+UCL_2032692,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091195,Sporting CP,AFC Ajax,2021-09-15T19:00:00Z
+UCL_2032669,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19073,Ajax nl,Beşiktaş tr,https://fbref.com/en/matches/a20e4f8b/Ajax-Besiktas-September-28-2021-Champions-League
+UCL_2032669,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757738,AFC Ajax,Beşiktaş JK,
+UCL_2032669,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091196,AFC Ajax,Besiktas JK,2021-09-28T16:45:00Z
+UCL_2032724,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19076,Dortmund,Sporting CP pt,https://fbref.com/en/matches/989cec97/Dortmund-Sporting-CP-September-28-2021-Champions-League
+UCL_2032724,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757743,Borussia Dortmund,Sporting CP,
+UCL_2032724,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091197,Borussia Dortmund,Sporting CP,2021-09-28T19:00:00Z
+UCL_2032645,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19090,Beşiktaş tr,Sporting CP pt,https://fbref.com/en/matches/72145cb3/Besiktas-Sporting-CP-October-19-2021-Champions-League
+UCL_2032645,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757734,Beşiktaş JK,Sporting CP,
+UCL_2032645,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091198,Besiktas JK,Sporting CP,2021-10-19T16:45:00Z
+UCL_2032716,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19092,Ajax nl,Dortmund,https://fbref.com/en/matches/e26bd95d/Ajax-Dortmund-October-19-2021-Champions-League
+UCL_2032716,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757735,AFC Ajax,Borussia Dortmund,
+UCL_2032716,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091199,AFC Ajax,Borussia Dortmund,2021-10-19T19:00:00Z
+UCL_2032644,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19118,Dortmund,Ajax nl,https://fbref.com/en/matches/a4217efc/Dortmund-Ajax-November-3-2021-Champions-League
+UCL_2032644,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757733,Borussia Dortmund,AFC Ajax,
+UCL_2032644,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091200,Borussia Dortmund,AFC Ajax,2021-11-03T20:00:00Z
+UCL_2032717,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19117,Sporting CP pt,Beşiktaş tr,https://fbref.com/en/matches/99437702/Sporting-CP-Besiktas-November-3-2021-Champions-League
+UCL_2032717,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757736,Sporting CP,Beşiktaş JK,
+UCL_2032717,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091201,Sporting CP,Besiktas JK,2021-11-03T20:00:00Z
+UCL_2032725,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19133,Beşiktaş tr,Ajax nl,https://fbref.com/en/matches/e05f5bad/Besiktas-Ajax-November-24-2021-Champions-League
+UCL_2032725,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757818,Beşiktaş JK,AFC Ajax,
+UCL_2032725,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091202,Besiktas JK,AFC Ajax,2021-11-24T17:45:00Z
+UCL_2032668,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19132,Sporting CP pt,Dortmund,https://fbref.com/en/matches/a0bdb8f5/Sporting-CP-Dortmund-November-24-2021-Champions-League
+UCL_2032668,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757824,Sporting CP,Borussia Dortmund,
+UCL_2032668,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091203,Sporting CP,Borussia Dortmund,2021-11-24T20:00:00Z
+UCL_2032684,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19141,Ajax nl,Sporting CP pt,https://fbref.com/en/matches/abd2822f/Ajax-Sporting-CP-December-7-2021-Champions-League
+UCL_2032684,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757823,AFC Ajax,Sporting CP,
+UCL_2032684,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091204,AFC Ajax,Sporting CP,2021-12-07T20:00:00Z
+UCL_2032685,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19142,Dortmund,Beşiktaş tr,https://fbref.com/en/matches/9cf37489/Dortmund-Besiktas-December-7-2021-Champions-League
+UCL_2032685,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757820,Borussia Dortmund,Beşiktaş JK,
+UCL_2032685,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091205,Borussia Dortmund,Besiktas JK,2021-12-07T20:00:00Z
+UCL_2032727,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19066,Sheriff Tiraspol md,Shakhtar ua,https://fbref.com/en/matches/5867e8d5/Sheriff-Tiraspol-Shakhtar-Donetsk-September-15-2021-Champions-League
+UCL_2032727,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757766,Sheriff Tiraspol,Shakhtar Donetsk,
+UCL_2032727,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091206,Sheriff Tiraspol,FC Shakhtar Donetsk,2021-09-15T16:45:00Z
+UCL_2032670,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19072,Inter,Real Madrid,https://fbref.com/en/matches/97f6140b/Internazionale-Real-Madrid-September-15-2021-Champions-League
+UCL_2032670,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757771,Inter,Real Madrid,
+UCL_2032670,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091207,Inter Milan,Real Madrid,2021-09-15T19:00:00Z
+UCL_2032686,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19074,Shakhtar ua,Inter,https://fbref.com/en/matches/aff7f6f5/Shakhtar-Donetsk-Internazionale-September-28-2021-Champions-League
+UCL_2032686,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757767,Shakhtar Donetsk,Inter,
+UCL_2032686,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091208,FC Shakhtar Donetsk,Inter Milan,2021-09-28T16:45:00Z
+UCL_2032687,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19080,Real Madrid,Sheriff Tiraspol md,https://fbref.com/en/matches/13aec4c5/Real-Madrid-Sheriff-Tiraspol-September-28-2021-Champions-League
+UCL_2032687,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757765,Real Madrid,Sheriff Tiraspol,
+UCL_2032687,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091209,Real Madrid,Sheriff Tiraspol,2021-09-28T19:00:00Z
+UCL_2032718,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19096,Shakhtar ua,Real Madrid,https://fbref.com/en/matches/4d6a7bf9/Shakhtar-Donetsk-Real-Madrid-October-19-2021-Champions-League
+UCL_2032718,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757760,Shakhtar Donetsk,Real Madrid,
+UCL_2032718,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091211,FC Shakhtar Donetsk,Real Madrid,2021-10-19T19:00:00Z
+UCL_2032719,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19094,Inter,Sheriff Tiraspol md,https://fbref.com/en/matches/2265c0cf/Internazionale-Sheriff-Tiraspol-October-19-2021-Champions-League
+UCL_2032719,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757763,Inter,Sheriff Tiraspol,
+UCL_2032719,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091210,Inter Milan,Sheriff Tiraspol,2021-10-19T19:00:00Z
+UCL_2032646,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19114,Real Madrid,Shakhtar ua,https://fbref.com/en/matches/d8d8cd07/Real-Madrid-Shakhtar-Donetsk-November-3-2021-Champions-League
+UCL_2032646,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757758,Real Madrid,Shakhtar Donetsk,
+UCL_2032646,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091212,Real Madrid,FC Shakhtar Donetsk,2021-11-03T17:45:00Z
+UCL_2032647,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19120,Sheriff Tiraspol md,Inter,https://fbref.com/en/matches/899725a9/Sheriff-Tiraspol-Internazionale-November-3-2021-Champions-League
+UCL_2032647,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757789,Sheriff Tiraspol,Inter,
+UCL_2032647,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091213,Sheriff Tiraspol,Inter Milan,2021-11-03T20:00:00Z
+UCL_2032694,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19129,Inter,Shakhtar ua,https://fbref.com/en/matches/4950ab44/Internazionale-Shakhtar-Donetsk-November-24-2021-Champions-League
+UCL_2032694,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757812,Inter,Shakhtar Donetsk,
+UCL_2032694,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091214,Inter Milan,FC Shakhtar Donetsk,2021-11-24T17:45:00Z
+UCL_2032695,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19136,Sheriff Tiraspol md,Real Madrid,https://fbref.com/en/matches/fee91c56/Sheriff-Tiraspol-Real-Madrid-November-24-2021-Champions-League
+UCL_2032695,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757810,Sheriff Tiraspol,Real Madrid,
+UCL_2032695,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091215,Sheriff Tiraspol,Real Madrid,2021-11-24T20:00:00Z
+UCL_2032671,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19145,Shakhtar ua,Sheriff Tiraspol md,https://fbref.com/en/matches/87580b7e/Shakhtar-Donetsk-Sheriff-Tiraspol-December-7-2021-Champions-League
+UCL_2032671,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757816,Shakhtar Donetsk,Sheriff Tiraspol,
+UCL_2032671,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091217,FC Shakhtar Donetsk,Sheriff Tiraspol,2021-12-07T20:00:00Z
+UCL_2032726,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19144,Real Madrid,Inter,https://fbref.com/en/matches/77861aa9/Real-Madrid-Internazionale-December-7-2021-Champions-League
+UCL_2032726,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757815,Real Madrid,Inter,
+UCL_2032726,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091216,Real Madrid,Inter Milan,2021-12-07T20:00:00Z
+UCL_2032728,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19060,Barcelona,Bayern Munich,https://fbref.com/en/matches/9673a872/Barcelona-Bayern-Munich-September-14-2021-Champions-League
+UCL_2032728,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757750,FC Barcelona,FC Bayern München,
+UCL_2032728,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091219,FC Barcelona,Bayern Munchen,2021-09-14T19:00:00Z
+UCL_2032729,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19064,Dynamo Kyiv ua,Benfica pt,https://fbref.com/en/matches/77875855/Dynamo-Kyiv-Benfica-September-14-2021-Champions-League
+UCL_2032729,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757747,Dynamo Kyiv,Benfica,
+UCL_2032729,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091218,Dynamo Kyiv,Benfica,2021-09-14T19:00:00Z
+UCL_2032704,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19083,Benfica pt,Barcelona,https://fbref.com/en/matches/f2d3da16/Benfica-Barcelona-September-29-2021-Champions-League
+UCL_2032704,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757756,Benfica,FC Barcelona,
+UCL_2032704,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091221,Benfica,FC Barcelona,2021-09-29T19:00:00Z
+UCL_2032705,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19085,Bayern Munich,Dynamo Kyiv ua,https://fbref.com/en/matches/aba1e94d/Bayern-Munich-Dynamo-Kyiv-September-29-2021-Champions-League
+UCL_2032705,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757787,FC Bayern München,Dynamo Kyiv,
+UCL_2032705,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091220,Bayern Munchen,Dynamo Kyiv,2021-09-29T19:00:00Z
+UCL_2032673,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19097,Barcelona,Dynamo Kyiv ua,https://fbref.com/en/matches/e0563452/Barcelona-Dynamo-Kyiv-October-20-2021-Champions-League
+UCL_2032673,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757742,FC Barcelona,Dynamo Kyiv,
+UCL_2032673,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091222,FC Barcelona,Dynamo Kyiv,2021-10-20T16:45:00Z
+UCL_2032672,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19099,Benfica pt,Bayern Munich,https://fbref.com/en/matches/542956e2/Benfica-Bayern-Munich-October-20-2021-Champions-League
+UCL_2032672,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757788,Benfica,FC Bayern München,
+UCL_2032672,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091223,Benfica,Bayern Munchen,2021-10-20T19:00:00Z
+UCL_2032696,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19108,Bayern Munich,Benfica pt,https://fbref.com/en/matches/08db1510/Bayern-Munich-Benfica-November-2-2021-Champions-League
+UCL_2032696,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757749,FC Bayern München,Benfica,
+UCL_2032696,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091224,Bayern Munchen,Benfica,2021-11-02T20:00:00Z
+UCL_2032697,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19112,Dynamo Kyiv ua,Barcelona,https://fbref.com/en/matches/3345b115/Dynamo-Kyiv-Barcelona-November-2-2021-Champions-League
+UCL_2032697,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757748,Dynamo Kyiv,FC Barcelona,
+UCL_2032697,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091225,Dynamo Kyiv,FC Barcelona,2021-11-02T20:00:00Z
+UCL_2032649,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19122,Dynamo Kyiv ua,Bayern Munich,https://fbref.com/en/matches/2459dc61/Dynamo-Kyiv-Bayern-Munich-November-23-2021-Champions-League
+UCL_2032649,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757794,Dynamo Kyiv,FC Bayern München,
+UCL_2032649,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091226,Dynamo Kyiv,Bayern Munchen,2021-11-23T17:45:00Z
+UCL_2032648,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19124,Barcelona,Benfica pt,https://fbref.com/en/matches/2d0e42b8/Barcelona-Benfica-November-23-2021-Champions-League
+UCL_2032648,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757793,FC Barcelona,Benfica,
+UCL_2032648,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091227,FC Barcelona,Benfica,2021-11-23T20:00:00Z
+UCL_2032656,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19150,Bayern Munich,Barcelona,https://fbref.com/en/matches/0e70c674/Bayern-Munich-Barcelona-December-8-2021-Champions-League
+UCL_2032656,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757799,FC Bayern München,FC Barcelona,
+UCL_2032656,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091228,Bayern Munchen,FC Barcelona,2021-12-08T20:00:00Z
+UCL_2032657,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19147,Benfica pt,Dynamo Kyiv ua,https://fbref.com/en/matches/35cc682d/Benfica-Dynamo-Kyiv-December-8-2021-Champions-League
+UCL_2032657,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757804,Benfica,Dynamo Kyiv,
+UCL_2032657,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091229,Benfica,Dynamo Kyiv,2021-12-08T20:00:00Z
+UCL_2032699,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19058,Young Boys ch,Manchester Utd,https://fbref.com/en/matches/b3e0c6ca/Young-Boys-Manchester-United-September-14-2021-Champions-League
+UCL_2032699,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757784,BSC Young Boys,Manchester United,
+UCL_2032699,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091230,Young Boys,Manchester United,2021-09-14T16:45:00Z
+UCL_2032698,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19063,Villarreal,Atalanta,https://fbref.com/en/matches/647a3ef3/Villarreal-Atalanta-September-14-2021-Champions-League
+UCL_2032698,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757739,Villarreal,Atalanta,
+UCL_2032698,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091231,Villarreal,Atalanta,2021-09-14T19:00:00Z
+UCL_2032659,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19081,Atalanta,Young Boys ch,https://fbref.com/en/matches/489e107b/Atalanta-Young-Boys-September-29-2021-Champions-League
+UCL_2032659,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757740,Atalanta,BSC Young Boys,
+UCL_2032659,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091232,Atalanta,Young Boys,2021-09-29T16:45:00Z
+UCL_2032730,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19084,Manchester Utd,Villarreal,https://fbref.com/en/matches/8ad62c4a/Manchester-United-Villarreal-September-29-2021-Champions-League
+UCL_2032730,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757745,Manchester United,Villarreal,
+UCL_2032730,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091233,Manchester United,Villarreal,2021-09-29T19:00:00Z
+UCL_2032650,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19101,Manchester Utd,Atalanta,https://fbref.com/en/matches/35f45718/Manchester-United-Atalanta-October-20-2021-Champions-League
+UCL_2032650,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757731,Manchester United,Atalanta,
+UCL_2032650,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091235,Manchester United,Atalanta,2021-10-20T19:00:00Z
+UCL_2032651,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19103,Young Boys ch,Villarreal,https://fbref.com/en/matches/ac01fac5/Young-Boys-Villarreal-October-20-2021-Champions-League
+UCL_2032651,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757729,BSC Young Boys,Villarreal,
+UCL_2032651,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091234,Young Boys,Villarreal,2021-10-20T19:00:00Z
+UCL_2032706,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19107,Atalanta,Manchester Utd,https://fbref.com/en/matches/16b0abb7/Atalanta-Manchester-United-November-2-2021-Champions-League
+UCL_2032706,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757732,Atalanta,Manchester United,
+UCL_2032706,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091236,Atalanta,Manchester United,2021-11-02T20:00:00Z
+UCL_2032707,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19111,Villarreal,Young Boys ch,https://fbref.com/en/matches/1c0b1278/Villarreal-Young-Boys-November-2-2021-Champions-League
+UCL_2032707,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757730,Villarreal,BSC Young Boys,
+UCL_2032707,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091237,Villarreal,Young Boys,2021-11-02T20:00:00Z
+UCL_2032658,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19121,Villarreal,Manchester Utd,https://fbref.com/en/matches/fd901849/Villarreal-Manchester-United-November-23-2021-Champions-League
+UCL_2032658,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757817,Villarreal,Manchester United,
+UCL_2032658,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091238,Villarreal,Manchester United,2021-11-23T17:45:00Z
+UCL_2032731,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19128,Young Boys ch,Atalanta,https://fbref.com/en/matches/ab636221/Young-Boys-Atalanta-November-23-2021-Champions-League
+UCL_2032731,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757821,BSC Young Boys,Atalanta,
+UCL_2032731,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091239,Young Boys,Atalanta,2021-11-23T20:00:00Z
+UCL_2032675,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19148,Manchester Utd,Young Boys ch,https://fbref.com/en/matches/e7f6d2d5/Manchester-United-Young-Boys-December-8-2021-Champions-League
+UCL_2032675,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757819,Manchester United,BSC Young Boys,
+UCL_2032675,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091241,Manchester United,Young Boys,2021-12-08T20:00:00Z
+UCL_2032674,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19137,Atalanta,Villarreal,https://fbref.com/en/matches/6616d6ae/Atalanta-Villarreal-December-9-2021-Champions-League
+UCL_2032674,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757822,Atalanta,Villarreal,
+UCL_2032674,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091240,Atalanta,Villarreal,2021-12-09T18:00:00Z
+UCL_2032652,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19057,Sevilla,RB Salzburg at,https://fbref.com/en/matches/4053e749/Sevilla-Red-Bull-Salzburg-September-14-2021-Champions-League
+UCL_2032652,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757777,Sevilla,Red Bull Salzburg,
+UCL_2032652,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091242,Sevilla,Red Bull Salzburg,2021-09-14T16:45:00Z
+UCL_2032709,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19061,Lille,Wolfsburg,https://fbref.com/en/matches/e6bd6226/Lille-Wolfsburg-September-14-2021-Champions-League
+UCL_2032709,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757790,Lille,VfL Wolfsburg,
+UCL_2032709,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091243,Lille,VfL Wolfsburg,2021-09-14T19:00:00Z
+UCL_2032676,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19087,RB Salzburg at,Lille,https://fbref.com/en/matches/8049dc3f/Red-Bull-Salzburg-Lille-September-29-2021-Champions-League
+UCL_2032676,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757785,Red Bull Salzburg,Lille,
+UCL_2032676,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091244,Red Bull Salzburg,Lille,2021-09-29T19:00:00Z
+UCL_2032701,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19088,Wolfsburg,Sevilla,https://fbref.com/en/matches/d4ddc4bd/Wolfsburg-Sevilla-September-29-2021-Champions-League
+UCL_2032701,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757783,VfL Wolfsburg,Sevilla,
+UCL_2032701,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091245,VfL Wolfsburg,Sevilla,2021-09-29T19:00:00Z
+UCL_2032661,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19098,RB Salzburg at,Wolfsburg,https://fbref.com/en/matches/c83fd1b6/Red-Bull-Salzburg-Wolfsburg-October-20-2021-Champions-League
+UCL_2032661,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757782,Red Bull Salzburg,VfL Wolfsburg,
+UCL_2032661,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091246,Red Bull Salzburg,VfL Wolfsburg,2021-10-20T16:45:00Z
+UCL_2032660,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19102,Lille,Sevilla,https://fbref.com/en/matches/6f680700/Lille-Sevilla-October-20-2021-Champions-League
+UCL_2032660,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757781,Lille,Sevilla,
+UCL_2032660,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091247,Lille,Sevilla,2021-10-20T19:00:00Z
+UCL_2032733,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19106,Wolfsburg,RB Salzburg at,https://fbref.com/en/matches/575f8ead/Wolfsburg-Red-Bull-Salzburg-November-2-2021-Champions-League
+UCL_2032733,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757774,VfL Wolfsburg,Red Bull Salzburg,
+UCL_2032733,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091248,VfL Wolfsburg,Red Bull Salzburg,2021-11-02T17:45:00Z
+UCL_2032732,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19110,Sevilla,Lille,https://fbref.com/en/matches/6f2937b8/Sevilla-Lille-November-2-2021-Champions-League
+UCL_2032732,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757778,Sevilla,Lille,
+UCL_2032732,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091249,Sevilla,Lille,2021-11-02T20:00:00Z
+UCL_2032677,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19127,Sevilla,Wolfsburg,https://fbref.com/en/matches/e8f46f62/Sevilla-Wolfsburg-November-23-2021-Champions-League
+UCL_2032677,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757806,Sevilla,VfL Wolfsburg,
+UCL_2032677,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091251,Sevilla,VfL Wolfsburg,2021-11-23T20:00:00Z
+UCL_2032700,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19125,Lille,RB Salzburg at,https://fbref.com/en/matches/aa8e3e6b/Lille-Red-Bull-Salzburg-November-23-2021-Champions-League
+UCL_2032700,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757801,Lille,Red Bull Salzburg,
+UCL_2032700,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091250,Lille,Red Bull Salzburg,2021-11-23T20:00:00Z
+UCL_2032653,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19152,Wolfsburg,Lille,https://fbref.com/en/matches/a2468149/Wolfsburg-Lille-December-8-2021-Champions-League
+UCL_2032653,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757808,VfL Wolfsburg,Lille,
+UCL_2032653,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091253,VfL Wolfsburg,Lille,2021-12-08T20:00:00Z
+UCL_2032708,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19151,RB Salzburg at,Sevilla,https://fbref.com/en/matches/e32221c9/Red-Bull-Salzburg-Sevilla-December-8-2021-Champions-League
+UCL_2032708,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757807,Red Bull Salzburg,Sevilla,
+UCL_2032708,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091252,Red Bull Salzburg,Sevilla,2021-12-08T20:00:00Z
+UCL_2032702,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19059,Chelsea,Zenit ru,https://fbref.com/en/matches/97ff5d03/Chelsea-Zenit-September-14-2021-Champions-League
+UCL_2032702,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757780,Chelsea,FC Zenit,
+UCL_2032702,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091254,Chelsea,Zenit St. Petersburg,2021-09-14T19:00:00Z
+UCL_2032703,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19062,Malmö se,Juventus,https://fbref.com/en/matches/eeac9d1a/Malmo-Juventus-September-14-2021-Champions-League
+UCL_2032703,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757776,Malmö FF,Juventus,
+UCL_2032703,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091255,Malmo FF,Juventus,2021-09-14T19:00:00Z
+UCL_2032663,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19082,Zenit ru,Malmö se,https://fbref.com/en/matches/12b2ef3e/Zenit-Malmo-September-29-2021-Champions-League
+UCL_2032663,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757779,FC Zenit,Malmö FF,
+UCL_2032663,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091256,Zenit St. Petersburg,Malmo FF,2021-09-29T16:45:00Z
+UCL_2032734,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19086,Juventus,Chelsea,https://fbref.com/en/matches/8d8d9475/Juventus-Chelsea-September-29-2021-Champions-League
+UCL_2032734,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757775,Juventus,Chelsea,
+UCL_2032734,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091257,Juventus,Chelsea,2021-09-29T19:00:00Z
+UCL_2032710,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19104,Zenit ru,Juventus,https://fbref.com/en/matches/e7f7549b/Zenit-Juventus-October-20-2021-Champions-League
+UCL_2032710,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757786,FC Zenit,Juventus,
+UCL_2032710,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091259,Zenit St. Petersburg,Juventus,2021-10-20T19:00:00Z
+UCL_2032711,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19100,Chelsea,Malmö se,https://fbref.com/en/matches/615bb75f/Chelsea-Malmo-October-20-2021-Champions-League
+UCL_2032711,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757773,Chelsea,Malmö FF,
+UCL_2032711,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091258,Chelsea,Malmo FF,2021-10-20T19:00:00Z
+UCL_2032655,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19105,Malmö se,Chelsea,https://fbref.com/en/matches/fa70eb4c/Malmo-Chelsea-November-2-2021-Champions-League
+UCL_2032655,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757803,Malmö FF,Chelsea,
+UCL_2032655,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091260,Malmo FF,Chelsea,2021-11-02T17:45:00Z
+UCL_2032654,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19109,Juventus,Zenit ru,https://fbref.com/en/matches/43e95e01/Juventus-Zenit-November-2-2021-Champions-League
+UCL_2032654,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757802,Juventus,FC Zenit,
+UCL_2032654,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091261,Juventus,Zenit St. Petersburg,2021-11-02T20:00:00Z
+UCL_2032662,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19123,Chelsea,Juventus,https://fbref.com/en/matches/8b15222a/Chelsea-Juventus-November-23-2021-Champions-League
+UCL_2032662,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757795,Chelsea,Juventus,
+UCL_2032662,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091262,Chelsea,Juventus,2021-11-23T20:00:00Z
+UCL_2032735,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19126,Malmö se,Zenit ru,https://fbref.com/en/matches/ea8fad6f/Malmo-Zenit-November-23-2021-Champions-League
+UCL_2032735,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757797,Malmö FF,FC Zenit,
+UCL_2032735,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091263,Malmo FF,Zenit St. Petersburg,2021-11-23T20:00:00Z
+UCL_2032678,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19149,Zenit ru,Chelsea,https://fbref.com/en/matches/e1d49736/Zenit-Chelsea-December-8-2021-Champions-League
+UCL_2032678,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757791,FC Zenit,Chelsea,
+UCL_2032678,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091265,Zenit St. Petersburg,Chelsea,2021-12-08T17:45:00Z
+UCL_2032679,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19146,Juventus,Malmö se,https://fbref.com/en/matches/084531d6/Juventus-Malmo-December-8-2021-Champions-League
+UCL_2032679,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,9757796,Juventus,Malmö FF,
+UCL_2032679,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2091264,Juventus,Malmo FF,2021-12-08T17:45:00Z
+UCL_2033896,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19170,RB Salzburg at,Bayern Munich,https://fbref.com/en/matches/0d1bee90/Red-Bull-Salzburg-Bayern-Munich-February-16-2022-Champions-League
+UCL_2033896,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012259,Red Bull Salzburg,FC Bayern München,
+UCL_2033896,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131791,Red Bull Salzburg,Bayern Munchen,2022-02-16T20:00:00Z
+UCL_2033906,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19166,Bayern Munich,RB Salzburg at,https://fbref.com/en/matches/ef9bb8e2/Bayern-Munich-Red-Bull-Salzburg-March-8-2022-Champions-League
+UCL_2033906,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012267,FC Bayern München,Red Bull Salzburg,
+UCL_2033906,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131832,Bayern Munchen,Red Bull Salzburg,2022-03-08T20:00:00Z
+UCL_2033897,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19161,Sporting CP pt,Manchester City,https://fbref.com/en/matches/e6066ef0/Sporting-CP-Manchester-City-February-15-2022-Champions-League
+UCL_2033897,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012262,Sporting CP,Manchester City,
+UCL_2033897,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131792,Sporting CP,Manchester City,2022-02-15T20:00:00Z
+UCL_2033907,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19173,Manchester City,Sporting CP pt,https://fbref.com/en/matches/8fbeb943/Manchester-City-Sporting-CP-March-9-2022-Champions-League
+UCL_2033907,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012266,Manchester City,Sporting CP,
+UCL_2033907,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131833,Manchester City,Sporting CP,2022-03-09T20:00:00Z
+UCL_2033900,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19171,Benfica pt,Ajax nl,https://fbref.com/en/matches/dffd2be7/Benfica-Ajax-February-23-2022-Champions-League
+UCL_2033900,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012257,Benfica,AFC Ajax,
+UCL_2033900,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131789,Benfica,AFC Ajax,2022-02-23T20:00:00Z
+UCL_2033910,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19168,Ajax nl,Benfica pt,https://fbref.com/en/matches/f5479c8e/Ajax-Benfica-March-15-2022-Champions-League
+UCL_2033910,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012264,AFC Ajax,Benfica,
+UCL_2033910,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131829,AFC Ajax,Benfica,2022-03-15T20:00:00Z
+UCL_2033901,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19163,Chelsea,Lille,https://fbref.com/en/matches/c69e8579/Chelsea-Lille-February-22-2022-Champions-League
+UCL_2033901,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012255,Chelsea,Lille,
+UCL_2033901,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131795,Chelsea,Lille,2022-02-22T20:00:00Z
+UCL_2033911,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19176,Lille,Chelsea,https://fbref.com/en/matches/92acd78c/Lille-Chelsea-March-16-2022-Champions-League
+UCL_2033911,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012261,Lille,Chelsea,
+UCL_2033911,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131830,Lille,Chelsea,2022-03-16T20:00:00Z
+UCL_2033902,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19172,Atlético Madrid,Manchester Utd,https://fbref.com/en/matches/f898d45f/Atletico-Madrid-Manchester-United-February-23-2022-Champions-League
+UCL_2033902,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012254,Atlético Madrid,Manchester United,
+UCL_2033902,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131788,Atletico Madrid,Manchester United,2022-02-23T20:00:00Z
+UCL_2033908,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19167,Manchester Utd,Atlético Madrid,https://fbref.com/en/matches/bac82b39/Manchester-United-Atletico-Madrid-March-15-2022-Champions-League
+UCL_2033908,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012258,Manchester United,Atlético Madrid,
+UCL_2033908,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131828,Manchester United,Atletico Madrid,2022-03-15T20:00:00Z
+UCL_2033903,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19164,Villarreal,Juventus,https://fbref.com/en/matches/ae29a4e9/Villarreal-Juventus-February-22-2022-Champions-League
+UCL_2033903,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012260,Villarreal,Juventus,
+UCL_2033903,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131799,Villarreal,Juventus,2022-02-22T20:00:00Z
+UCL_2033909,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19175,Juventus,Villarreal,https://fbref.com/en/matches/a918bfe1/Juventus-Villarreal-March-16-2022-Champions-League
+UCL_2033909,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012263,Juventus,Villarreal,
+UCL_2033909,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131834,Juventus,Villarreal,2022-03-16T20:00:00Z
+UCL_2033898,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19169,Inter,Liverpool,https://fbref.com/en/matches/8b1f6c45/Internazionale-Liverpool-February-16-2022-Champions-League
+UCL_2033898,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012269,Inter,Liverpool FC,
+UCL_2033898,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131794,Inter Milan,Liverpool,2022-02-16T20:00:00Z
+UCL_2033904,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19165,Liverpool,Inter,https://fbref.com/en/matches/6a45bedf/Liverpool-Internazionale-March-8-2022-Champions-League
+UCL_2033904,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012256,Liverpool FC,Inter,
+UCL_2033904,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131827,Liverpool,Inter Milan,2022-03-08T20:00:00Z
+UCL_2033899,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19162,Paris S-G,Real Madrid,https://fbref.com/en/matches/59e6b28f/Paris-Saint-Germain-Real-Madrid-February-15-2022-Champions-League
+UCL_2033899,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012265,Paris Saint-Germain,Real Madrid,
+UCL_2033899,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131790,Paris Saint Germain (PSG),Real Madrid,2022-02-15T20:00:00Z
+UCL_2033905,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19174,Real Madrid,Paris S-G,https://fbref.com/en/matches/9a3684d8/Real-Madrid-Paris-Saint-Germain-March-9-2022-Champions-League
+UCL_2033905,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10012268,Real Madrid,Paris Saint-Germain,
+UCL_2033905,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2131831,Real Madrid,Paris Saint Germain (PSG),2022-03-09T20:00:00Z
+UCL_2034653,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19157,Chelsea,Real Madrid,https://fbref.com/en/matches/e78b60c2/Chelsea-Real-Madrid-April-6-2022-Champions-League
+UCL_2034653,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10200677,Chelsea,Real Madrid,
+UCL_2034653,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2177965,Chelsea,Real Madrid,2022-04-06T19:00:00Z
+UCL_2034659,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19156,Real Madrid,Chelsea,https://fbref.com/en/matches/9d7bfc65/Real-Madrid-Chelsea-April-12-2022-Champions-League
+UCL_2034659,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10200675,Real Madrid,Chelsea,
+UCL_2034659,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2178074,Real Madrid,Chelsea,2022-04-12T19:00:00Z
+UCL_2034654,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19154,Manchester City,Atlético Madrid,https://fbref.com/en/matches/93ba498e/Manchester-City-Atletico-Madrid-April-5-2022-Champions-League
+UCL_2034654,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10200679,Manchester City,Atlético Madrid,
+UCL_2034654,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2177966,Manchester City,Atletico Madrid,2022-04-05T19:00:00Z
+UCL_2034660,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19160,Atlético Madrid,Manchester City,https://fbref.com/en/matches/8ba16612/Atletico-Madrid-Manchester-City-April-13-2022-Champions-League
+UCL_2034660,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10200678,Atlético Madrid,Manchester City,
+UCL_2034660,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2178077,Atletico Madrid,Manchester City,2022-04-13T19:00:00Z
+UCL_2034655,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19158,Villarreal,Bayern Munich,https://fbref.com/en/matches/a3ffc004/Villarreal-Bayern-Munich-April-6-2022-Champions-League
+UCL_2034655,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10200673,Villarreal,FC Bayern München,
+UCL_2034655,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2177967,Villarreal,Bayern Munchen,2022-04-06T19:00:00Z
+UCL_2034657,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19155,Bayern Munich,Villarreal,https://fbref.com/en/matches/173ffe68/Bayern-Munich-Villarreal-April-12-2022-Champions-League
+UCL_2034657,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10200674,FC Bayern München,Villarreal,
+UCL_2034657,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2178075,Bayern Munchen,Villarreal,2022-04-12T19:00:00Z
+UCL_2034656,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19153,Benfica pt,Liverpool,https://fbref.com/en/matches/85c3c6a1/Benfica-Liverpool-April-5-2022-Champions-League
+UCL_2034656,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10200680,Benfica,Liverpool FC,
+UCL_2034656,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2177968,Benfica,Liverpool,2022-04-05T19:00:00Z
+UCL_2034658,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19159,Liverpool,Benfica pt,https://fbref.com/en/matches/f6dd5d9d/Liverpool-Benfica-April-13-2022-Champions-League
+UCL_2034658,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10200684,Liverpool FC,Benfica,
+UCL_2034658,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2178076,Liverpool,Benfica,2022-04-13T19:00:00Z
+UCL_2034662,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19177,Manchester City,Real Madrid,https://fbref.com/en/matches/e0c1ddb1/Manchester-City-Real-Madrid-April-26-2022-Champions-League
+UCL_2034662,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10253774,Manchester City,Real Madrid,
+UCL_2034662,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2190683,Manchester City,Real Madrid,2022-04-26T19:00:00Z
+UCL_2034663,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19180,Real Madrid,Manchester City,https://fbref.com/en/matches/f422aeec/Real-Madrid-Manchester-City-May-4-2022-Champions-League
+UCL_2034663,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10253773,Real Madrid,Manchester City,
+UCL_2034663,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2190685,Real Madrid,Manchester City,2022-05-04T19:00:00Z
+UCL_2034661,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19179,Liverpool,Villarreal,https://fbref.com/en/matches/b2776c0c/Liverpool-Villarreal-April-27-2022-Champions-League
+UCL_2034661,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10253768,Liverpool FC,Villarreal,
+UCL_2034661,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2190682,Liverpool,Villarreal,2022-04-27T19:00:00Z
+UCL_2034664,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19178,Villarreal,Liverpool,https://fbref.com/en/matches/884c627f/Villarreal-Liverpool-May-3-2022-Champions-League
+UCL_2034664,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10253769,Villarreal,Liverpool FC,
+UCL_2034664,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2190684,Villarreal,Liverpool,2022-05-03T19:00:00Z
+UCL_2034586,https://www.kaggle.com/datasets/ivanposinovec/football-matches-from-europe-and-south-america,19056,Liverpool,Real Madrid,https://fbref.com/en/matches/e81453d3/Liverpool-Real-Madrid-May-28-2022-Champions-League
+UCL_2034586,https://www.kaggle.com/datasets/ramostherunning/champions-league-historical-match-20202026,10292810,Liverpool FC,Real Madrid,
+UCL_2034586,https://www.kaggle.com/datasets/archangel0x01/football-odds-movements-2018-2026,2198089,Liverpool,Real Madrid,2022-05-28T19:35:00Z

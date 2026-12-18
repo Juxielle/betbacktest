@@ -1,0 +1,13 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ESP_L1_2016_REAL_MADRID__DEPORTIVO_DE_LA_CORUNA,IWH,Interwetten,1X2,1,pre_closing,
+ESP_L1_2016_REAL_MADRID__DEPORTIVO_DE_LA_CORUNA,IWD,Interwetten,1X2,X,pre_closing,
+ESP_L1_2016_REAL_MADRID__DEPORTIVO_DE_LA_CORUNA,IWA,Interwetten,1X2,2,pre_closing,
+ESP_L1_2016_RC_CELTA_DE_VIGO__ATHLETIC_CLUB,IWH,Interwetten,1X2,1,pre_closing,
+ESP_L1_2016_RC_CELTA_DE_VIGO__ATHLETIC_CLUB,IWD,Interwetten,1X2,X,pre_closing,
+ESP_L1_2016_RC_CELTA_DE_VIGO__ATHLETIC_CLUB,IWA,Interwetten,1X2,2,pre_closing,
+ESP_L1_2016_SD_EIBAR__CD_LEGANES,IWH,Interwetten,1X2,1,pre_closing,
+ESP_L1_2016_SD_EIBAR__CD_LEGANES,IWD,Interwetten,1X2,X,pre_closing,
+ESP_L1_2016_SD_EIBAR__CD_LEGANES,IWA,Interwetten,1X2,2,pre_closing,
+ESP_L1_2016_CD_LEGANES__REAL_BETIS,LBH,Ladbrokes,1X2,1,pre_closing,
+ESP_L1_2016_CD_LEGANES__REAL_BETIS,LBD,Ladbrokes,1X2,X,pre_closing,
+ESP_L1_2016_CD_LEGANES__REAL_BETIS,LBA,Ladbrokes,1X2,2,pre_closing,

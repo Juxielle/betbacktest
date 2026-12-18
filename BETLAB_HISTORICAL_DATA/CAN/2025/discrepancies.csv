@@ -1,0 +1,26 @@
+match_id,field,original,retained_value,reason,source
+CAN_2025_20251221_MOROCCO__COMOROS,match_date,2025-12-22,2025-12-21,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251226_MOROCCO__MALI,match_date,2025-12-27,2025-12-26,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251229_ZAMBIA__MOROCCO,match_date,2025-12-30,2025-12-29,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251229_COMOROS__MALI,match_date,2025-12-30,2025-12-29,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251222_EGYPT__ZIMBABWE,match_date,2025-12-23,2025-12-22,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251223_TUNISIA__UGANDA,match_date,2025-12-24,2025-12-23,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251227_NIGERIA__TUNISIA,match_date,2025-12-28,2025-12-27,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251230_UGANDA__NIGERIA,statistics,Décalage CSV,12 colonnes finales,Virgule non protégée dans les buteurs. Lecture des 12 indicateurs numériques depuis la droite.,https://www.kaggle.com/datasets/dhrubangtalukdar/afcon-202526-complete-match-statistics
+CAN_2025_20251230_BENIN__SENEGAL,match_date,2025-12-31,2025-12-30,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251230_BOTSWANA__DR_CONGO,match_date,2025-12-31,2025-12-30,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251230_BOTSWANA__DR_CONGO,statistics,Décalage CSV,12 colonnes finales,Virgule non protégée dans les buteurs. Lecture des 12 indicateurs numériques depuis la droite.,https://www.kaggle.com/datasets/dhrubangtalukdar/afcon-202526-complete-match-statistics
+CAN_2025_20251224_CAMEROON__GABON,match_date,2025-12-25,2025-12-24,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251228_IVORY_COAST__CAMEROON,match_date,2025-12-29,2025-12-28,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251231_GABON__IVORY_COAST,match_date,2026-01-01,2025-12-31,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20251231_MOZAMBIQUE__CAMEROON,match_date,2026-01-01,2025-12-31,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20260103_MALI__TUNISIA,match_date,2026-01-04,2026-01-03,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20260104_SOUTH_AFRICA__CAMEROON,match_date,2026-01-05,2026-01-04,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20260105_NIGERIA__MOZAMBIQUE,match_date,2026-01-06,2026-01-05,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20260105_NIGERIA__MOZAMBIQUE,statistics,Décalage CSV,12 colonnes finales,Virgule non protégée dans les buteurs. Lecture des 12 indicateurs numériques depuis la droite.,https://www.kaggle.com/datasets/dhrubangtalukdar/afcon-202526-complete-match-statistics
+CAN_2025_20260106_IVORY_COAST__BURKINA_FASO,match_date,2026-01-07,2026-01-06,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20260109_CAMEROON__MOROCCO,match_date,2026-01-10,2026-01-09,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20260110_EGYPT__IVORY_COAST,match_date,2026-01-11,2026-01-10,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20260114_NIGERIA__MOROCCO,match_date,2026-01-15,2026-01-14,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations
+CAN_2025_20260118_SENEGAL__MOROCCO,official_result,0-3,1-0,"TAS, 24 novembre 2026. Résultat sportif rétabli après prolongation.",https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_12295_decision.pdf
+CAN_2025_20260118_SENEGAL__MOROCCO,match_date,2026-01-19,2026-01-18,Date locale du tournoi retenue,https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations

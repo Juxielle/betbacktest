@@ -1,0 +1,193 @@
+match_id,market,selection,home_or_total_line,bookmaker_count,average_odds,maximum_odds,provider,odds_type,collected_at,published_at,source
+CAN_2013_20130119_SOUTH_AFRICA__CAPE_VERDE,1X2,1,,28,1.6204,1.7300,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130119_SOUTH_AFRICA__CAPE_VERDE,1X2,X,,28,3.5164,3.7000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130119_SOUTH_AFRICA__CAPE_VERDE,1X2,2,,28,5.7700,7.0400,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130119_SOUTH_AFRICA__CAPE_VERDE,1X2,1,,,1.58,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-19-01-2013
+CAN_2013_20130119_SOUTH_AFRICA__CAPE_VERDE,1X2,X,,,3.55,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-19-01-2013
+CAN_2013_20130119_SOUTH_AFRICA__CAPE_VERDE,1X2,2,,,5.75,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-19-01-2013
+CAN_2013_20130119_ANGOLA__MOROCCO,1X2,1,,28,3.3839,3.7500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130119_ANGOLA__MOROCCO,1X2,X,,28,3.1029,3.3000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130119_ANGOLA__MOROCCO,1X2,2,,28,2.1889,2.2900,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130119_ANGOLA__MOROCCO,1X2,1,,,3.22,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-19-01-2013
+CAN_2013_20130119_ANGOLA__MOROCCO,1X2,X,,,3.10,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-19-01-2013
+CAN_2013_20130119_ANGOLA__MOROCCO,1X2,2,,,2.18,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-19-01-2013
+CAN_2013_20130123_SOUTH_AFRICA__ANGOLA,1X2,1,,28,2.0204,2.2000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130123_SOUTH_AFRICA__ANGOLA,1X2,X,,28,3.0586,3.2500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130123_SOUTH_AFRICA__ANGOLA,1X2,2,,28,3.9579,4.7000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130123_SOUTH_AFRICA__ANGOLA,1X2,1,,,2.05,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-23-01-2013
+CAN_2013_20130123_SOUTH_AFRICA__ANGOLA,1X2,X,,,3.05,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-23-01-2013
+CAN_2013_20130123_SOUTH_AFRICA__ANGOLA,1X2,2,,,3.60,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-23-01-2013
+CAN_2013_20130123_MOROCCO__CAPE_VERDE,1X2,1,,28,1.7850,1.9000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130123_MOROCCO__CAPE_VERDE,1X2,X,,28,3.3450,4.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130123_MOROCCO__CAPE_VERDE,1X2,2,,28,4.6175,6.0100,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130123_MOROCCO__CAPE_VERDE,1X2,1,,,1.85,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-23-01-2013
+CAN_2013_20130123_MOROCCO__CAPE_VERDE,1X2,X,,,3.22,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-23-01-2013
+CAN_2013_20130123_MOROCCO__CAPE_VERDE,1X2,2,,,4.12,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-23-01-2013
+CAN_2013_20130127_MOROCCO__SOUTH_AFRICA,1X2,1,,27,3.0522,3.4000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130127_MOROCCO__SOUTH_AFRICA,1X2,X,,27,3.0930,3.2500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130127_MOROCCO__SOUTH_AFRICA,1X2,2,,27,2.3544,2.4500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130127_MOROCCO__SOUTH_AFRICA,1X2,1,,,3.00,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-27-01-2013
+CAN_2013_20130127_MOROCCO__SOUTH_AFRICA,1X2,X,,,3.05,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-27-01-2013
+CAN_2013_20130127_MOROCCO__SOUTH_AFRICA,1X2,2,,,2.30,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-27-01-2013
+CAN_2013_20130127_CAPE_VERDE__ANGOLA,1X2,1,,28,2.6593,2.8800,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130127_CAPE_VERDE__ANGOLA,1X2,X,,28,3.0689,3.2900,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130127_CAPE_VERDE__ANGOLA,1X2,2,,28,2.6664,2.8500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130127_CAPE_VERDE__ANGOLA,1X2,1,,,2.57,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-27-01-2013
+CAN_2013_20130127_CAPE_VERDE__ANGOLA,1X2,X,,,3.00,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-27-01-2013
+CAN_2013_20130127_CAPE_VERDE__ANGOLA,1X2,2,,,2.65,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-27-01-2013
+CAN_2013_20130120_GHANA__DR_CONGO,1X2,1,,28,1.5604,1.6300,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130120_GHANA__DR_CONGO,1X2,X,,28,3.6679,4.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130120_GHANA__DR_CONGO,1X2,2,,28,6.2382,7.5000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130120_GHANA__DR_CONGO,1X2,1,,,1.54,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-20-01-2013
+CAN_2013_20130120_GHANA__DR_CONGO,1X2,X,,,3.78,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-20-01-2013
+CAN_2013_20130120_GHANA__DR_CONGO,1X2,2,,,5.50,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-20-01-2013
+CAN_2013_20130120_MALI__NIGER,1X2,1,,28,1.5332,1.5800,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130120_MALI__NIGER,1X2,X,,28,3.7468,4.0700,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130120_MALI__NIGER,1X2,2,,28,6.3946,7.5500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130120_MALI__NIGER,1X2,1,,,1.50,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-20-01-2013
+CAN_2013_20130120_MALI__NIGER,1X2,X,,,3.75,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-20-01-2013
+CAN_2013_20130120_MALI__NIGER,1X2,2,,,6.25,,TipsterArea,displayed,2026-12-17 11:16:47,,https://tipsterarea.com/matches/date-20-01-2013
+CAN_2013_20130124_GHANA__MALI,1X2,1,,28,2.0711,2.2100,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130124_GHANA__MALI,1X2,X,,28,3.1796,3.2600,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130124_GHANA__MALI,1X2,2,,28,3.6021,4.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130124_GHANA__MALI,1X2,1,,,2.07,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-24-01-2013
+CAN_2013_20130124_GHANA__MALI,1X2,X,,,3.08,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-24-01-2013
+CAN_2013_20130124_GHANA__MALI,1X2,2,,,3.53,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-24-01-2013
+CAN_2013_20130124_NIGER__DR_CONGO,1X2,1,,28,5.0068,5.5000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130124_NIGER__DR_CONGO,1X2,X,,28,3.5007,3.6700,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130124_NIGER__DR_CONGO,1X2,2,,28,1.7000,1.7600,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130124_NIGER__DR_CONGO,1X2,1,,,5.00,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-24-01-2013
+CAN_2013_20130124_NIGER__DR_CONGO,1X2,X,,,3.42,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-24-01-2013
+CAN_2013_20130124_NIGER__DR_CONGO,1X2,2,,,1.67,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-24-01-2013
+CAN_2013_20130128_NIGER__GHANA,1X2,1,,28,8.6675,11.5000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130128_NIGER__GHANA,1X2,X,,28,4.2618,4.7500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130128_NIGER__GHANA,1X2,2,,28,1.3861,1.4500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130128_NIGER__GHANA,1X2,1,,,7.60,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-28-01-2013
+CAN_2013_20130128_NIGER__GHANA,1X2,X,,,4.25,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-28-01-2013
+CAN_2013_20130128_NIGER__GHANA,1X2,2,,,1.38,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-28-01-2013
+CAN_2013_20130128_DR_CONGO__MALI,1X2,1,,28,3.3979,3.7500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130128_DR_CONGO__MALI,1X2,X,,28,3.2054,3.4000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130128_DR_CONGO__MALI,1X2,2,,28,2.1493,2.2500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130128_DR_CONGO__MALI,1X2,1,,,3.45,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-28-01-2013
+CAN_2013_20130128_DR_CONGO__MALI,1X2,X,,,3.12,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-28-01-2013
+CAN_2013_20130128_DR_CONGO__MALI,1X2,2,,,2.05,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-28-01-2013
+CAN_2013_20130121_ZAMBIA__ETHIOPIA,1X2,1,,28,1.6011,1.6700,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130121_ZAMBIA__ETHIOPIA,1X2,X,,28,3.5204,3.7500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130121_ZAMBIA__ETHIOPIA,1X2,2,,28,6.0057,7.1600,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130121_ZAMBIA__ETHIOPIA,1X2,1,,,1.59,,TipsterArea,displayed,2026-12-17 11:16:46,,https://tipsterarea.com/matches/date-21-01-2013
+CAN_2013_20130121_ZAMBIA__ETHIOPIA,1X2,X,,,3.50,,TipsterArea,displayed,2026-12-17 11:16:46,,https://tipsterarea.com/matches/date-21-01-2013
+CAN_2013_20130121_ZAMBIA__ETHIOPIA,1X2,2,,,5.70,,TipsterArea,displayed,2026-12-17 11:16:46,,https://tipsterarea.com/matches/date-21-01-2013
+CAN_2013_20130121_NIGERIA__BURKINA_FASO,1X2,1,,29,1.8172,1.9800,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130121_NIGERIA__BURKINA_FASO,1X2,X,,29,3.2617,3.5000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130121_NIGERIA__BURKINA_FASO,1X2,2,,29,4.5555,5.2000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130121_NIGERIA__BURKINA_FASO,1X2,1,,,1.67,,TipsterArea,displayed,2026-12-17 11:16:46,,https://tipsterarea.com/matches/date-21-01-2013
+CAN_2013_20130121_NIGERIA__BURKINA_FASO,1X2,X,,,3.45,,TipsterArea,displayed,2026-12-17 11:16:46,,https://tipsterarea.com/matches/date-21-01-2013
+CAN_2013_20130121_NIGERIA__BURKINA_FASO,1X2,2,,,4.90,,TipsterArea,displayed,2026-12-17 11:16:46,,https://tipsterarea.com/matches/date-21-01-2013
+CAN_2013_20130125_ZAMBIA__NIGERIA,1X2,1,,28,3.5739,4.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130125_ZAMBIA__NIGERIA,1X2,X,,28,3.0500,3.2500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130125_ZAMBIA__NIGERIA,1X2,2,,28,2.1371,2.2500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130125_ZAMBIA__NIGERIA,1X2,1,,,3.28,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-25-01-2013
+CAN_2013_20130125_ZAMBIA__NIGERIA,1X2,X,,,3.03,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-25-01-2013
+CAN_2013_20130125_ZAMBIA__NIGERIA,1X2,2,,,2.18,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-25-01-2013
+CAN_2013_20130125_BURKINA_FASO__ETHIOPIA,1X2,1,,28,1.8039,1.9000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130125_BURKINA_FASO__ETHIOPIA,1X2,X,,28,3.3675,4.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130125_BURKINA_FASO__ETHIOPIA,1X2,2,,28,4.5196,5.2500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130125_BURKINA_FASO__ETHIOPIA,1X2,1,,,1.90,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-25-01-2013
+CAN_2013_20130125_BURKINA_FASO__ETHIOPIA,1X2,X,,,3.17,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-25-01-2013
+CAN_2013_20130125_BURKINA_FASO__ETHIOPIA,1X2,2,,,4.03,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-25-01-2013
+CAN_2013_20130129_BURKINA_FASO__ZAMBIA,1X2,1,,28,2.8346,3.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130129_BURKINA_FASO__ZAMBIA,1X2,X,,28,3.1207,3.3000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130129_BURKINA_FASO__ZAMBIA,1X2,2,,28,2.4850,2.6400,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130129_BURKINA_FASO__ZAMBIA,1X2,1,,,2.80,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-29-01-2013
+CAN_2013_20130129_BURKINA_FASO__ZAMBIA,1X2,X,,,3.10,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-29-01-2013
+CAN_2013_20130129_BURKINA_FASO__ZAMBIA,1X2,2,,,2.45,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-29-01-2013
+CAN_2013_20130129_ETHIOPIA__NIGERIA,1X2,1,,28,10.6511,13.3100,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130129_ETHIOPIA__NIGERIA,1X2,X,,28,5.4093,6.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130129_ETHIOPIA__NIGERIA,1X2,2,,28,1.2600,1.3500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130129_ETHIOPIA__NIGERIA,1X2,1,,,8.25,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-29-01-2013
+CAN_2013_20130129_ETHIOPIA__NIGERIA,1X2,X,,,4.27,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-29-01-2013
+CAN_2013_20130129_ETHIOPIA__NIGERIA,1X2,2,,,1.36,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-29-01-2013
+CAN_2013_20130122_IVORY_COAST__TOGO,1X2,1,,28,1.2804,1.3500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130122_IVORY_COAST__TOGO,1X2,X,,28,5.0346,5.7500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130122_IVORY_COAST__TOGO,1X2,2,,28,10.7104,15.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130122_IVORY_COAST__TOGO,1X2,1,,,1.25,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-22-01-2013
+CAN_2013_20130122_IVORY_COAST__TOGO,1X2,X,,,4.88,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-22-01-2013
+CAN_2013_20130122_IVORY_COAST__TOGO,1X2,2,,,11.25,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-22-01-2013
+CAN_2013_20130122_TUNISIA__ALGERIA,1X2,1,,28,2.8468,3.1000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130122_TUNISIA__ALGERIA,1X2,X,,28,2.9282,3.1000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130122_TUNISIA__ALGERIA,1X2,2,,28,2.5996,2.8300,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130122_TUNISIA__ALGERIA,1X2,1,,,2.70,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-22-01-2013
+CAN_2013_20130122_TUNISIA__ALGERIA,1X2,X,,,3.03,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-22-01-2013
+CAN_2013_20130122_TUNISIA__ALGERIA,1X2,2,,,2.55,,TipsterArea,displayed,2026-12-17 11:16:42,,https://tipsterarea.com/matches/date-22-01-2013
+CAN_2013_20130126_IVORY_COAST__TUNISIA,1X2,1,,28,1.5489,1.6000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130126_IVORY_COAST__TUNISIA,1X2,X,,28,3.6604,3.9100,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130126_IVORY_COAST__TUNISIA,1X2,2,,28,6.5275,7.5200,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130126_IVORY_COAST__TUNISIA,1X2,1,,,1.49,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-26-01-2013
+CAN_2013_20130126_IVORY_COAST__TUNISIA,1X2,X,,,3.72,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-26-01-2013
+CAN_2013_20130126_IVORY_COAST__TUNISIA,1X2,2,,,6.68,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-26-01-2013
+CAN_2013_20130126_ALGERIA__TOGO,1X2,1,,28,2.0332,2.1500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130126_ALGERIA__TOGO,1X2,X,,28,3.2271,3.5000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130126_ALGERIA__TOGO,1X2,2,,28,3.6411,4.0100,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130126_ALGERIA__TOGO,1X2,1,,,2.00,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-26-01-2013
+CAN_2013_20130126_ALGERIA__TOGO,1X2,X,,,3.05,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-26-01-2013
+CAN_2013_20130126_ALGERIA__TOGO,1X2,2,,,3.70,,TipsterArea,displayed,2026-12-17 11:16:35,,https://tipsterarea.com/matches/date-26-01-2013
+CAN_2013_20130130_ALGERIA__IVORY_COAST,1X2,1,,28,4.4793,5.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130130_ALGERIA__IVORY_COAST,1X2,X,,28,3.4704,3.7000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130130_ALGERIA__IVORY_COAST,1X2,2,,28,1.7704,1.9300,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130130_ALGERIA__IVORY_COAST,1X2,1,,,4.75,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-30-01-2013
+CAN_2013_20130130_ALGERIA__IVORY_COAST,1X2,X,,,3.53,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-30-01-2013
+CAN_2013_20130130_ALGERIA__IVORY_COAST,1X2,2,,,1.68,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-30-01-2013
+CAN_2013_20130130_TOGO__TUNISIA,1X2,1,,28,3.1029,3.6200,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130130_TOGO__TUNISIA,1X2,X,,28,3.2086,3.4000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130130_TOGO__TUNISIA,1X2,2,,28,2.2700,2.4000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130130_TOGO__TUNISIA,1X2,1,,,3.17,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-30-01-2013
+CAN_2013_20130130_TOGO__TUNISIA,1X2,X,,,3.20,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-30-01-2013
+CAN_2013_20130130_TOGO__TUNISIA,1X2,2,,,2.20,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-30-01-2013
+CAN_2013_20130202_GHANA__CAPE_VERDE,1X2,1,,27,1.7263,1.8200,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130202_GHANA__CAPE_VERDE,1X2,X,,27,3.3689,3.7000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130202_GHANA__CAPE_VERDE,1X2,2,,27,5.1530,6.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130202_GHANA__CAPE_VERDE,1X2,1,,,1.70,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-02-02-2013
+CAN_2013_20130202_GHANA__CAPE_VERDE,1X2,X,,,3.28,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-02-02-2013
+CAN_2013_20130202_GHANA__CAPE_VERDE,1X2,2,,,5.48,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-02-02-2013
+CAN_2013_20130202_SOUTH_AFRICA__MALI,1X2,1,,28,2.2907,2.4000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130202_SOUTH_AFRICA__MALI,1X2,X,,28,2.9814,3.1000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130202_SOUTH_AFRICA__MALI,1X2,2,,28,3.3575,3.9800,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130202_SOUTH_AFRICA__MALI,1X2,1,,,2.30,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-02-02-2013
+CAN_2013_20130202_SOUTH_AFRICA__MALI,1X2,X,,,2.95,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-02-02-2013
+CAN_2013_20130202_SOUTH_AFRICA__MALI,1X2,2,,,3.30,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-02-02-2013
+CAN_2013_20130203_IVORY_COAST__NIGERIA,1X2,1,,28,1.8389,1.9300,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130203_IVORY_COAST__NIGERIA,1X2,X,,28,3.2225,3.5000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130203_IVORY_COAST__NIGERIA,1X2,2,,28,4.5732,5.2500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130203_IVORY_COAST__NIGERIA,1X2,1,,,1.80,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-03-02-2013
+CAN_2013_20130203_IVORY_COAST__NIGERIA,1X2,X,,,3.27,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-03-02-2013
+CAN_2013_20130203_IVORY_COAST__NIGERIA,1X2,2,,,4.50,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-03-02-2013
+CAN_2013_20130203_BURKINA_FASO__TOGO,1X2,1,,28,2.4768,2.6500,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130203_BURKINA_FASO__TOGO,1X2,X,,28,2.8800,3.1000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130203_BURKINA_FASO__TOGO,1X2,2,,28,3.1511,3.5700,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130203_BURKINA_FASO__TOGO,1X2,1,,,2.58,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-03-02-2013
+CAN_2013_20130203_BURKINA_FASO__TOGO,1X2,X,,,2.88,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-03-02-2013
+CAN_2013_20130203_BURKINA_FASO__TOGO,1X2,2,,,2.85,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-03-02-2013
+CAN_2013_20130206_MALI__NIGERIA,1X2,1,,29,3.6679,3.9000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130206_MALI__NIGERIA,1X2,X,,29,3.0093,3.1000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130206_MALI__NIGERIA,1X2,2,,29,2.1631,2.2900,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130206_MALI__NIGERIA,1X2,1,,,3.58,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-06-02-2013
+CAN_2013_20130206_MALI__NIGERIA,1X2,X,,,2.97,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-06-02-2013
+CAN_2013_20130206_MALI__NIGERIA,1X2,2,,,2.10,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-06-02-2013
+CAN_2013_20130206_BURKINA_FASO__GHANA,1X2,1,,29,4.5172,5.2900,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130206_BURKINA_FASO__GHANA,1X2,X,,29,3.0262,3.2000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130206_BURKINA_FASO__GHANA,1X2,2,,29,1.9376,2.0000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130206_BURKINA_FASO__GHANA,1X2,1,,,4.07,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-06-02-2013
+CAN_2013_20130206_BURKINA_FASO__GHANA,1X2,X,,,3.10,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-06-02-2013
+CAN_2013_20130206_BURKINA_FASO__GHANA,1X2,2,,,1.93,,TipsterArea,displayed,2026-12-17 11:16:32,,https://tipsterarea.com/matches/date-06-02-2013
+CAN_2013_20130209_MALI__GHANA,1X2,1,,28,3.3321,3.7000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130209_MALI__GHANA,1X2,X,,28,3.2382,3.4000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130209_MALI__GHANA,1X2,2,,28,2.1711,2.2700,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130209_MALI__GHANA,1X2,1,,,3.55,,TipsterArea,displayed,2026-12-17 11:16:29,,https://tipsterarea.com/matches/date-09-02-2013
+CAN_2013_20130209_MALI__GHANA,1X2,X,,,3.13,,TipsterArea,displayed,2026-12-17 11:16:29,,https://tipsterarea.com/matches/date-09-02-2013
+CAN_2013_20130209_MALI__GHANA,1X2,2,,,2.05,,TipsterArea,displayed,2026-12-17 11:16:29,,https://tipsterarea.com/matches/date-09-02-2013
+CAN_2013_20130210_NIGERIA__BURKINA_FASO,1X2,1,,26,2.0292,2.1400,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130210_NIGERIA__BURKINA_FASO,1X2,X,,26,3.0892,3.2000,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130210_NIGERIA__BURKINA_FASO,1X2,2,,26,4.0731,4.3600,Beat The Bookie,closing,2026-12-17 09:51:20,,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset
+CAN_2013_20130210_NIGERIA__BURKINA_FASO,1X2,1,,,1.93,,TipsterArea,displayed,2026-12-17 11:16:29,,https://tipsterarea.com/matches/date-10-02-2013
+CAN_2013_20130210_NIGERIA__BURKINA_FASO,1X2,X,,,3.10,,TipsterArea,displayed,2026-12-17 11:16:29,,https://tipsterarea.com/matches/date-10-02-2013
+CAN_2013_20130210_NIGERIA__BURKINA_FASO,1X2,2,,,4.08,,TipsterArea,displayed,2026-12-17 11:16:29,,https://tipsterarea.com/matches/date-10-02-2013

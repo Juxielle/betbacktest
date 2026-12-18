@@ -1,0 +1,4 @@
+match_id,source_column,bookmaker,market,selection,odds_type,raw_value
+ESP_L1_2015_FC_BARCELONA__SPORTING_DE_GIJON,PSH,Pinnacle,1X2,1,pre_closing,
+ESP_L1_2015_FC_BARCELONA__SPORTING_DE_GIJON,PSD,Pinnacle,1X2,X,pre_closing,
+ESP_L1_2015_FC_BARCELONA__SPORTING_DE_GIJON,PSA,Pinnacle,1X2,2,pre_closing,

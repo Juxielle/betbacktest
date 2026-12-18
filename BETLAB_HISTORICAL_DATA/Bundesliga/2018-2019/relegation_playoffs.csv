@@ -1,0 +1,3 @@
+match_id,season,leg,match_date,home,away,ht_h,ht_a,regulation_h,regulation_a,aet_h,aet_a,pens_h,pens_a,source
+DEU_BL1_2018_PO1,2018-2019,1,2019-05-23,VfB Stuttgart,1. FC Union Berlin,1,1,2,2,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2018/19#Relegation
+DEU_BL1_2018_PO2,2018-2019,2,2019-05-27,1. FC Union Berlin,VfB Stuttgart,,,0,0,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2018/19#Relegation

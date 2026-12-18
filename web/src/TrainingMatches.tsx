@@ -70,25 +70,65 @@ function CompetitionMatches({
       ).data.data as Lab["matches"],
   });
   const all = games.data ?? [];
-  const sources = [
-    ...new Set(all.flatMap((m) => m.odds.map((q) => q.provider!))),
-  ]
-    .filter((name) => name !== "Estimation BETLAB")
-    .sort();
-  const average = sources.find((name) => name.endsWith(" · moyenne"));
-  const provider = sources.includes(source) ? source : (average ?? sources[0]);
+  const international = ["CAN", "World_Cup"].includes(competition.id);
+  const cup = international || ["Champions_League", "Europa_League"].includes(competition.id);
+  const rounds = new Map(all.map((m) => [m.day, m.round_label?.split(" · Groupe ")[0]]));
+  const filterLabel = cup ? "Tour" : "Journée";
   const days = [
     ...new Set(all.map((g) => g.day).filter((d) => d != null)),
   ].sort((a, b) => a - b);
   const firstDay = days[0] ?? 1;
   const day = days.includes(chosenDay) ? chosenDay : firstDay;
   const visible = all.filter((g) => g.day === day);
+  const playoffDay = all.find((m) => m.playoff)?.day;
+  const sources = [
+    ...new Set(visible.flatMap((m) => m.odds.map((q) => q.provider!))),
+  ]
+    .filter((name) => name !== "Estimation BETLAB")
+    .sort();
+  const average = sources.find((name) => name.endsWith(" · moyenne"));
+  const preferred = [
+    ...(international ? ["bwin", "unibet", "bet-at-home"] : []),
+    "Bet365 · ouverture",
+    "Beat The Bookie · moyenne · clôture",
+    "TipsterArea · affichée",
+  ];
+  const provider = sources.includes(source)
+    ? source
+    : ((cup ? preferred.find((name) => sources.includes(name)) : average) ??
+      visible[0]?.odds[0]?.provider);
   function prices(m: Lab["matches"][number]) {
     const selected = new Map<string, (typeof m.odds)[number]>();
+    if (cup) {
+      const names = [...new Set(m.odds.map((q) => q.provider))];
+      const fallback = [...preferred, ...names].find((name) =>
+        ["1", "X", "2"].every((code) =>
+          m.odds.some((q) => q.provider === name && q.selection === code),
+        ),
+      );
+      const active = names.includes(provider) ? provider : fallback;
+      for (const q of m.odds) {
+        if (["1", "X", "2"].includes(q.selection) &&
+            (!selected.has(q.selection) || q.provider === fallback))
+          selected.set(q.selection, q);
+      }
+      for (const q of m.odds)
+        if (q.provider === active) selected.set(q.selection, q);
+      return [...selected.values()];
+    }
+    if (m.playoff) {
+      for (const q of m.odds)
+        if (!selected.has(q.selection)) selected.set(q.selection, q);
+    }
     // La source choisie prime sur la moyenne, puis sur les estimations.
     for (const name of ["Estimation BETLAB", average, provider]) {
       for (const q of m.odds)
         if (q.provider === name) selected.set(q.selection, q);
+    }
+    if (!selected.size) {
+      for (const q of m.odds)
+        if (q.provider?.endsWith(" · moyenne · clôture"))
+          selected.set(q.selection, q);
     }
     return [...selected.values()];
   }
@@ -101,7 +141,8 @@ function CompetitionMatches({
         </h2>
         {games.data && (
           <small>
-            {all.length} matchs · {days.length} journées
+            {all.length} matchs · {days.length - (playoffDay ? 1 : 0)} {cup ? "tours" : "journées"}
+            {playoffDay && " + barrage"}
           </small>
         )}
       </div>
@@ -139,15 +180,15 @@ function CompetitionMatches({
               </select>
             </label>
             <label>
-              Journée
+              {filterLabel}
               <select
-                aria-label="Journée"
+                aria-label={filterLabel}
                 value={day}
                 onChange={(e) => setDay(Number(e.target.value))}
               >
                 {days.map((d) => (
                   <option key={d} value={d}>
-                    Journée {d}
+                    {rounds.get(d) ?? (d === playoffDay ? "Barrage de maintien" : "Journée " + d)}
                   </option>
                 ))}
               </select>
@@ -184,8 +225,10 @@ function CompetitionMatches({
       ) : (
         <>
           <p aria-live="polite">
-            {visible.length} match{visible.length === 1 ? "" : "s"} · Cotes
-            historiques sans horaire vérifié.
+            {visible.length} match{visible.length === 1 ? "" : "s"} ·{" "}
+            {cup
+              ? "Scores à 90 minutes, hors prolongations et tirs au but."
+              : "Cotes historiques sans horaire vérifié."}
           </p>
           {visible.slice(0, limit).map((m) =>
             render({

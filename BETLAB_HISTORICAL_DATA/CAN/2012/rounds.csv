@@ -1,0 +1,17 @@
+round_id,season_id,stage,group_name,round_name,round_number
+CAN_2012_A1,CAN_2012,Group stage,A,Matchday 1,1
+CAN_2012_A2,CAN_2012,Group stage,A,Matchday 2,2
+CAN_2012_A3,CAN_2012,Group stage,A,Matchday 3,3
+CAN_2012_B1,CAN_2012,Group stage,B,Matchday 1,1
+CAN_2012_B2,CAN_2012,Group stage,B,Matchday 2,2
+CAN_2012_B3,CAN_2012,Group stage,B,Matchday 3,3
+CAN_2012_C1,CAN_2012,Group stage,C,Matchday 1,1
+CAN_2012_C2,CAN_2012,Group stage,C,Matchday 2,2
+CAN_2012_C3,CAN_2012,Group stage,C,Matchday 3,3
+CAN_2012_D1,CAN_2012,Group stage,D,Matchday 1,1
+CAN_2012_D2,CAN_2012,Group stage,D,Matchday 2,2
+CAN_2012_D3,CAN_2012,Group stage,D,Matchday 3,3
+CAN_2012_QUARTER_FINALS,CAN_2012,Quarter-finals,,Quarter-finals,
+CAN_2012_SEMI_FINALS,CAN_2012,Semi-finals,,Semi-finals,
+CAN_2012_THIRD_PLACE_PLAY_OFF,CAN_2012,Third place play-off,,Third place play-off,
+CAN_2012_FINAL,CAN_2012,Final,,Final,

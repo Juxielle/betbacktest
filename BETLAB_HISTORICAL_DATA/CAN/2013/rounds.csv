@@ -1,0 +1,17 @@
+round_id,season_id,stage,group_name,round_name,round_number
+CAN_2013_A1,CAN_2013,Group stage,A,Matchday 1,1
+CAN_2013_A2,CAN_2013,Group stage,A,Matchday 2,2
+CAN_2013_A3,CAN_2013,Group stage,A,Matchday 3,3
+CAN_2013_B1,CAN_2013,Group stage,B,Matchday 1,1
+CAN_2013_B2,CAN_2013,Group stage,B,Matchday 2,2
+CAN_2013_B3,CAN_2013,Group stage,B,Matchday 3,3
+CAN_2013_C1,CAN_2013,Group stage,C,Matchday 1,1
+CAN_2013_C2,CAN_2013,Group stage,C,Matchday 2,2
+CAN_2013_C3,CAN_2013,Group stage,C,Matchday 3,3
+CAN_2013_D1,CAN_2013,Group stage,D,Matchday 1,1
+CAN_2013_D2,CAN_2013,Group stage,D,Matchday 2,2
+CAN_2013_D3,CAN_2013,Group stage,D,Matchday 3,3
+CAN_2013_QUARTER_FINALS,CAN_2013,Quarter-finals,,Quarter-finals,
+CAN_2013_SEMI_FINALS,CAN_2013,Semi-finals,,Semi-finals,
+CAN_2013_THIRD_PLACE_PLAY_OFF,CAN_2013,Third place play-off,,Third place play-off,
+CAN_2013_FINAL,CAN_2013,Final,,Final,

@@ -1,0 +1,381 @@
+match_id,stadium,source
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__SD_EIBAR,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__CA_OSASUNA,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__REAL_BETIS,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__VILLARREAL_CF,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__RCD_ESPANYOL,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__DEPORTIVO_ALAVES,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__REAL_MADRID,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__ATHLETIC_CLUB,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__CD_LEGANES,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__UD_LAS_PALMAS,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__DEPORTIVO_DE_LA_CORUNA,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__MALAGA_CF,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__VALENCIA_CF,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__ATLETICO_DE_MADRID,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__REAL_SOCIEDAD,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__RC_CELTA_DE_VIGO,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__SPORTING_DE_GIJON,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__FC_BARCELONA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__GRANADA_CF,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__SEVILLA_FC,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__RCD_ESPANYOL,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__DEPORTIVO_ALAVES,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__ATLETICO_DE_MADRID,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__VILLARREAL_CF,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__CA_OSASUNA,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__UD_LAS_PALMAS,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__SD_EIBAR,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__ATHLETIC_CLUB,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__CD_LEGANES,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__REAL_BETIS,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__GRANADA_CF,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__SPORTING_DE_GIJON,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__SEVILLA_FC,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__MALAGA_CF,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__FC_BARCELONA,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__VALENCIA_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__REAL_MADRID,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__RC_CELTA_DE_VIGO,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__REAL_SOCIEDAD,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__DEPORTIVO_DE_LA_CORUNA,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__SD_EIBAR,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__REAL_BETIS,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__ATLETICO_DE_MADRID,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__SPORTING_DE_GIJON,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__ATHLETIC_CLUB,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__VILLARREAL_CF,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__UD_LAS_PALMAS,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__CD_LEGANES,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__RCD_ESPANYOL,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__DEPORTIVO_ALAVES,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__MALAGA_CF,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__SEVILLA_FC,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__REAL_SOCIEDAD,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__REAL_MADRID,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__FC_BARCELONA,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__DEPORTIVO_DE_LA_CORUNA,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__RC_CELTA_DE_VIGO,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__VALENCIA_CF,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__CA_OSASUNA,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__GRANADA_CF,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__REAL_BETIS,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__CD_LEGANES,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__SPORTING_DE_GIJON,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__UD_LAS_PALMAS,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__DEPORTIVO_ALAVES,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__FC_BARCELONA,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__VILLARREAL_CF,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__ATHLETIC_CLUB,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__SD_EIBAR,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__ATLETICO_DE_MADRID,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__RCD_ESPANYOL,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__GRANADA_CF,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__DEPORTIVO_DE_LA_CORUNA,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__REAL_MADRID,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__SEVILLA_FC,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__MALAGA_CF,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__REAL_SOCIEDAD,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__VALENCIA_CF,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__RC_CELTA_DE_VIGO,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__CA_OSASUNA,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__REAL_BETIS,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__SD_EIBAR,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__SPORTING_DE_GIJON,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__DEPORTIVO_ALAVES,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__FC_BARCELONA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__DEPORTIVO_DE_LA_CORUNA,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__CD_LEGANES,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__ATHLETIC_CLUB,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__ATLETICO_DE_MADRID,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__UD_LAS_PALMAS,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__REAL_SOCIEDAD,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__REAL_MADRID,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__MALAGA_CF,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__GRANADA_CF,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__SEVILLA_FC,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__CA_OSASUNA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__RCD_ESPANYOL,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__VILLARREAL_CF,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__RC_CELTA_DE_VIGO,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__VALENCIA_CF,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__SPORTING_DE_GIJON,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__DEPORTIVO_DE_LA_CORUNA,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__SD_EIBAR,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__DEPORTIVO_ALAVES,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__ATLETICO_DE_MADRID,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__VALENCIA_CF,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__ATHLETIC_CLUB,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__CD_LEGANES,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__FC_BARCELONA,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__REAL_BETIS,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__UD_LAS_PALMAS,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__REAL_MADRID,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__MALAGA_CF,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__RC_CELTA_DE_VIGO,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__SEVILLA_FC,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__RCD_ESPANYOL,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__VILLARREAL_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__REAL_SOCIEDAD,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__GRANADA_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__CA_OSASUNA,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__REAL_BETIS,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__CD_LEGANES,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__DEPORTIVO_DE_LA_CORUNA,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__SPORTING_DE_GIJON,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__VALENCIA_CF,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__GRANADA_CF,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__ATLETICO_DE_MADRID,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__FC_BARCELONA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__DEPORTIVO_ALAVES,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__ATHLETIC_CLUB,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__RCD_ESPANYOL,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__REAL_MADRID,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__SEVILLA_FC,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__VILLARREAL_CF,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__UD_LAS_PALMAS,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__SD_EIBAR,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__RC_CELTA_DE_VIGO,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__CA_OSASUNA,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__MALAGA_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__REAL_SOCIEDAD,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__GRANADA_CF,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__CD_LEGANES,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__FC_BARCELONA,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__DEPORTIVO_DE_LA_CORUNA,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__VALENCIA_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__ATHLETIC_CLUB,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__SEVILLA_FC,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__DEPORTIVO_ALAVES,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__SPORTING_DE_GIJON,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__ATLETICO_DE_MADRID,El Madrigal,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__REAL_BETIS,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__UD_LAS_PALMAS,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__REAL_SOCIEDAD,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__MALAGA_CF,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__VILLARREAL_CF,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__RCD_ESPANYOL,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__CA_OSASUNA,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__SD_EIBAR,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__RC_CELTA_DE_VIGO,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__DEPORTIVO_DE_LA_CORUNA,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__ATLETICO_DE_MADRID,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__SPORTING_DE_GIJON,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__GRANADA_CF,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__SEVILLA_FC,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__DEPORTIVO_ALAVES,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__CD_LEGANES,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__MALAGA_CF,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__FC_BARCELONA,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__VALENCIA_CF,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__REAL_BETIS,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__UD_LAS_PALMAS,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__VILLARREAL_CF,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__ATHLETIC_CLUB,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__DEPORTIVO_ALAVES,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__CA_OSASUNA,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__REAL_MADRID,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__SD_EIBAR,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__RCD_ESPANYOL,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__REAL_SOCIEDAD,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__DEPORTIVO_DE_LA_CORUNA,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__CD_LEGANES,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__GRANADA_CF,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__MALAGA_CF,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__VALENCIA_CF,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__ATLETICO_DE_MADRID,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__SPORTING_DE_GIJON,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__FC_BARCELONA,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__SEVILLA_FC,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__RC_CELTA_DE_VIGO,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__MALAGA_CF,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__ATLETICO_DE_MADRID,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__DEPORTIVO_DE_LA_CORUNA,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__RC_CELTA_DE_VIGO,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__GRANADA_CF,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__SPORTING_DE_GIJON,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__FC_BARCELONA,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__SEVILLA_FC,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__REAL_SOCIEDAD,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__VALENCIA_CF,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__CD_LEGANES,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__ATHLETIC_CLUB,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__RCD_ESPANYOL,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__SD_EIBAR,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__VILLARREAL_CF,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__CA_OSASUNA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__DEPORTIVO_ALAVES,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__UD_LAS_PALMAS,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__REAL_SOCIEDAD,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__FC_BARCELONA,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__DEPORTIVO_DE_LA_CORUNA,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__VALENCIA_CF,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__REAL_MADRID,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__RC_CELTA_DE_VIGO,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__SEVILLA_FC,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__SPORTING_DE_GIJON,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__MALAGA_CF,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__GRANADA_CF,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__REAL_BETIS,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__DEPORTIVO_ALAVES,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__RCD_ESPANYOL,Santiago Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__SD_EIBAR,Ramón Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__ATLETICO_DE_MADRID,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__CD_LEGANES,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__CA_OSASUNA,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__VILLARREAL_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__ATHLETIC_CLUB,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__UD_LAS_PALMAS,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__REAL_MADRID,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__REAL_SOCIEDAD,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__VALENCIA_CF,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__SEVILLA_FC,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__MALAGA_CF,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__DEPORTIVO_DE_LA_CORUNA,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__GRANADA_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__FC_BARCELONA,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__CA_OSASUNA,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__RC_CELTA_DE_VIGO,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__REAL_MADRID,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__REAL_BETIS,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__SD_EIBAR,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__CD_LEGANES,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__SPORTING_DE_GIJON,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__RCD_ESPANYOL,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__DEPORTIVO_ALAVES,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__VILLARREAL_CF,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__UD_LAS_PALMAS,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__ATLETICO_DE_MADRID,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__ATHLETIC_CLUB,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__REAL_SOCIEDAD,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__RC_CELTA_DE_VIGO,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__REAL_MADRID,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__GRANADA_CF,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__RCD_ESPANYOL,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__MALAGA_CF,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__VALENCIA_CF,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__CA_OSASUNA,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__DEPORTIVO_DE_LA_CORUNA,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__SEVILLA_FC,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__REAL_BETIS,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__UD_LAS_PALMAS,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__ATLETICO_DE_MADRID,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__DEPORTIVO_ALAVES,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__CD_LEGANES,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__SPORTING_DE_GIJON,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__VILLARREAL_CF,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__FC_BARCELONA,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__REAL_BETIS,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__ATHLETIC_CLUB,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__SD_EIBAR,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__VILLARREAL_CF,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__REAL_SOCIEDAD,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__REAL_MADRID,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__CA_OSASUNA,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__RCD_ESPANYOL,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__SEVILLA_FC,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__VALENCIA_CF,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__RC_CELTA_DE_VIGO,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__MALAGA_CF,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__GRANADA_CF,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__REAL_BETIS,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__ATLETICO_DE_MADRID,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__ATHLETIC_CLUB,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__CD_LEGANES,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__SD_EIBAR,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__FC_BARCELONA,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__DEPORTIVO_ALAVES,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__SPORTING_DE_GIJON,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__DEPORTIVO_DE_LA_CORUNA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__UD_LAS_PALMAS,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__RCD_ESPANYOL,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__REAL_SOCIEDAD,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__VILLARREAL_CF,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__CA_OSASUNA,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__SEVILLA_FC,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__GRANADA_CF,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__REAL_MADRID,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__MALAGA_CF,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__UD_LAS_PALMAS,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__RC_CELTA_DE_VIGO,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__ATHLETIC_CLUB,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__DEPORTIVO_ALAVES,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__FC_BARCELONA,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__ATLETICO_DE_MADRID,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__DEPORTIVO_DE_LA_CORUNA,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__SD_EIBAR,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__VALENCIA_CF,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__REAL_BETIS,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__CD_LEGANES,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__SPORTING_DE_GIJON,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__UD_LAS_PALMAS,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__CA_OSASUNA,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__REAL_SOCIEDAD,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__MALAGA_CF,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__REAL_MADRID,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__SD_EIBAR,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__RC_CELTA_DE_VIGO,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__RCD_ESPANYOL,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__SEVILLA_FC,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__VILLARREAL_CF,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__GRANADA_CF,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__ATLETICO_DE_MADRID,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__VALENCIA_CF,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__SPORTING_DE_GIJON,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__CD_LEGANES,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__REAL_BETIS,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__DEPORTIVO_ALAVES,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__FC_BARCELONA,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__DEPORTIVO_DE_LA_CORUNA,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__ATHLETIC_CLUB,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__VILLARREAL_CF,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__MALAGA_CF,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__RCD_ESPANYOL,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__CA_OSASUNA,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__REAL_MADRID,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__UD_LAS_PALMAS,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__REAL_SOCIEDAD,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__SD_EIBAR,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__REAL_BETIS,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__RC_CELTA_DE_VIGO,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__SPORTING_DE_GIJON,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__FC_BARCELONA,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__ATLETICO_DE_MADRID,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__VALENCIA_CF,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__GRANADA_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__DEPORTIVO_ALAVES,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__ATHLETIC_CLUB,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__CD_LEGANES,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__DEPORTIVO_DE_LA_CORUNA,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__SEVILLA_FC,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__REAL_SOCIEDAD,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__SD_EIBAR,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__VILLARREAL_CF,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__REAL_MADRID,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__UD_LAS_PALMAS,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__ATHLETIC_CLUB,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__RCD_ESPANYOL,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__RC_CELTA_DE_VIGO,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__CA_OSASUNA,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__REAL_BETIS,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RCD_ESPANYOL__VALENCIA_CF,RCDE Stadium,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CA_OSASUNA__GRANADA_CF,El Sadar,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_ALAVES__RC_CELTA_DE_VIGO,Mendizorroza,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATHLETIC_CLUB__CD_LEGANES,San Mamés,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_BETIS__ATLETICO_DE_MADRID,Villamarín,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SD_EIBAR__SPORTING_DE_GIJON,Ipurúa,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_UD_LAS_PALMAS__FC_BARCELONA,Gran Canaria,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_MADRID__SEVILLA_FC,Bernabéu,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_REAL_SOCIEDAD__MALAGA_CF,Anoeta,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VILLARREAL_CF__DEPORTIVO_DE_LA_CORUNA,La Cerámica,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__REAL_MADRID,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_GRANADA_CF__RCD_ESPANYOL,Los Cármenes,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_DEPORTIVO_DE_LA_CORUNA__UD_LAS_PALMAS,Riazor,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_CD_LEGANES__DEPORTIVO_ALAVES,Butarque,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SEVILLA_FC__CA_OSASUNA,Sánchez-Pizjuán,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_SPORTING_DE_GIJON__REAL_BETIS,El Molinón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_ATLETICO_DE_MADRID__ATHLETIC_CLUB,Vicente Calderón,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_FC_BARCELONA__SD_EIBAR,Camp Nou,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_RC_CELTA_DE_VIGO__REAL_SOCIEDAD,Balaídos,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_MALAGA_CF__REAL_MADRID,La Rosaleda,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17
+ESP_L1_2016_VALENCIA_CF__VILLARREAL_CF,Mestalla,https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2016-17

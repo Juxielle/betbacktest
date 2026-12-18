@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+FRA_L1_2023,FRA_L1,2023-2024,2023-08-11,2024-05-19,https://raw.githubusercontent.com/openfootball/football.json/master/2023-24/fr.1.json

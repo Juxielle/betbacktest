@@ -1,4 +1,5 @@
 import 'dart:io';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:uuid/uuid.dart';
 import 'dart:convert';
 import 'package:flutter/material.dart';
@@ -9,13 +10,15 @@ import 'core/config/app_config.dart';
 import 'core/theme/betlab_theme.dart';
 import 'lab_store.dart';
 import 'markets.dart';
+import 'training.dart';
+import 'results.dart';
 import 'l10n/app_localizations.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final store = await LabStore.open();
   runApp(ProviderScope(child: BetlabMobileApp(store: store)));
-  if (Platform.isAndroid) {
+  if (!kIsWeb && Platform.isAndroid) {
     await Workmanager().initialize(syncWorker);
     await Workmanager().registerPeriodicTask(
       'betlab-sync',
@@ -43,6 +46,20 @@ class BetlabMobileApp extends StatelessWidget {
   );
 }
 
+class Draft {
+  Draft(this.picks, this.stake);
+  final Map<String, Json> picks;
+  String stake;
+  double get odds => picks.values.fold<double>(
+    1,
+    (product, q) => product * double.parse(q['odds'].toString()),
+  );
+  bool get valid =>
+      picks.isNotEmpty &&
+      RegExp(r'^\d{1,9}(\.\d{1,2})?$').hasMatch(stake) &&
+      double.parse(stake) > 0;
+}
+
 class LabHome extends StatefulWidget {
   const LabHome({super.key, this.store});
   final LabStore? store;
@@ -58,46 +75,280 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
     Icons.analytics_outlined,
     Icons.person_outline,
   ];
-  final email = TextEditingController(),
-      password = TextEditingController(),
-      stake = TextEditingController(text: '10');
-  final drafts = [<String, String>{}];
-  final stakes = ['10'];
-  int active = 0;
+  final email = TextEditingController(), password = TextEditingController();
+  final drafts = <Draft>[];
+  final picks = <String, Json>{};
   final selectedMarkets = <String, String>{};
-  bool instant = true;
-  Map<String, String> get picks => drafts[active];
+  var archive = ArchiveFilter();
+  bool training = true, instant = true;
+  String nextStake = '10';
+  List<Json> results = [];
+  String? currentBatch;
+  List<Draft> submitted = [];
 
   void resetTickets() {
-    drafts
-      ..clear()
-      ..add({});
-    stakes
-      ..clear()
-      ..add('10');
-    active = 0;
-    stake.text = '10';
+    picks.clear();
+    drafts.clear();
+    selectedMarkets.clear();
+    nextStake = '10';
   }
 
-  void addTickets(int count, {bool copy = false}) {
-    final first = drafts.length;
-    for (int i = 0; i < count; i++) {
-      drafts.add(copy ? Map.of(picks) : {});
-      stakes.add(copy ? stakes[active] : '10');
+  void create() {
+    if (picks.isEmpty || drafts.length >= 50 || busy) return;
+    setState(() {
+      drafts.add(Draft(Map.of(picks), nextStake));
+      picks.clear();
+      nextStake = '10';
+      index = 2;
+    });
+  }
+
+  void toggle(Json m, Json q, bool on) {
+    final id = m['uuid'] as String;
+    if (on) {
+      picks[id] = {...q, 'label': "${m['home']} – ${m['away']}"};
+    } else {
+      picks.remove(id);
+      if (picks.isEmpty) nextStake = '10';
     }
-    chooseTicket(first);
   }
 
-  void chooseTicket(int i) {
-    active = i;
-    stake.text = stakes[i];
+  Future<void> simulate() async {
+    if (busy || wallet == null || drafts.isEmpty || picks.isNotEmpty) return;
+    final batch = const Uuid().v4();
+    await refresh(() async {
+      await store.db.transaction(() async {
+        for (final d in drafts) {
+          await store.db.enqueue(
+            store.owner!,
+            wallet!,
+            d.stake,
+            [for (final q in d.picks.values) q['uuid']],
+            instant: instant,
+            training: training,
+            batch: batch,
+          );
+        }
+      });
+      currentBatch = batch;
+      submitted = List.of(drafts);
+      resetTickets();
+    });
+    // Après une mise en attente hors ligne, le résultat sera dans l’historique.
+    // Une synchronisation ultérieure ne doit pas remplacer la composition en cours.
+    if (currentBatch == batch) {
+      currentBatch = null;
+      submitted = [];
+    }
   }
 
-  Widget matchCard(dynamic m) {
+  void receive(String batch, List<Json> entries) {
+    if (currentBatch != batch) return;
+    currentBatch = null;
+    results = entries;
+    for (final (i, r) in entries.indexed) {
+      if (r['ticket'] == null && i < submitted.length) drafts.add(submitted[i]);
+    }
+    submitted = [];
+    index = 2;
+  }
+
+  Future<void> history() async {
+    await Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => History(api: store.api)),
+    );
+    if (mounted && connected) await refresh();
+  }
+
+  Widget pickRow(MapEntry<String, Json> entry, VoidCallback remove) {
+    final q = entry.value;
+    return Row(
+      children: [
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(q['label']),
+              Text(
+                "${selectionLabel(q['selection'], standalone: true)} × ${oddsText(q['odds'])}",
+                style: const TextStyle(color: Colors.greenAccent),
+              ),
+              if (q['provider'] != null)
+                Text(q['provider'], style: const TextStyle(fontSize: 11)),
+            ],
+          ),
+        ),
+        IconButton(
+          tooltip: 'Retirer la sélection',
+          onPressed: busy ? null : () => setState(remove),
+          icon: const Icon(Icons.close),
+        ),
+      ],
+    );
+  }
+
+  Widget draftCard(Draft d, int n) {
+    return Card(
+      key: ObjectKey(d),
+      child: Padding(
+        padding: const EdgeInsets.all(12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    "Ticket $n · ${d.picks.length == 1 ? 'Simple' : 'Combiné'}",
+                    style: const TextStyle(fontWeight: FontWeight.bold),
+                  ),
+                ),
+                IconButton(
+                  tooltip: 'Dupliquer le ticket $n',
+                  onPressed: busy || picks.isNotEmpty || drafts.length >= 50
+                      ? null
+                      : () => setState(() {
+                          picks.addAll(d.picks);
+                          nextStake = d.stake;
+                          index = 1;
+                        }),
+                  icon: const Icon(Icons.copy_outlined),
+                ),
+                IconButton(
+                  tooltip: 'Supprimer le ticket $n',
+                  onPressed: busy
+                      ? null
+                      : () => setState(() => drafts.remove(d)),
+                  icon: const Icon(Icons.delete_outline),
+                ),
+              ],
+            ),
+            ExpansionTile(
+              tilePadding: EdgeInsets.zero,
+              dense: true,
+              title: Text(
+                "${d.picks.length} match${d.picks.length > 1 ? 's' : ''}",
+              ),
+              children: [
+                for (final e in d.picks.entries)
+                  pickRow(e, () {
+                    d.picks.remove(e.key);
+                    if (d.picks.isEmpty) drafts.remove(d);
+                  }),
+              ],
+            ),
+            TextFormField(
+              initialValue: d.stake,
+              enabled: !busy,
+              keyboardType: const TextInputType.numberWithOptions(
+                decimal: true,
+              ),
+              decoration: const InputDecoration(
+                labelText: 'Mise virtuelle',
+                isDense: true,
+              ),
+              onChanged: (s) =>
+                  setState(() => d.stake = s.replaceAll(',', '.')),
+            ),
+            const SizedBox(height: 6),
+            figures({
+              'Cote totale': oddsText(d.odds.toStringAsFixed(4)),
+              'Retour potentiel': d.valid
+                  ? money(d.odds * double.parse(d.stake))
+                  : '—',
+            }),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget workspace(List portfolios) {
+    final account = portfolios.where((p) => p['uuid'] == wallet).firstOrNull;
+    final invalid = drafts.indexWhere((d) => !d.valid);
+    final total = drafts.fold<int>(
+      0,
+      (sum, d) => sum + (d.valid ? (double.parse(d.stake) * 100).round() : 0),
+    );
+    final balance =
+        (double.parse((account?['available_balance'] ?? 0).toString()) * 100)
+            .round();
+    final warning = account == null
+        ? 'Créez un portefeuille dans Accueil.'
+        : invalid >= 0
+        ? 'Vérifiez la mise du ticket ${invalid + 1}.'
+        : total > balance
+        ? 'Solde virtuel insuffisant.'
+        : !training &&
+              !instant &&
+              data['features']?['combined_tickets_enabled'] != true &&
+              drafts.any((d) => d.picks.length > 1)
+        ? 'Choisissez la simulation instantanée pour les combinés.'
+        : picks.isNotEmpty
+        ? 'Créez un ticket avec la sélection en cours avant de simuler.'
+        : '';
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (portfolios.isNotEmpty)
+          field<String>('Portefeuille', wallet!, {
+            for (final p in portfolios)
+              p['uuid']:
+                  "${p['name']} · ${p['available_balance']} ${p['currency']}",
+          }, busy ? null : (v) => setState(() => wallet = v)),
+        if (picks.isNotEmpty)
+          for (final e in picks.entries)
+            pickRow(e, () {
+              picks.remove(e.key);
+              if (picks.isEmpty) nextStake = '10';
+            }),
+        OutlinedButton.icon(
+          onPressed: busy ? null : () => setState(() => index = 1),
+          icon: const Icon(Icons.sports_soccer),
+          label: const Text('Sélectionner des matchs'),
+        ),
+        if (drafts.isEmpty && picks.isEmpty)
+          const Text(
+            'Sélectionnez vos cotes, puis cliquez sur « Nouveau ticket ».',
+          ),
+        Text('Mes tickets · ${drafts.length}/50'),
+        for (final (i, d) in drafts.indexed) draftCard(d, i + 1),
+        if (training)
+          const Text(
+            'Entraînement · scores réels à 90 minutes après validation.',
+          )
+        else
+          SwitchListTile(
+            value: instant,
+            onChanged: busy ? null : (v) => setState(() => instant = v),
+            title: Text(
+              instant
+                  ? 'Simulation instantanée · scores fictifs'
+                  : 'Attendre les résultats officiels',
+            ),
+          ),
+        if (warning.isNotEmpty)
+          Text(warning, style: const TextStyle(color: Colors.amberAccent)),
+        if (drafts.isNotEmpty)
+          Text(
+            "Mise totale · ${money(total / 100)} ${account?['currency'] ?? ''}",
+          ),
+        FilledButton(
+          onPressed: busy || drafts.isEmpty || warning.isNotEmpty
+              ? null
+              : simulate,
+          child: const Text('Simuler'),
+        ),
+      ],
+    );
+  }
+
+  Widget matchCard(Json m) {
     const shortTitles = {
       'Résultat du match': '1X2',
       'Les deux équipes marquent': 'Les deux marquent',
-      'Total de buts': 'Buts',
+      'Total de buts': 'Over / Under',
       'Autres marchés': 'Autres',
     };
     final grouped = groupOdds(m['odds']);
@@ -120,7 +371,13 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
                   style: const TextStyle(fontWeight: FontWeight.w600),
                 ),
                 Text(
-                  "${m['kickoff_at'].toString().substring(0, 16)} UTC · ${m['data_origin'] == 'synthetic_dev' ? 'Démo' : m['data_origin']}",
+                  "${timestamp(m['kickoff_at'])} · ${m['round_label'] ?? (m['playoff'] == true
+                          ? 'Barrage de maintien'
+                          : m['day'] != null
+                          ? 'J${m['day']}'
+                          : m['data_origin'] == 'synthetic_dev'
+                          ? 'Démo'
+                          : 'À venir')}",
                   style: Theme.of(context).textTheme.labelSmall,
                 ),
               ],
@@ -153,12 +410,17 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
                   ],
                 ),
               ),
-            for (final q in m['odds'])
-              if (picks[m['uuid']] == q['uuid'] &&
-                  !(grouped[market]?.contains(q) ?? false))
+            if (picks[m['uuid']] case final Json chosen)
+              if (!(grouped[market]?.any((q) => q['uuid'] == chosen['uuid']) ??
+                  false))
                 Text(
-                  "Choix actuel · ${selectionLabel(q['selection'], standalone: true)} × ${oddsText(q['odds'])}",
+                  "Choix actuel · ${selectionLabel(chosen['selection'], standalone: true)} × ${oddsText(chosen['odds'])}",
                 ),
+            if (training && grouped[market] != null)
+              Text(
+                grouped[market]!.map((q) => q['provider']).toSet().join(' / '),
+                style: const TextStyle(fontSize: 11, color: Colors.white70),
+              ),
             if (grouped[market] == null)
               const Text('Cotes indisponibles pour ce marché'),
             Wrap(
@@ -168,61 +430,22 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
                 for (final q in grouped[market] ?? [])
                   ChoiceChip(
                     label: Text(
-                      '${selectionLabel(q['selection'])} · ${oddsText(q['odds'])}',
+                      '${selectionLabel(q['selection'])} · ${q['provider'] == 'Estimation BETLAB' ? '≈' : ''}${oddsText(q['odds'])}',
                     ),
                     showCheckmark: false,
                     visualDensity: VisualDensity.compact,
                     materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                    selected: picks[m['uuid']] == q['uuid'],
-                    onSelected: busy
+                    selected: picks[m['uuid']]?['uuid'] == q['uuid'],
+                    onSelected:
+                        busy ||
+                            drafts.length >= 50 ||
+                            (picks.length >= 20 &&
+                                !picks.containsKey(m['uuid']))
                         ? null
-                        : (on) => setState(() {
-                            if (on) {
-                              picks[m['uuid']] = q['uuid'];
-                            } else {
-                              picks.remove(m['uuid']);
-                            }
-                          }),
+                        : (on) => setState(() => toggle(m, q, on)),
                   ),
               ],
             ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget ticketCard(dynamic ticket) {
-    const names = {
-      'won': 'Gagné',
-      'lost': 'Perdu',
-      'validated': 'En attente',
-      'cancelled': 'Annulé',
-      'refunded': 'Remboursé',
-    };
-    final legs = ticket['total_odds'] == null
-        ? []
-        : jsonDecode(ticket['selections']);
-    return Card(
-      child: ListTile(
-        title: Text(
-          '${names[ticket['status']] ?? ticket['status']} · ${ticket['stake']} × ${oddsText(ticket['total_odds'] ?? '—')}',
-        ),
-        subtitle: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(ticket['created_at']),
-            for (final leg in legs) ...[
-              Text(
-                "${leg['label']} · ${selectionLabel(leg['selection'], standalone: true)} × ${oddsText(leg['locked_odds'])}",
-              ),
-              if (leg['simulated_score'] != null)
-                Text(
-                  "Score fictif ${leg['simulated_score']['home_score']}–${leg['simulated_score']['away_score']} · ${names[leg['verdict']]}",
-                ),
-            ],
-            if (ticket['payout'] != null)
-              Text("Retour virtuel ${ticket['payout']}"),
           ],
         ),
       ),
@@ -258,7 +481,7 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
     WidgetsBinding.instance.removeObserver(this);
     email.dispose();
     password.dispose();
-    stake.dispose();
+
     super.dispose();
   }
 
@@ -269,19 +492,28 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
       queue = [];
       resetTickets();
       wallet = null;
+      results = [];
+      submitted = [];
+      currentBatch = null;
+      archive = ArchiveFilter();
+      index = 0;
+      training = true;
+      instant = true;
       return;
     }
     data = await store.db.read(owner) ?? {};
-    final visible = {
-      for (final m in data['matches'] ?? [])
-        for (final q in m['odds']) q['uuid'],
-    };
-    if (drafts.any((d) => d.values.any((id) => !visible.contains(id)))) {
-      for (final d in drafts) {
-        d.removeWhere((_, id) => !visible.contains(id));
+    if (!training) {
+      final visible = {
+        for (final m in data['matches'] ?? [])
+          for (final q in m['odds']) q['uuid'],
+      };
+      bool stale(Map<String, Json> d) =>
+          d.values.any((q) => !visible.contains(q['uuid']));
+      if (stale(picks) || drafts.any((d) => stale(d.picks))) {
+        picks.removeWhere((_, q) => !visible.contains(q['uuid']));
+        drafts.removeWhere((d) => stale(d.picks));
+        info = 'Cote expirée. Les tickets concernés ont été retirés.';
       }
-      info =
-          'Une cote a changé ou un match a commencé. Recomposez votre ticket.';
     }
     queue = (await store.db.queue(owner))
         .map(
@@ -311,7 +543,7 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
       if (mounted) {
         setState(() {});
       }
-      await store.sync();
+      await store.sync(onBatch: receive);
       await read();
     } on DioException catch (e) {
       info = e.response == null
@@ -344,10 +576,18 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
       appBar: AppBar(
         title: const Text(AppConfig.appName),
         actions: [
-          const Chip(
+          if (connected)
+            IconButton(
+              tooltip: 'Historique',
+              onPressed: busy ? null : history,
+              icon: const Icon(Icons.history),
+            ),
+          Chip(
             label: Text(
-              'SIMULATION VIRTUELLE',
-              style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600),
+              connected && MediaQuery.sizeOf(context).width < 370
+                  ? 'VIRTUEL'
+                  : 'SIMULATION VIRTUELLE',
+              style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w600),
             ),
           ),
           if (connected)
@@ -357,8 +597,40 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
             ),
         ],
       ),
+      bottomSheet: connected && (index == 1 || index == 2) && results.isEmpty
+          ? SafeArea(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 4,
+                ),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: FilledButton(
+                        onPressed: busy || picks.isEmpty || drafts.length >= 50
+                            ? null
+                            : create,
+                        child: Text(
+                          picks.isEmpty
+                              ? 'Nouveau ticket'
+                              : 'Nouveau ticket · ${picks.length}',
+                        ),
+                      ),
+                    ),
+                    if (index == 1)
+                      TextButton(
+                        onPressed: () => setState(() => index = 2),
+                        child: Text('Tickets (${drafts.length})'),
+                      ),
+                  ],
+                ),
+              ),
+            )
+          : null,
       body: ListView(
-        padding: const EdgeInsets.all(18),
+        key: ValueKey((index, results.isNotEmpty)),
+        padding: const EdgeInsets.fromLTRB(14, 14, 14, 90),
         children: [
           Text(
             sections[index],
@@ -419,153 +691,51 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
                     ),
                   ),
                 ),
+              OutlinedButton.icon(
+                onPressed: busy ? null : history,
+                icon: const Icon(Icons.history),
+                label: const Text('Historique'),
+              ),
               const Text('Derniers tickets'),
               for (final t in data['tickets'] ?? []) ticketCard(t),
             ],
-            if (index == 1 || index == 2)
-              Wrap(
-                spacing: 6,
-                children: [
-                  for (int i = 0; i < drafts.length; i++)
-                    ChoiceChip(
-                      label: Text('Ticket ${i + 1} · ${drafts[i].length}'),
-                      selected: i == active,
-                      onSelected: busy
-                          ? null
-                          : (_) => setState(() => chooseTicket(i)),
-                    ),
-                  TextButton(
-                    onPressed: busy || drafts.length >= 50
-                        ? null
-                        : () => setState(() => addTickets(1)),
-                    child: const Text('+ Nouveau ticket'),
+            if (index == 1 || index == 2) ...[
+              if (results.isNotEmpty)
+                simulationResults(
+                  results,
+                  () => setState(() {
+                    results = [];
+                    index = drafts.isEmpty ? 1 : 2;
+                  }),
+                )
+              else if (index == 1) ...[
+                if (matches.isNotEmpty || !training)
+                  Wrap(
+                    spacing: 5,
+                    children: [
+                      for (final mode in [true, false])
+                        ChoiceChip(
+                          label: Text(mode ? 'Entraînement' : 'Matchs à venir'),
+                          selected: training == mode,
+                          onSelected:
+                              busy || picks.isNotEmpty || drafts.isNotEmpty
+                              ? null
+                              : (_) => setState(() => training = mode),
+                        ),
+                    ],
                   ),
-                  if (drafts.length <= 45)
-                    TextButton(
-                      onPressed: busy
-                          ? null
-                          : () => setState(() => addTickets(5)),
-                      child: const Text('+ 5 tickets'),
-                    ),
-                  if (picks.isNotEmpty && drafts.length < 50)
-                    TextButton(
-                      onPressed: busy
-                          ? null
-                          : () => setState(() => addTickets(1, copy: true)),
-                      child: Text('Dupliquer le ticket ${active + 1}'),
-                    ),
-                  if (drafts.length > 1)
-                    TextButton(
-                      onPressed: busy
-                          ? null
-                          : () => setState(() {
-                              drafts.removeAt(active);
-                              stakes.removeAt(active);
-                              chooseTicket(0);
-                            }),
-                      child: Text('Supprimer le ticket ${active + 1}'),
-                    ),
-                ],
-              ),
-            if (index == 1) ...[
-              if (matches.isEmpty) const Text('Aucun match en cache.'),
-              for (final m in matches) matchCard(m),
-            ],
-            if (index == 2) ...[
-              if (portfolios.isNotEmpty)
-                DropdownButton<String>(
-                  value: wallet,
-                  items: [
-                    for (final p in portfolios)
-                      DropdownMenuItem<String>(
-                        value: p['uuid'],
-                        child: Text(p['name']),
-                      ),
-                  ],
-                  onChanged: busy
-                      ? null
-                      : (v) => setState(() {
-                          wallet = v;
-                        }),
-                ),
-              if (picks.isEmpty) const Text('Choisissez une cote dans Matchs.'),
-              for (final m in matches)
-                for (final q in m['odds'])
-                  if (picks[m['uuid']] == q['uuid'])
-                    Text(
-                      '${m['home']} – ${m['away']} · ${selectionLabel(q['selection'], standalone: true)} × ${oddsText(q['odds'])}',
-                    ),
-              TextField(
-                controller: stake,
-                enabled: !busy,
-                onChanged: (value) =>
-                    stakes[active] = value.replaceAll(',', '.'),
-                keyboardType: const TextInputType.numberWithOptions(
-                  decimal: true,
-                ),
-                decoration: const InputDecoration(labelText: 'Mise virtuelle'),
-              ),
-              SwitchListTile(
-                value: instant,
-                onChanged: busy ? null : (v) => setState(() => instant = v),
-                title: Text(
-                  instant
-                      ? 'Simulation instantanée · scores fictifs aléatoires'
-                      : 'Attendre les résultats officiels',
-                ),
-              ),
-              FilledButton(
-                onPressed: busy || wallet == null
-                    ? null
-                    : () {
-                        for (int i = 0; i < drafts.length; i++) {
-                          if (drafts[i].isEmpty ||
-                              !RegExp(
-                                r'^\d{1,9}(\.\d{1,2})?$',
-                              ).hasMatch(stakes[i]) ||
-                              !RegExp('[1-9]').hasMatch(stakes[i])) {
-                            setState(() {
-                              chooseTicket(i);
-                              info =
-                                  'Complétez le ticket ${i + 1} et vérifiez la mise.';
-                            });
-                            return;
-                          }
-                        }
-                        if (!instant &&
-                            data['features']?['combined_tickets_enabled'] !=
-                                true &&
-                            drafts.any((d) => d.length > 1)) {
-                          setState(
-                            () => info =
-                                'Choisissez la simulation instantanée pour les combinés avec votre formule.',
-                          );
-                          return;
-                        }
-                        refresh(() async {
-                          final batch = const Uuid().v4();
-                          await store.db.transaction(() async {
-                            for (int i = 0; i < drafts.length; i++) {
-                              await store.db.enqueue(
-                                store.owner!,
-                                wallet!,
-                                stakes[i],
-                                drafts[i].values.toList(),
-                                instant: instant,
-                                batch: batch,
-                              );
-                            }
-                          });
-                          if (mounted) {
-                            resetTickets();
-                            index = 0;
-                          }
-                        });
-                      },
-                child: Text(
-                  'Lancer la simulation · ${drafts.length} ticket(s)',
-                ),
-              ),
+                if (!training && matches.isEmpty)
+                  const Text('Aucun match à venir.'),
+                if (training)
+                  TrainingMatches(
+                    api: store.api,
+                    filter: archive,
+                    render: matchCard,
+                  )
+                else
+                  for (final m in matches) matchCard(m),
+              ] else
+                workspace(portfolios),
             ],
             if (index == 2 || index == 0)
               for (final status in queue)

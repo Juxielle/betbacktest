@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+DEU_BL1_2022,DEU_BL1,2022-2023,2022-08-05,2023-05-27,https://raw.githubusercontent.com/openfootball/football.json/master/2022-23/de.1.json

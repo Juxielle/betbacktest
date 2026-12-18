@@ -1,0 +1,53 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+CAN_2025_20251221_MOROCCO__COMOROS,Morocco,Comoros,2,0,Rabat,Morocco,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251222_MALI__ZAMBIA,Mali,Zambia,1,1,Casablanca,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251226_ZAMBIA__COMOROS,Zambia,Comoros,0,0,Casablanca,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251226_MOROCCO__MALI,Morocco,Mali,1,1,Rabat,Morocco,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251229_ZAMBIA__MOROCCO,Morocco,Zambia,3,0,Rabat,Morocco,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251229_COMOROS__MALI,Comoros,Mali,0,0,Casablanca,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251222_SOUTH_AFRICA__ANGOLA,South Africa,Angola,2,1,Marrakesh,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251222_EGYPT__ZIMBABWE,Egypt,Zimbabwe,2,1,Agadir,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251226_ANGOLA__ZIMBABWE,Angola,Zimbabwe,1,1,Marrakesh,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251226_EGYPT__SOUTH_AFRICA,Egypt,South Africa,1,0,Agadir,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251229_ANGOLA__EGYPT,Angola,Egypt,0,0,Agadir,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251229_ZIMBABWE__SOUTH_AFRICA,Zimbabwe,South Africa,2,3,Marrakesh,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251223_NIGERIA__TANZANIA,Nigeria,Tanzania,2,1,Fez,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251223_TUNISIA__UGANDA,Tunisia,Uganda,3,1,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251227_UGANDA__TANZANIA,Uganda,Tanzania,1,1,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251227_NIGERIA__TUNISIA,Nigeria,Tunisia,3,2,Fez,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251230_UGANDA__NIGERIA,Uganda,Nigeria,1,3,Fez,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251230_TANZANIA__TUNISIA,Tanzania,Tunisia,1,1,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251223_DR_CONGO__BENIN,DR Congo,Benin,1,0,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251223_SENEGAL__BOTSWANA,Senegal,Botswana,3,0,Tangier,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251227_BENIN__BOTSWANA,Benin,Botswana,1,0,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251227_SENEGAL__DR_CONGO,Senegal,DR Congo,1,1,Tangier,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251230_BENIN__SENEGAL,Benin,Senegal,0,3,Tangier,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251230_BOTSWANA__DR_CONGO,Botswana,DR Congo,0,3,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251224_BURKINA_FASO__EQUATORIAL_GUINEA,Burkina Faso,Equatorial Guinea,2,1,Casablanca,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251224_ALGERIA__SUDAN,Algeria,Sudan,3,0,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251228_EQUATORIAL_GUINEA__SUDAN,Equatorial Guinea,Sudan,0,1,Casablanca,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251228_ALGERIA__BURKINA_FASO,Algeria,Burkina Faso,1,0,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251231_EQUATORIAL_GUINEA__ALGERIA,Equatorial Guinea,Algeria,1,3,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251231_SUDAN__BURKINA_FASO,Sudan,Burkina Faso,0,2,Casablanca,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251224_IVORY_COAST__MOZAMBIQUE,Ivory Coast,Mozambique,1,0,Marrakesh,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251224_CAMEROON__GABON,Cameroon,Gabon,1,0,Agadir,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251228_GABON__MOZAMBIQUE,Gabon,Mozambique,2,3,Agadir,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251228_IVORY_COAST__CAMEROON,Ivory Coast,Cameroon,1,1,Marrakesh,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251231_GABON__IVORY_COAST,Gabon,Ivory Coast,2,3,Marrakesh,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20251231_MOZAMBIQUE__CAMEROON,Mozambique,Cameroon,1,2,Agadir,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260103_SENEGAL__SUDAN,Senegal,Sudan,3,1,Tangier,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260103_MALI__TUNISIA,Mali,Tunisia,1,1,Casablanca,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260104_MOROCCO__TANZANIA,Morocco,Tanzania,1,0,Rabat,Morocco,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260104_SOUTH_AFRICA__CAMEROON,South Africa,Cameroon,1,2,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260105_EGYPT__BENIN,Egypt,Benin,3,1,Agadir,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260105_NIGERIA__MOZAMBIQUE,Nigeria,Mozambique,4,0,Fez,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260106_ALGERIA__DR_CONGO,Algeria,DR Congo,1,0,Rabat,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260106_IVORY_COAST__BURKINA_FASO,Ivory Coast,Burkina Faso,3,0,Marrakesh,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260109_MALI__SENEGAL,Mali,Senegal,0,1,Tangier,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260109_CAMEROON__MOROCCO,Morocco,Cameroon,2,0,Rabat,Morocco,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260110_ALGERIA__NIGERIA,Algeria,Nigeria,0,2,Marrakesh,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260110_EGYPT__IVORY_COAST,Egypt,Ivory Coast,3,2,Agadir,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260114_SENEGAL__EGYPT,Senegal,Egypt,1,0,Tangier,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260114_NIGERIA__MOROCCO,Morocco,Nigeria,0,0,Rabat,Morocco,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260117_EGYPT__NIGERIA,Egypt,Nigeria,0,0,Casablanca,Morocco,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2025_20260118_SENEGAL__MOROCCO,Morocco,Senegal,3,0,Rabat,Morocco,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

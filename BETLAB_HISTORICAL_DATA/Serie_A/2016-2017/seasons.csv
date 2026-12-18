@@ -1,0 +1,2 @@
+season_id,competition_id,season_name,start_date,end_date,source
+ITA_A_2016,ITA_A,2016-2017,2016-08-20,2017-05-28,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json

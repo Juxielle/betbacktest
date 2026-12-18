@@ -1,0 +1,307 @@
+match_id,source_line,home_alias,away_alias,referee,halftime_home_score,halftime_away_score,missing_in_openfootball,source,raw_ft_home,raw_ft_away,raw_ht_home,raw_ht_away
+FRA_L1_2023_OGC_NICE__LOSC_LILLE,2,Nice,Lille,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,0
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__STADE_DE_REIMS,3,Marseille,Reims,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,1
+FRA_L1_2023_PARIS_SAINT_GERMAIN__FC_LORIENT,4,Paris SG,Lorient,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_STADE_BRESTOIS_29__RC_LENS,5,Brest,Lens,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,2,1,2
+FRA_L1_2023_CLERMONT_FOOT_63__AS_MONACO,6,Clermont,Monaco,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,4,1,2
+FRA_L1_2023_MONTPELLIER_HSC__LE_HAVRE_AC,7,Montpellier,Le Havre,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,0,1
+FRA_L1_2023_FC_NANTES__TOULOUSE_FC,8,Nantes,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,0
+FRA_L1_2023_STADE_RENNAIS_FC__FC_METZ,9,Rennes,Metz,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,5,1,1,1
+FRA_L1_2023_RC_STRASBOURG_ALSACE__OLYMPIQUE_LYONNAIS,10,Strasbourg,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,0,0
+FRA_L1_2023_FC_METZ__OLYMPIQUE_DE_MARSEILLE,11,Metz,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,0,1
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__MONTPELLIER_HSC,12,Lyon,Montpellier,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,4,0,2
+FRA_L1_2023_TOULOUSE_FC__PARIS_SAINT_GERMAIN,13,Toulouse,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_LOSC_LILLE__FC_NANTES,14,Lille,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,0,0
+FRA_L1_2023_LE_HAVRE_AC__STADE_BRESTOIS_29,15,Le Havre,Brest,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,1
+FRA_L1_2023_FC_LORIENT__OGC_NICE,16,Lorient,Nice,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_STADE_DE_REIMS__CLERMONT_FOOT_63,17,Reims,Clermont,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_AS_MONACO__RC_STRASBOURG_ALSACE,18,Monaco,Strasbourg,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,2,0
+FRA_L1_2023_RC_LENS__STADE_RENNAIS_FC,19,Lens,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,0
+FRA_L1_2023_FC_NANTES__AS_MONACO,20,Nantes,Monaco,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,3,2,1
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__STADE_BRESTOIS_29,21,Marseille,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_PARIS_SAINT_GERMAIN__RC_LENS,22,Paris SG,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,1,0
+FRA_L1_2023_STADE_RENNAIS_FC__LE_HAVRE_AC,23,Rennes,Le Havre,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,2,1
+FRA_L1_2023_CLERMONT_FOOT_63__FC_METZ,24,Clermont,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_MONTPELLIER_HSC__STADE_DE_REIMS,25,Montpellier,Reims,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,1,2
+FRA_L1_2023_RC_STRASBOURG_ALSACE__TOULOUSE_FC,26,Strasbourg,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,0,0
+FRA_L1_2023_FC_LORIENT__LOSC_LILLE,27,Lorient,Lille,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,1,2,0
+FRA_L1_2023_OGC_NICE__OLYMPIQUE_LYONNAIS,28,Nice,Lyon,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_FC_NANTES__OLYMPIQUE_DE_MARSEILLE,29,Nantes,Marseille,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,1
+FRA_L1_2023_STADE_BRESTOIS_29__STADE_RENNAIS_FC,30,Brest,Rennes,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_AS_MONACO__RC_LENS,31,Monaco,Lens,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,2,0
+FRA_L1_2023_TOULOUSE_FC__CLERMONT_FOOT_63,32,Toulouse,Clermont,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,2,1
+FRA_L1_2023_LE_HAVRE_AC__FC_LORIENT,33,Le Havre,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,0,0
+FRA_L1_2023_LOSC_LILLE__MONTPELLIER_HSC,34,Lille,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_FC_METZ__STADE_DE_REIMS,35,Metz,Reims,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,1,1
+FRA_L1_2023_OGC_NICE__RC_STRASBOURG_ALSACE,36,Nice,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__PARIS_SAINT_GERMAIN,37,Lyon,Paris SG,,0,4,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,4,0,4
+FRA_L1_2023_PARIS_SAINT_GERMAIN__OGC_NICE,38,Paris SG,Nice,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,3,1,1
+FRA_L1_2023_STADE_RENNAIS_FC__LOSC_LILLE,39,Rennes,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,0,1
+FRA_L1_2023_RC_LENS__FC_METZ,40,Lens,Metz,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,1
+FRA_L1_2023_FC_LORIENT__AS_MONACO,41,Lorient,Monaco,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,1,1
+FRA_L1_2023_CLERMONT_FOOT_63__FC_NANTES,42,Clermont,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_STADE_DE_REIMS__STADE_BRESTOIS_29,43,Reims,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__MONTPELLIER_HSC,44,Strasbourg,Montpellier,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,0,2
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__TOULOUSE_FC,45,Marseille,Toulouse,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__LE_HAVRE_AC,46,Lyon,Le Havre,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_AS_MONACO__OGC_NICE,47,Monaco,Nice,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_FC_NANTES__FC_LORIENT,48,Nantes,Lorient,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,5,3,1,1
+FRA_L1_2023_STADE_BRESTOIS_29__OLYMPIQUE_LYONNAIS,49,Brest,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_FC_METZ__RC_STRASBOURG_ALSACE,50,Metz,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_LE_HAVRE_AC__CLERMONT_FOOT_63,51,Le Havre,Clermont,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,2,1
+FRA_L1_2023_RC_LENS__TOULOUSE_FC,52,Lens,Toulouse,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,1
+FRA_L1_2023_MONTPELLIER_HSC__STADE_RENNAIS_FC,53,Montpellier,Rennes,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_PARIS_SAINT_GERMAIN__OLYMPIQUE_DE_MARSEILLE,54,Paris SG,Marseille,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,0,2,0
+FRA_L1_2023_LOSC_LILLE__STADE_DE_REIMS,55,Lille,Reims,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,2
+FRA_L1_2023_RC_STRASBOURG_ALSACE__RC_LENS,56,Strasbourg,Lens,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,1
+FRA_L1_2023_CLERMONT_FOOT_63__PARIS_SAINT_GERMAIN,57,Clermont,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_AS_MONACO__OLYMPIQUE_DE_MARSEILLE,58,Monaco,Marseille,,2,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,2,2,2
+FRA_L1_2023_STADE_DE_REIMS__OLYMPIQUE_LYONNAIS,59,Reims,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_LE_HAVRE_AC__LOSC_LILLE,60,Le Havre,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,1
+FRA_L1_2023_OGC_NICE__STADE_BRESTOIS_29,61,Nice,Brest,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_TOULOUSE_FC__FC_METZ,62,Toulouse,Metz,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,2,0
+FRA_L1_2023_FC_LORIENT__MONTPELLIER_HSC,63,Lorient,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,3,0,1
+FRA_L1_2023_STADE_RENNAIS_FC__FC_NANTES,64,Rennes,Nantes,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,1,1
+FRA_L1_2023_RC_STRASBOURG_ALSACE__FC_NANTES,65,Strasbourg,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,0
+FRA_L1_2023_FC_METZ__OGC_NICE,66,Metz,Nice,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,1
+FRA_L1_2023_STADE_DE_REIMS__AS_MONACO,67,Reims,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,0,1
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__LE_HAVRE_AC,68,Marseille,Le Havre,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,2,0
+FRA_L1_2023_STADE_BRESTOIS_29__TOULOUSE_FC,69,Brest,Toulouse,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,1
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__FC_LORIENT,70,Lyon,Lorient,,3,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,3,3,1
+FRA_L1_2023_RC_LENS__LOSC_LILLE,71,Lens,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,1
+FRA_L1_2023_STADE_RENNAIS_FC__PARIS_SAINT_GERMAIN,72,Rennes,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,0,2
+FRA_L1_2023_LE_HAVRE_AC__RC_LENS,73,Le Havre,Lens,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_PARIS_SAINT_GERMAIN__RC_STRASBOURG_ALSACE,74,Paris SG,Strasbourg,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,2,0
+FRA_L1_2023_OGC_NICE__OLYMPIQUE_DE_MARSEILLE,75,Nice,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_FC_LORIENT__STADE_RENNAIS_FC,76,Lorient,Rennes,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,2,1
+FRA_L1_2023_LOSC_LILLE__STADE_BRESTOIS_29,77,Lille,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_FC_NANTES__MONTPELLIER_HSC,78,Nantes,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_TOULOUSE_FC__STADE_DE_REIMS,79,Toulouse,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_AS_MONACO__FC_METZ,80,Monaco,Metz,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,1
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__CLERMONT_FOOT_63,81,Lyon,Clermont,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,2
+FRA_L1_2023_CLERMONT_FOOT_63__OGC_NICE,82,Clermont,Nice,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_STADE_DE_REIMS__FC_LORIENT,83,Reims,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_RC_LENS__FC_NANTES,84,Lens,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,0,1,0
+FRA_L1_2023_STADE_BRESTOIS_29__PARIS_SAINT_GERMAIN,85,Brest,Paris SG,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,3,1,2
+FRA_L1_2023_LOSC_LILLE__AS_MONACO,86,Lille,Monaco,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,2,0
+FRA_L1_2023_FC_METZ__LE_HAVRE_AC,87,Metz,Le Havre,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_MONTPELLIER_HSC__TOULOUSE_FC,88,Montpellier,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,1,0
+FRA_L1_2023_STADE_RENNAIS_FC__RC_STRASBOURG_ALSACE,89,Rennes,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,0
+FRA_L1_2023_PARIS_SAINT_GERMAIN__MONTPELLIER_HSC,90,Paris SG,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,1,0
+FRA_L1_2023_FC_LORIENT__RC_LENS,91,Lorient,Lens,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__LOSC_LILLE,92,Marseille,Lille,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__FC_METZ,93,Lyon,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_FC_NANTES__STADE_DE_REIMS,94,Nantes,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__CLERMONT_FOOT_63,95,Strasbourg,Clermont,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_TOULOUSE_FC__LE_HAVRE_AC,96,Toulouse,Le Havre,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,0
+FRA_L1_2023_AS_MONACO__STADE_BRESTOIS_29,97,Monaco,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_OGC_NICE__STADE_RENNAIS_FC,98,Nice,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_MONTPELLIER_HSC__OGC_NICE,99,Montpellier,Nice,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_STADE_DE_REIMS__PARIS_SAINT_GERMAIN,100,Reims,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,3,0,1
+FRA_L1_2023_LE_HAVRE_AC__AS_MONACO,101,Le Havre,Monaco,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_CLERMONT_FOOT_63__FC_LORIENT,102,Clermont,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_LOSC_LILLE__TOULOUSE_FC,103,Lille,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,0
+FRA_L1_2023_FC_METZ__FC_NANTES,104,Metz,Nantes,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,2,1
+FRA_L1_2023_STADE_RENNAIS_FC__OLYMPIQUE_LYONNAIS,105,Rennes,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_RC_LENS__OLYMPIQUE_DE_MARSEILLE,106,Lens,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_PARIS_SAINT_GERMAIN__AS_MONACO,107,Paris SG,Monaco,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,5,2,2,1
+FRA_L1_2023_CLERMONT_FOOT_63__RC_LENS,108,Clermont,Lens,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,3,0,1
+FRA_L1_2023_RC_STRASBOURG_ALSACE__OLYMPIQUE_DE_MARSEILLE,109,Strasbourg,Marseille,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,1
+FRA_L1_2023_OGC_NICE__TOULOUSE_FC,110,Nice,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_FC_LORIENT__FC_METZ,111,Lorient,Metz,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,3,2,1
+FRA_L1_2023_MONTPELLIER_HSC__STADE_BRESTOIS_29,112,Montpellier,Brest,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,0,1
+FRA_L1_2023_FC_NANTES__LE_HAVRE_AC,113,Nantes,Le Havre,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_STADE_RENNAIS_FC__STADE_DE_REIMS,114,Rennes,Reims,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,1,1
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__LOSC_LILLE,115,Lyon,Lille,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,2
+FRA_L1_2023_MONTPELLIER_HSC__CLERMONT_FOOT_63,116,Montpellier,Clermont,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,1
+FRA_L1_2023_STADE_DE_REIMS__RC_STRASBOURG_ALSACE,117,Reims,Strasbourg,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,2,0
+FRA_L1_2023_RC_LENS__OLYMPIQUE_LYONNAIS,118,Lens,Lyon,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,2,1,1
+FRA_L1_2023_FC_NANTES__OGC_NICE,119,Nantes,Nice,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_LE_HAVRE_AC__PARIS_SAINT_GERMAIN,120,Le Havre,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,1
+FRA_L1_2023_STADE_BRESTOIS_29__CLERMONT_FOOT_63,121,Brest,Clermont,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,2,0
+FRA_L1_2023_AS_MONACO__MONTPELLIER_HSC,122,Monaco,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_TOULOUSE_FC__FC_LORIENT,123,Toulouse,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_LOSC_LILLE__FC_METZ,124,Lille,Metz,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,2,0
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__STADE_RENNAIS_FC,125,Marseille,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__OLYMPIQUE_LYONNAIS,126,Marseille,Lyon,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,2,0
+FRA_L1_2023_STADE_BRESTOIS_29__RC_STRASBOURG_ALSACE,127,Brest,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,0
+FRA_L1_2023_MONTPELLIER_HSC__RC_LENS,128,Montpellier,Lens,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_STADE_RENNAIS_FC__AS_MONACO,129,Rennes,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,0
+FRA_L1_2023_PARIS_SAINT_GERMAIN__FC_NANTES,130,Paris SG,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,0
+FRA_L1_2023_OGC_NICE__STADE_DE_REIMS,131,Nice,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,0,0
+FRA_L1_2023_CLERMONT_FOOT_63__LOSC_LILLE,132,Clermont,Lille,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_FC_METZ__STADE_BRESTOIS_29,133,Metz,Brest,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__LE_HAVRE_AC,134,Strasbourg,Le Havre,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,0
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__TOULOUSE_FC,135,Lyon,Toulouse,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,2,0
+FRA_L1_2023_FC_LORIENT__OLYMPIQUE_DE_MARSEILLE,136,Lorient,Marseille,,1,4,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,4,1,4
+FRA_L1_2023_AS_MONACO__OLYMPIQUE_LYONNAIS,137,Monaco,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_LE_HAVRE_AC__OGC_NICE,138,Le Havre,Nice,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,2,0
+FRA_L1_2023_RC_LENS__STADE_DE_REIMS,139,Lens,Reims,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_FC_NANTES__STADE_BRESTOIS_29,140,Nantes,Brest,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,0
+FRA_L1_2023_FC_LORIENT__RC_STRASBOURG_ALSACE,141,Lorient,Strasbourg,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,1
+FRA_L1_2023_FC_METZ__MONTPELLIER_HSC,142,Metz,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,1
+FRA_L1_2023_TOULOUSE_FC__STADE_RENNAIS_FC,143,Toulouse,Rennes,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__CLERMONT_FOOT_63,144,Marseille,Clermont,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,2,0
+FRA_L1_2023_LOSC_LILLE__PARIS_SAINT_GERMAIN,145,Lille,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_STADE_BRESTOIS_29__FC_LORIENT,146,Brest,Lorient,,4,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,0,4,0
+FRA_L1_2023_CLERMONT_FOOT_63__STADE_RENNAIS_FC,147,Clermont,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,1,0
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__FC_NANTES,148,Lyon,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_MONTPELLIER_HSC__OLYMPIQUE_DE_MARSEILLE,149,Montpellier,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,0
+FRA_L1_2023_OGC_NICE__RC_LENS,150,Nice,Lens,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,0,0
+FRA_L1_2023_PARIS_SAINT_GERMAIN__FC_METZ,151,Paris SG,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,0,0
+FRA_L1_2023_STADE_DE_REIMS__LE_HAVRE_AC,152,Reims,Le Havre,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__LOSC_LILLE,153,Strasbourg,Lille,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,1
+FRA_L1_2023_TOULOUSE_FC__AS_MONACO,154,Toulouse,Monaco,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,2
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__RC_STRASBOURG_ALSACE,155,Marseille,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,0
+FRA_L1_2023_AS_MONACO__STADE_DE_REIMS,156,Monaco,Reims,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,0,1
+FRA_L1_2023_STADE_RENNAIS_FC__OGC_NICE,157,Rennes,Nice,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_LOSC_LILLE__FC_LORIENT,158,Lille,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,1,0
+FRA_L1_2023_STADE_BRESTOIS_29__MONTPELLIER_HSC,159,Brest,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,0,0
+FRA_L1_2023_FC_METZ__TOULOUSE_FC,160,Metz,Toulouse,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,1
+FRA_L1_2023_FC_NANTES__CLERMONT_FOOT_63,161,Nantes,Clermont,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,1
+FRA_L1_2023_LE_HAVRE_AC__OLYMPIQUE_LYONNAIS,162,Le Havre,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,1,0
+FRA_L1_2023_RC_LENS__PARIS_SAINT_GERMAIN,163,Lens,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,1
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__STADE_RENNAIS_FC,164,Lyon,Rennes,,0,3,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,3,0,3
+FRA_L1_2023_OGC_NICE__FC_METZ,165,Nice,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__AS_MONACO,166,Marseille,Monaco,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,1,2
+FRA_L1_2023_MONTPELLIER_HSC__LOSC_LILLE,167,Montpellier,Lille,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_CLERMONT_FOOT_63__RC_STRASBOURG_ALSACE,168,Clermont,Strasbourg,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,1
+FRA_L1_2023_FC_LORIENT__LE_HAVRE_AC,169,Lorient,Le Havre,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,3,1,1
+FRA_L1_2023_STADE_DE_REIMS__FC_NANTES,170,Reims,Nantes,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_TOULOUSE_FC__RC_LENS,171,Toulouse,Lens,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,1
+FRA_L1_2023_PARIS_SAINT_GERMAIN__STADE_BRESTOIS_29,172,Paris SG,Brest,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,2,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__PARIS_SAINT_GERMAIN,173,Strasbourg,Paris SG,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,1
+FRA_L1_2023_STADE_RENNAIS_FC__MONTPELLIER_HSC,174,Rennes,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,0
+FRA_L1_2023_FC_NANTES__RC_LENS,175,Nantes,Lens,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_AS_MONACO__LE_HAVRE_AC,176,Monaco,Le Havre,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_LOSC_LILLE__CLERMONT_FOOT_63,177,Lille,Clermont,,4,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,0,4,0
+FRA_L1_2023_FC_METZ__FC_LORIENT,178,Metz,Lorient,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,1
+FRA_L1_2023_STADE_DE_REIMS__TOULOUSE_FC,179,Reims,Toulouse,,0,3,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,3,0,3
+FRA_L1_2023_STADE_BRESTOIS_29__OGC_NICE,180,Brest,Nice,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__OLYMPIQUE_DE_MARSEILLE,181,Lyon,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__FC_METZ,182,Marseille,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_RC_LENS__RC_STRASBOURG_ALSACE,183,Lens,Strasbourg,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,2,1
+FRA_L1_2023_PARIS_SAINT_GERMAIN__LOSC_LILLE,184,Paris SG,Lille,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,2,1
+FRA_L1_2023_LE_HAVRE_AC__STADE_RENNAIS_FC,185,Le Havre,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_CLERMONT_FOOT_63__STADE_BRESTOIS_29,186,Clermont,Brest,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_FC_LORIENT__STADE_DE_REIMS,187,Lorient,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,0,0
+FRA_L1_2023_TOULOUSE_FC__FC_NANTES,188,Toulouse,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,1
+FRA_L1_2023_MONTPELLIER_HSC__OLYMPIQUE_LYONNAIS,189,Montpellier,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,0
+FRA_L1_2023_OGC_NICE__AS_MONACO,190,Nice,Monaco,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,3,1,1
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__OGC_NICE,191,Lyon,Nice,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_LOSC_LILLE__LE_HAVRE_AC,192,Lille,Le Havre,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,2,0
+FRA_L1_2023_FC_NANTES__PARIS_SAINT_GERMAIN,193,Nantes,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__FC_LORIENT,194,Strasbourg,Lorient,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,0,2
+FRA_L1_2023_AS_MONACO__TOULOUSE_FC,195,Monaco,Toulouse,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,1
+FRA_L1_2023_MONTPELLIER_HSC__FC_METZ,196,Montpellier,Metz,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,1,0
+FRA_L1_2023_STADE_RENNAIS_FC__CLERMONT_FOOT_63,197,Rennes,Clermont,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,1,0
+FRA_L1_2023_STADE_DE_REIMS__RC_LENS,198,Reims,Lens,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,1
+FRA_L1_2023_STADE_BRESTOIS_29__OLYMPIQUE_DE_MARSEILLE,199,Brest,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_FC_METZ__OLYMPIQUE_LYONNAIS,200,Metz,Lyon,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,1
+FRA_L1_2023_FC_LORIENT__FC_NANTES,201,Lorient,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__STADE_BRESTOIS_29,202,Strasbourg,Brest,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,3,0,2
+FRA_L1_2023_RC_LENS__AS_MONACO,203,Lens,Monaco,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,3,1,2
+FRA_L1_2023_LE_HAVRE_AC__STADE_DE_REIMS,204,Le Havre,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,0
+FRA_L1_2023_OGC_NICE__CLERMONT_FOOT_63,205,Nice,Clermont,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_TOULOUSE_FC__LOSC_LILLE,206,Toulouse,Lille,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,0,1
+FRA_L1_2023_PARIS_SAINT_GERMAIN__STADE_RENNAIS_FC,207,Paris SG,Rennes,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,1
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__MONTPELLIER_HSC,208,Marseille,Montpellier,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,1,2,1
+FRA_L1_2023_AS_MONACO__PARIS_SAINT_GERMAIN,209,Monaco,Paris SG,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_STADE_DE_REIMS__LOSC_LILLE,210,Reims,Lille,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_CLERMONT_FOOT_63__OLYMPIQUE_DE_MARSEILLE,211,Clermont,Marseille,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,5,0,1
+FRA_L1_2023_TOULOUSE_FC__OGC_NICE,212,Toulouse,Nice,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,0,1
+FRA_L1_2023_STADE_BRESTOIS_29__LE_HAVRE_AC,213,Brest,Le Havre,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_MONTPELLIER_HSC__RC_STRASBOURG_ALSACE,214,Montpellier,Strasbourg,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,0,0
+FRA_L1_2023_FC_NANTES__FC_METZ,215,Nantes,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,0
+FRA_L1_2023_STADE_RENNAIS_FC__FC_LORIENT,216,Rennes,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,0
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__RC_LENS,217,Lyon,Lens,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,3,0,1
+FRA_L1_2023_OGC_NICE__MONTPELLIER_HSC,218,Nice,Montpellier,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,2
+FRA_L1_2023_FC_LORIENT__OLYMPIQUE_LYONNAIS,219,Lorient,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,0
+FRA_L1_2023_RC_LENS__STADE_BRESTOIS_29,220,Lens,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_PARIS_SAINT_GERMAIN__STADE_DE_REIMS,221,Paris SG,Reims,,2,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,2,2
+FRA_L1_2023_LE_HAVRE_AC__TOULOUSE_FC,222,Le Havre,Toulouse,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_FC_METZ__CLERMONT_FOOT_63,223,Metz,Clermont,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__AS_MONACO,224,Strasbourg,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_LOSC_LILLE__STADE_RENNAIS_FC,225,Lille,Rennes,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,0,2
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__FC_NANTES,226,Marseille,Nantes,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_TOULOUSE_FC__OLYMPIQUE_LYONNAIS,227,Toulouse,Lyon,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,3,0,1
+FRA_L1_2023_FC_NANTES__RC_STRASBOURG_ALSACE,228,Nantes,Strasbourg,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,1,1
+FRA_L1_2023_RC_LENS__OGC_NICE,229,Lens,Nice,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,0,1
+FRA_L1_2023_STADE_BRESTOIS_29__LOSC_LILLE,230,Brest,Lille,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_CLERMONT_FOOT_63__LE_HAVRE_AC,231,Clermont,Le Havre,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,2,1
+FRA_L1_2023_AS_MONACO__FC_LORIENT,232,Monaco,Lorient,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,1,1
+FRA_L1_2023_STADE_DE_REIMS__FC_METZ,233,Reims,Metz,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,1
+FRA_L1_2023_STADE_RENNAIS_FC__OLYMPIQUE_DE_MARSEILLE,234,Rennes,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,1,0
+FRA_L1_2023_MONTPELLIER_HSC__PARIS_SAINT_GERMAIN,235,Montpellier,Paris SG,,2,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,6,2,2
+FRA_L1_2023_LOSC_LILLE__RC_LENS,236,Lille,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,0
+FRA_L1_2023_FC_METZ__AS_MONACO,237,Metz,Monaco,,0,3,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,5,0,3
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__STADE_DE_REIMS,238,Lyon,Reims,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_FC_LORIENT__STADE_BRESTOIS_29,239,Lorient,Brest,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_CLERMONT_FOOT_63__TOULOUSE_FC,240,Clermont,Toulouse,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,3,0,1
+FRA_L1_2023_LE_HAVRE_AC__MONTPELLIER_HSC,241,Le Havre,Montpellier,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,0
+FRA_L1_2023_OGC_NICE__FC_NANTES,242,Nice,Nantes,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,1
+FRA_L1_2023_RC_STRASBOURG_ALSACE__STADE_RENNAIS_FC,243,Strasbourg,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,0,0
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__PARIS_SAINT_GERMAIN,244,Marseille,Paris SG,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,0
+FRA_L1_2023_LOSC_LILLE__OLYMPIQUE_DE_MARSEILLE,245,Lille,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,0,0
+FRA_L1_2023_RC_LENS__LE_HAVRE_AC,246,Lens,Le Havre,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_PARIS_SAINT_GERMAIN__CLERMONT_FOOT_63,247,Paris SG,Clermont,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,1
+FRA_L1_2023_STADE_BRESTOIS_29__FC_METZ,248,Brest,Metz,,3,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,3,3,1
+FRA_L1_2023_MONTPELLIER_HSC__FC_LORIENT,249,Montpellier,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,0,0
+FRA_L1_2023_STADE_DE_REIMS__OGC_NICE,250,Reims,Nice,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_TOULOUSE_FC__RC_STRASBOURG_ALSACE,251,Toulouse,Strasbourg,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_AS_MONACO__STADE_RENNAIS_FC,252,Monaco,Rennes,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_FC_NANTES__OLYMPIQUE_LYONNAIS,253,Nantes,Lyon,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,1,0
+FRA_L1_2023_FC_METZ__RC_LENS,254,Metz,Lens,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,2,1
+FRA_L1_2023_RC_STRASBOURG_ALSACE__STADE_DE_REIMS,255,Strasbourg,Reims,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,1,1
+FRA_L1_2023_STADE_RENNAIS_FC__TOULOUSE_FC,256,Rennes,Toulouse,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,2
+FRA_L1_2023_LE_HAVRE_AC__FC_NANTES,257,Le Havre,Nantes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_CLERMONT_FOOT_63__MONTPELLIER_HSC,258,Clermont,Montpellier,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,0
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__STADE_BRESTOIS_29,259,Lyon,Brest,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,3,1,0
+FRA_L1_2023_OGC_NICE__FC_LORIENT,260,Nice,Lorient,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,0,1,0
+FRA_L1_2023_FC_NANTES__STADE_RENNAIS_FC,261,Nantes,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,3,0,0
+FRA_L1_2023_RC_LENS__CLERMONT_FOOT_63,262,Lens,Clermont,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_LE_HAVRE_AC__FC_METZ,263,Le Havre,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_LOSC_LILLE__RC_STRASBOURG_ALSACE,264,Lille,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_STADE_DE_REIMS__MONTPELLIER_HSC,265,Reims,Montpellier,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,1
+FRA_L1_2023_STADE_BRESTOIS_29__AS_MONACO,266,Brest,Monaco,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,1
+FRA_L1_2023_TOULOUSE_FC__OLYMPIQUE_DE_MARSEILLE,267,Toulouse,Marseille,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,1,1
+FRA_L1_2023_PARIS_SAINT_GERMAIN__OLYMPIQUE_LYONNAIS,268,Paris SG,Lyon,,4,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,1,4,1
+FRA_L1_2023_FC_LORIENT__PARIS_SAINT_GERMAIN,269,Lorient,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,4,0,2
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__OGC_NICE,270,Marseille,Nice,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,1,1
+FRA_L1_2023_AS_MONACO__LOSC_LILLE,271,Monaco,Lille,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,0,0
+FRA_L1_2023_MONTPELLIER_HSC__FC_NANTES,272,Montpellier,Nantes,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,1
+FRA_L1_2023_PARIS_SAINT_GERMAIN__LE_HAVRE_AC,273,Paris SG,Le Havre,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,3,1,2
+FRA_L1_2023_FC_METZ__LOSC_LILLE,274,Metz,Lille,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,2
+FRA_L1_2023_CLERMONT_FOOT_63__STADE_DE_REIMS,275,Clermont,Reims,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,1,1,1
+FRA_L1_2023_FC_LORIENT__TOULOUSE_FC,276,Lorient,Toulouse,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__OGC_NICE,277,Strasbourg,Nice,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,1,1
+FRA_L1_2023_STADE_RENNAIS_FC__STADE_BRESTOIS_29,278,Rennes,Brest,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,5,2,1
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__AS_MONACO,279,Lyon,Monaco,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,2,2,1
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__RC_LENS,280,Marseille,Lens,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,0
+FRA_L1_2023_TOULOUSE_FC__MONTPELLIER_HSC,281,Toulouse,Montpellier,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,1
+FRA_L1_2023_RC_LENS__FC_LORIENT,282,Lens,Lorient,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,0,0,0
+FRA_L1_2023_LE_HAVRE_AC__RC_STRASBOURG_ALSACE,283,Le Havre,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,1,0
+FRA_L1_2023_AS_MONACO__CLERMONT_FOOT_63,284,Monaco,Clermont,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,1,2,1
+FRA_L1_2023_FC_METZ__STADE_RENNAIS_FC,285,Metz,Rennes,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,3,2,1
+FRA_L1_2023_STADE_BRESTOIS_29__FC_NANTES,286,Brest,Nantes,,0,0,1,https://football-data.co.uk/mmz4281/2324/F1.csv,0,0,0,0
+FRA_L1_2023_LOSC_LILLE__OLYMPIQUE_LYONNAIS,287,Lille,Lyon,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,4,2,0
+FRA_L1_2023_STADE_BRESTOIS_29__STADE_DE_REIMS,288,Brest,Reims,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,1,1
+FRA_L1_2023_OGC_NICE__LE_HAVRE_AC,289,Nice,Le Havre,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_CLERMONT_FOOT_63__OLYMPIQUE_LYONNAIS,290,Clermont,Lyon,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,1,0,0
+FRA_L1_2023_OLYMPIQUE_DE_MARSEILLE__FC_LORIENT,291,Marseille,Lorient,,2,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,3,1,2,1
+FRA_L1_2023_MONTPELLIER_HSC__AS_MONACO,292,Montpellier,Monaco,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,0
+FRA_L1_2023_FC_NANTES__LOSC_LILLE,293,Nantes,Lille,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,2
+FRA_L1_2023_PARIS_SAINT_GERMAIN__TOULOUSE_FC,294,Paris SG,Toulouse,,1,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,3,1,1
+FRA_L1_2023_STADE_RENNAIS_FC__RC_LENS,295,Rennes,Lens,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,1,0,0
+FRA_L1_2023_RC_STRASBOURG_ALSACE__FC_METZ,296,Strasbourg,Metz,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,0,0
+FRA_L1_2023_OGC_NICE__PARIS_SAINT_GERMAIN,297,Nice,Paris SG,,1,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,1,2
+FRA_L1_2023_STADE_DE_REIMS__OLYMPIQUE_DE_MARSEILLE,298,Reims,Marseille,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,0,1,0
+FRA_L1_2023_LE_HAVRE_AC__OLYMPIQUE_DE_MARSEILLE,299,Le Havre,Marseille,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,1,2,0,0
+FRA_L1_2023_RC_LENS__MONTPELLIER_HSC,300,Lens,Montpellier,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,2,0
+FRA_L1_2023_LOSC_LILLE__OGC_NICE,301,Lille,Nice,,0,1,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,2,0,1
+FRA_L1_2023_FC_LORIENT__CLERMONT_FOOT_63,302,Lorient,Clermont,,2,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,5,0,2,0
+FRA_L1_2023_OLYMPIQUE_LYONNAIS__RC_STRASBOURG_ALSACE,303,Lyon,Strasbourg,,1,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,1,0
+FRA_L1_2023_FC_METZ__PARIS_SAINT_GERMAIN,304,Metz,Paris SG,,0,2,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,2,0,2
+FRA_L1_2023_AS_MONACO__FC_NANTES,305,Monaco,Nantes,,3,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,4,0,3,0
+FRA_L1_2023_STADE_DE_REIMS__STADE_RENNAIS_FC,306,Reims,Rennes,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,2,1,0,0
+FRA_L1_2023_TOULOUSE_FC__STADE_BRESTOIS_29,307,Toulouse,Brest,,0,0,0,https://football-data.co.uk/mmz4281/2324/F1.csv,0,3,0,0

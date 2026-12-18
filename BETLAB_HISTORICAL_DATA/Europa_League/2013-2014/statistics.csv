@@ -1,0 +1,10 @@
+match_id,statistic_name,home_value,away_value,source
+UEL_2012680,shots,11,21,https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final
+UEL_2012680,shots_on_target,7,15,https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final
+UEL_2012680,corners,4,7,https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final
+UEL_2012680,yellow_cards,3,2,https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final
+UEL_2012680,red_cards,0,0,https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final
+UEL_2012680,possession_pct,51,49,https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final
+UEL_2012680,fouls,21,25,https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final
+UEL_2012680,offsides,5,1,https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final
+UEL_2012680,saves,15,7,https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final

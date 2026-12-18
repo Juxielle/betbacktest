@@ -79,11 +79,35 @@ final class LabController
         return Api::success(DB::table('portfolio_transactions')->where('portfolio_id', $p->id)->orderByDesc('id')->simplePaginate(50, ['uuid', 'type', 'amount', 'balance_after', 'created_at']));
     }
 
+    public function competitions(TrainingArchive $archive): JsonResponse
+    {
+        return Api::success($archive->competitions());
+    }
+
     public function training(Request $r, TrainingArchive $archive): JsonResponse
     {
-        $filters = $r->validate(['competition' => 'required|string|max:60', 'season' => 'required|string|max:9']);
+        $filters = $r->validate(['competition' => 'required|string|max:60', 'season' => 'required|string|max:9', 'day' => 'sometimes|integer']);
+        $fixtures = $archive->fixtures($filters['competition'], $filters['season']);
+        if (! isset($filters['day'])) {
+            return Api::success($fixtures);
+        }
 
-        return Api::success($archive->fixtures($filters['competition'], $filters['season']));
+        $days = [];
+        $matches = [];
+        foreach ($fixtures as $fixture) {
+            $day = $fixture['day'];
+            $days[$day] ??= [
+                'day' => $day,
+                'label' => isset($fixture['round_label']) ? explode(' · Groupe ', $fixture['round_label'])[0]
+                    : (! empty($fixture['playoff']) ? 'Barrage de maintien' : 'Journée '.$day),
+            ];
+            if ($day === (int) $filters['day']) {
+                $matches[] = $fixture;
+            }
+        }
+        ksort($days);
+
+        return Api::success(['days' => array_values($days), 'total' => count($fixtures), 'matches' => $matches]);
     }
 
     public function history(Request $r): JsonResponse

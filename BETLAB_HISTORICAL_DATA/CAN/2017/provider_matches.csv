@@ -1,0 +1,63 @@
+match_id,source,external_id,provider_home,provider_away,provider_date
+CAN_2017_20170114_GABON__GUINEA_BISSAU,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152423,Gabon,Guinea-Bissau,2017-01-14 16:00:00 UTC
+CAN_2017_20170114_GABON__GUINEA_BISSAU,https://tipsterarea.com/match/gabon-guinea-bissau-africa-cup-of-nations-group-stage-453870,453870,Gabon,Guinea-Bissau,2017-01-14
+CAN_2017_20170114_BURKINA_FASO__CAMEROON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152424,Burkina Faso,Cameroon,2017-01-14 19:00:00 UTC
+CAN_2017_20170114_BURKINA_FASO__CAMEROON,https://tipsterarea.com/match/burkina-faso-cameroon-africa-cup-of-nations-group-stage-453871,453871,Burkina Faso,Cameroon,2017-01-14
+CAN_2017_20170118_GABON__BURKINA_FASO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152431,Gabon,Burkina Faso,2017-01-18 16:00:00 UTC
+CAN_2017_20170118_GABON__BURKINA_FASO,https://tipsterarea.com/match/gabon-burkina-faso-africa-cup-of-nations-group-stage-454203,454203,Gabon,Burkina Faso,2017-01-18
+CAN_2017_20170118_CAMEROON__GUINEA_BISSAU,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152432,Cameroon,Guinea-Bissau,2017-01-18 19:00:00 UTC
+CAN_2017_20170118_CAMEROON__GUINEA_BISSAU,https://tipsterarea.com/match/cameroon-guinea-bissau-africa-cup-of-nations-group-stage-454204,454204,Cameroon,Guinea-Bissau,2017-01-18
+CAN_2017_20170122_CAMEROON__GABON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152439,Cameroon,Gabon,2017-01-22 19:00:00 UTC
+CAN_2017_20170122_CAMEROON__GABON,https://tipsterarea.com/match/cameroon-gabon-africa-cup-of-nations-group-stage-454647,454647,Cameroon,Gabon,2017-01-22
+CAN_2017_20170122_GUINEA_BISSAU__BURKINA_FASO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152440,Guinea-Bissau,Burkina Faso,2017-01-22 19:00:00 UTC
+CAN_2017_20170122_GUINEA_BISSAU__BURKINA_FASO,https://tipsterarea.com/match/guinea-bissau-burkina-faso-africa-cup-of-nations-group-stage-454648,454648,Guinea-Bissau,Burkina Faso,2017-01-22
+CAN_2017_20170115_ALGERIA__ZIMBABWE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152425,Algeria,Zimbabwe,2017-01-15 16:00:00 UTC
+CAN_2017_20170115_ALGERIA__ZIMBABWE,https://tipsterarea.com/match/algeria-zimbabwe-africa-cup-of-nations-group-stage-454009,454009,Algeria,Zimbabwe,2017-01-15
+CAN_2017_20170115_TUNISIA__SENEGAL,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152426,Tunisia,Senegal,2017-01-15 19:00:00 UTC
+CAN_2017_20170115_TUNISIA__SENEGAL,https://tipsterarea.com/match/tunisia-senegal-africa-cup-of-nations-group-stage-454010,454010,Tunisia,Senegal,2017-01-15
+CAN_2017_20170119_ALGERIA__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152433,Algeria,Tunisia,2017-01-19 16:00:00 UTC
+CAN_2017_20170119_ALGERIA__TUNISIA,https://tipsterarea.com/match/algeria-tunisia-africa-cup-of-nations-group-stage-454256,454256,Algeria,Tunisia,2017-01-19
+CAN_2017_20170119_SENEGAL__ZIMBABWE,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152434,Senegal,Zimbabwe,2017-01-19 19:00:00 UTC
+CAN_2017_20170119_SENEGAL__ZIMBABWE,https://tipsterarea.com/match/senegal-zimbabwe-africa-cup-of-nations-group-stage-454257,454257,Senegal,Zimbabwe,2017-01-19
+CAN_2017_20170123_SENEGAL__ALGERIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152441,Senegal,Algeria,2017-01-23 19:00:00 UTC
+CAN_2017_20170123_SENEGAL__ALGERIA,https://tipsterarea.com/match/senegal-algeria-africa-cup-of-nations-group-stage-454749,454749,Senegal,Algeria,2017-01-23
+CAN_2017_20170123_ZIMBABWE__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152442,Zimbabwe,Tunisia,2017-01-23 19:00:00 UTC
+CAN_2017_20170123_ZIMBABWE__TUNISIA,https://tipsterarea.com/match/zimbabwe-tunisia-africa-cup-of-nations-group-stage-454750,454750,Zimbabwe,Tunisia,2017-01-23
+CAN_2017_20170116_IVORY_COAST__TOGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152427,Ivory Coast,Togo,2017-01-16 16:00:00 UTC
+CAN_2017_20170116_IVORY_COAST__TOGO,https://tipsterarea.com/match/cote-d-ivoire-togo-africa-cup-of-nations-group-stage-454087,454087,Cote d'Ivoire,Togo,2017-01-16
+CAN_2017_20170116_DR_CONGO__MOROCCO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152428,Congo DR,Morocco,2017-01-16 19:00:00 UTC
+CAN_2017_20170116_DR_CONGO__MOROCCO,https://tipsterarea.com/match/congo-dr-morocco-africa-cup-of-nations-group-stage-454088,454088,Congo DR,Morocco,2017-01-16
+CAN_2017_20170120_IVORY_COAST__DR_CONGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152435,Ivory Coast,Congo DR,2017-01-20 16:00:00 UTC
+CAN_2017_20170120_IVORY_COAST__DR_CONGO,https://tipsterarea.com/match/cote-d-ivoire-congo-dr-africa-cup-of-nations-group-stage-454321,454321,Cote d'Ivoire,Congo DR,2017-01-20
+CAN_2017_20170120_MOROCCO__TOGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152436,Morocco,Togo,2017-01-20 19:00:00 UTC
+CAN_2017_20170120_MOROCCO__TOGO,https://tipsterarea.com/match/morocco-togo-africa-cup-of-nations-group-stage-454322,454322,Morocco,Togo,2017-01-20
+CAN_2017_20170124_MOROCCO__IVORY_COAST,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152443,Morocco,Ivory Coast,2017-01-24 19:00:00 UTC
+CAN_2017_20170124_MOROCCO__IVORY_COAST,https://tipsterarea.com/match/morocco-cote-d-ivoire-africa-cup-of-nations-group-stage-454847,454847,Morocco,Cote d'Ivoire,2017-01-24
+CAN_2017_20170124_TOGO__DR_CONGO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152444,Togo,Congo DR,2017-01-24 19:00:00 UTC
+CAN_2017_20170124_TOGO__DR_CONGO,https://tipsterarea.com/match/togo-congo-dr-africa-cup-of-nations-group-stage-454848,454848,Togo,Congo DR,2017-01-24
+CAN_2017_20170117_GHANA__UGANDA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152429,Ghana,Uganda,2017-01-17 16:00:00 UTC
+CAN_2017_20170117_GHANA__UGANDA,https://tipsterarea.com/match/ghana-uganda-africa-cup-of-nations-group-stage-454116,454116,Ghana,Uganda,2017-01-17
+CAN_2017_20170117_MALI__EGYPT,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152430,Mali,Egypt,2017-01-17 19:00:00 UTC
+CAN_2017_20170117_MALI__EGYPT,https://tipsterarea.com/match/mali-egypt-africa-cup-of-nations-group-stage-454117,454117,Mali,Egypt,2017-01-17
+CAN_2017_20170121_GHANA__MALI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152437,Ghana,Mali,2017-01-21 16:00:00 UTC
+CAN_2017_20170121_GHANA__MALI,https://tipsterarea.com/match/ghana-mali-africa-cup-of-nations-group-stage-454482,454482,Ghana,Mali,2017-01-21
+CAN_2017_20170121_EGYPT__UGANDA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152438,Egypt,Uganda,2017-01-21 19:00:00 UTC
+CAN_2017_20170121_EGYPT__UGANDA,https://tipsterarea.com/match/egypt-uganda-africa-cup-of-nations-group-stage-454483,454483,Egypt,Uganda,2017-01-21
+CAN_2017_20170125_EGYPT__GHANA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152445,Egypt,Ghana,2017-01-25 19:00:00 UTC
+CAN_2017_20170125_EGYPT__GHANA,https://tipsterarea.com/match/egypt-ghana-africa-cup-of-nations-group-stage-454890,454890,Egypt,Ghana,2017-01-25
+CAN_2017_20170125_UGANDA__MALI,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152446,Uganda,Mali,2017-01-25 19:00:00 UTC
+CAN_2017_20170125_UGANDA__MALI,https://tipsterarea.com/match/uganda-mali-africa-cup-of-nations-group-stage-454891,454891,Uganda,Mali,2017-01-25
+CAN_2017_20170128_BURKINA_FASO__TUNISIA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152415,Burkina Faso,Tunisia,2017-01-28 16:00:00 UTC
+CAN_2017_20170128_BURKINA_FASO__TUNISIA,https://tipsterarea.com/match/burkina-faso-tunisia-africa-cup-of-nations-final-stage-455197,455197,Burkina Faso,Tunisia,2017-01-28
+CAN_2017_20170128_SENEGAL__CAMEROON,https://tipsterarea.com/match/senegal-cameroon-africa-cup-of-nations-final-stage-455198,455198,Senegal,Cameroon,2017-01-28
+CAN_2017_20170129_DR_CONGO__GHANA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152417,Congo DR,Ghana,2017-01-29 16:00:00 UTC
+CAN_2017_20170129_DR_CONGO__GHANA,https://tipsterarea.com/match/congo-dr-ghana-africa-cup-of-nations-final-stage-455378,455378,Congo DR,Ghana,2017-01-29
+CAN_2017_20170129_EGYPT__MOROCCO,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152418,Egypt,Morocco,2017-01-29 19:00:00 UTC
+CAN_2017_20170129_EGYPT__MOROCCO,https://tipsterarea.com/match/egypt-morocco-africa-cup-of-nations-final-stage-455379,455379,Egypt,Morocco,2017-01-29
+CAN_2017_20170201_BURKINA_FASO__EGYPT,https://tipsterarea.com/match/burkina-faso-egypt-africa-cup-of-nations-final-stage-455697,455697,Burkina Faso,Egypt,2017-02-01
+CAN_2017_20170202_CAMEROON__GHANA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152420,Cameroon,Ghana,2017-02-02 19:00:00 UTC
+CAN_2017_20170202_CAMEROON__GHANA,https://tipsterarea.com/match/cameroon-ghana-africa-cup-of-nations-final-stage-455702,455702,Cameroon,Ghana,2017-02-02
+CAN_2017_20170204_BURKINA_FASO__GHANA,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152421,Burkina Faso,Ghana,2017-02-04 19:00:00 UTC
+CAN_2017_20170204_BURKINA_FASO__GHANA,https://tipsterarea.com/match/burkina-faso-ghana-africa-cup-of-nations-final-stage-456346,456346,Burkina Faso,Ghana,2017-02-04
+CAN_2017_20170205_EGYPT__CAMEROON,https://www.kaggle.com/datasets/tonygordonjr/football-match-statistics-and-more,152422,Egypt,Cameroon,2017-02-05 19:00:00 UTC
+CAN_2017_20170205_EGYPT__CAMEROON,https://tipsterarea.com/match/egypt-cameroon-africa-cup-of-nations-final-stage-456347,456347,Egypt,Cameroon,2017-02-05

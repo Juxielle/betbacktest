@@ -1,0 +1,21 @@
+team_id,team_name,country,external_id,source
+ESP_DEPORTIVO_ALAVES,Deportivo Alavés,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_ATHLETIC_CLUB,Athletic Club,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_ATLETICO_DE_MADRID,Atlético de Madrid,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_FC_BARCELONA,FC Barcelona,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_REAL_BETIS,Real Betis,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_CADIZ_CF,Cádiz CF,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_RC_CELTA_DE_VIGO,RC Celta de Vigo,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_ELCHE_CF,Elche CF,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_RCD_ESPANYOL,RCD Espanyol,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_GETAFE_CF,Getafe CF,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_GRANADA_CF,Granada CF,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_LEVANTE_UD,Levante UD,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_RCD_MALLORCA,RCD Mallorca,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_CA_OSASUNA,CA Osasuna,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_REAL_MADRID,Real Madrid,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_SEVILLA_FC,Sevilla FC,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_REAL_SOCIEDAD,Real Sociedad,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_VALENCIA_CF,Valencia CF,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_RAYO_VALLECANO,Rayo Vallecano,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json
+ESP_VILLARREAL_CF,Villarreal CF,Spain,,https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json

@@ -1,0 +1,3 @@
+match_id,season,leg,match_date,home,away,ht_h,ht_a,regulation_h,regulation_a,aet_h,aet_a,pens_h,pens_a,source
+DEU_BL1_2017_PO1,2017-2018,1,2018-05-17,VfL Wolfsburg,Holstein Kiel,2,1,3,1,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2017/18#Relegation
+DEU_BL1_2017_PO2,2017-2018,2,2018-05-21,Holstein Kiel,VfL Wolfsburg,0,0,0,1,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2017/18#Relegation

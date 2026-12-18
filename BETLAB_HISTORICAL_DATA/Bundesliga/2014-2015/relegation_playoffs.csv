@@ -1,0 +1,3 @@
+match_id,season,leg,match_date,home,away,ht_h,ht_a,regulation_h,regulation_a,aet_h,aet_a,pens_h,pens_a,source
+DEU_BL1_2014_PO1,2014-2015,1,2015-05-28,Hamburger SV,Karlsruher SC,0,1,1,1,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2014/15#Relegation
+DEU_BL1_2014_PO2,2014-2015,2,2015-06-01,Karlsruher SC,Hamburger SV,0,0,1,1,1,2,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2014/15#Relegation

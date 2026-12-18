@@ -1,0 +1,53 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+CAN_2023_20240113_IVORY_COAST__GUINEA_BISSAU,Ivory Coast,Guinea-Bissau,2,0,Ebimpé,Ivory Coast,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240114_NIGERIA__EQUATORIAL_GUINEA,Nigeria,Equatorial Guinea,1,1,Ebimpé,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240118_EQUATORIAL_GUINEA__GUINEA_BISSAU,Equatorial Guinea,Guinea-Bissau,4,2,Ebimpé,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240118_IVORY_COAST__NIGERIA,Ivory Coast,Nigeria,0,1,Ebimpé,Ivory Coast,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240122_EQUATORIAL_GUINEA__IVORY_COAST,Ivory Coast,Equatorial Guinea,0,4,Ebimpé,Ivory Coast,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240122_GUINEA_BISSAU__NIGERIA,Guinea-Bissau,Nigeria,0,1,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240114_EGYPT__MOZAMBIQUE,Egypt,Mozambique,2,2,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240114_GHANA__CAPE_VERDE,Ghana,Cape Verde,1,2,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240118_EGYPT__GHANA,Egypt,Ghana,2,2,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240119_CAPE_VERDE__MOZAMBIQUE,Cape Verde,Mozambique,3,0,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240122_MOZAMBIQUE__GHANA,Mozambique,Ghana,2,2,Ebimpé,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240122_CAPE_VERDE__EGYPT,Cape Verde,Egypt,2,2,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240115_SENEGAL__GAMBIA,Senegal,Gambia,3,0,Yamoussoukro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240115_CAMEROON__GUINEA,Cameroon,Guinea,1,1,Yamoussoukro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240119_SENEGAL__CAMEROON,Senegal,Cameroon,3,1,Yamoussoukro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240119_GUINEA__GAMBIA,Guinea,Gambia,1,0,Yamoussoukro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240123_GUINEA__SENEGAL,Guinea,Senegal,0,2,Yamoussoukro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240123_GAMBIA__CAMEROON,Gambia,Cameroon,2,3,Bouaké,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240115_ALGERIA__ANGOLA,Algeria,Angola,1,1,Bouaké,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240116_BURKINA_FASO__MAURITANIA,Burkina Faso,Mauritania,1,0,Bouaké,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240120_ALGERIA__BURKINA_FASO,Algeria,Burkina Faso,2,2,Bouaké,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240120_MAURITANIA__ANGOLA,Mauritania,Angola,2,3,Bouaké,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240123_ANGOLA__BURKINA_FASO,Angola,Burkina Faso,2,0,Yamoussoukro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240123_MAURITANIA__ALGERIA,Mauritania,Algeria,1,0,Bouaké,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240116_TUNISIA__NAMIBIA,Tunisia,Namibia,0,1,Korhogo,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240116_MALI__SOUTH_AFRICA,Mali,South Africa,2,0,Korhogo,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240120_TUNISIA__MALI,Tunisia,Mali,1,1,Korhogo,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240121_SOUTH_AFRICA__NAMIBIA,South Africa,Namibia,4,0,Korhogo,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240124_SOUTH_AFRICA__TUNISIA,South Africa,Tunisia,0,0,Korhogo,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240124_NAMIBIA__MALI,Namibia,Mali,0,0,San-Pédro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240117_MOROCCO__TANZANIA,Morocco,Tanzania,3,0,San-Pédro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240117_DR_CONGO__ZAMBIA,DR Congo,Zambia,1,1,San-Pédro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240121_MOROCCO__DR_CONGO,Morocco,DR Congo,1,1,San-Pédro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240121_ZAMBIA__TANZANIA,Zambia,Tanzania,1,1,San-Pédro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240124_TANZANIA__DR_CONGO,Tanzania,DR Congo,0,0,Korhogo,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240124_ZAMBIA__MOROCCO,Zambia,Morocco,0,1,San-Pédro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240127_ANGOLA__NAMIBIA,Angola,Namibia,3,0,Bouaké,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240127_NIGERIA__CAMEROON,Nigeria,Cameroon,2,0,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240128_EQUATORIAL_GUINEA__GUINEA,Equatorial Guinea,Guinea,0,1,Ebimpé,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240128_EGYPT__DR_CONGO,Egypt,DR Congo,1,1,San-Pédro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240129_CAPE_VERDE__MAURITANIA,Cape Verde,Mauritania,1,0,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240129_SENEGAL__IVORY_COAST,Ivory Coast,Senegal,1,1,Yamoussoukro,Ivory Coast,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240130_MALI__BURKINA_FASO,Mali,Burkina Faso,2,1,Korhogo,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240130_MOROCCO__SOUTH_AFRICA,Morocco,South Africa,0,2,San-Pédro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240202_NIGERIA__ANGOLA,Nigeria,Angola,1,0,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240202_DR_CONGO__GUINEA,DR Congo,Guinea,3,1,Ebimpé,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240203_MALI__IVORY_COAST,Ivory Coast,Mali,2,1,Bouaké,Ivory Coast,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240203_CAPE_VERDE__SOUTH_AFRICA,Cape Verde,South Africa,0,0,Yamoussoukro,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240207_NIGERIA__SOUTH_AFRICA,Nigeria,South Africa,1,1,Bouaké,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240207_IVORY_COAST__DR_CONGO,Ivory Coast,DR Congo,1,0,Ebimpé,Ivory Coast,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240210_SOUTH_AFRICA__DR_CONGO,South Africa,DR Congo,0,0,Abidjan,Ivory Coast,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+CAN_2023_20240211_NIGERIA__IVORY_COAST,Ivory Coast,Nigeria,2,1,Ebimpé,Ivory Coast,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

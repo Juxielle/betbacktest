@@ -1,0 +1,3 @@
+match_id,season,leg,match_date,home,away,ht_h,ht_a,regulation_h,regulation_a,aet_h,aet_a,pens_h,pens_a,source
+DEU_BL1_2025_PO1,2025-2026,1,2026-05-21,VfL Wolfsburg,SC Paderborn 07,,,0,0,,,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2025/26#Relegation
+DEU_BL1_2025_PO2,2025-2026,2,2026-05-25,SC Paderborn 07,VfL Wolfsburg,1,1,1,1,2,1,,,https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2025/26#Relegation

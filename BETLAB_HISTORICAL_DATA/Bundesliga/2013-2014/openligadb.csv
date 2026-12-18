@@ -1,0 +1,307 @@
+match_id,external_id,league_id,group_id,home_id,away_id,kickoff_iso_utc,ht_home,ht_away,ft_home,ft_away,stadium,city,spectators,source
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_MGLADBACH,23711,623,13608,40,87,2013-08-09T18:30:00Z,2,1,3,1,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_DORTMUND,23718,623,13608,95,7,2013-08-10T13:30:00Z,0,1,0,4,SGL Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_WERDER_BREMEN,23719,623,13608,74,134,2013-08-10T16:30:00Z,0,0,0,1,Eintracht-Stadion,Braunschweig,23000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_WOLFSBURG,23715,623,13608,55,131,2013-08-10T13:30:00Z,1,0,2,0,HDI Arena,Hannover,44800,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_EIN_FRANKFURT,23720,623,13608,54,91,2013-08-10T13:30:00Z,2,1,6,1,Olympiastadion,Berlin,54376,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_NURNBERG,23716,623,13608,123,79,2013-08-10T13:30:00Z,1,0,2,2,WIRSOL Rhein-Neckar-Arena,Sinsheim,25730,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_FREIBURG,23714,623,13608,6,112,2013-08-10T13:30:00Z,1,1,3,1,BayArena,Leverkusen,27136,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_STUTTGART,23717,623,13608,81,16,2013-08-11T13:30:00Z,1,1,3,2,Coface Arena,Mainz,30279,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_HAMBURG,23713,623,13608,9,100,2013-08-11T15:30:00Z,2,2,3,3,Veltins-Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_BAYERN_MUNICH,23731,623,13609,91,40,2013-08-17T13:30:00Z,0,1,0,1,Commerzbank-Arena,Frankfurt,51500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_MAINZ,23729,623,13609,112,81,2013-08-17T13:30:00Z,0,0,1,2,MAGE SOLAR Stadion,Freiburg,23100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_HOFFENHEIM,23730,623,13609,100,123,2013-08-17T13:30:00Z,1,1,1,5,Imtech Arena,Hamburg ,47483,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_HANNOVER,23722,623,13609,87,55,2013-08-17T16:30:00Z,1,0,3,0,Stadion im Borussia-Park,Mönchengladbach,46089,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_LEVERKUSEN,23725,623,13609,16,6,2013-08-17T13:30:00Z,0,1,0,1,Mercedes-Benz Arena,Stuttgart,40800,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_AUGSBURG,23727,623,13609,134,95,2013-08-17T13:30:00Z,1,0,1,0,Weserstadion,Bremen,40112,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_SCHALKE_04,23726,623,13609,131,9,2013-08-17T13:30:00Z,0,0,4,0,Volkswagen Arena ,Wolfsburg,28405,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_BRAUNSCHWEIG,23721,623,13609,7,74,2013-08-18T15:30:00Z,0,0,2,1,Signal-Iduna-Park,Dortmund,80200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_HERTHA,23728,623,13609,79,54,2013-08-18T13:30:00Z,1,0,2,2,Grundig Stadion,Nürnberg,37068,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_WERDER_BREMEN,23741,623,13610,7,134,2013-08-23T18:30:00Z,0,0,1,0,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_NURNBERG,23747,623,13610,40,79,2013-08-24T13:30:00Z,0,0,2,0,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_SCHALKE_04,23751,623,13610,55,9,2013-08-24T13:30:00Z,2,0,2,1,HDI Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_HAMBURG,23765,623,13610,54,100,2013-08-24T16:30:00Z,0,0,1,0,Olympiastadion,Berlin,63574,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_FREIBURG,23758,623,13610,123,112,2013-08-24T13:30:00Z,2,2,3,3,WIRSOL Rhein-Neckar-Arena,Sinsheim,24118,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_MGLADBACH,23749,623,13610,6,87,2013-08-24T13:30:00Z,2,0,4,2,BayArena,Leverkusen,29243,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_WOLFSBURG,23760,623,13610,81,131,2013-08-24T13:30:00Z,0,0,2,0,Coface Arena,Mainz,27103,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_STUTTGART,23763,623,13610,95,16,2013-08-25T15:30:00Z,2,1,2,1,SGL Arena,Augsburg,30030,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_EIN_FRANKFURT,23764,623,13610,74,91,2013-08-25T13:30:00Z,0,0,0,2,Eintracht-Stadion,Braunschweig,22900,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_BAYERN_MUNICH,23772,623,13611,112,40,2013-08-27T16:30:00Z,0,1,1,1,MAGE SOLAR Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_BRAUNSCHWEIG,23783,623,13611,100,74,2013-08-31T13:30:00Z,2,0,4,0,Imtech Arena,Hamburg ,54958,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_MAINZ,23780,623,13611,55,81,2013-08-31T13:30:00Z,2,1,4,1,HDI Arena,Hannover,38600,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_WERDER_BREMEN,23778,623,13611,87,134,2013-08-31T13:30:00Z,1,0,4,1,Stadion im Borussia-Park,Mönchengladbach,53392,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_AUGSBURG,23782,623,13611,79,95,2013-08-31T13:30:00Z,0,0,0,1,Grundig Stadion,Nürnberg,37239,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_LEVERKUSEN,23776,623,13611,9,6,2013-08-31T16:30:00Z,1,0,2,0,Veltins-Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_HERTHA,23781,623,13611,131,54,2013-08-31T13:30:00Z,2,0,2,0,Volkswagen Arena ,Wolfsburg,25000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_DORTMUND,23784,623,13611,91,7,2013-09-01T15:30:00Z,1,1,1,2,Commerzbank-Arena,Frankfurt,51500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_HOFFENHEIM,23779,623,13611,16,123,2013-09-01T13:30:00Z,3,1,6,2,Mercedes-Benz Arena,Stuttgart,42450,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_STUTTGART,23823,623,13612,54,16,2013-09-13T18:30:00Z,0,0,0,1,Olympiastadion,Berlin,46624,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_FREIBURG,23821,623,13612,95,112,2013-09-14T13:30:00Z,0,0,2,1,SGL Arena,Augsburg,28453,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_HANNOVER,23816,623,13612,40,55,2013-09-14T13:30:00Z,0,0,2,0,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_HAMBURG,23815,623,13612,7,100,2013-09-14T16:30:00Z,2,1,6,2,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_WOLFSBURG,23817,623,13612,6,131,2013-09-14T13:30:00Z,1,1,3,1,BayArena,Leverkusen,27149,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_SCHALKE_04,23820,623,13612,81,9,2013-09-14T13:30:00Z,0,1,0,1,Coface Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_EIN_FRANKFURT,23818,623,13612,134,91,2013-09-14T13:30:00Z,0,2,0,3,Weserstadion,Bremen,40060,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_NURNBERG,23822,623,13612,74,79,2013-09-15T15:30:00Z,0,1,1,1,Eintracht-Stadion,Braunschweig,22570,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_MGLADBACH,23819,623,13612,123,87,2013-09-15T13:30:00Z,1,0,2,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,29447,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_BRAUNSCHWEIG,23825,623,13613,87,74,2013-09-20T18:30:00Z,2,0,4,1,Stadion im Borussia-Park,Mönchengladbach,50064,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_WERDER_BREMEN,23833,623,13613,100,134,2013-09-21T13:30:00Z,0,1,0,2,Imtech Arena,Hamburg ,53290,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_AUGSBURG,23827,623,13613,55,95,2013-09-21T13:30:00Z,0,0,2,1,HDI Arena,Hannover,39200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_LEVERKUSEN,23831,623,13613,81,6,2013-09-21T13:30:00Z,0,3,1,4,Coface Arena,Mainz,28617,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_DORTMUND,23829,623,13613,79,7,2013-09-21T13:30:00Z,0,1,1,1,Grundig Stadion,Nürnberg,50000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_BAYERN_MUNICH,23824,623,13613,9,40,2013-09-21T16:30:00Z,0,2,0,4,Veltins-Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_HOFFENHEIM,23828,623,13613,131,123,2013-09-21T13:30:00Z,1,1,2,1,Volkswagen Arena ,Wolfsburg,29837,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_HERTHA,23830,623,13613,112,54,2013-09-22T13:30:00Z,1,1,1,1,MAGE SOLAR Stadion,Freiburg,23200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_EIN_FRANKFURT,23826,623,13613,16,91,2013-09-22T15:30:00Z,1,1,1,1,Mercedes-Benz Arena,Stuttgart,44810,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_MGLADBACH,23849,623,13614,95,87,2013-09-27T18:30:00Z,1,1,2,2,SGL Arena,Augsburg,30352,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_WOLFSBURG,23845,623,13614,40,131,2013-09-28T13:30:00Z,0,0,1,0,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_FREIBURG,23844,623,13614,7,112,2013-09-28T13:30:00Z,2,0,5,0,Signal-Iduna-Park,Dortmund,80000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_HAMBURG,23851,623,13614,91,100,2013-09-28T16:30:00Z,1,1,2,2,Commerzbank-Arena,Frankfurt,50700,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_MAINZ,23852,623,13614,54,81,2013-09-28T13:30:00Z,0,1,3,1,Olympiastadion,Berlin,40969,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_SCHALKE_04,23848,623,13614,123,9,2013-09-28T13:30:00Z,1,3,3,3,WIRSOL Rhein-Neckar-Arena,Sinsheim,29139,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_HANNOVER,23846,623,13614,6,55,2013-09-28T13:30:00Z,2,0,2,0,BayArena,Leverkusen,25198,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_STUTTGART,23850,623,13614,74,16,2013-09-29T15:30:00Z,0,1,0,4,Eintracht-Stadion,Braunschweig,22760,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_NURNBERG,23847,623,13614,134,79,2013-09-29T13:30:00Z,2,1,3,3,Weserstadion,Bremen,40048,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_HERTHA,23857,623,13615,55,54,2013-10-04T18:30:00Z,1,0,1,1,HDI Arena,Hannover,46500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_BAYERN_MUNICH,23855,623,13615,6,40,2013-10-05T16:30:00Z,1,1,1,1,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_HOFFENHEIM,23861,623,13615,81,123,2013-10-05T13:30:00Z,0,2,2,2,Coface Arena,Mainz,25187,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_DORTMUND,23854,623,13615,87,7,2013-10-05T13:30:00Z,0,0,2,0,Stadion im Borussia-Park,Mönchengladbach,54010,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_AUGSBURG,23853,623,13615,9,95,2013-10-05T13:30:00Z,2,1,4,1,Veltins-Arena,Gelsenkirchen,60731,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_WERDER_BREMEN,23856,623,13615,16,134,2013-10-05T13:30:00Z,1,1,1,1,Mercedes-Benz Arena,Stuttgart,50410,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_BRAUNSCHWEIG,23858,623,13615,131,74,2013-10-05T13:30:00Z,0,1,0,2,Volkswagen Arena ,Wolfsburg,30000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_EIN_FRANKFURT,23860,623,13615,112,91,2013-10-06T15:30:00Z,0,0,1,1,MAGE SOLAR Stadion,Freiburg,23300,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_HAMBURG,23859,623,13615,79,100,2013-10-06T13:30:00Z,0,1,0,5,Grundig Stadion,Nürnberg,38042,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_LEVERKUSEN,23881,623,13616,123,6,2013-10-18T18:30:00Z,0,1,1,2,WIRSOL Rhein-Neckar-Arena,Sinsheim,25215,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_MAINZ,23863,623,13616,40,81,2013-10-19T13:30:00Z,0,1,4,1,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_SCHALKE_04,23886,623,13616,74,9,2013-10-19T13:30:00Z,1,1,2,3,Eintracht-Stadion,Braunschweig,23251,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_HANNOVER,23862,623,13616,7,55,2013-10-19T13:30:00Z,1,0,1,0,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_NURNBERG,23887,623,13616,91,79,2013-10-19T13:30:00Z,0,0,1,1,Commerzbank-Arena,Frankfurt,50200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_MGLADBACH,23890,623,13616,54,87,2013-10-19T16:30:00Z,1,0,1,0,Olympiastadion,Berlin,61539,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_FREIBURG,23880,623,13616,134,112,2013-10-19T13:30:00Z,0,0,0,0,Weserstadion,Bremen,40423,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_WOLFSBURG,23883,623,13616,95,131,2013-10-20T15:30:00Z,1,2,1,2,SGL Arena,Augsburg,27554,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_STUTTGART,23884,623,13616,100,16,2013-10-20T13:30:00Z,1,2,3,3,Imtech Arena,Hamburg ,53167,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_NURNBERG,23916,623,13617,16,79,2013-10-25T18:30:00Z,1,1,1,1,Mercedes-Benz Arena,Stuttgart,48460,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_HERTHA,23912,623,13617,40,54,2013-10-26T13:30:00Z,1,1,3,2,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_HOFFENHEIM,23917,623,13617,55,123,2013-10-26T13:30:00Z,0,2,1,4,HDI Arena,Hannover,44500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_AUGSBURG,23915,623,13617,6,95,2013-10-26T13:30:00Z,1,1,2,1,BayArena,Leverkusen,27811,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_BRAUNSCHWEIG,23920,623,13617,81,74,2013-10-26T13:30:00Z,1,0,2,0,Coface Arena,Mainz,30657,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_DORTMUND,23913,623,13617,9,7,2013-10-26T13:30:00Z,0,1,1,3,Veltins-Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_WERDER_BREMEN,23918,623,13617,131,134,2013-10-26T16:30:00Z,1,0,3,0,Volkswagen Arena ,Wolfsburg,29488,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_HAMBURG,23919,623,13617,112,100,2013-10-27T14:30:00Z,0,1,0,3,MAGE SOLAR Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_EIN_FRANKFURT,23914,623,13617,87,91,2013-10-27T16:30:00Z,2,1,4,1,Stadion im Borussia-Park,Mönchengladbach,53418,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_STUTTGART,23921,623,13618,7,16,2013-11-01T19:30:00Z,2,1,6,1,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_LEVERKUSEN,23927,623,13618,74,6,2013-11-02T14:30:00Z,0,0,1,0,Eintracht-Stadion,Braunschweig,22720,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_WOLFSBURG,23928,623,13618,91,131,2013-11-02T17:30:00Z,1,1,1,2,Commerzbank-Arena,Frankfurt,44300,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_MGLADBACH,23926,623,13618,100,87,2013-11-02T14:30:00Z,0,1,0,2,Imtech Arena,Hamburg ,57000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_SCHALKE_04,23929,623,13618,54,9,2013-11-02T14:30:00Z,0,1,0,2,Olympiastadion,Berlin,69277,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_BAYERN_MUNICH,23924,623,13618,123,40,2013-11-02T14:30:00Z,1,1,1,2,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_FREIBURG,23923,623,13618,79,112,2013-11-02T14:30:00Z,0,0,0,3,Grundig Stadion,Nürnberg,37069,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_MAINZ,23925,623,13618,95,81,2013-11-03T14:30:00Z,1,0,2,1,SGL Arena,Augsburg,28007,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_HANNOVER,23922,623,13618,134,55,2013-11-03T16:30:00Z,2,2,3,2,Weserstadion,Bremen,40435,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_BRAUNSCHWEIG,23934,623,13619,55,74,2013-11-08T19:30:00Z,0,0,0,0,HDI Arena,Hannover,47200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_AUGSBURG,23930,623,13619,40,95,2013-11-09T14:30:00Z,2,0,3,0,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_HERTHA,23936,623,13619,123,54,2013-11-09T14:30:00Z,0,1,2,3,WIRSOL Rhein-Neckar-Arena,Sinsheim,25078,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_HAMBURG,23933,623,13619,6,100,2013-11-09T14:30:00Z,2,1,5,3,BayArena,Leverkusen,30077,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_NURNBERG,23932,623,13619,87,79,2013-11-09T17:30:00Z,0,1,3,1,Stadion im Borussia-Park,Mönchengladbach,53235,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_WERDER_BREMEN,23931,623,13619,9,134,2013-11-09T14:30:00Z,0,1,3,1,Veltins-Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_DORTMUND,23935,623,13619,131,7,2013-11-09T14:30:00Z,0,1,2,1,Volkswagen Arena ,Wolfsburg,30000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_STUTTGART,23937,623,13619,112,16,2013-11-10T16:30:00Z,0,2,1,3,MAGE SOLAR Stadion,Freiburg,23700,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_EIN_FRANKFURT,23938,623,13619,81,91,2013-11-10T14:30:00Z,0,0,1,0,Coface Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_MGLADBACH,23940,623,13620,16,87,2013-11-22T19:30:00Z,0,1,0,2,Mercedes-Benz-Arena,Stuttgart,49560,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_HOFFENHEIM,23943,623,13620,95,123,2013-11-23T14:30:00Z,2,0,2,0,SGL Arena,Augsburg,27855,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_FREIBURG,23945,623,13620,74,112,2013-11-23T14:30:00Z,0,0,0,1,Eintracht-Stadion,Braunschweig,21810,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_BAYERN_MUNICH,23939,623,13620,7,40,2013-11-23T17:30:00Z,0,0,0,3,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_SCHALKE_04,23946,623,13620,91,9,2013-11-23T14:30:00Z,0,2,3,3,Commerzbank-Arena,Frankfurt,21810,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_LEVERKUSEN,23947,623,13620,54,6,2013-11-23T14:30:00Z,0,1,0,1,Olympiastadion,Berlin,47419,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_WOLFSBURG,23942,623,13620,79,131,2013-11-23T14:30:00Z,0,1,1,1,Grundig Stadion,Nürnberg,35678,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_HANNOVER,23944,623,13620,100,55,2013-11-24T14:30:00Z,1,1,3,1,Imtech-Arena,Hamburg,52091,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_MAINZ,23941,623,13620,134,81,2013-11-24T16:30:00Z,0,2,2,3,Weser-Stadion,Bremen,38429,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_HAMBURG,23953,623,13621,131,100,2013-11-29T19:30:00Z,1,1,1,1,Volkswagen Arena ,Wolfsburg,28648,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_BRAUNSCHWEIG,23948,623,13621,40,74,2013-11-30T14:30:00Z,2,0,2,0,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_AUGSBURG,23956,623,13621,54,95,2013-11-30T14:30:00Z,0,0,0,0,Olympiastadion,Berlin,38667,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_WERDER_BREMEN,23954,623,13621,123,134,2013-11-30T14:30:00Z,2,2,4,4,WIRSOL Rhein-Neckar-Arena,Sinsheim,25608,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_NURNBERG,23951,623,13621,6,79,2013-11-30T14:30:00Z,1,0,3,0,BayArena,Leverkusen,27395,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_DORTMUND,23955,623,13621,81,7,2013-11-30T14:30:00Z,0,0,1,3,Coface Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_STUTTGART,23949,623,13621,9,16,2013-11-30T17:30:00Z,1,0,3,0,Veltins-Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_EIN_FRANKFURT,23952,623,13621,55,91,2013-12-01T14:30:00Z,1,0,2,0,HDI Arena,Hannover,40700,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_FREIBURG,23950,623,13621,87,112,2013-12-01T16:30:00Z,0,0,1,0,Stadion im Borussia-Park,Mönchengladbach,50084,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_MAINZ,23961,623,13622,79,81,2013-12-06T19:30:00Z,1,0,1,1,Grundig Stadion,Nürnberg,31084,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_LEVERKUSEN,23957,623,13622,7,6,2013-12-07T17:30:00Z,0,1,0,1,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_HOFFENHEIM,23965,623,13622,91,123,2013-12-07T14:30:00Z,0,0,1,2,Commerzbank-Arena,Frankfurt,41000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_AUGSBURG,23963,623,13622,100,95,2013-12-07T14:30:00Z,0,1,0,1,Imtech Arena,Hamburg ,46213,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_SCHALKE_04,23958,623,13622,87,9,2013-12-07T14:30:00Z,2,1,2,1,Stadion im Borussia-Park,Mönchengladbach,54010,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_HANNOVER,23959,623,13622,16,55,2013-12-07T14:30:00Z,2,2,4,2,Mercedes-Benz-Arena,Stuttgart,47630,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_BAYERN_MUNICH,23960,623,13622,134,40,2013-12-07T14:30:00Z,0,3,0,7,Weserstadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_HERTHA,23964,623,13622,74,54,2013-12-08T16:30:00Z,0,1,0,2,Eintracht-Stadion,Braunschweig,23100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_WOLFSBURG,23962,623,13622,112,131,2013-12-08T14:30:00Z,0,2,0,3,MAGE SOLAR Stadion,Freiburg,22800,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_WERDER_BREMEN,23974,623,13623,54,134,2013-12-13T19:30:00Z,2,2,3,2,Olympiastadion,Berlin,48721,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_BRAUNSCHWEIG,23973,623,13623,95,74,2013-12-14T14:30:00Z,3,0,4,1,SGL Arena,Augsburg,28010,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_HAMBURG,23966,623,13623,40,100,2013-12-14T14:30:00Z,1,0,3,1,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_NURNBERG,23969,623,13623,55,79,2013-12-14T14:30:00Z,0,3,3,3,HDI Arena,Hannover,38100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_DORTMUND,23971,623,13623,123,7,2013-12-14T14:30:00Z,2,1,2,2,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_MGLADBACH,23972,623,13623,81,87,2013-12-14T14:30:00Z,0,0,0,0,Coface Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_STUTTGART,23970,623,13623,131,16,2013-12-14T17:30:00Z,1,0,3,1,Volkswagen Arena ,Wolfsburg,25501,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_EIN_FRANKFURT,23968,623,13623,6,91,2013-12-15T16:30:00Z,0,0,0,1,BayArena,Leverkusen,26242,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_FREIBURG,23967,623,13623,9,112,2013-12-15T14:30:00Z,1,0,2,0,Veltins-Arena,Gelsenkirchen,60661,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_AUGSBURG,23983,623,13624,91,95,2013-12-20T19:30:00Z,1,1,1,1,Commerzbank-Arena,Frankfurt,46400,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_HOFFENHEIM,23982,623,13624,74,123,2013-12-21T14:30:00Z,1,0,1,0,Eintracht-Stadion,Braunschweig,21600,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_HERTHA,23975,623,13624,7,54,2013-12-21T14:30:00Z,1,2,1,2,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_HANNOVER,23980,623,13624,112,55,2013-12-21T14:30:00Z,2,0,2,1,MAGE SOLAR Stadion,Freiburg,23200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_MAINZ,23981,623,13624,100,81,2013-12-21T14:30:00Z,1,0,2,3,Imtech Arena,Hamburg ,50918,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_SCHALKE_04,23979,623,13624,79,9,2013-12-21T17:30:00Z,0,0,0,0,Grundig Stadion,Nürnberg,42687,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_LEVERKUSEN,23978,623,13624,134,6,2013-12-21T14:30:00Z,0,0,1,0,Weserstadion,Bremen,39145,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_WOLFSBURG,23976,623,13624,87,131,2013-12-22T14:30:00Z,0,0,2,2,Stadion im Borussia-Park,Mönchengladbach,53301,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_BAYERN_MUNICH,23986,623,13625,87,40,2014-01-24T19:30:00Z,0,1,0,2,Stadion im Borussia-Park,Mönchengladbach,54010,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_AUGSBURG,23985,623,13625,7,95,2014-01-25T14:30:00Z,1,0,2,2,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_HERTHA,23993,623,13625,91,54,2014-01-25T17:30:00Z,1,0,1,0,Commerzbank-Arena,Frankfurt,42000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_LEVERKUSEN,23991,623,13625,112,6,2014-01-25T14:30:00Z,1,2,3,2,MAGE SOLAR Stadion,Freiburg,22100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_HOFFENHEIM,23990,623,13625,79,123,2014-01-25T14:30:00Z,2,0,4,0,Grundig Stadion,Nürnberg,36079,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_MAINZ,23987,623,13625,16,81,2014-01-25T14:30:00Z,1,1,1,2,Mercedes-Benz Arena,Stuttgart,38000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_HANNOVER,23988,623,13625,131,55,2014-01-25T14:30:00Z,1,1,1,3,Volkswagen Arena ,Wolfsburg,28139,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_SCHALKE_04,23992,623,13625,100,9,2014-01-26T16:30:00Z,0,1,0,3,Imtech Arena,Hamburg ,49475,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_BRAUNSCHWEIG,23989,623,13625,134,74,2014-01-26T14:30:00Z,0,0,0,0,Weserstadion,Bremen,41040,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_BAYERN_MUNICH,23977,623,13624,16,40,2014-01-29T19:00:00Z,1,0,1,2,Mercedes-Benz Arena,Stuttgart,60449,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_DORTMUND,24001,623,13626,74,7,2014-01-31T19:30:00Z,0,1,1,2,Eintracht-Stadion,Braunschweig,23325,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_WERDER_BREMEN,24000,623,13626,95,134,2014-02-01T14:30:00Z,1,1,3,1,SGL Arena,Augsburg,28813,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_MGLADBACH,23997,623,13626,55,87,2014-02-01T17:30:00Z,0,0,3,1,HDI Arena,Hannover,47000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_HAMBURG,23998,623,13626,123,100,2014-02-01T14:30:00Z,2,0,3,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,25603,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_STUTTGART,23996,623,13626,6,16,2014-02-01T14:30:00Z,1,1,2,1,BayArena,Leverkusen,28714,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_FREIBURG,23999,623,13626,81,112,2014-02-01T14:30:00Z,1,0,2,0,Coface Arena,Mainz,27247,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_WOLFSBURG,23995,623,13626,9,131,2014-02-01T14:30:00Z,1,0,2,1,Veltins-Arena,Gelsenkirchen,61142,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_EIN_FRANKFURT,23994,623,13626,40,91,2014-02-02T16:30:00Z,2,0,5,0,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_NURNBERG,24002,623,13626,54,79,2014-02-02T14:30:00Z,1,1,1,3,Olympiastadion,Berlin,37438,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_LEVERKUSEN,24004,623,13627,87,6,2014-02-07T19:30:00Z,0,0,0,1,Stadion im Borussia-Park,Mönchengladbach,53379,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_BRAUNSCHWEIG,24011,623,13627,91,74,2014-02-08T14:30:00Z,3,0,3,0,Commerzbank-Arena,Frankfurt,40500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_HOFFENHEIM,24009,623,13627,112,123,2014-02-08T14:30:00Z,0,0,1,1,MAGE SOLAR Stadion,Freiburg,22300,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_HERTHA,24010,623,13627,100,54,2014-02-08T17:30:00Z,0,3,0,3,Imtech Arena,Hamburg ,48593,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_BAYERN_MUNICH,24008,623,13627,79,40,2014-02-08T14:30:00Z,0,1,0,2,Grundig Stadion,Nürnberg,50000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_DORTMUND,24007,623,13627,134,7,2014-02-08T14:30:00Z,0,2,1,5,Weserstadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_MAINZ,24006,623,13627,131,81,2014-02-08T14:30:00Z,0,0,3,0,Volkswagen Arena ,Wolfsburg,23500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_HANNOVER,24003,623,13627,9,55,2014-02-09T16:30:00Z,2,0,2,0,Veltins-Arena,Gelsenkirchen,,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_AUGSBURG,24005,623,13627,16,95,2014-02-09T14:30:00Z,0,2,1,4,Mercedes-Benz Arena,Stuttgart,40200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_HANNOVER,24017,623,13628,81,55,2014-02-14T19:30:00Z,0,0,2,0,Coface Arena,Mainz,26754,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_FREIBURG,24013,623,13628,40,112,2014-02-15T14:30:00Z,3,0,4,0,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_HAMBURG,24019,623,13628,74,100,2014-02-15T14:30:00Z,0,1,4,2,Eintracht-Stadion,Braunschweig,23200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_EIN_FRANKFURT,24012,623,13628,7,91,2014-02-15T14:30:00Z,2,0,4,0,Signal-Iduna-Park,Dortmund,80100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_STUTTGART,24016,623,13628,123,16,2014-02-15T14:30:00Z,1,0,4,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,29847,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_SCHALKE_04,24014,623,13628,6,9,2014-02-15T17:30:00Z,0,1,1,2,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_MGLADBACH,24015,623,13628,134,87,2014-02-15T14:30:00Z,0,1,1,1,Weserstadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_NURNBERG,24018,623,13628,95,79,2014-02-16T14:30:00Z,0,0,0,1,SGL Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_WOLFSBURG,24020,623,13628,54,131,2014-02-16T16:30:00Z,1,0,1,2,Olympiastadion,Berlin,40648,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_MAINZ,24021,623,13629,9,81,2014-02-21T19:30:00Z,0,0,0,0,Veltins-Arena,Gelsenkirchen,60952,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_AUGSBURG,24027,623,13629,112,95,2014-02-22T14:30:00Z,1,1,2,4,MAGE SOLAR Stadion,Freiburg,22000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_DORTMUND,24031,623,13629,100,7,2014-02-22T14:30:00Z,1,0,3,0,Imtech Arena,Hamburg ,57000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_HOFFENHEIM,24022,623,13629,87,123,2014-02-22T14:30:00Z,2,0,2,2,Stadion im Borussia-Park,Mönchengladbach,49088,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_BRAUNSCHWEIG,24026,623,13629,79,74,2014-02-22T14:30:00Z,0,1,2,1,Grundig Stadion,Nürnberg,36657,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_HERTHA,24023,623,13629,16,54,2014-02-22T14:30:00Z,1,1,1,2,Mercedes-Benz Arena,Stuttgart,45700,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_LEVERKUSEN,24025,623,13629,131,6,2014-02-22T17:30:00Z,1,1,3,1,Volkswagen Arena ,Wolfsburg,27721,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_WERDER_BREMEN,24034,623,13629,91,134,2014-02-23T14:30:00Z,0,0,0,0,Commerzbank-Arena,Frankfurt,44300,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_BAYERN_MUNICH,24024,623,13629,55,40,2014-02-23T16:30:00Z,0,2,0,4,HDI Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_FREIBURG,24044,623,13630,54,112,2014-02-28T19:30:00Z,0,0,0,0,Olympiastadion,Berlin,37920,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_HANNOVER,24041,623,13630,95,55,2014-03-01T14:30:00Z,0,1,1,1,SGL Arena,Augsburg,28311,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_SCHALKE_04,24037,623,13630,40,9,2014-03-01T17:30:00Z,4,0,5,1,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_MGLADBACH,24042,623,13630,74,87,2014-03-01T14:30:00Z,0,1,1,1,Eintracht-Stadion,Braunschweig,23200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_NURNBERG,24036,623,13630,7,79,2014-03-01T14:30:00Z,0,0,3,0,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_MAINZ,24038,623,13630,6,81,2014-03-01T14:30:00Z,0,1,0,1,BayArena,Leverkusen,25503,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_HAMBURG,24039,623,13630,134,100,2014-03-01T14:30:00Z,1,0,1,0,Weserstadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_STUTTGART,24043,623,13630,91,16,2014-03-02T16:30:00Z,0,1,2,1,Commerzbank-Arena,Frankfurt,43200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_WOLFSBURG,24040,623,13630,123,131,2014-03-02T14:30:00Z,4,1,6,2,WIRSOL Rhein-Neckar-Arena,Sinsheim,24519,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_EIN_FRANKFURT,24080,623,13631,100,91,2014-03-08T14:30:00Z,0,1,1,1,Imtech Arena,Hamburg ,51191,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_LEVERKUSEN,24075,623,13631,55,6,2014-03-08T14:30:00Z,1,1,1,1,HDI Arena,Hannover,47000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_AUGSBURG,24073,623,13631,87,95,2014-03-08T14:30:00Z,1,1,1,2,Stadion im Borussia-Park,Mönchengladbach,49622,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_WERDER_BREMEN,24077,623,13631,79,134,2014-03-08T17:30:00Z,0,1,0,2,Grundig Stadion,Nürnberg,38000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_HOFFENHEIM,24072,623,13631,9,123,2014-03-08T14:30:00Z,2,0,4,0,Veltins-Arena,Gelsenkirchen,60604,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_BRAUNSCHWEIG,24074,623,13631,16,74,2014-03-08T14:30:00Z,2,1,2,2,Mercedes-Benz Arena,Stuttgart,60449,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_BAYERN_MUNICH,24076,623,13631,131,40,2014-03-08T14:30:00Z,1,1,1,6,Volkswagen Arena ,Wolfsburg,30000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_DORTMUND,24078,623,13631,112,7,2014-03-09T14:30:00Z,0,0,0,1,MAGE SOLAR Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_HERTHA,24079,623,13631,81,54,2014-03-09T16:30:00Z,0,0,1,1,Coface Arena,Mainz,29760,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_SCHALKE_04,24085,623,13632,95,9,2014-03-14T19:30:00Z,1,1,1,2,SGL-Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_LEVERKUSEN,24082,623,13632,40,6,2014-03-15T17:30:00Z,1,0,2,1,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_WOLFSBURG,24087,623,13632,74,131,2014-03-15T14:30:00Z,0,1,1,1,Eintracht-Stadion,Braunschweig,23150,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_MGLADBACH,24081,623,13632,7,87,2014-03-15T14:30:00Z,0,2,1,2,Signal-Iduna-Park,Dortmund,80645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_HANNOVER,24089,623,13632,54,55,2014-03-15T14:30:00Z,0,0,0,3,Olympiastadion,Berlin,46727,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_MAINZ,24084,623,13632,123,81,2014-03-15T14:30:00Z,0,0,2,4,WIRSOL Rhein-Neckar-Arena,Sinsheim,24741,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_STUTTGART,24083,623,13632,134,16,2014-03-15T14:30:00Z,0,0,1,1,Weserstadion,Bremen,41500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_FREIBURG,24088,623,13632,91,112,2014-03-16T16:30:00Z,0,1,1,4,Commerzbank-Arena,Frankfurt,45400,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_NURNBERG,24086,623,13632,100,79,2014-03-16T14:30:00Z,0,0,2,1,Imtech Arena,Hamburg ,52183,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_WERDER_BREMEN,24097,623,13633,112,134,2014-03-21T19:30:00Z,1,0,3,1,MAGE SOLAR Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_DORTMUND,24094,623,13633,55,7,2014-03-22T14:30:00Z,0,1,0,3,HDI Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_BAYERN_MUNICH,24098,623,13633,81,40,2014-03-22T14:30:00Z,0,0,0,2,Coface Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_HERTHA,24091,623,13633,87,54,2014-03-22T17:30:00Z,3,0,3,0,Stadion im Borussia-Park,Mönchengladbach,53050,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_BRAUNSCHWEIG,24090,623,13633,9,74,2014-03-22T14:30:00Z,1,0,3,1,Veltins-Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_HAMBURG,24093,623,13633,16,100,2014-03-22T14:30:00Z,0,0,1,0,Mercedes-Benz Arena,Stuttgart,55000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_AUGSBURG,24095,623,13633,131,95,2014-03-22T14:30:00Z,0,1,1,1,Volkswagen Arena ,Wolfsburg,25645,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_HOFFENHEIM,24092,623,13633,6,123,2014-03-23T16:30:00Z,1,2,2,3,BayArena,Leverkusen,28794,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_EIN_FRANKFURT,24096,623,13633,79,91,2014-03-23T14:30:00Z,0,1,2,5,Grundig Stadion,Nürnberg,40079,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_MAINZ,24105,623,13634,74,81,2014-03-25T19:00:00Z,2,1,3,1,Eintracht-Stadion,Braunschweig,21880,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_SCHALKE_04,24099,623,13634,7,9,2014-03-25T19:00:00Z,0,0,0,0,Signal-Iduna-Park,Dortmund,77600,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_BAYERN_MUNICH,24107,623,13634,54,40,2014-03-25T19:00:00Z,0,2,1,3,Olympiastadion,Berlin,76197,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_WOLFSBURG,24100,623,13634,134,131,2014-03-25T19:00:00Z,1,2,1,3,Weserstadion,Bremen,37270,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_LEVERKUSEN,24103,623,13634,95,6,2014-03-26T19:00:00Z,0,1,1,3,SGL Arena,Augsburg,27114,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_MGLADBACH,24106,623,13634,91,87,2014-03-26T19:00:00Z,1,0,1,0,Commerzbank-Arena,Frankfurt,48000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_FREIBURG,24104,623,13634,100,112,2014-03-26T19:00:00Z,0,0,1,1,Imtech Arena,Hamburg ,44629,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_HANNOVER,24102,623,13634,123,55,2014-03-26T19:00:00Z,1,1,3,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,21319,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_STUTTGART,24101,623,13634,79,16,2014-03-26T19:00:00Z,1,0,2,0,Grundig Stadion,Nürnberg,38188,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_HERTHA,24109,623,13635,9,54,2014-03-28T19:30:00Z,1,0,2,0,Veltins-Arena,Gelsenkirchen,61550,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_HOFFENHEIM,24108,623,13635,40,123,2014-03-29T14:30:00Z,3,2,3,3,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_NURNBERG,24115,623,13635,112,79,2014-03-29T17:30:00Z,1,2,3,2,MAGE SOLAR Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_BRAUNSCHWEIG,24111,623,13635,6,74,2014-03-29T14:30:00Z,0,0,1,1,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_AUGSBURG,24116,623,13635,81,95,2014-03-29T14:30:00Z,2,0,3,0,Coface Arena,Mainz,30014,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_DORTMUND,24112,623,13635,16,7,2014-03-29T14:30:00Z,2,1,2,3,Mercedes-Benz Arena,Stuttgart,59500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_EIN_FRANKFURT,24114,623,13635,131,91,2014-03-29T14:30:00Z,0,1,2,1,Volkswagen Arena ,Wolfsburg,29159,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_WERDER_BREMEN,24113,623,13635,55,134,2014-03-30T15:30:00Z,1,0,1,2,HDI Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_HAMBURG,24110,623,13635,87,100,2014-03-30T13:30:00Z,1,1,3,1,Stadion im Borussia-Park,Mönchengladbach,53640,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_LEVERKUSEN,24122,623,13636,100,6,2014-04-04T18:30:00Z,1,0,2,1,Imtech Arena,Hamburg ,49575,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_BAYERN_MUNICH,24121,623,13636,95,40,2014-04-05T13:30:00Z,1,0,1,0,SGL Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_WOLFSBURG,24117,623,13636,7,131,2014-04-05T16:30:00Z,0,1,2,1,Signal-Iduna-Park,Dortmund,80000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_MAINZ,24124,623,13636,91,81,2014-04-05T13:30:00Z,0,0,2,0,Commerzbank-Arena,Frankfurt,50400,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_MGLADBACH,24120,623,13636,79,87,2014-04-05T13:30:00Z,0,1,0,2,Grundig Stadion,Nürnberg,50000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_FREIBURG,24118,623,13636,16,112,2014-04-05T13:30:00Z,0,0,2,0,Mercedes-Benz Arena,Stuttgart,58500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_SCHALKE_04,24119,623,13636,134,9,2014-04-05T13:30:00Z,1,1,1,1,Weserstadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_HANNOVER,24123,623,13636,74,55,2014-04-06T13:30:00Z,2,0,3,0,Eintracht-Stadion,Braunschweig,22867,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_HOFFENHEIM,24125,623,13636,54,123,2014-04-06T15:30:00Z,1,1,1,1,Olympiastadion,Berlin,43874,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_EIN_FRANKFURT,24127,623,13637,9,91,2014-04-11T18:30:00Z,0,0,2,0,Veltins-Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_DORTMUND,24126,623,13637,40,7,2014-04-12T16:30:00Z,0,1,0,3,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_BRAUNSCHWEIG,24133,623,13637,112,74,2014-04-12T13:30:00Z,1,0,2,0,MAGE SOLAR Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_HAMBURG,24130,623,13637,55,100,2014-04-12T13:30:00Z,1,0,2,1,HDI Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_WERDER_BREMEN,24134,623,13637,81,134,2014-04-12T13:30:00Z,3,0,3,0,Coface Arena,Mainz,33597,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_STUTTGART,24128,623,13637,87,16,2014-04-12T13:30:00Z,0,1,1,1,Stadion im Borussia-Park,Mönchengladbach,53650,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_NURNBERG,24131,623,13637,131,79,2014-04-12T13:30:00Z,2,1,4,1,Volkswagen Arena ,Wolfsburg,28431,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_AUGSBURG,24132,623,13637,123,95,2014-04-13T15:30:00Z,2,0,2,0,WIRSOL Rhein-Neckar-Arena,Sinsheim,26449,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_HERTHA,24129,623,13637,6,54,2014-04-13T13:30:00Z,2,1,2,1,BayArena,Leverkusen,29377,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_HANNOVER,24143,623,13638,91,55,2014-04-17T18:30:00Z,1,3,2,3,Commerzbank-Arena,Frankfurt,48100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_HERTHA,24140,623,13638,95,54,2014-04-19T13:30:00Z,0,0,0,0,SGL Arena,Augsburg,30059,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_BAYERN_MUNICH,24142,623,13638,74,40,2014-04-19T13:30:00Z,0,0,0,2,Eintracht-Stadion,Braunschweig,23325,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_MAINZ,24135,623,13638,7,81,2014-04-19T13:30:00Z,2,1,4,2,Signal-Iduna-Park,Dortmund,80500,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_MGLADBACH,24139,623,13638,112,87,2014-04-19T13:30:00Z,0,1,4,2,MAGE SOLAR Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_WOLFSBURG,24141,623,13638,100,131,2014-04-19T16:30:00Z,0,2,1,3,Imtech Arena,Hamburg ,56279,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_HOFFENHEIM,24137,623,13638,134,123,2014-04-19T13:30:00Z,1,1,3,1,Weserstadion,Bremen,40100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_LEVERKUSEN,24138,623,13638,79,6,2014-04-20T13:30:00Z,1,1,1,4,Grundig Stadion,Nürnberg,40514,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_SCHALKE_04,24136,623,13638,16,9,2014-04-20T15:30:00Z,1,0,3,1,Mercedes-Benz Arena,Stuttgart,60000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_STUTTGART,24147,623,13639,55,16,2014-04-25T18:30:00Z,0,0,0,0,HDI Arena,Hannover,49000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_WERDER_BREMEN,24144,623,13639,40,134,2014-04-26T13:30:00Z,1,2,5,2,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_BRAUNSCHWEIG,24153,623,13639,54,74,2014-04-26T13:30:00Z,0,0,2,0,Olympiastadion Berlin,Berlin,51953,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_EIN_FRANKFURT,24150,623,13639,123,91,2014-04-26T13:30:00Z,0,0,0,0,Wirsol Rhein-Neckar-Arena,Hoffenheim,30150,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_DORTMUND,24146,623,13639,6,7,2014-04-26T16:30:00Z,2,2,2,2,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_NURNBERG,24151,623,13639,81,79,2014-04-26T13:30:00Z,2,0,2,0,Coface Arena,Mainz,33507,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_FREIBURG,24149,623,13639,131,112,2014-04-26T13:30:00Z,1,0,2,2,Volkswagen Arena ,Wolfsburg,28255,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_HAMBURG,24152,623,13639,95,100,2014-04-27T13:30:00Z,3,1,3,1,SGL Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_MGLADBACH,24145,623,13639,9,87,2014-04-27T15:30:00Z,0,1,0,1,Veltins Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BRAUNSCHWEIG__DEU_AUGSBURG,24161,623,13640,74,95,2014-05-03T13:30:00Z,0,0,0,1,Eintracht-Stadion,Braunschweig,22600,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_DORTMUND__DEU_HOFFENHEIM,24154,623,13640,7,123,2014-05-03T13:30:00Z,3,1,3,2,Signal-Iduna-Park,Dortmund,80200,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_EIN_FRANKFURT__DEU_LEVERKUSEN,24162,623,13640,91,6,2014-05-03T13:30:00Z,0,2,0,2,Commerzbank-Arena,Frankfurt,51000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_FREIBURG__DEU_SCHALKE_04,24159,623,13640,112,9,2014-05-03T13:30:00Z,0,1,0,2,MAGE SOLAR Stadion,Freiburg,24000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HAMBURG__DEU_BAYERN_MUNICH,24160,623,13640,100,40,2014-05-03T13:30:00Z,0,1,1,4,Imtech Arena,Hamburg ,57000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MGLADBACH__DEU_MAINZ,24155,623,13640,87,81,2014-05-03T13:30:00Z,1,0,3,1,Stadion im Borussia-Park,Mönchengladbach,54010,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_NURNBERG__DEU_HANNOVER,24158,623,13640,79,55,2014-05-03T13:30:00Z,0,1,0,2,Grundig Stadion,Nürnberg,46014,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_STUTTGART__DEU_WOLFSBURG,24156,623,13640,16,131,2014-05-03T13:30:00Z,0,1,1,2,Mercedes-Benz Arena,Stuttgart,58000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WERDER_BREMEN__DEU_HERTHA,24157,623,13640,134,54,2014-05-03T13:30:00Z,0,0,2,0,Weserstadion,Bremen,42100,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_AUGSBURG__DEU_EIN_FRANKFURT,24170,623,13641,95,91,2014-05-10T13:30:00Z,1,1,2,1,SGL Arena,Augsburg,30660,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_BAYERN_MUNICH__DEU_STUTTGART,24163,623,13641,40,16,2014-05-10T13:30:00Z,0,0,1,0,Allianz Arena,München,71000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HANNOVER__DEU_FREIBURG,24166,623,13641,55,112,2014-05-10T13:30:00Z,1,0,3,2,HDI Arena,Hannover,48600,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HERTHA__DEU_DORTMUND,24171,623,13641,54,7,2014-05-10T13:30:00Z,0,2,0,4,Olympiastadion,Berlin,76197,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_HOFFENHEIM__DEU_BRAUNSCHWEIG,24168,623,13641,123,74,2014-05-10T13:30:00Z,1,0,3,1,WIRSOL Rhein-Neckar-Arena,Sinsheim,30150,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_LEVERKUSEN__DEU_WERDER_BREMEN,24165,623,13641,6,134,2014-05-10T13:30:00Z,1,1,2,1,BayArena,Leverkusen,30210,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_MAINZ__DEU_HAMBURG,24169,623,13641,81,100,2014-05-10T13:30:00Z,1,1,3,2,Coface Arena,Mainz,34000,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_SCHALKE_04__DEU_NURNBERG,24164,623,13641,9,79,2014-05-10T13:30:00Z,2,0,4,1,Veltins-Arena,Gelsenkirchen,61973,https://api.openligadb.de/getmatchdata/bl1/2013
+DEU_BL1_2013_DEU_WOLFSBURG__DEU_MGLADBACH,24167,623,13641,131,87,2014-05-10T13:30:00Z,1,0,3,1,Volkswagen Arena ,Wolfsburg,30000,https://api.openligadb.de/getmatchdata/bl1/2013
