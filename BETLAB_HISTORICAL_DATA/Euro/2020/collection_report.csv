@@ -1,0 +1,2 @@
+competition,season,expected_matches,collected_matches,missing_matches,matches_with_odds,odds_coverage_percentage,source,collection_status,comments
+EURO,2020,51,51,0,51,100.00,https://en.wikipedia.org/wiki/UEFA_Euro_2020,results_complete_partial_enrichment,Phase finale uniquement

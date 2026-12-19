@@ -70,7 +70,7 @@ function CompetitionMatches({
       ).data.data as Lab["matches"],
   });
   const all = games.data ?? [];
-  const international = ["CAN", "World_Cup"].includes(competition.id);
+  const international = ["CAN", "World_Cup", "Euro"].includes(competition.id);
   const cup = international || ["Champions_League", "Europa_League"].includes(competition.id);
   const rounds = new Map(all.map((m) => [m.day, m.round_label?.split(" · Groupe ")[0]]));
   const filterLabel = cup ? "Tour" : "Journée";

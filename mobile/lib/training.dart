@@ -151,7 +151,7 @@ class _TrainingMatchesState extends State<TrainingMatches> {
           catalog.first;
       final seasons = (league['seasons'] as List).cast<String>();
       final year = seasons.contains(f.season) ? f.season : seasons.lastOrNull;
-      final international = ['CAN', 'World_Cup'].contains(league['id']);
+      final international = ['CAN', 'World_Cup', 'Euro'].contains(league['id']);
       final cup =
           international ||
           ['Europa_League', 'Champions_League'].contains(league['id']);

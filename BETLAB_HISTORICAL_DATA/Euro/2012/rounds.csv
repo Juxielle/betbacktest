@@ -1,0 +1,16 @@
+round_id,season_id,stage,group_name,round_name,round_number
+EURO_2012_A1,EURO_2012,Group stage,A,Matchday 1,1
+EURO_2012_A2,EURO_2012,Group stage,A,Matchday 2,2
+EURO_2012_A3,EURO_2012,Group stage,A,Matchday 3,3
+EURO_2012_B1,EURO_2012,Group stage,B,Matchday 1,1
+EURO_2012_B2,EURO_2012,Group stage,B,Matchday 2,2
+EURO_2012_B3,EURO_2012,Group stage,B,Matchday 3,3
+EURO_2012_C1,EURO_2012,Group stage,C,Matchday 1,1
+EURO_2012_C2,EURO_2012,Group stage,C,Matchday 2,2
+EURO_2012_C3,EURO_2012,Group stage,C,Matchday 3,3
+EURO_2012_D1,EURO_2012,Group stage,D,Matchday 1,1
+EURO_2012_D2,EURO_2012,Group stage,D,Matchday 2,2
+EURO_2012_D3,EURO_2012,Group stage,D,Matchday 3,3
+EURO_2012_QUARTER-FINALS,EURO_2012,Quarter-finals,,Quarter-finals,
+EURO_2012_SEMI-FINALS,EURO_2012,Semi-finals,,Semi-finals,
+EURO_2012_FINAL,EURO_2012,Final,,Final,

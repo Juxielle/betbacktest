@@ -1,0 +1,2 @@
+competition,season,expected_matches,collected_matches,missing_matches,matches_with_odds,odds_coverage_percentage,source,collection_status,comments
+EURO,2012,31,31,0,31,100.00,https://en.wikipedia.org/wiki/UEFA_Euro_2012,results_complete_partial_enrichment,Phase finale uniquement

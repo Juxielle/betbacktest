@@ -1,0 +1,52 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+EURO_2020_2024447,Italy,Turkey,3,0,Rome,Italy,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024448,Wales,Switzerland,1,1,Cardiff,Wales,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024457,Turkey,Wales,0,2,Baku,Azerbaijan,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024458,Italy,Switzerland,3,0,Rome,Italy,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024467,Switzerland,Turkey,3,1,Baku,Azerbaijan,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024468,Italy,Wales,1,0,Rome,Italy,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024449,Denmark,Finland,0,1,Copenhagen,Denmark,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024450,Russia,Belgium,0,3,Saint Petersburg,Russia,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024460,Russia,Finland,1,0,Saint Petersburg,Russia,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024459,Denmark,Belgium,1,2,Copenhagen,Denmark,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024469,Denmark,Russia,4,1,Copenhagen,Denmark,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024470,Finland,Belgium,0,2,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024442,Austria,North Macedonia,3,1,Bucharest,Romania,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024441,Netherlands,Ukraine,3,2,Amsterdam,Netherlands,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024444,Ukraine,North Macedonia,2,1,Bucharest,Romania,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024443,Netherlands,Austria,2,0,Amsterdam,Netherlands,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024445,Netherlands,North Macedonia,3,0,Amsterdam,Netherlands,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024446,Ukraine,Austria,0,1,Bucharest,Romania,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024451,England,Croatia,1,0,London,England,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024452,Scotland,Czech Republic,0,2,Glasgow,Scotland,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024462,Croatia,Czech Republic,1,1,Glasgow,Scotland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024461,England,Scotland,0,0,London,England,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024472,Scotland,Croatia,1,3,Glasgow,Scotland,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024471,England,Czech Republic,1,0,London,England,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024454,Poland,Slovakia,1,2,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024453,Spain,Sweden,0,0,Seville,Spain,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024464,Sweden,Slovakia,1,0,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024463,Spain,Poland,1,1,Seville,Spain,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024473,Spain,Slovakia,5,0,Seville,Spain,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024474,Sweden,Poland,3,2,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024455,Hungary,Portugal,0,3,Budapest,Hungary,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024456,Germany,France,0,1,Munich,Germany,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024465,Hungary,France,1,1,Budapest,Hungary,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024466,Germany,Portugal,4,2,Munich,Germany,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024476,Portugal,France,2,2,Budapest,Hungary,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024475,Germany,Hungary,2,2,Munich,Germany,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024478,Wales,Denmark,0,4,Amsterdam,Netherlands,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024477,Italy,Austria,2,1,London,England,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024480,Netherlands,Czech Republic,0,2,Budapest,Hungary,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024479,Belgium,Portugal,1,0,Seville,Spain,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024482,Croatia,Spain,3,5,Copenhagen,Denmark,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024481,France,Switzerland,3,3,Bucharest,Romania,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024484,England,Germany,2,0,London,England,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024483,Sweden,Ukraine,1,2,Glasgow,Scotland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024485,Switzerland,Spain,1,1,Saint Petersburg,Russia,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024486,Belgium,Italy,1,2,Munich,Germany,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024488,Czech Republic,Denmark,1,2,Baku,Azerbaijan,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024487,Ukraine,England,0,4,Rome,Italy,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024489,Italy,Spain,1,1,London,England,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024490,England,Denmark,2,1,London,England,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2020_2024491,England,Italy,1,1,London,England,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

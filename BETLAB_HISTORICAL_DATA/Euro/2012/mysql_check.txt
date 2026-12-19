@@ -1,0 +1,25 @@
+MySQL 8.0.46 · Table et lignes importées
+collection_report	1
+competitions	1
+control_scores	31
+match_sources	31
+matches	31
+matches_without_odds	0
+matches_without_results	0
+missing_data	19
+missing_odds	0
+missing_statistics	0
+odds	1271
+odds_aggregates	186
+outcomes	31
+player_totals	82
+provider_matches	62
+rounds	15
+seasons	1
+source_manifest	152
+statistics	248
+statistics_uefa	1348
+teams	16
+
+Matchs joints, prix distincts, mi-temps vides, minimum et maximum des prix
+31	1271	0	1.0200000	15.7500000

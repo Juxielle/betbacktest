@@ -1,0 +1,32 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+EURO_2012_2003319,Poland,Greece,1,1,Warsaw,Poland,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003320,Russia,Czech Republic,4,1,Wrocław,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003328,Greece,Czech Republic,1,2,Wrocław,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003327,Poland,Russia,1,1,Warsaw,Poland,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003336,Poland,Czech Republic,0,1,Wrocław,Poland,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003335,Greece,Russia,1,0,Warsaw,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003321,Netherlands,Denmark,0,1,Kharkiv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003322,Germany,Portugal,1,0,Lviv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003330,Denmark,Portugal,2,3,Lviv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003329,Netherlands,Germany,1,2,Kharkiv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003337,Portugal,Netherlands,2,1,Kharkiv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003338,Denmark,Germany,1,2,Lviv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003323,Spain,Italy,1,1,Gdańsk,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003324,Republic of Ireland,Croatia,1,3,Poznań,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003331,Italy,Croatia,1,1,Poznań,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003332,Spain,Republic of Ireland,4,0,Gdańsk,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003339,Croatia,Spain,0,1,Gdańsk,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003340,Italy,Republic of Ireland,2,0,Poznań,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003326,France,England,1,1,Donetsk,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003325,Ukraine,Sweden,2,1,Kyiv,Ukraine,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003334,Ukraine,France,0,2,Donetsk,Ukraine,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003333,Sweden,England,2,3,Kyiv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003342,Ukraine,England,0,1,Donetsk,Ukraine,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003341,Sweden,France,2,0,Kyiv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003343,Czech Republic,Portugal,0,1,Warsaw,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003344,Germany,Greece,4,2,Gdańsk,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003345,Spain,France,2,0,Donetsk,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003346,England,Italy,0,0,Kyiv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003378,Portugal,Spain,0,0,Donetsk,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003379,Germany,Italy,1,2,Warsaw,Poland,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2012_2003351,Spain,Italy,4,0,Kyiv,Ukraine,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

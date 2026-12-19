@@ -1,0 +1,23 @@
+round_id,season_id,stage,group_name,round_name,round_number
+EURO_2024_A1,EURO_2024,Group stage,A,Matchday 1,1
+EURO_2024_A2,EURO_2024,Group stage,A,Matchday 2,2
+EURO_2024_A3,EURO_2024,Group stage,A,Matchday 3,3
+EURO_2024_B1,EURO_2024,Group stage,B,Matchday 1,1
+EURO_2024_B2,EURO_2024,Group stage,B,Matchday 2,2
+EURO_2024_B3,EURO_2024,Group stage,B,Matchday 3,3
+EURO_2024_C1,EURO_2024,Group stage,C,Matchday 1,1
+EURO_2024_C2,EURO_2024,Group stage,C,Matchday 2,2
+EURO_2024_C3,EURO_2024,Group stage,C,Matchday 3,3
+EURO_2024_D1,EURO_2024,Group stage,D,Matchday 1,1
+EURO_2024_D2,EURO_2024,Group stage,D,Matchday 2,2
+EURO_2024_D3,EURO_2024,Group stage,D,Matchday 3,3
+EURO_2024_E1,EURO_2024,Group stage,E,Matchday 1,1
+EURO_2024_E2,EURO_2024,Group stage,E,Matchday 2,2
+EURO_2024_E3,EURO_2024,Group stage,E,Matchday 3,3
+EURO_2024_F1,EURO_2024,Group stage,F,Matchday 1,1
+EURO_2024_F2,EURO_2024,Group stage,F,Matchday 2,2
+EURO_2024_F3,EURO_2024,Group stage,F,Matchday 3,3
+EURO_2024_ROUND_OF_16,EURO_2024,Round of 16,,Round of 16,
+EURO_2024_QUARTER-FINALS,EURO_2024,Quarter-finals,,Quarter-finals,
+EURO_2024_SEMI-FINALS,EURO_2024,Semi-finals,,Semi-finals,
+EURO_2024_FINAL,EURO_2024,Final,,Final,

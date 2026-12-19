@@ -1,0 +1,25 @@
+team_id,team_name,country,external_id,source
+NAT_FRANCE,France,France,43,https://match.uefa.com/v5/matches/2017907
+NAT_ROMANIA,Romania,Romania,113,https://match.uefa.com/v5/matches/2017894
+NAT_ALBANIA,Albania,Albania,2,https://match.uefa.com/v5/matches/2017894
+NAT_SWITZERLAND,Switzerland,Switzerland,128,https://match.uefa.com/v5/matches/2017996
+NAT_WALES,Wales,Wales,144,https://match.uefa.com/v5/matches/2017905
+NAT_SLOVAKIA,Slovakia,Slovakia,58836,https://match.uefa.com/v5/matches/2018000
+NAT_ENGLAND,England,England,39,https://match.uefa.com/v5/matches/2018003
+NAT_RUSSIA,Russia,Russia,57451,https://match.uefa.com/v5/matches/2017896
+NAT_POLAND,Poland,Poland,109,https://match.uefa.com/v5/matches/2017901
+NAT_NORTHERN_IRELAND,Northern Ireland,Northern Ireland,63,https://match.uefa.com/v5/matches/2017997
+NAT_GERMANY,Germany,Germany,47,https://match.uefa.com/v5/matches/2017906
+NAT_UKRAINE,Ukraine,Ukraine,57166,https://match.uefa.com/v5/matches/2017898
+NAT_TURKEY,Turkey,Turkey,135,https://match.uefa.com/v5/matches/2017900
+NAT_CROATIA,Croatia,Croatia,56370,https://match.uefa.com/v5/matches/2017998
+NAT_SPAIN,Spain,Spain,122,https://match.uefa.com/v5/matches/2018002
+NAT_CZECH_REPUBLIC,Czech Republic,Czech Republic,58837,https://match.uefa.com/v5/matches/2017900
+NAT_REPUBLIC_OF_IRELAND,Republic of Ireland,Republic of Ireland,64,https://match.uefa.com/v5/matches/2017999
+NAT_SWEDEN,Sweden,Sweden,127,https://match.uefa.com/v5/matches/2017957
+NAT_BELGIUM,Belgium,Belgium,13,https://match.uefa.com/v5/matches/2017902
+NAT_ITALY,Italy,Italy,66,https://match.uefa.com/v5/matches/2017903
+NAT_AUSTRIA,Austria,Austria,8,https://match.uefa.com/v5/matches/2017963
+NAT_HUNGARY,Hungary,Hungary,57,https://match.uefa.com/v5/matches/2018001
+NAT_PORTUGAL,Portugal,Portugal,110,https://match.uefa.com/v5/matches/2017907
+NAT_ICELAND,Iceland,Iceland,58,https://match.uefa.com/v5/matches/2017904

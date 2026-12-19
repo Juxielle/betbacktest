@@ -1,0 +1,17 @@
+team_id,team_name,country,external_id,source
+NAT_POLAND,Poland,Poland,109,https://match.uefa.com/v5/matches/2003336
+NAT_GREECE,Greece,Greece,49,https://match.uefa.com/v5/matches/2003344
+NAT_RUSSIA,Russia,Russia,57451,https://match.uefa.com/v5/matches/2003335
+NAT_CZECH_REPUBLIC,Czech Republic,Czech Republic,58837,https://match.uefa.com/v5/matches/2003343
+NAT_NETHERLANDS,Netherlands,Netherlands,95,https://match.uefa.com/v5/matches/2003337
+NAT_DENMARK,Denmark,Denmark,35,https://match.uefa.com/v5/matches/2003338
+NAT_GERMANY,Germany,Germany,47,https://match.uefa.com/v5/matches/2003379
+NAT_PORTUGAL,Portugal,Portugal,110,https://match.uefa.com/v5/matches/2003378
+NAT_SPAIN,Spain,Spain,122,https://match.uefa.com/v5/matches/2003351
+NAT_ITALY,Italy,Italy,66,https://match.uefa.com/v5/matches/2003351
+NAT_REPUBLIC_OF_IRELAND,Republic of Ireland,Republic of Ireland,64,https://match.uefa.com/v5/matches/2003340
+NAT_CROATIA,Croatia,Croatia,56370,https://match.uefa.com/v5/matches/2003339
+NAT_FRANCE,France,France,43,https://match.uefa.com/v5/matches/2003345
+NAT_ENGLAND,England,England,39,https://match.uefa.com/v5/matches/2003346
+NAT_UKRAINE,Ukraine,Ukraine,57166,https://match.uefa.com/v5/matches/2003342
+NAT_SWEDEN,Sweden,Sweden,127,https://match.uefa.com/v5/matches/2003341

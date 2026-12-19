@@ -1,0 +1,103 @@
+match_id,source,external_id,provider_home,provider_away,provider_date
+EURO_2016_2017877,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,18354098,France,Romania,2016-06-10
+EURO_2016_2017877,https://tipsterarea.com/match/france-romania-european-championship-group-stage-427919,427919,France,Romania,2016-06-10
+EURO_2016_2017878,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,18534951,Albania,Switzerland,2016-06-11
+EURO_2016_2017878,https://tipsterarea.com/match/albania-switzerland-european-championship-group-stage-427920,427920,Albania,Switzerland,2016-06-11
+EURO_2016_2017886,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19489224,Romania,Switzerland,2016-06-15
+EURO_2016_2017886,https://tipsterarea.com/match/romania-switzerland-european-championship-group-stage-428192,428192,Romania,Switzerland,2016-06-15
+EURO_2016_2017885,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19489274,France,Albania,2016-06-15
+EURO_2016_2017885,https://tipsterarea.com/match/france-albania-european-championship-group-stage-428193,428193,France,Albania,2016-06-15
+EURO_2016_2017894,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20406767,Romania,Albania,2016-06-19
+EURO_2016_2017894,https://tipsterarea.com/match/romania-albania-european-championship-group-stage-428373,428373,Romania,Albania,2016-06-19
+EURO_2016_2017893,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20406770,Switzerland,France,2016-06-19
+EURO_2016_2017893,https://tipsterarea.com/match/switzerland-france-european-championship-group-stage-428374,428374,Switzerland,France,2016-06-19
+EURO_2016_2017880,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,18535163,Wales,Slovakia,2016-06-11
+EURO_2016_2017880,https://tipsterarea.com/match/wales-slovakia-european-championship-group-stage-427993,427993,Wales,Slovakia,2016-06-11
+EURO_2016_2017879,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,18535222,England,Russia,2016-06-11
+EURO_2016_2017879,https://tipsterarea.com/match/england-russia-european-championship-group-stage-427994,427994,England,Russia,2016-06-11
+EURO_2016_2017888,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19489140,Russia,Slovakia,2016-06-15
+EURO_2016_2017888,https://tipsterarea.com/match/russia-slovakia-european-championship-group-stage-428194,428194,Russia,Slovakia,2016-06-15
+EURO_2016_2017887,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19676413,England,Wales,2016-06-16
+EURO_2016_2017887,https://tipsterarea.com/match/england-wales-european-championship-group-stage-428254,428254,England,Wales,2016-06-16
+EURO_2016_2017896,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20699547,Russia,Wales,2016-06-20
+EURO_2016_2017896,https://tipsterarea.com/match/russia-wales-european-championship-group-stage-428473,428473,Russia,Wales,2016-06-20
+EURO_2016_2017895,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20699549,Slovakia,England,2016-06-20
+EURO_2016_2017895,https://tipsterarea.com/match/slovakia-england-european-championship-group-stage-428474,428474,Slovakia,England,2016-06-20
+EURO_2016_2017882,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,18810635,Poland,Northern Ireland,2016-06-12
+EURO_2016_2017882,https://tipsterarea.com/match/poland-northern-ireland-european-championship-group-stage-427995,427995,Poland,Northern Ireland,2016-06-12
+EURO_2016_2017881,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,18810781,Germany,Ukraine,2016-06-12
+EURO_2016_2017881,https://tipsterarea.com/match/germany-ukraine-european-championship-group-stage-427996,427996,Germany,Ukraine,2016-06-12
+EURO_2016_2017890,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19676428,Ukraine,Northern Ireland,2016-06-16
+EURO_2016_2017890,https://tipsterarea.com/match/ukraine-northern-ireland-european-championship-group-stage-428255,428255,Ukraine,Northern Ireland,2016-06-16
+EURO_2016_2017889,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19676444,Germany,Poland,2016-06-16
+EURO_2016_2017889,https://tipsterarea.com/match/germany-poland-european-championship-group-stage-428256,428256,Germany,Poland,2016-06-16
+EURO_2016_2017898,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20915347,Ukraine,Poland,2016-06-21
+EURO_2016_2017898,https://tipsterarea.com/match/ukraine-poland-european-championship-group-stage-428541,428541,Ukraine,Poland,2016-06-21
+EURO_2016_2017897,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20915346,Northern Ireland,Germany,2016-06-21
+EURO_2016_2017897,https://tipsterarea.com/match/northern-ireland-germany-european-championship-group-stage-428540,428540,Northern Ireland,Germany,2016-06-21
+EURO_2016_2017884,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,18810422,Turkey,Croatia,2016-06-12
+EURO_2016_2017884,https://tipsterarea.com/match/turkiye-croatia-european-championship-group-stage-427997,427997,Turkiye,Croatia,2016-06-12
+EURO_2016_2017883,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19104129,Spain,Czech Republic,2016-06-13
+EURO_2016_2017883,https://tipsterarea.com/match/spain-czech-republic-european-championship-group-stage-428079,428079,Spain,Czech Republic,2016-06-13
+EURO_2016_2017892,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19874987,Czech Republic,Croatia,2016-06-17
+EURO_2016_2017892,https://tipsterarea.com/match/czech-republic-croatia-european-championship-group-stage-428283,428283,Czech Republic,Croatia,2016-06-17
+EURO_2016_2017891,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19875014,Spain,Turkey,2016-06-17
+EURO_2016_2017891,https://tipsterarea.com/match/spain-turkiye-european-championship-group-stage-428284,428284,Spain,Turkiye,2016-06-17
+EURO_2016_2017900,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20915360,Czech Republic,Turkey,2016-06-21
+EURO_2016_2017900,https://tipsterarea.com/match/czech-republic-turkiye-european-championship-group-stage-428543,428543,Czech Republic,Turkiye,2016-06-21
+EURO_2016_2017899,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20915359,Croatia,Spain,2016-06-21
+EURO_2016_2017899,https://tipsterarea.com/match/croatia-spain-european-championship-group-stage-428542,428542,Croatia,Spain,2016-06-21
+EURO_2016_2017954,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19104141,Ireland,Sweden,2016-06-13
+EURO_2016_2017954,https://tipsterarea.com/match/ireland-sweden-european-championship-group-stage-428080,428080,Ireland,Sweden,2016-06-13
+EURO_2016_2017953,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19104153,Belgium,Italy,2016-06-13
+EURO_2016_2017953,https://tipsterarea.com/match/belgium-italy-european-championship-group-stage-428081,428081,Belgium,Italy,2016-06-13
+EURO_2016_2017956,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19874972,Italy,Sweden,2016-06-17
+EURO_2016_2017956,https://tipsterarea.com/match/italy-sweden-european-championship-group-stage-428285,428285,Italy,Sweden,2016-06-17
+EURO_2016_2017955,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20102495,Belgium,Ireland,2016-06-18
+EURO_2016_2017955,https://tipsterarea.com/match/belgium-ireland-european-championship-group-stage-428294,428294,Belgium,Ireland,2016-06-18
+EURO_2016_2017958,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21067366,Italy,Ireland,2016-06-22
+EURO_2016_2017958,https://tipsterarea.com/match/italy-ireland-european-championship-group-stage-428557,428557,Italy,Ireland,2016-06-22
+EURO_2016_2017957,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21067369,Sweden,Belgium,2016-06-22
+EURO_2016_2017957,https://tipsterarea.com/match/sweden-belgium-european-championship-group-stage-428558,428558,Sweden,Belgium,2016-06-22
+EURO_2016_2017960,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19335089,Austria,Hungary,2016-06-14
+EURO_2016_2017960,https://tipsterarea.com/match/austria-hungary-european-championship-group-stage-428167,428167,Austria,Hungary,2016-06-14
+EURO_2016_2017959,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,19335104,Portugal,Iceland,2016-06-14
+EURO_2016_2017959,https://tipsterarea.com/match/portugal-iceland-european-championship-group-stage-428168,428168,Portugal,Iceland,2016-06-14
+EURO_2016_2017962,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20102700,Iceland,Hungary,2016-06-18
+EURO_2016_2017962,https://tipsterarea.com/match/iceland-hungary-european-championship-group-stage-428295,428295,Iceland,Hungary,2016-06-18
+EURO_2016_2017961,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,20102792,Portugal,Austria,2016-06-18
+EURO_2016_2017961,https://tipsterarea.com/match/portugal-austria-european-championship-group-stage-428296,428296,Portugal,Austria,2016-06-18
+EURO_2016_2017963,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21067330,Iceland,Austria,2016-06-22
+EURO_2016_2017963,https://tipsterarea.com/match/iceland-austria-european-championship-group-stage-428560,428560,Iceland,Austria,2016-06-22
+EURO_2016_2017964,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21067329,Hungary,Portugal,2016-06-22
+EURO_2016_2017964,https://tipsterarea.com/match/hungary-portugal-european-championship-group-stage-428559,428559,Hungary,Portugal,2016-06-22
+EURO_2016_2017996,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21622951,Switzerland,Poland,2016-06-25
+EURO_2016_2017996,https://tipsterarea.com/match/switzerland-poland-european-championship-final-stage-428803,428803,Switzerland,Poland**,2016-06-25
+EURO_2016_2017997,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21623067,Wales,Northern Ireland,2016-06-25
+EURO_2016_2017997,https://tipsterarea.com/match/wales-northern-ireland-european-championship-final-stage-428804,428804,Wales,Northern Ireland,2016-06-25
+EURO_2016_2017998,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21623126,Croatia,Portugal,2016-06-25
+EURO_2016_2017998,https://tipsterarea.com/match/croatia-portugal-european-championship-final-stage-428805,428805,Croatia,Portugal**,2016-06-25
+EURO_2016_2017999,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21930429,France,Ireland,2016-06-26
+EURO_2016_2017999,https://tipsterarea.com/match/france-ireland-european-championship-final-stage-428806,428806,France,Ireland,2016-06-26
+EURO_2016_2018000,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21930577,Germany,Slovakia,2016-06-26
+EURO_2016_2018000,https://tipsterarea.com/match/germany-slovakia-european-championship-final-stage-428807,428807,Germany,Slovakia,2016-06-26
+EURO_2016_2018001,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,21930701,Hungary,Belgium,2016-06-26
+EURO_2016_2018001,https://tipsterarea.com/match/hungary-belgium-european-championship-final-stage-428808,428808,Hungary,Belgium,2016-06-26
+EURO_2016_2018002,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,22232440,Italy,Spain,2016-06-27
+EURO_2016_2018002,https://tipsterarea.com/match/italy-spain-european-championship-final-stage-428839,428839,Italy,Spain,2016-06-27
+EURO_2016_2018003,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,22232446,England,Iceland,2016-06-27
+EURO_2016_2018003,https://tipsterarea.com/match/england-iceland-european-championship-final-stage-428840,428840,England,Iceland,2016-06-27
+EURO_2016_2017901,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,22835133,Poland,Portugal,2016-06-30
+EURO_2016_2017901,https://tipsterarea.com/match/poland-portugal-european-championship-final-stage-429127,429127,Poland,Portugal**,2016-06-30
+EURO_2016_2017902,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,23027079,Wales,Belgium,2016-07-01
+EURO_2016_2017902,https://tipsterarea.com/match/wales-belgium-european-championship-final-stage-429151,429151,Wales,Belgium,2016-07-01
+EURO_2016_2017903,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,23256723,Germany,Italy,2016-07-02
+EURO_2016_2017903,https://tipsterarea.com/match/germany-italy-european-championship-final-stage-429196,429196,**Germany,Italy,2016-07-02
+EURO_2016_2017904,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,23546525,France,Iceland,2016-07-03
+EURO_2016_2017904,https://tipsterarea.com/match/france-iceland-european-championship-final-stage-429291,429291,France,Iceland,2016-07-03
+EURO_2016_2017905,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,24496996,Portugal,Wales,2016-07-06
+EURO_2016_2017905,https://tipsterarea.com/match/portugal-wales-european-championship-final-stage-429609,429609,Portugal,Wales,2016-07-06
+EURO_2016_2017906,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,24917278,Germany,France,2016-07-07
+EURO_2016_2017906,https://tipsterarea.com/match/germany-france-european-championship-final-stage-429610,429610,Germany,France,2016-07-07
+EURO_2016_2017907,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,26200861,Portugal,France,2016-07-10
+EURO_2016_2017907,https://tipsterarea.com/match/portugal-france-european-championship-final-stage-429923,429923,**Portugal,France,2016-07-10

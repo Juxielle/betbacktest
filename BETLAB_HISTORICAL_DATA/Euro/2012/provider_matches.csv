@@ -1,0 +1,63 @@
+match_id,source,external_id,provider_home,provider_away,provider_date
+EURO_2012_2003319,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604161,Poland,Greece,2012-06-08
+EURO_2012_2003319,https://tipsterarea.com/match/poland-greece-european-championship-group-stage-244438,244438,Poland,Greece,2012-06-08
+EURO_2012_2003320,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604162,Russia,Czech Republic,2012-06-08
+EURO_2012_2003320,https://tipsterarea.com/match/russia-czech-republic-european-championship-group-stage-244439,244439,Russia,Czech Republic,2012-06-08
+EURO_2012_2003328,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604625,Greece,Czech Republic,2012-06-12
+EURO_2012_2003328,https://tipsterarea.com/match/greece-czech-republic-european-championship-group-stage-244621,244621,Greece,Czech Republic,2012-06-12
+EURO_2012_2003327,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604626,Poland,Russia,2012-06-12
+EURO_2012_2003327,https://tipsterarea.com/match/poland-russia-european-championship-group-stage-244622,244622,Poland,Russia,2012-06-12
+EURO_2012_2003336,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604946,Czech Republic,Poland,2012-06-16
+EURO_2012_2003336,https://tipsterarea.com/match/czech-republic-poland-european-championship-group-stage-244757,244757,Czech Republic,Poland,2012-06-16
+EURO_2012_2003335,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604947,Greece,Russia,2012-06-16
+EURO_2012_2003335,https://tipsterarea.com/match/greece-russia-european-championship-group-stage-244756,244756,Greece,Russia,2012-06-16
+EURO_2012_2003321,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604269,Netherlands,Denmark,2012-06-09
+EURO_2012_2003321,https://tipsterarea.com/match/netherlands-denmark-european-championship-group-stage-244502,244502,Netherlands,Denmark,2012-06-09
+EURO_2012_2003322,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604270,Germany,Portugal,2012-06-09
+EURO_2012_2003322,https://tipsterarea.com/match/germany-portugal-european-championship-group-stage-244503,244503,Germany,Portugal,2012-06-09
+EURO_2012_2003330,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604686,Denmark,Portugal,2012-06-13
+EURO_2012_2003330,https://tipsterarea.com/match/denmark-portugal-european-championship-group-stage-244644,244644,Denmark,Portugal,2012-06-13
+EURO_2012_2003329,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604687,Netherlands,Germany,2012-06-13
+EURO_2012_2003329,https://tipsterarea.com/match/netherlands-germany-european-championship-group-stage-244645,244645,Netherlands,Germany,2012-06-13
+EURO_2012_2003337,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605133,Portugal,Netherlands,2012-06-17
+EURO_2012_2003337,https://tipsterarea.com/match/portugal-netherlands-european-championship-group-stage-244846,244846,Portugal,Netherlands,2012-06-17
+EURO_2012_2003338,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605132,Denmark,Germany,2012-06-17
+EURO_2012_2003338,https://tipsterarea.com/match/denmark-germany-european-championship-group-stage-244845,244845,Denmark,Germany,2012-06-17
+EURO_2012_2003323,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604489,Spain,Italy,2012-06-10
+EURO_2012_2003323,https://tipsterarea.com/match/spain-italy-european-championship-group-stage-244519,244519,Spain,Italy,2012-06-10
+EURO_2012_2003324,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604490,Ireland,Croatia,2012-06-10
+EURO_2012_2003324,https://tipsterarea.com/match/ireland-croatia-european-championship-group-stage-244520,244520,Ireland,Croatia,2012-06-10
+EURO_2012_2003331,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604764,Italy,Croatia,2012-06-14
+EURO_2012_2003331,https://tipsterarea.com/match/italy-croatia-european-championship-group-stage-244684,244684,Italy,Croatia,2012-06-14
+EURO_2012_2003332,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604765,Spain,Ireland,2012-06-14
+EURO_2012_2003332,https://tipsterarea.com/match/spain-ireland-european-championship-group-stage-244685,244685,Spain,Ireland,2012-06-14
+EURO_2012_2003339,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605247,Croatia,Spain,2012-06-18
+EURO_2012_2003339,https://tipsterarea.com/match/croatia-spain-european-championship-group-stage-244942,244942,Croatia,Spain,2012-06-18
+EURO_2012_2003340,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605248,Italy,Ireland,2012-06-18
+EURO_2012_2003340,https://tipsterarea.com/match/italy-ireland-european-championship-group-stage-244943,244943,Italy,Ireland,2012-06-18
+EURO_2012_2003326,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604608,France,England,2012-06-11
+EURO_2012_2003326,https://tipsterarea.com/match/france-england-european-championship-group-stage-244583,244583,France,England,2012-06-11
+EURO_2012_2003325,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604609,Ukraine,Sweden,2012-06-11
+EURO_2012_2003325,https://tipsterarea.com/match/ukraine-sweden-european-championship-group-stage-244584,244584,Ukraine,Sweden,2012-06-11
+EURO_2012_2003334,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604806,Ukraine,France,2012-06-15
+EURO_2012_2003334,https://tipsterarea.com/match/ukraine-france-european-championship-group-stage-244717,244717,Ukraine,France,2012-06-15
+EURO_2012_2003333,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,604807,Sweden,England,2012-06-15
+EURO_2012_2003333,https://tipsterarea.com/match/sweden-england-european-championship-group-stage-244718,244718,Sweden,England,2012-06-15
+EURO_2012_2003342,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605270,England,Ukraine,2012-06-19
+EURO_2012_2003342,https://tipsterarea.com/match/england-ukraine-european-championship-group-stage-244979,244979,England,Ukraine,2012-06-19
+EURO_2012_2003341,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605271,Sweden,France,2012-06-19
+EURO_2012_2003341,https://tipsterarea.com/match/sweden-france-european-championship-group-stage-244978,244978,Sweden,France,2012-06-19
+EURO_2012_2003343,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605449,Czech Republic,Portugal,2012-06-21
+EURO_2012_2003343,https://tipsterarea.com/match/czech-republic-portugal-european-championship-final-stage-245095,245095,Czech Republic,Portugal,2012-06-21
+EURO_2012_2003344,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605513,Germany,Greece,2012-06-22
+EURO_2012_2003344,https://tipsterarea.com/match/germany-greece-european-championship-final-stage-245096,245096,Germany,Greece,2012-06-22
+EURO_2012_2003345,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605632,Spain,France,2012-06-23
+EURO_2012_2003345,https://tipsterarea.com/match/spain-france-european-championship-final-stage-245153,245153,Spain,France,2012-06-23
+EURO_2012_2003346,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,605764,England,Italy,2012-06-24
+EURO_2012_2003346,https://tipsterarea.com/match/england-italy-european-championship-final-stage-245231,245231,England,Italy**,2012-06-24
+EURO_2012_2003378,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,606044,Portugal,Spain,2012-06-27
+EURO_2012_2003378,https://tipsterarea.com/match/portugal-spain-european-championship-final-stage-245486,245486,Portugal,Spain**,2012-06-27
+EURO_2012_2003379,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,606149,Germany,Italy,2012-06-28
+EURO_2012_2003379,https://tipsterarea.com/match/germany-italy-european-championship-final-stage-245487,245487,Germany,Italy,2012-06-28
+EURO_2012_2003351,https://www.kaggle.com/datasets/austro/beat-the-bookie-worldwide-football-dataset,606508,Spain,Italy,2012-07-01
+EURO_2012_2003351,https://tipsterarea.com/match/spain-italy-european-championship-final-stage-245791,245791,Spain,Italy,2012-07-01

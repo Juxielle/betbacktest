@@ -1,0 +1,52 @@
+match_id,provider_home,provider_away,goals_home,goals_away,city,country,neutral,reverse_order,source
+EURO_2016_2017877,France,Romania,2,1,Saint-Denis,France,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017878,Albania,Switzerland,0,1,Lens,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017886,Romania,Switzerland,1,1,Paris,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017885,France,Albania,2,0,Marseille,France,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017894,Romania,Albania,0,1,Lyon,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017893,France,Switzerland,0,0,Villeneuve-d'Ascq,France,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017880,Wales,Slovakia,2,1,Bordeaux,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017879,England,Russia,1,1,Marseille,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017888,Russia,Slovakia,1,2,Villeneuve-d'Ascq,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017887,England,Wales,2,1,Lens,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017896,Russia,Wales,0,3,Toulouse,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017895,Slovakia,England,0,0,Saint-Étienne,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017882,Poland,Northern Ireland,1,0,Nice,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017881,Germany,Ukraine,2,0,Villeneuve-d'Ascq,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017890,Ukraine,Northern Ireland,0,2,Lyon,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017889,Germany,Poland,0,0,Saint-Denis,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017898,Ukraine,Poland,0,1,Marseille,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017897,Northern Ireland,Germany,0,1,Paris,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017884,Turkey,Croatia,0,1,Paris,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017883,Spain,Czech Republic,1,0,Toulouse,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017892,Czech Republic,Croatia,2,2,Saint-Étienne,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017891,Spain,Turkey,3,0,Nice,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017900,Czech Republic,Turkey,0,2,Lens,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017899,Croatia,Spain,2,1,Bordeaux,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017954,Republic of Ireland,Sweden,1,1,Saint-Denis,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017953,Belgium,Italy,0,2,Lyon,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017956,Italy,Sweden,1,0,Toulouse,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017955,Belgium,Republic of Ireland,3,0,Bordeaux,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017958,Italy,Republic of Ireland,0,1,Villeneuve-d'Ascq,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017957,Sweden,Belgium,0,1,Nice,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017960,Austria,Hungary,0,2,Bordeaux,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017959,Portugal,Iceland,1,1,Saint-Étienne,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017962,Iceland,Hungary,1,1,Marseille,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017961,Portugal,Austria,0,0,Lyon,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017963,Iceland,Austria,2,1,Saint-Denis,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017964,Hungary,Portugal,3,3,Lyon,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017996,Switzerland,Poland,1,1,Saint-Étienne,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017997,Wales,Northern Ireland,1,0,Paris,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017998,Croatia,Portugal,0,1,Lens,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017999,France,Republic of Ireland,2,1,Lyon,France,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2018000,Germany,Slovakia,3,0,Villeneuve-d'Ascq,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2018001,Hungary,Belgium,0,4,Toulouse,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2018002,Italy,Spain,2,0,Saint-Denis,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2018003,England,Iceland,1,2,Nice,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017901,Poland,Portugal,1,1,Marseille,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017902,Wales,Belgium,3,1,Villeneuve-d'Ascq,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017903,Germany,Italy,1,1,Bordeaux,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017904,France,Iceland,5,2,Saint-Denis,France,FALSE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017905,Portugal,Wales,2,0,Lyon,France,TRUE,0,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017906,France,Germany,2,0,Marseille,France,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+EURO_2016_2017907,France,Portugal,0,1,Saint-Denis,France,FALSE,1,https://raw.githubusercontent.com/martj42/international_results/master/results.csv

@@ -1,0 +1,23 @@
+round_id,season_id,stage,group_name,round_name,round_number
+EURO_2016_A1,EURO_2016,Group stage,A,Matchday 1,1
+EURO_2016_A2,EURO_2016,Group stage,A,Matchday 2,2
+EURO_2016_A3,EURO_2016,Group stage,A,Matchday 3,3
+EURO_2016_B1,EURO_2016,Group stage,B,Matchday 1,1
+EURO_2016_B2,EURO_2016,Group stage,B,Matchday 2,2
+EURO_2016_B3,EURO_2016,Group stage,B,Matchday 3,3
+EURO_2016_C1,EURO_2016,Group stage,C,Matchday 1,1
+EURO_2016_C2,EURO_2016,Group stage,C,Matchday 2,2
+EURO_2016_C3,EURO_2016,Group stage,C,Matchday 3,3
+EURO_2016_D1,EURO_2016,Group stage,D,Matchday 1,1
+EURO_2016_D2,EURO_2016,Group stage,D,Matchday 2,2
+EURO_2016_D3,EURO_2016,Group stage,D,Matchday 3,3
+EURO_2016_E1,EURO_2016,Group stage,E,Matchday 1,1
+EURO_2016_E2,EURO_2016,Group stage,E,Matchday 2,2
+EURO_2016_E3,EURO_2016,Group stage,E,Matchday 3,3
+EURO_2016_F1,EURO_2016,Group stage,F,Matchday 1,1
+EURO_2016_F2,EURO_2016,Group stage,F,Matchday 2,2
+EURO_2016_F3,EURO_2016,Group stage,F,Matchday 3,3
+EURO_2016_ROUND_OF_16,EURO_2016,Round of 16,,Round of 16,
+EURO_2016_QUARTER-FINALS,EURO_2016,Quarter-finals,,Quarter-finals,
+EURO_2016_SEMI-FINALS,EURO_2016,Semi-finals,,Semi-finals,
+EURO_2016_FINAL,EURO_2016,Final,,Final,

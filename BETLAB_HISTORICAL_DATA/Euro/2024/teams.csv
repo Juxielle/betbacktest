@@ -1,0 +1,25 @@
+team_id,team_name,country,external_id,source
+NAT_GERMANY,Germany,Germany,47,https://match.uefa.com/v5/matches/2036205
+NAT_SCOTLAND,Scotland,Scotland,117,https://match.uefa.com/v5/matches/2036186
+NAT_HUNGARY,Hungary,Hungary,57,https://match.uefa.com/v5/matches/2036186
+NAT_SWITZERLAND,Switzerland,Switzerland,128,https://match.uefa.com/v5/matches/2036208
+NAT_SPAIN,Spain,Spain,122,https://match.uefa.com/v5/matches/2036211
+NAT_CROATIA,Croatia,Croatia,56370,https://match.uefa.com/v5/matches/2036188
+NAT_ITALY,Italy,Italy,66,https://match.uefa.com/v5/matches/2036198
+NAT_ALBANIA,Albania,Albania,2,https://match.uefa.com/v5/matches/2036187
+NAT_SLOVENIA,Slovenia,Slovenia,57163,https://match.uefa.com/v5/matches/2036201
+NAT_DENMARK,Denmark,Denmark,35,https://match.uefa.com/v5/matches/2036197
+NAT_SERBIA,Serbia,Serbia,147,https://match.uefa.com/v5/matches/2036190
+NAT_ENGLAND,England,England,39,https://match.uefa.com/v5/matches/2036211
+NAT_POLAND,Poland,Poland,109,https://match.uefa.com/v5/matches/2036191
+NAT_NETHERLANDS,Netherlands,Netherlands,95,https://match.uefa.com/v5/matches/2036210
+NAT_AUSTRIA,Austria,Austria,8,https://match.uefa.com/v5/matches/2036204
+NAT_FRANCE,France,France,43,https://match.uefa.com/v5/matches/2036209
+NAT_ROMANIA,Romania,Romania,113,https://match.uefa.com/v5/matches/2036203
+NAT_UKRAINE,Ukraine,Ukraine,57166,https://match.uefa.com/v5/matches/2036193
+NAT_BELGIUM,Belgium,Belgium,13,https://match.uefa.com/v5/matches/2036202
+NAT_SLOVAKIA,Slovakia,Slovakia,58836,https://match.uefa.com/v5/matches/2036200
+NAT_TURKEY,Turkey,Turkey,135,https://match.uefa.com/v5/matches/2036207
+NAT_GEORGIA,Georgia,Georgia,57157,https://match.uefa.com/v5/matches/2036199
+NAT_PORTUGAL,Portugal,Portugal,110,https://match.uefa.com/v5/matches/2036206
+NAT_CZECH_REPUBLIC,Czech Republic,Czech Republic,58837,https://match.uefa.com/v5/matches/2036195
