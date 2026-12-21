@@ -1,7 +1,7 @@
 import { TrainingMatches } from "./TrainingMatches";
 import { markets, selectionLabel, oddsText } from "./markets";
-import { Ticket as TicketIcon, X } from "lucide-react";
-import { useRef, useSyncExternalStore, useState } from "react";
+import { X } from "lucide-react";
+import { useState } from "react";
 import { SimulationResults, TicketMatches, type Result } from "./TicketResults";
 import type { Lab } from "./App";
 import { httpClient as api } from "./shared/api/httpClient";
@@ -13,38 +13,27 @@ type Draft = {
   picks: Record<string, Pick>;
   error?: string;
 };
-const compact = window.matchMedia?.("(max-width: 760px)");
-function subscribeLayout(update: () => void) {
-  if (!compact) return () => {};
-  compact.addEventListener("change", update);
-  return () => compact.removeEventListener("change", update);
-}
-
 export function Composer({
   data,
   wallet,
-  visible,
+  tab,
   busy,
   act,
-  showTickets,
+  navigate,
 }: {
   data: Lab;
   wallet: Lab["portfolios"][number] | undefined;
-  visible: boolean;
+  tab: string;
   busy: boolean;
   act: (task: () => Promise<unknown>, success?: string) => Promise<void>;
-  showTickets: () => void;
+  navigate: (tab: "matches" | "history") => void;
 }) {
   const [drafts, setDrafts] = useState<Draft[]>([]);
   const [pending, setPending] = useState<Draft["picks"]>({});
   const [nextStake, setNextStake] = useState("10");
   const count = Object.keys(pending).length;
 
-  const mobile = useSyncExternalStore(
-    subscribeLayout,
-    () => compact?.matches ?? false,
-  );
-  const sheet = useRef<HTMLDialogElement>(null);
+  const [view, setView] = useState<"selected" | "open" | "results">("selected");
   const [active, select] = useState(0);
   const [training, setTraining] = useState(true);
   const [instant, setInstant] = useState(true);
@@ -101,10 +90,13 @@ export function Composer({
       { key: crypto.randomUUID(), stake: nextStake, picks: pending },
     ]);
     select(drafts.length);
+    setResults([]);
+    setView("open");
     clearSelection();
   }
   function toggle(id: string, q: Pick) {
     if (oddsDisabled) return;
+    setView("selected");
     const next = { ...pending };
     if (next[id]?.uuid === q.uuid) delete next[id];
     else next[id] = q;
@@ -119,7 +111,7 @@ export function Composer({
     else removeTicket();
   }
   async function run() {
-    if (!wallet || !draft || count || warning) return;
+    if (!wallet || !draft || warning) return;
     const mutations = drafts.map((d) => ({
       client_mutation_id: d.key,
       portfolio_id: wallet.uuid,
@@ -155,241 +147,226 @@ export function Composer({
     select(0);
     if (training || instant || failed.length) {
       setResults(batch);
+      setView("results");
       window.scrollTo(0, 0);
-    } else showTickets();
+    } else navigate("history");
   }
-  if (!visible) return null;
-  if (wallet && results.length)
-    return (
-      <SimulationResults results={results} onReset={() => setResults([])} />
-    );
-  const tickets = wallet && (
-    <div className="ticket-workspace">
-      <div className="bar">
-        <h2>Mes tickets · {drafts.length}/50</h2>
-        {mobile && (
-          <button
-            aria-label="Fermer les tickets"
-            onClick={() => sheet.current?.close()}
-          >
-            <X size={18} />
-          </button>
-        )}
-      </div>
-      <div className="ticket-scroll">
-        {count > 0 && (
-          <section className="panel pending-picks">
-            <div className="slip-line">
-              <b>Sélection en cours · {count}</b>
-              <button disabled={busy} onClick={clearSelection}>
-                Effacer
-              </button>
-            </div>
-            {Object.entries(pending).map(([id, q]) => (
-              <div className="pick-row" key={id}>
-                <div>
-                  {q.label}
+  return (
+    <>
+      {tab === "tickets" && (
+        <section className="ticket-workspace">
+          <div className="switches ticket-tabs" role="group" aria-label="Gestion des tickets">
+            <button aria-pressed={view === "selected"} onClick={() => setView("selected")}>
+              Matches sélectionnés <b>{count}</b>
+            </button>
+            <button aria-pressed={view === "open"} onClick={() => setView("open")}>
+              Tickets ouverts <b>{drafts.length}</b>
+            </button>
+          </div>
+          {view === "selected" ? (
+            <>
+              {count ? (
+                <section className="panel pending-picks">
                   <div className="slip-line">
-                    {selectionLabel(q.selection, true)}{" "}
-                    <b>× {oddsText(q.odds)}</b>
-                  </div>
-                </div>
-                <button
-                  disabled={busy}
-                  aria-label={"Désélectionner " + q.label}
-                  onClick={() => toggle(id, q)}
-                >
-                  <X size={16} />
-                </button>
-              </div>
-            ))}
-          </section>
-        )}
-        {draft ? (
-          <>
-            <div className="switches actions">
-              <button
-                disabled={oddsDisabled || count > 0}
-                onClick={() => {
-                  setPending({ ...draft.picks });
-                  setNextStake(draft.stake);
-                  sheet.current?.close();
-                }}
-              >
-                Dupliquer le ticket {active + 1}
-              </button>
-            </div>
-            <section
-              className="panel builder"
-              aria-label={"Ticket " + (active + 1)}
-            >
-              <div className="switches">
-                {drafts.map((d, i) => (
-                  <button
-                    key={i}
-                    disabled={busy}
-                    aria-pressed={active === i}
-                    onClick={() => select(i)}
-                  >
-                    Ticket {i + 1} · {Object.keys(d.picks).length}
-                    {d.error && " !"}
-                  </button>
-                ))}
-              </div>
-              {draft.error && <p role="alert">{draft.error}</p>}
-              <div className="slip-line">
-                <b>{picks.length === 1 ? "Simple" : "Combiné"}</b>
-                <span>
-                  {picks.length} sélection{picks.length > 1 && "s"}
-                </span>
-              </div>
-              <TicketMatches key={active} count={picks.length}>
-                {Object.entries(draft.picks).map(([id, q]) => (
-                  <div className="pick-row" key={id}>
-                    <div>
-                      {q.label}
-                      <div className="slip-line">
-                        <b>{selectionLabel(q.selection, true)}</b>
-                        <b>{oddsText(q.odds)}</b>
-                      </div>
-                      {q.provider && <small>{q.provider}</small>}
-                    </div>
-                    <button
-                      disabled={busy}
-                      aria-label={"Retirer " + q.label}
-                      onClick={() => removePick(id)}
-                    >
-                      <X size={16} />
+                    <b>Sélection en cours · {count}</b>
+                    <button disabled={busy} onClick={clearSelection}>
+                      Effacer
                     </button>
                   </div>
-                ))}
-              </TicketMatches>
-              {picks.length > 0 && (
-                <div className="slip-line">
-                  Cote totale <b>{oddsText(combinedOdds.toFixed(4))}</b>
-                </div>
+                  {Object.entries(pending).map(([id, q]) => (
+                    <div className="pick-row" key={id}>
+                      <div>
+                        {q.label}
+                        <div className="slip-line">
+                          {selectionLabel(q.selection, true)}{" "}
+                          <b>× {oddsText(q.odds)}</b>
+                        </div>
+                      </div>
+                      <button
+                        disabled={busy}
+                        aria-label={"Désélectionner " + q.label}
+                        onClick={() => toggle(id, q)}
+                      >
+                        <X size={16} />
+                      </button>
+                    </div>
+                  ))}
+                </section>
+              ) : (
+                <p role="status">Aucun match sélectionné. Choisissez une cote dans l’onglet Matchs.</p>
               )}
-              <label>
-                Mise virtuelle du ticket {active + 1}
-                <input
-                  type="number"
-                  min=".01"
-                  step=".01"
-                  value={draft.stake}
-                  disabled={busy}
-                  onChange={(e) => edit({ stake: e.target.value })}
-                />
-              </label>
-              {picks.length > 0 && (
-                <div className="slip-line" aria-live="polite">
-                  Retour potentiel
-                  <b>
-                    {Number.isFinite(potential) && potential > 0
-                      ? "≈ " + potential.toFixed(2) + " " + wallet.currency
-                      : "—"}
-                  </b>
-                </div>
+              {drafts.length >= 50 && <p role="status">Limite de 50 tickets ouverts atteinte.</p>}
+              <footer className="ticket-actions">
+                <button onClick={() => navigate("matches")}>Voir les matchs</button>
+                <button className="primary" disabled={cannotCreate} onClick={createTicket}>
+                  Créer le ticket
+                </button>
+              </footer>
+            </>
+          ) : view === "results" ? (
+            <SimulationResults results={results} onReset={() => {
+              setResults([]);
+              if (drafts.length) {
+                setView("open");
+              } else {
+                setView("selected");
+                navigate("matches");
+              }
+            }} />
+          ) : (
+            <>
+              {draft ? (
+                <>
+                  <div className="switches actions">
+                    <button
+                      disabled={oddsDisabled || count > 0}
+                      onClick={() => {
+                        setPending({ ...draft.picks });
+                        setNextStake(draft.stake);
+                        setView("selected");
+                      }}
+                    >
+                      Dupliquer le ticket {active + 1}
+                    </button>
+                  </div>
+                  <section
+                    className="panel builder"
+                    aria-label={"Ticket " + (active + 1)}
+                  >
+                    <div className="switches">
+                      {drafts.map((d, i) => (
+                        <button
+                          key={i}
+                          disabled={busy}
+                          aria-pressed={active === i}
+                          onClick={() => select(i)}
+                        >
+                          Ticket {i + 1} · {Object.keys(d.picks).length}
+                          {d.error && " !"}
+                        </button>
+                      ))}
+                    </div>
+                    {draft.error && <p role="alert">{draft.error}</p>}
+                    <div className="slip-line">
+                      <b>{picks.length === 1 ? "Simple" : "Combiné"}</b>
+                      <span>
+                        {picks.length} sélection{picks.length > 1 && "s"}
+                      </span>
+                    </div>
+                    <TicketMatches key={active} count={picks.length}>
+                      {Object.entries(draft.picks).map(([id, q]) => (
+                        <div className="pick-row" key={id}>
+                          <div>
+                            {q.label}
+                            <div className="slip-line">
+                              <b>{selectionLabel(q.selection, true)}</b>
+                              <b>{oddsText(q.odds)}</b>
+                            </div>
+                            {q.provider && <small>{q.provider}</small>}
+                          </div>
+                          <button
+                            disabled={busy}
+                            aria-label={"Retirer " + q.label}
+                            onClick={() => removePick(id)}
+                          >
+                            <X size={16} />
+                          </button>
+                        </div>
+                      ))}
+                    </TicketMatches>
+                    {picks.length > 0 && (
+                      <div className="slip-line">
+                        Cote totale <b>{oddsText(combinedOdds.toFixed(4))}</b>
+                      </div>
+                    )}
+                    <label>
+                      Mise virtuelle du ticket {active + 1}
+                      <input
+                        type="number"
+                        min=".01"
+                        step=".01"
+                        value={draft.stake}
+                        disabled={busy}
+                        onChange={(e) => edit({ stake: e.target.value })}
+                      />
+                    </label>
+                    {picks.length > 0 && (
+                      <div className="slip-line" aria-live="polite">
+                        Retour potentiel
+                        <b>
+                          {Number.isFinite(potential) && potential > 0
+                            ? "≈ " + potential.toFixed(2) + " " + wallet?.currency
+                            : "—"}
+                        </b>
+                      </div>
+                    )}
+                    <button disabled={busy} onClick={removeTicket}>
+                      Supprimer le ticket {active + 1}
+                    </button>
+                  </section>
+                </>
+              ) : (
+                <p role="status">Aucun ticket ouvert.</p>
               )}
-              <button disabled={busy} onClick={removeTicket}>
-                Supprimer le ticket {active + 1}
-              </button>
-            </section>
-          </>
-        ) : (
-          count === 0 && (
-            <div className="panel" role="status">
-              Sélectionnez vos cotes, puis cliquez sur « Nouveau ticket ».
-            </div>
-          )
-        )}
-        {training ? (
-          <span>
-            Le serveur vérifie vos choix avec les résultats réels après
-            validation.
-          </span>
-        ) : (
-          <>
-            <label>
-              Mode de règlement
-              <select
-                disabled={busy}
-                value={instant ? "instant" : "official"}
-                onChange={(e) => {
-                  setInstant(e.target.value === "instant");
-                  setDrafts(
-                    drafts.map((d) => ({ ...d, key: crypto.randomUUID() })),
-                  );
-                }}
-              >
-                <option value="instant">Simulation instantanée</option>
-                <option value="official">
-                  Attendre les résultats officiels
-                </option>
-              </select>
-            </label>
-            {instant && (
-              <span>
-                Scores fictifs tirés au hasard, communs à tous les tickets de
-                cette simulation.
-              </span>
-            )}
-          </>
-        )}
-      </div>
-      <footer className="ticket-summary">
-        <strong>
-          Total misé · {(total / 100).toFixed(2)} {wallet.currency}
-        </strong>
-        {warning && <span>{warning}</span>}
-        <div className="ticket-actions">
-          <button disabled={cannotCreate} onClick={createTicket}>
-            + Nouveau ticket
-          </button>
-          <button
-            className="primary"
-            disabled={
-              busy || !draft || count > 0 || !data.verified || !!warning
-            }
-            onClick={() => void act(run)}
-          >
-            Simuler
-          </button>
-        </div>
-      </footer>
-    </div>
-  );
-  return (
-    <div className={wallet ? "columns composer" : "composer"}>
-      {wallet &&
-        (mobile ? (
-          <>
-            <div className="ticket-launch">
-              <button
-                disabled={busy}
-                onClick={() => sheet.current?.showModal()}
-              >
-                <TicketIcon size={18} /> Mes tickets ({drafts.length})
-              </button>
-              <button
-                className="primary"
-                disabled={cannotCreate}
-                onClick={createTicket}
-              >
-                + Nouveau ticket{count > 0 && " (" + count + ")"}
-              </button>
-            </div>
-            <dialog
-              ref={sheet}
-              aria-label="Mes tickets"
-              className="ticket-sheet"
-            >
-              {tickets}
-            </dialog>
-          </>
-        ) : (
-          <aside className="ticket-sidebar">{tickets}</aside>
-        ))}
-      <section>
+              {draft && (
+                <>
+                  {training ? (
+                    <span>
+                      Le serveur vérifie vos choix avec les résultats réels après
+                      validation.
+                    </span>
+                  ) : (
+                    <>
+                      <label>
+                        Mode de règlement
+                        <select
+                          disabled={busy}
+                          value={instant ? "instant" : "official"}
+                          onChange={(e) => {
+                            setInstant(e.target.value === "instant");
+                            setDrafts(
+                              drafts.map((d) => ({ ...d, key: crypto.randomUUID() })),
+                            );
+                          }}
+                        >
+                          <option value="instant">Simulation instantanée</option>
+                          <option value="official">
+                            Attendre les résultats officiels
+                          </option>
+                        </select>
+                      </label>
+                      {instant && (
+                        <span>
+                          Scores fictifs tirés au hasard, communs à tous les tickets de
+                          cette simulation.
+                        </span>
+                      )}
+                    </>
+                  )}
+                </>
+              )}
+              <footer className="ticket-summary">
+                <strong>
+                  Total misé · {(total / 100).toFixed(2)} {wallet?.currency}
+                </strong>
+                {warning && <span>{warning}</span>}
+                <div className="ticket-actions">
+                  <button
+                    className="primary"
+                    disabled={
+                      busy || !draft || !data.verified || !!warning
+                    }
+                    onClick={() => void act(run)}
+                  >
+                    Simuler les tickets
+                  </button>
+                </div>
+              </footer>
+            </>
+          )}
+        </section>
+      )}
+      <section className="composer" hidden={tab !== "matches"}>
         {data.matches.length > 0 && (
           <div className="switches">
             <button
@@ -421,18 +398,20 @@ export function Composer({
             )}
           />
         ) : (
-          data.matches.map((m) => (
-            <MatchCard
-              key={m.uuid}
-              m={m}
-              pick={pending[m.uuid]}
-              busy={oddsDisabled}
-              toggle={toggle}
-            />
-          ))
+          <div className="fixture-grid">
+            {data.matches.map((m) => (
+              <MatchCard
+                key={m.uuid}
+                m={m}
+                pick={pending[m.uuid]}
+                busy={oddsDisabled}
+                toggle={toggle}
+              />
+            ))}
+          </div>
         )}
       </section>
-    </div>
+    </>
   );
 }
 const shortTitles: Record<string, string> = {

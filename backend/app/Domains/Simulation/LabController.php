@@ -9,6 +9,7 @@ use App\Domains\Subscription\Exceptions\EntitlementException;
 use App\Domains\Subscription\Services\EntitlementService;
 use App\Models\User;
 use App\Shared\Http\ApiResponse as Api;
+use App\Shared\Support\DecimalMath;
 use Illuminate\Database\RecordNotFoundException;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -63,12 +64,48 @@ final class LabController
         $u = $r->user();
 
         return Account::locked($u, function () use ($data, $u): JsonResponse {
-            $this->plans->assertQuota($u, 'max_portfolios', Account::owned($u, 'portfolios')->count());
+            abort_if(Account::owned($u, 'portfolios')->exists(), 409, 'Un portefeuille existe déjà.');
             $uuid = (string) Str::uuid();
             $id = DB::table('portfolios')->insertGetId($data + ['uuid' => $uuid, 'user_id' => $u->id]);
             $this->ledger->post($id, 'initial_capital', $data['initial_capital']);
 
             return Api::success(['uuid' => $uuid] + $data, 201);
+        });
+    }
+
+    public function setBalance(Request $r): JsonResponse
+    {
+        $data = $r->validate([
+            'amount' => ['required', 'string', 'regex:/^\d{1,9}(\.\d{1,2})?$/', 'numeric', 'gte:0', 'max:100000000'],
+            'currency' => 'required|in:EUR,USD,XAF',
+        ]);
+        $user = $r->user();
+        $key = Account::key($r);
+
+        return Account::locked($user, function () use ($user, $data, $key): JsonResponse {
+            $wallet = Account::owned($user, 'portfolios')->orderBy('id')->lockForUpdate()->first();
+            if (! $wallet) {
+                $id = DB::table('portfolios')->insertGetId([
+                    'uuid' => Str::uuid(), 'user_id' => $user->id, 'name' => 'Principal',
+                    'currency' => $data['currency'], 'initial_capital' => $data['amount'],
+                ]);
+            } else {
+                abort_if($wallet->currency !== $data['currency'], 422, 'Devise incorrecte.');
+                $id = $wallet->id;
+            }
+
+            $previous = DB::table('portfolio_transactions')->where('uuid', $key)->first();
+            if ($previous) {
+                abort_unless($previous->portfolio_id === $id && in_array($previous->type, ['initial_capital', 'admin_adjustment'], true)
+                    && DecimalMath::comp((string) $previous->balance_after, $data['amount']) === 0, 409);
+            } else {
+                $difference = DecimalMath::sub($data['amount'], (string) ($wallet->available_balance ?? '0'));
+                if (! $wallet || DecimalMath::comp($difference, '0') !== 0) {
+                    $this->ledger->post($id, $wallet ? 'admin_adjustment' : 'initial_capital', $difference, transactionUuid: $key);
+                }
+            }
+
+            return Api::success(['balance' => DB::table('portfolios')->where('id', $id)->value('available_balance')]);
         });
     }
 
@@ -84,8 +121,19 @@ final class LabController
         return Api::success($archive->competitions());
     }
 
+    public function trainingDates(TrainingArchive $archive): JsonResponse
+    {
+        return Api::success(array_keys($archive->calendar()));
+    }
+
     public function training(Request $r, TrainingArchive $archive): JsonResponse
     {
+        if ($r->has('date')) {
+            $filters = $r->validate(['date' => 'required|date_format:Y-m-d']);
+
+            return Api::success($archive->onDate($filters['date']));
+        }
+
         $filters = $r->validate(['competition' => 'required|string|max:60', 'season' => 'required|string|max:9', 'day' => 'sometimes|integer']);
         $fixtures = $archive->fixtures($filters['competition'], $filters['season']);
         if (! isset($filters['day'])) {

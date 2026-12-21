@@ -71,6 +71,28 @@ final class LabTest extends TestCase
             ->assertOk()->assertJsonPath('data.data.0.uuid', $ticket['uuid']);
     }
 
+    public function test_training_calendar_groups_only_matches_of_the_requested_date(): void
+    {
+        if (! is_file(storage_path('app/private/training/Premier_League_2024-2025.json'))) {
+            $this->markTestSkipped('Archives locales non importées');
+        }
+        $dates = $this->getJson('/api/v1/training/dates')->assertOk()->json('data');
+        $this->assertContains('2024-10-05', $dates);
+        $this->assertNotContains('1900-01-01', $dates);
+        $groups = $this->getJson('/api/v1/training?date=2024-10-05')->assertOk()->json('data');
+        $this->assertGreaterThan(1, count($groups));
+        $this->assertCount(count($groups), array_unique(array_column($groups, 'id')));
+        foreach ($groups as $group) {
+            $this->assertNotEmpty($group['matches']);
+            foreach ($group['matches'] as $match) {
+                $this->assertStringStartsWith('2024-10-05', $match['kickoff_at']);
+                $this->assertArrayNotHasKey('score', $match);
+            }
+        }
+        $this->getJson('/api/v1/training?date=1900-01-01')->assertOk()->assertJsonCount(0, 'data');
+        $this->getJson('/api/v1/training?date=2024-02-31')->assertUnprocessable();
+    }
+
     public function test_training_catalog_and_mobile_round_filter(): void
     {
         if (! is_file(storage_path('app/private/competitions.json'))) {
@@ -109,6 +131,31 @@ final class LabTest extends TestCase
         $this->actingAs($this->user, 'sanctum');
         $this->portfolio = $this->postJson('/api/v1/portfolios', ['name' => 'Test', 'currency' => 'EUR', 'initial_capital' => '100.00'])->assertCreated()->json('data.uuid');
         $this->matches = $this->getJson('/api/v1/sync/pull')->assertOk()->json('data.matches');
+    }
+
+    public function test_virtual_balance_replaces_the_previous_amount_and_preserves_initial_capital(): void
+    {
+        $headers = ['Idempotency-Key' => (string) Str::uuid()];
+        $url = '/api/v1/portfolios/balance';
+        $data = ['currency' => 'EUR', 'amount' => '12.35'];
+        foreach (['-1', '1.001'] as $amount) {
+            $this->putJson($url, ['amount' => $amount] + $data, $headers)->assertUnprocessable();
+        }
+        $this->putJson($url, ['currency' => 'USD'] + $data, $headers)->assertUnprocessable();
+        $this->putJson($url, $data, $headers)->assertOk();
+        $this->putJson($url, $data, $headers)->assertOk();
+        $this->putJson($url, ['amount' => '10'] + $data, $headers)->assertConflict();
+        $this->assertDatabaseHas('portfolios', ['uuid' => $this->portfolio, 'initial_capital' => 100, 'available_balance' => '12.35']);
+        $this->assertDatabaseHas('portfolio_transactions', ['uuid' => $headers['Idempotency-Key'], 'amount' => '-87.65', 'balance_after' => '12.35']);
+        foreach (['0.00', '897.90', '500.00'] as $amount) {
+            $this->putJson($url, ['amount' => $amount] + $data, ['Idempotency-Key' => (string) Str::uuid()])
+                ->assertOk()->assertJsonPath('data.balance', $amount);
+        }
+        $this->putJson($url, $data, $headers)->assertOk()->assertJsonPath('data.balance', '500.00');
+        $this->postJson('/api/v1/portfolios', ['name' => 'Autre', 'currency' => 'EUR', 'initial_capital' => '100'])->assertConflict();
+        $this->actingAs(User::factory()->create(), 'sanctum');
+        $this->putJson($url, $data, ['Idempotency-Key' => (string) Str::uuid()])->assertOk();
+        $this->getJson('/api/v1/portfolios')->assertJsonCount(1, 'data')->assertJsonPath('data.0.available_balance', '12.35');
     }
 
     private function input(int $n = 1): array

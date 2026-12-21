@@ -99,7 +99,8 @@ async function run() {
       .fill(randomBytes(20).toString("hex") + "A1");
     await page.getByRole("checkbox").check();
     await page.getByRole("button", { name: "Créer mon compte" }).click();
-    await page.getByText("Nouveau portefeuille").waitFor();
+    const credit = page.getByRole("button", { name: "Modifier le solde fictif" });
+    await credit.waitFor();
     await page.getByRole("button", { name: "Historique" }).click();
     await page.getByText("Aucun ticket sur cette période.").waitFor();
     await page.getByRole("button", { name: "Matchs", exact: true }).click();
@@ -111,22 +112,40 @@ async function run() {
       ],
       { env, cwd },
     );
-    await page.getByRole("button", { name: "Créer", exact: true }).click();
-    const newTicket = page.getByRole("button", {
-      name: /^\+ Nouveau ticket/,
-    });
-    const simulate = page.getByRole("button", { name: "Simuler", exact: true });
+    await credit.click();
+    const popup = page.getByRole("dialog", { name: "Modifier le solde fictif" });
+    await popup.waitFor();
+    await page.keyboard.press("Escape");
+    await popup.waitFor({ state: "hidden" });
+    await credit.click();
+    await page.getByLabel("Nouveau solde").fill("900");
+    await popup.getByRole("button", { name: "Enregistrer", exact: true }).click();
+    const ticketsTab = page.getByRole("button", { name: "Tickets", exact: true });
+    const matchesTab = page.getByRole("button", { name: "Matchs", exact: true });
+    const selectedTab = page.getByRole("button", { name: /^Matches sélectionnés/ });
+    const openTab = page.getByRole("button", { name: /^Tickets ouverts/ });
+    const newTicket = page.getByRole("button", { name: "Créer le ticket" });
+    const simulate = page.getByRole("button", { name: "Simuler les tickets" });
     async function expectNoTicket() {
-      await page.getByText("Mes tickets · 0/50").waitFor();
-      if (
-        (await page.locator(".builder").count()) ||
-        (await simulate.isEnabled()) ||
-        (await newTicket.isEnabled()) ||
-        !(await page.locator(".odds button").first().isEnabled())
-      )
-        throw Error("État initial incorrect");
+      await ticketsTab.click();
+      await selectedTab.click();
+      if (await newTicket.isEnabled()) throw Error("Sélection non vide");
+      await openTab.click();
+      if ((await page.locator(".builder").count()) || (await simulate.isEnabled()))
+        throw Error("Ticket inattendu");
+      await matchesTab.click();
     }
-    await newTicket.waitFor();
+    await popup.waitFor({ state: "hidden" });
+    await credit.click();
+    await page.getByText(/Solde actuel/).filter({ hasText: /900(\.00)? EUR/ }).waitFor();
+    if (Number(await page.getByLabel("Nouveau solde").inputValue()) !== 900)
+      throw Error("Solde actuel absent du formulaire");
+    await page.getByLabel("Nouveau solde").fill("1000");
+    await popup.getByRole("button", { name: "Enregistrer", exact: true }).click();
+    await credit.click();
+    await page.getByText(/Solde actuel/).filter({ hasText: /1000(\.00)? EUR/ }).waitFor();
+    await page.getByRole("button", { name: "Annuler", exact: true }).click();
+    await popup.waitFor({ state: "hidden" });
     const competition = page.getByLabel("Compétition", { exact: true });
     await page.getByText("Premier League · 2025-2026").waitFor();
     await page.getByText("Liverpool FC – AFC Bournemouth").waitFor();
@@ -262,8 +281,8 @@ async function run() {
     await season.selectOption("2006");
     await page.getByText("64 matchs · 8 tours").waitFor();
     await page.getByText("Germany – Costa Rica").waitFor();
-    await competition.selectOption("Euro");
-    await page.getByText(/Aucun calendrier importé pour Euro/).waitFor();
+    await competition.selectOption("Copa_Libertadores");
+    await page.getByText(/Aucun calendrier importé pour Copa Libertadores/).waitFor();
     if (await page.locator(".fixture").count())
       throw Error("Matchs non filtrés");
     await competition.selectOption("Premier_League");
@@ -326,19 +345,11 @@ async function run() {
     await page.setViewportSize({ width: 390, height: 844 });
     const under = historical.getByRole("button", { name: /Moins de 0,5/ });
     await under.click();
-    await page.getByText("Mes tickets (0)", { exact: true }).click();
+    await ticketsTab.click();
     await page.getByText("Sélection en cours · 1").waitFor();
-    if (await page.locator(".builder").count())
-      throw Error("Ticket créé trop tôt");
-    await page.getByLabel("Fermer les tickets").click();
+    if (await page.locator(".builder").count()) throw Error("Ticket créé trop tôt");
     await newTicket.click();
-    if (
-      (await under.getAttribute("aria-pressed")) !== "false" ||
-      (await newTicket.isEnabled())
-    )
-      throw Error("Sélection mobile non réinitialisée");
-    await page.getByText("Mes tickets (1)", { exact: true }).click();
-    const sheet = page.getByRole("dialog");
+    const sheet = page.locator(".ticket-workspace");
     await sheet.getByText("Simple", { exact: true }).waitFor();
     await sheet.getByText(/Retour potentiel/).waitFor();
     const matches = sheet.locator(".ticket-matches summary");
@@ -354,10 +365,12 @@ async function run() {
     await sheet.getByText("Dupliquer le ticket 1").click();
 
     await page.setViewportSize({ width: 1280, height: 720 });
+    await matchesTab.click();
     await historical.getByRole("tab", { name: "Double chance" }).click();
     await historical.getByRole("button", { name: /^12 / }).click();
+    await ticketsTab.click();
     await newTicket.click();
-    await page.getByText("Simuler").click();
+    await simulate.click();
     await page.getByText("Ticket 2", { exact: true }).waitFor();
     if (
       (
@@ -394,7 +407,6 @@ async function run() {
     await page.getByText("7 derniers jours", { exact: true }).click();
     await page.getByText("2 tickets", { exact: true }).waitFor();
     await page.getByRole("button", { name: "Matchs", exact: true }).click();
-    await page.getByText("Nouvelle simulation").click();
     await page.getByText("Matchs à venir", { exact: true }).click();
     const firstMatch = page.locator(".odds").first();
     const fixtures = page.locator(".fixture");
@@ -429,35 +441,43 @@ async function run() {
     await firstOdd.click();
     await expectNoTicket();
     await firstOdd.click();
+    await ticketsTab.click();
     await newTicket.click();
     await page.getByText("Supprimer le ticket 1").click();
     await expectNoTicket();
     await firstOdd.click();
     await page.locator(".odds").nth(1).locator("button").first().click();
+    await ticketsTab.click();
     await page.getByText("Sélection en cours · 2").waitFor();
-    await page.getByText("Mes tickets · 0/50").waitFor();
+    await page.getByRole("button", { name: /Tickets ouverts 0/ }).waitFor();
     await newTicket.click();
     await page.getByText("Ticket 1 · 2").waitFor();
     await page
       .locator(".builder")
       .getByText("Combiné", { exact: true })
       .waitFor();
-    if (
-      (await page.locator('.odds button[aria-pressed="true"]').count()) ||
-      (await newTicket.isEnabled())
-    )
-      throw Error("Sélections non réinitialisées");
+    await selectedTab.click();
+    if (await newTicket.isEnabled()) throw Error("Sélections non réinitialisées");
+    await matchesTab.click();
     await firstOdd.click();
+    await ticketsTab.click();
     await page.getByText("Effacer", { exact: true }).click();
+    await openTab.click();
     await page.getByText("Ticket 1 · 2").waitFor();
+    await matchesTab.click();
     await firstOdd.click();
+    await ticketsTab.click();
     await newTicket.click();
     await page.getByLabel("Mise virtuelle du ticket 2").fill("5");
     await page.getByText("Dupliquer le ticket 2").click();
+    await matchesTab.click();
     await switchMarket("Double chance", 3);
     await firstMatch.getByRole("button", { name: /^1X / }).click();
+    await ticketsTab.click();
     await newTicket.click();
+    await matchesTab.click();
     await switchMarket("Résultat du match", 3);
+    await ticketsTab.click();
     await page.getByText("Ticket 2 · 1").click();
     await page.locator(".builder summary").click();
     await page
@@ -472,7 +492,11 @@ async function run() {
     )
       throw Error("Un ticket existant a réactivé les cotes");
     await page.getByText(/Total misé · 20.00/).waitFor();
-    await page.getByText("Simuler").click();
+    await matchesTab.click();
+    await firstOdd.click();
+    await ticketsTab.click();
+    await openTab.click();
+    await simulate.click();
     await page.getByText("Ticket 2", { exact: true }).waitFor();
     if (
       (await page.locator("article strong[data-verdict]").count()) !== 3 ||
@@ -481,6 +505,9 @@ async function run() {
       throw Error("Résultats incomplets");
     if ((await scores.getByText("Score fictif").count()) !== 4)
       throw Error("Scores fictifs non identifiés");
+    await selectedTab.click();
+    await page.getByText("Sélection en cours · 1").waitFor();
+    await page.getByText("Effacer", { exact: true }).click();
     await page.getByRole("button", { name: "Historique" }).click();
     await page.getByText("5 tickets", { exact: true }).waitFor();
     for (const [width, columns] of [
@@ -516,11 +543,11 @@ async function run() {
     if ((await simulation.inputValue()) !== "")
       throw Error("Filtre non réinitialisé");
     await page.getByRole("button", { name: "Matchs", exact: true }).click();
-    await page.getByText("Nouvelle simulation").click();
-    await page.getByLabel("Mode de règlement").selectOption("official");
     await page.locator(".odds button").first().click();
+    await ticketsTab.click();
     await newTicket.click();
-    await page.getByText("Simuler").click();
+    await page.getByLabel("Mode de règlement").selectOption("official");
+    await simulate.click();
     await page.getByText("Annuler ce ticket").click();
     await page.getByText("Annulé", { exact: true }).waitFor();
     await page.getByText("Bankroll", { exact: true }).click();

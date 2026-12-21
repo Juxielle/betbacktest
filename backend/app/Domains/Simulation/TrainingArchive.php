@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Domains\Simulation;
 
 use App\Shared\Support\DecimalMath;
+use Illuminate\Support\Facades\Cache;
 
 final class TrainingArchive
 {
@@ -34,6 +35,58 @@ final class TrainingArchive
         $rows = $this->read(storage_path("app/private/training/{$competition}_{$season}.json"));
 
         return array_column($rows, 'fixture');
+    }
+
+    /** @return array<string,array<string,list<string>>> Date => competition => seasons */
+    public function calendar(): array
+    {
+        $files = [];
+        foreach ($this->competitions() as $competition) {
+            foreach ($competition['seasons'] as $season) {
+                $id = $competition['id'];
+                $path = storage_path("app/private/training/{$id}_{$season}.json");
+                if (is_file($path)) {
+                    $files[$path] = [$id, $season, filemtime($path), filesize($path)];
+                }
+            }
+        }
+
+        return Cache::remember('training:calendar:'.md5(serialize($files)), 86400, function () use ($files): array {
+            $calendar = [];
+            foreach ($files as $path => [$id, $season]) {
+                $dates = [];
+                foreach ($this->read($path) as $row) {
+                    $dates[substr($row['fixture']['kickoff_at'], 0, 10)] = true;
+                }
+                foreach (array_keys($dates) as $date) {
+                    $calendar[$date][$id][] = $season;
+                }
+            }
+            ksort($calendar);
+
+            return $calendar;
+        });
+    }
+
+    /** @return list<array{id:string,name:string,matches:list<array<string,mixed>>}> */
+    public function onDate(string $date): array
+    {
+        $names = array_column($this->competitions(), 'name', 'id');
+        $groups = [];
+        foreach ($this->calendar()[$date] ?? [] as $id => $seasons) {
+            $matches = [];
+            foreach ($seasons as $season) {
+                foreach ($this->fixtures($id, $season) as $fixture) {
+                    if (str_starts_with($fixture['kickoff_at'], $date)) {
+                        $matches[] = $fixture;
+                    }
+                }
+            }
+            usort($matches, fn (array $a, array $b): int => $a['kickoff_at'] <=> $b['kickoff_at']);
+            $groups[] = ['id' => $id, 'name' => $names[$id], 'matches' => $matches];
+        }
+
+        return $groups;
     }
 
     /** @param list<string> $ids */

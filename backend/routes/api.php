@@ -33,12 +33,14 @@ Route::prefix('v1')->group(function (): void {
     // Authenticated routes
     Route::middleware('auth:sanctum')->group(function (): void {
         Route::get('training', [LabController::class, 'training']);
+        Route::get('training/dates', [LabController::class, 'trainingDates']);
         Route::get('training/competitions', [LabController::class, 'competitions']);
         Route::post('email/verification-notification', [LabController::class, 'send'])->middleware('throttle:3,1');
         Route::get('portfolios', [LabController::class, 'index']);
         Route::get('portfolios/{uuid}', [LabController::class, 'portfolio']);
         Route::post('staking/preview', [LabController::class, 'preview']);
         Route::post('portfolios', [LabController::class, 'create']);
+        Route::put('portfolios/balance', [LabController::class, 'setBalance']);
         Route::get('portfolios/{uuid}/transactions', [LabController::class, 'transactions']);
         Route::get('tickets', [LabController::class, 'history']);
         Route::get('tickets/{uuid}', [LabController::class, 'show']);

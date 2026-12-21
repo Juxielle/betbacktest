@@ -1,6 +1,6 @@
 import { History } from "./History";
 import { fields, message } from "./shared/api/forms";
-import { lazy, Suspense, useEffect, useState, type FormEvent } from "react";
+import { lazy, Suspense, useEffect, useRef, useState, type FormEvent } from "react";
 import {
   QueryClient,
   QueryClientProvider,
@@ -10,6 +10,7 @@ import {
 import {
   Activity,
   RefreshCw,
+  Wallet,
   LogOut,
   ArrowRight,
   ShieldCheck,
@@ -96,7 +97,16 @@ function Workspace() {
         (value === "history" ? "#historique" : ""),
     );
   }
-  const [wallet, setWallet] = useState("");
+  const [creditKey, setCreditKey] = useState("");
+  const creditDialog = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    if (creditKey) creditDialog.current?.showModal();
+  }, [creditKey]);
+  function closeCredit() {
+    creditDialog.current?.close();
+    setCreditKey("");
+    setNote("");
+  }
   const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
   const { data, error, refetch, isPending } = useQuery({
@@ -110,8 +120,7 @@ function Workspace() {
       }
     },
   });
-  const current =
-    data?.portfolios.find((p) => p.uuid === wallet) ?? data?.portfolios[0];
+  const current = data?.portfolios[0];
   const performance = useQuery({
     queryKey: ["metrics", current?.uuid],
     enabled: tab === "bankroll" && !!current,
@@ -187,7 +196,7 @@ function Workspace() {
                 await api.post("/auth/logout");
                 cache.clear();
                 setRegister(false);
-                setWallet("");
+                setCreditKey("");
                 setTab("matches");
               })
             }
@@ -196,7 +205,7 @@ function Workspace() {
           </button>
         )}
       </header>
-      {note && <p role="status">{note}</p>}
+      {note && !creditKey && <p role="status">{note}</p>}
       {error ? (
         <p role="alert">
           {message(error)}{" "}
@@ -255,11 +264,12 @@ function Workspace() {
       ) : (
         <main>
           <nav>
-            {["matches", "history", "bankroll", "backtesting"].map((k) => (
+            {["matches", "tickets", "history", "bankroll", "backtesting"].map((k) => (
               <button
                 key={k}
                 aria-pressed={tab === k}
                 onClick={() => {
+                  setCreditKey("");
                   setTab(k);
                   setNote("");
                 }}
@@ -267,13 +277,79 @@ function Workspace() {
                 {t("nav." + k)}
               </button>
             ))}
-            <button
-              aria-label="Actualiser"
-              onClick={() => void cache.invalidateQueries()}
-            >
-              <RefreshCw size={17} />
-            </button>
+            <div className="wallet-actions">
+              <button aria-label="Actualiser" onClick={() => void cache.invalidateQueries()}>
+                <RefreshCw size={17} />
+              </button>
+              <button
+                aria-label="Modifier le solde fictif"
+                title="Modifier le solde fictif"
+                aria-haspopup="dialog"
+                disabled={busy}
+                onClick={() => {
+                  setNote("");
+                  setCreditKey(crypto.randomUUID());
+                }}
+              >
+                <Wallet size={18} />
+              </button>
+            </div>
           </nav>
+          {creditKey && (
+            <dialog
+              ref={creditDialog}
+              className="top-up"
+              aria-labelledby="credit-title"
+              onCancel={(event) => {
+                event.preventDefault();
+                if (!busy) closeCredit();
+              }}
+            >
+              <form
+                className="panel"
+                onSubmit={(e) => {
+                  const values = fields(e);
+                  void act(async () => {
+                    await api.put("/portfolios/balance", {
+                      amount: values.amount,
+                      currency: current?.currency ?? values.currency,
+                    }, { headers: { "Idempotency-Key": creditKey } });
+                    closeCredit();
+                  }, "Solde fictif mis à jour.");
+                }}
+              >
+                <h2 id="credit-title">Modifier le solde fictif</h2>
+                {note && <p role="alert">{note}</p>}
+                {current ? (
+                  <span>Solde actuel · <b>{current.available_balance} {current.currency}</b></span>
+                ) : (
+                  <label>
+                    Devise du portefeuille
+                    <select name="currency" disabled={busy}>
+                      <option>EUR</option>
+                      <option>XAF</option>
+                      <option>USD</option>
+                    </select>
+                  </label>
+                )}
+                <label>
+                  Nouveau solde
+                  <input name="amount" type="number" inputMode="decimal" step="0.01"
+                    min="0" max="100000000" defaultValue={current?.available_balance}
+                    onFocus={(e) => e.currentTarget.select()} required autoFocus disabled={busy} />
+                </label>
+                <div className="switches">
+                  <button className="primary" disabled={busy}>Enregistrer</button>
+                  <button type="button" disabled={busy} onClick={closeCredit}>
+                    Annuler
+                  </button>
+                </div>
+              </form>
+            </dialog>
+          )}
+          {!current && !creditKey && tab !== "history" && (
+            <p>Cliquez sur l’icône du portefeuille pour définir votre solde fictif et commencer à jouer.</p>
+          )}
           {tab === "history" && <History busy={busy} act={act} />}
           {tab !== "history" && !data.verified && (
             <p>
@@ -292,31 +368,9 @@ function Workspace() {
               </button>
             </p>
           )}
-          {tab !== "history" && current && (
-            <div className="bar">
-              <select
-                aria-label="Portefeuille"
-                disabled={busy}
-                value={current.uuid}
-                onChange={(e) => {
-                  setWallet(e.target.value);
-                }}
-              >
-                {data.portfolios.map((p) => (
-                  <option key={p.uuid} value={p.uuid}>
-                    {p.name}
-                  </option>
-                ))}
-              </select>
-              <small>DISPONIBLE</small>
-              <b>
-                {current.available_balance} {current.currency}
-              </b>
-            </div>
-          )}
-          {(tab === "bankroll" || (!current && tab !== "history")) && (
-            <div className="columns">
+          {tab === "bankroll" && current && (
               <section>
+                <h2>Solde · {current.available_balance} {current.currency}</h2>
                 {performance.error && message(performance.error)}
                 {performance.data && (
                   <article>
@@ -339,63 +393,23 @@ function Workspace() {
                 {movements.error && message(movements.error)}
                 {movements.data?.map((m) => (
                   <div className="bar" key={m.uuid}>
-                    <span>{m.type}</span>
+                    <span>{m.type === "admin_adjustment" ? "Modification du solde" :
+                      m.type === "initial_capital" ? "Apport fictif" : m.type}</span>
                     <b>{m.amount}</b>
                     <span>Solde {m.balance_after}</span>
                   </div>
                 ))}
-                {!current && (
-                  <p>Créez un portefeuille pour commencer la simulation.</p>
-                )}
               </section>
-              <form
-                className="panel"
-                onSubmit={(e) => {
-                  const values = fields(e);
-                  void act(async () => {
-                    setWallet(
-                      (await api.post("/portfolios", values)).data.data.uuid,
-                    );
-                    setTab("matches");
-                  });
-                }}
-              >
-                <h2>Nouveau portefeuille</h2>
-                <label>
-                  Nom
-                  <input name="name" required defaultValue="Principal" />
-                </label>
-                <label>
-                  Capital fictif
-                  <input
-                    name="initial_capital"
-                    type="number"
-                    step=".01"
-                    min=".01"
-                    required
-                    defaultValue="1000"
-                  />
-                </label>
-                <select name="currency" aria-label="Devise">
-                  <option>EUR</option>
-                  <option>XAF</option>
-                  <option>USD</option>
-                </select>
-                <button disabled={busy} className="primary">
-                  Créer
-                </button>
-              </form>
-            </div>
           )}
           {data && (
             <Composer
               key={current?.uuid}
               data={data}
               wallet={current}
-              visible={tab === "matches"}
+              tab={tab}
               busy={busy}
               act={act}
-              showTickets={() => setTab("history")}
+              navigate={setTab}
             />
           )}
           {tab === "backtesting" && (
