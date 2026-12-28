@@ -102,7 +102,15 @@
   gap: 8px;
   margin-left: auto;
 }
-.lab .wallet-actions button:last-child {
+.lab .model-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  margin-left: 6px;
+  background: #123d38;
+  border-radius: 12px;
+  color: #83f5d6;
+}
+.lab .wallet-actions button[aria-haspopup="dialog"] {
   color: #52e5ba;
 }
 .lab .top-up {
@@ -114,6 +122,66 @@
   border-radius: 17px;
   background: #0d1627;
   color: inherit;
+}
+.lab .top-up.model-dialog {
+  width: min(560px, 94vw);
+}
+.lab .model-dialog .panel {
+  padding: 15px 17px;
+  gap: 10px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.lab .model-dialog h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.lab .model-matches {
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #b9c9de;
+  overflow-wrap: anywhere;
+}
+.lab .model-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+}
+.lab .model-fields label {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  font-size: 13px;
+  line-height: 1.25;
+  margin: 0;
+}
+.lab .model-dialog .model-fields :is(input, select) {
+  min-width: 0;
+  width: 100%;
+  margin-top: 3px;
+  height: 32px;
+  padding: 4px 8px;
+  border-radius: 7px;
+  box-sizing: border-box;
+}
+.lab .model-dialog .switches {
+  align-items: center;
+}
+.lab .model-dialog .switches strong {
+  font-size: 14px;
+  margin-right: auto;
+}
+.lab .model-dialog .switches button {
+  height: 32px;
+  padding: 4px 12px;
+  font-size: 13px;
+  border-radius: 7px;
+}
+.lab .model-dialog p[role] {
+  padding: 6px 9px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
 }
 .lab .top-up::backdrop {
   background: rgb(3 8 19 / 75%);

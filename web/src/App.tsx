@@ -11,6 +11,7 @@ import {
   Activity,
   RefreshCw,
   Wallet,
+  Bot,
   LogOut,
   ArrowRight,
   ShieldCheck,
@@ -40,6 +41,7 @@ type Fixture = {
   round_label?: string;
   playoff?: boolean;
   season?: string;
+  competitionName?: string;
   data_origin: string;
   odds: Quote[];
 };
@@ -98,6 +100,8 @@ function Workspace() {
     );
   }
   const [creditKey, setCreditKey] = useState("");
+  const displayed = useRef(new Map<string, Lab["matches"][number]>());
+  const [modelMatches, setModelMatches] = useState<Lab["matches"] | null>(null);
   const creditDialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     if (creditKey) creditDialog.current?.showModal();
@@ -293,6 +297,13 @@ function Workspace() {
               >
                 <Wallet size={18} />
               </button>
+              <button aria-label="Jouer avec un modèle" title="Jouer avec un modèle"
+                aria-haspopup="dialog" disabled={busy} onClick={() => {
+                  setNote("");
+                  setModelMatches(tab === "matches" ? [...displayed.current.values()] : []);
+                }}>
+                <Bot size={19} />
+              </button>
             </div>
           </nav>
           {creditKey && (
@@ -410,6 +421,9 @@ function Workspace() {
               busy={busy}
               act={act}
               navigate={setTab}
+              displayed={displayed}
+              modelMatches={modelMatches}
+              closeModel={() => setModelMatches(null)}
             />
           )}
           {tab === "backtesting" && (

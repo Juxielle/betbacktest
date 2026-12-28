@@ -29,6 +29,40 @@ final class TrainingArchive
     }
 
     /** @return list<array<string,mixed>> */
+    public function modelHistory(string $before): array
+    {
+        $history = [];
+        foreach ($this->calendar()[$before] ?? [] as $competition => $seasons) {
+            foreach ($seasons as $season) {
+                $rows = $this->read(storage_path("app/private/training/{$competition}_{$season}.json"));
+                foreach ($rows as $row) {
+                    $fixture = $row['fixture'];
+                    if (substr($fixture['kickoff_at'], 0, 10) >= $before || ! isset($row['score'][0], $row['score'][1])) {
+                        continue;
+                    }
+                    $prices = [];
+                    foreach ($fixture['odds'] as $quote) {
+                        $key = $quote['selection'];
+                        if (in_array($key, ['1', 'X', '2'], true) && $quote['odds'] > ($prices[$key]['odds'] ?? 1)) {
+                            $prices[$key] = $quote;
+                        }
+                    }
+                    if (count($prices) === 3) {
+                        $history[] = [
+                            'id' => $fixture['uuid'], 'home' => $fixture['home'], 'away' => $fixture['away'],
+                            'date' => str_replace(' ', 'T', substr($fixture['kickoff_at'], 0, 19)).(strlen($fixture['kickoff_at']) === 10 ? 'T00:00:00Z' : 'Z'),
+                            'prices' => $prices, 'score' => $row['score'],
+                        ];
+                    }
+                }
+            }
+        }
+        usort($history, fn (array $a, array $b): int => $a['date'] <=> $b['date']);
+
+        return array_slice($history, -500);
+    }
+
+    /** @return list<array<string,mixed>> */
     public function fixtures(string $competition, string $season): array
     {
         abort_unless(preg_match('/^[A-Za-z0-9_]+$/D', $competition) && preg_match('/^\d{4}(-\d{4})?$/D', $season), 422);

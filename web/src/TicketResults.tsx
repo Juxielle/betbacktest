@@ -7,6 +7,7 @@ import {
   Ticket,
 } from "lucide-react";
 import type { Lab } from "./App";
+import { modelLabel } from "./prediction/catalog";
 import { oddsText, selectionLabel } from "./markets";
 import "./ticket-results.css";
 
@@ -14,6 +15,7 @@ type TicketData = Lab["tickets"][number];
 export type Result = { ticket?: TicketData; message?: string };
 type Score = { home_score: number; away_score: number };
 type Leg = {
+  prediction_model?: string;
   match_id: string;
   label: string;
   provider?: string;
@@ -139,6 +141,9 @@ export function TicketCard({
           <small>
             {legs.length > 1 ? "Combiné" : "Simple"} · N°{" "}
             {ticket.uuid.slice(0, 8)}
+            {legs[0]?.prediction_model && (
+              <b className="model-badge">Modèle · {modelLabel(legs[0].prediction_model)}</b>
+            )}
           </small>
         </div>
         <strong data-verdict={ticket.status}>

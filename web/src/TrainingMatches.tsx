@@ -197,7 +197,9 @@ function CompetitionMatches({
               : "Cotes historiques sans horaire vérifié."}
           </p>
           <div className="fixture-grid">
-            {visible.slice(0, limit).map((m) => render({ ...m, odds: prices(m) }))}
+            {visible.slice(0, limit).map((m) => render({
+              ...m, competitionName: competition.name, season, odds: prices(m),
+            }))}
           </div>
           {limit < visible.length && (
             <button onClick={() => setLimit(limit + 20)}>
@@ -375,7 +377,9 @@ function CalendarMatches({ dates, render }: { dates: string[]; render: RenderMat
                   <small>{odds.provider}</small>
                 </div>
                 <div className="fixture-grid">
-                  {group.matches.map((m) => render({ ...m, odds: odds.prices(m) }))}
+                  {group.matches.map((m) => render({
+                    ...m, competitionName: group.name, odds: odds.prices(m),
+                  }))}
                 </div>
               </section>
             );

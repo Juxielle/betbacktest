@@ -1,0 +1,94 @@
+import { fireEvent, render, screen } from "@testing-library/react";
+import { afterEach, expect, it, vi } from "vitest";
+import "./i18n";
+import { App } from "./App";
+import { httpClient } from "./shared/api/httpClient";
+import { generate } from "./prediction/generate";
+import { predictionModes } from "./prediction/types";
+
+const matches = Array.from({ length: 70 }, (_, i) => ({
+  id: String(i), home: "A", away: "B", date: "2025-04-02T10:00:00Z",
+  prices: {
+    "1": { uuid: "home" + i, odds: "3" },
+    X: { uuid: "draw" + i, odds: "4" },
+    "2": { uuid: "away" + i, odds: "2" },
+  },
+}));
+const pool = { matches, history: [] };
+afterEach(() => {
+  vi.restoreAllMocks();
+  vi.unstubAllGlobals();
+});
+
+it.each(predictionModes)("generates distinct tickets with %s using market odds when history is missing", mode => {
+  const batch = generate(pool, mode, 50, 20);
+  expect(new Set(batch.map(ticket => [...ticket].sort().join())).size).toBe(50);
+  for (const ticket of batch) {
+    expect(new Set(ticket).size).toBe(20);
+    expect(ticket.every(id => id.startsWith("away"))).toBe(true);
+  }
+});
+
+it("uses calibrated team form when the historical signal contradicts market odds", () => {
+  const history = Array.from({ length: 60 }, (_, i) => ({
+    ...matches[0]!, id: "past" + i, score: [3, 0] as [number, number],
+    date: new Date(Date.UTC(2025, 1, 1 + i, 10)).toISOString(),
+  }));
+  const sample = { matches: matches.slice(0, 1), history };
+  expect(generate(sample, "market", 1, 1)).toEqual([["away0"]]);
+  for (const mode of ["form", "hybrid", "auto"] as const)
+    expect(generate(sample, mode, 1, 1)).toEqual([["home0"]]);
+});
+
+it("submits the model selection and displays the settled ticket", async () => {
+  vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ ok: true, json: async () => [
+    { id: "Ligue", name: "Ligue", seasons: ["2025"] },
+  ] }));
+  vi.stubGlobal("scrollTo", vi.fn());
+  Object.assign(HTMLDialogElement.prototype, {
+    showModal(this: HTMLDialogElement) { this.open = true; },
+    close(this: HTMLDialogElement) { this.open = false; },
+  });
+  const lab = {
+    portfolios: [{ uuid: "wallet", currency: "EUR", available_balance: "50" }],
+    verified: true, features: {}, matches: [], tickets: [],
+  };
+  const fixtures = matches.slice(0, 2).map((m, i) => ({
+    uuid: m.id, home: m.home, away: m.away, day: i + 1, kickoff_at: "2025-04-02 10:00:00",
+    odds: ["Alpha", "Beta"].flatMap(provider => Object.entries(m.prices).map(([selection, q]) => ({
+      selection, provider, odds: q.odds, uuid: provider + q.uuid,
+    }))),
+  }));
+  vi.spyOn(httpClient, "get").mockImplementation(async url => ({
+    data: { data: url === "/training" ? fixtures : url === "/training/model-history" ? [] : lab },
+  }));
+  const post = vi.spyOn(httpClient, "post").mockResolvedValue({
+    data: { data: { results: [{ ticket: {
+      uuid: "test", currency: "EUR", status: "won", stake: "10", payout: "20",
+      created_at: "2025-04-01 12:00:00", total_odds: "2",
+      selections: JSON.stringify([{ match_id: "0", label: "A – B", prediction_model: "hybrid",
+        actual_score: { home_score: 0, away_score: 1 }, selection: "2", locked_odds: "2", verdict: "won" }]),
+    } }] } },
+  });
+  render(<App />);
+  await screen.findByText("Journée 2");
+  fireEvent.change(screen.getByLabelText("Journée"), { target: { value: "2" } });
+  fireEvent.change(screen.getByLabelText("Source des cotes"), { target: { value: "Beta" } });
+  fireEvent.click(await screen.findByLabelText("Jouer avec un modèle"));
+  const summary = screen.getByText("1 match sélectionné").parentElement!;
+  expect(summary).toHaveTextContent("Ligue · 2025 · J2 · 02/04/2025 · Beta");
+  const dialog = screen.getByRole("dialog");
+  expect(dialog.querySelector("ul")).toBeNull();
+  expect(dialog).not.toHaveTextContent("1X2 ");
+  expect(screen.getByLabelText("Nombre de matchs par ticket")).toHaveAttribute("max", "1");
+  expect(screen.getByLabelText("Nombre de tickets à générer")).toHaveValue(1);
+  fireEvent.change(screen.getByLabelText(/Modèle de prédiction/), { target: { value: "hybrid" } });
+  fireEvent.change(screen.getByLabelText("Nombre de matchs par ticket"), { target: { value: "1" } });
+  fireEvent.click(screen.getByText("Générer"));
+  expect(await screen.findByText("Modèle · Hybride")).toBeInTheDocument();
+  expect(screen.getByText("Score réel")).toBeInTheDocument();
+  expect(post.mock.calls[0]?.[1]).toMatchObject({ mutations: [{
+    portfolio_id: "wallet", stake: "10.00", selections: ["Betaaway1"],
+    prediction_model: "hybrid", training: true, instant: true,
+  }] });
+});

@@ -87,6 +87,24 @@ final class TicketService
                     }
                 }
             }
+            if ($scores !== null && isset($input['prediction_model'])) {
+                $models = ['market', 'form', 'hybrid', 'auto'];
+                foreach ([
+                    'dynamic' => [0, 8], 'v15' => [0, 3], 'method' => [1, 20],
+                    'market' => [0, 4], 'adaptive' => [0, 4], 'v11' => [0, 2],
+                    'v12' => [0, 5], 'last' => [1, 4], 'v13' => [1, 6],
+                    'gap' => [0, 13], 'algorithm' => [0, 9], 'profile' => [1, 3],
+                    'experimental' => [0, 10],
+                ] as $family => [$first, $last]) {
+                    foreach (range($first, $last) as $index) {
+                        $models[] = $family.'-'.$index;
+                    }
+                }
+                $model = validator($input, ['prediction_model' => ['string', 'in:'.implode(',', $models)]])->validate()['prediction_model'];
+                foreach ($locked as $index => $leg) {
+                    $locked[$index]['prediction_model'] = $model;
+                }
+            }
             $total = '1';
             foreach ($locked as $leg) {
                 $total = bcmul($total, $leg['locked_odds'], 4 * count($ids));

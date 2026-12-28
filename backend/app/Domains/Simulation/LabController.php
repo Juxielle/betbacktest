@@ -126,6 +126,13 @@ final class LabController
         return Api::success(array_keys($archive->calendar()));
     }
 
+    public function modelHistory(Request $request, TrainingArchive $archive): JsonResponse
+    {
+        $filters = $request->validate(['before' => 'required|date_format:Y-m-d']);
+
+        return Api::success($archive->modelHistory($filters['before']));
+    }
+
     public function training(Request $r, TrainingArchive $archive): JsonResponse
     {
         if ($r->has('date')) {

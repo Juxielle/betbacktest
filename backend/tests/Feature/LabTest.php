@@ -60,7 +60,9 @@ final class LabTest extends TestCase
         $ticket = $this->postJson('/api/v1/sync', ['mutations' => [$item]], ['Idempotency-Key' => $id])
             ->assertOk()->assertJsonPath('data.results.0.status', 'accepted')->json('data.results.0.ticket');
         $leg = json_decode($ticket['selections'], true)[0];
-        $this->assertSame(['home_score' => $home, 'away_score' => $away], $leg['actual_score']);
+        $this->assertSame($home, $leg['actual_score']['home_score']);
+        $this->assertSame($away, $leg['actual_score']['away_score']);
+        $this->assertArrayNotHasKey('prediction_model', $leg);
         $this->assertArrayNotHasKey('simulated_score', $leg);
         if ($refund) {
             $this->assertSame('void', $leg['verdict']);
@@ -69,6 +71,31 @@ final class LabTest extends TestCase
         }
         $this->getJson('/api/v1/tickets?simulation_id='.$ticket['simulation_id'])
             ->assertOk()->assertJsonPath('data.data.0.uuid', $ticket['uuid']);
+    }
+
+    public function test_model_uses_only_prior_results_and_preserves_model_in_history(): void
+    {
+        if (! is_file(storage_path('app/private/training/Premier_League_2024-2025.json'))) {
+            $this->markTestSkipped('Archive absente');
+        }
+        $past = $this->getJson('/api/v1/training/model-history?before=2024-10-05')->assertOk()->json('data');
+        $this->assertNotEmpty($past);
+        $this->assertLessThan('2024-10-05', max(array_column($past, 'date')));
+        $matches = $this->getJson('/api/v1/training?competition=Premier_League&season=2024-2025&day=1')->assertOk()->json('data.matches');
+        $item = [
+            'client_mutation_id' => (string) Str::uuid(), 'portfolio_id' => $this->portfolio,
+            'stake' => '10', 'instant' => true, 'training' => true, 'prediction_model' => 'dynamic-7',
+            'selections' => [$matches[0]['odds'][0]['uuid'], $matches[1]['odds'][0]['uuid']],
+        ];
+        $ticket = $this->postJson('/api/v1/sync', ['mutations' => [$item]], ['Idempotency-Key' => (string) Str::uuid()])
+            ->assertOk()->assertJsonPath('data.results.0.status', 'accepted')->json('data.results.0.ticket');
+        $this->assertNotNull($ticket['payout']);
+        $history = $this->getJson('/api/v1/tickets?simulation_id='.$ticket['simulation_id'])->assertOk()->json('data.data.0');
+        $this->assertSame($ticket['selections'], $history['selections']);
+        foreach (json_decode($history['selections'], true) as $leg) {
+            $this->assertSame('dynamic-7', $leg['prediction_model']);
+            $this->assertArrayHasKey('actual_score', $leg);
+        }
     }
 
     public function test_training_calendar_groups_only_matches_of_the_requested_date(): void

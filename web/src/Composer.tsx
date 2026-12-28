@@ -1,12 +1,15 @@
 import { TrainingMatches } from "./TrainingMatches";
+import { ModelDialog } from "./ModelDialog";
+import { useQueryClient } from "@tanstack/react-query";
 import { markets, selectionLabel, oddsText } from "./markets";
 import { X } from "lucide-react";
-import { useState } from "react";
+import { useLayoutEffect, useState, type RefObject } from "react";
 import { SimulationResults, TicketMatches, type Result } from "./TicketResults";
 import type { Lab } from "./App";
 import { httpClient as api } from "./shared/api/httpClient";
 
 type Pick = Lab["matches"][number]["odds"][number] & { label: string };
+type Displayed = RefObject<Map<string, Lab["matches"][number]>>;
 type Draft = {
   key: string;
   stake: string;
@@ -20,14 +23,21 @@ export function Composer({
   busy,
   act,
   navigate,
+  displayed,
+  modelMatches,
+  closeModel,
 }: {
   data: Lab;
   wallet: Lab["portfolios"][number] | undefined;
   tab: string;
   busy: boolean;
   act: (task: () => Promise<unknown>, success?: string) => Promise<void>;
-  navigate: (tab: "matches" | "history") => void;
+  navigate: (tab: "matches" | "history" | "tickets") => void;
+  displayed: Displayed;
+  modelMatches: Lab["matches"] | null;
+  closeModel: () => void;
 }) {
+  const cache = useQueryClient();
   const [drafts, setDrafts] = useState<Draft[]>([]);
   const [pending, setPending] = useState<Draft["picks"]>({});
   const [nextStake, setNextStake] = useState("10");
@@ -153,6 +163,17 @@ export function Composer({
   }
   return (
     <>
+      {modelMatches && (
+        <ModelDialog matches={modelMatches} training={training} wallet={wallet} verified={data.verified} close={closeModel}
+          complete={batch => {
+            setResults(batch);
+            setView("results");
+            closeModel();
+            navigate("tickets");
+            window.scrollTo(0, 0);
+            void cache.invalidateQueries();
+          }} />
+      )}
       {tab === "tickets" && (
         <section className="ticket-workspace">
           <div className="switches ticket-tabs" role="group" aria-label="Gestion des tickets">
@@ -390,6 +411,7 @@ export function Composer({
             render={(m) => (
               <MatchCard
                 key={m.uuid}
+                displayed={displayed}
                 m={m}
                 pick={pending[m.uuid]}
                 busy={oddsDisabled}
@@ -402,6 +424,7 @@ export function Composer({
             {data.matches.map((m) => (
               <MatchCard
                 key={m.uuid}
+                displayed={displayed}
                 m={m}
                 pick={pending[m.uuid]}
                 busy={oddsDisabled}
@@ -423,16 +446,23 @@ const shortTitles: Record<string, string> = {
 };
 function MatchCard({
   m,
+  displayed,
   pick,
   busy,
   toggle,
 }: {
   m: Lab["matches"][number];
+  displayed: Displayed;
   pick: Pick | undefined;
   busy: boolean;
   toggle: (id: string, q: Pick) => void;
 }) {
   const [marketTitle, setMarketTitle] = useState("");
+  useLayoutEffect(() => {
+    const list = displayed.current;
+    list.set(m.uuid, m);
+    return () => { list.delete(m.uuid); };
+  }, [displayed, m]);
   const codes = new Set(m.odds.map((q) => q.selection));
   const groups = [
     ...markets,
