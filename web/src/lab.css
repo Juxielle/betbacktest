@@ -5,7 +5,7 @@
   text-overflow: ellipsis;
 }
 .lab .training-mode {
-  margin: 12px 0 16px;
+  margin: 8px 0 10px;
 }
 .lab .training-mode button {
   flex: 1 1 170px;
@@ -21,13 +21,17 @@
   flex: 1 1 170px;
 }
 .lab .training .filters {
-  margin-bottom: 14px;
+  margin-bottom: 9px;
 }
 .lab .training .filters label {
   min-width: 0;
   flex: 1 1 130px;
 }
 .lab .training .filters select {
+  height: 32px;
+  padding: 4px 8px;
+  margin-top: 3px;
+  box-sizing: border-box;
   text-overflow: ellipsis;
 }
 .lab {
@@ -47,7 +51,7 @@
   flex-wrap: wrap;
 }
 .lab header {
-  padding: 23px 0;
+  padding: 13px 0;
   border-bottom: 1px solid #22314a;
 }
 .lab strong {
@@ -80,12 +84,12 @@
 .lab h3 {
   font-size: 17px;
   font-weight: 600;
-  margin: 8px 0 16px;
+  margin: 6px 0 10px;
 }
 .lab p {
   color: #aabed2;
   line-height: 1.65;
-  margin: 15px 0;
+  margin: 10px 0;
   overflow-wrap: anywhere;
 }
 .lab p[role] {
@@ -95,7 +99,8 @@
   color: #ffe4a6;
 }
 .lab nav {
-  margin: 24px 0;
+  margin: 14px 0;
+  gap: 8px;
 }
 .lab .wallet-actions {
   display: flex;
@@ -123,12 +128,38 @@
   background: #0d1627;
   color: inherit;
 }
+.lab .auto-budget {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: end;
+}
+.lab .auto-budget label select,
+.lab .auto-budget input[type="number"],
+.lab .auto-budget button.primary {
+  box-sizing: border-box;
+  height: 32px;
+  margin-top: 3px;
+  padding: 4px 12px;
+}
+.lab #goal-description { color: #b9c9de; line-height: 1.35; }
+.lab .model-tests .model-dialog .switches {
+  justify-content: flex-end;
+}
+.lab .model-tests .model-fields select {
+  text-overflow: ellipsis;
+}
+@media (min-width: 960px) {
+  .lab .model-tests .model-fields {
+    grid-template-columns: minmax(0, 2fr) 1fr 1fr 1.2fr;
+  }
+}
 .lab .top-up.model-dialog {
   width: min(560px, 94vw);
 }
 .lab .model-dialog .panel {
-  padding: 15px 17px;
-  gap: 10px;
+  padding: 12px 14px;
+  gap: 8px;
   grid-template-columns: minmax(0, 1fr);
 }
 .lab .model-dialog h2 {
@@ -141,6 +172,34 @@
   line-height: 1.4;
   color: #b9c9de;
   overflow-wrap: anywhere;
+}
+.lab .model-matches summary {
+  cursor: pointer;
+  padding-block: 3px;
+}
+.lab .model-matches summary::marker,
+.lab .model-matches li span:nth-child(2) {
+  color: #83f5d6;
+}
+.lab .model-matches ul {
+  margin: 4px 0 0;
+  padding: 0;
+  max-height: min(180px, 25dvh);
+  overflow-y: auto;
+}
+.lab .model-matches li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 8px;
+  padding: 5px 4px;
+  border-top: 1px solid #293953;
+}
+.lab .model-matches li span:first-child {
+  color: white;
+}
+.lab .model-matches li span:nth-child(3) {
+  flex-basis: 100%;
 }
 .lab .model-fields {
   display: grid;
@@ -163,6 +222,45 @@
   padding: 4px 8px;
   border-radius: 7px;
   box-sizing: border-box;
+}
+.lab .model-dialog .model-fields.individual {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+.lab .model-dialog .individual .model-chooser {
+  grid-column: auto;
+}
+.lab .model-dialog label.individual-toggle {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  min-height: 32px;
+  margin: 0;
+}
+.lab .model-dialog .individual-toggle input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #83f5d6;
+}
+.lab .model-dialog .model-fields.ticket-settings {
+  grid-template-columns: 48px minmax(0, 1fr) minmax(0, 1.5fr);
+  align-items: center;
+  max-height: 32dvh;
+  overflow-y: auto;
+  gap: 4px 8px;
+  padding: 3px;
+  font-size: 13px;
+  color: #b9c9de;
+}
+.lab .ticket-settings > div { display: contents; }
+.lab .ticket-settings > span {
+  position: sticky;
+  top: 0;
+  background: #101c30;
+  padding-block: 4px;
 }
 .lab .model-dialog .switches {
   align-items: center;
@@ -194,19 +292,19 @@
 }
 .lab .bar {
   justify-content: space-between;
-  margin: 16px 0;
+  margin: 10px 0;
 }
 .lab .intro,
 .lab .columns {
   display: grid;
   grid-template-columns: minmax(0, 1.65fr) minmax(290px, 1fr);
-  gap: 26px;
+  gap: 18px;
   align-items: start;
 }
 .lab .ticket-workspace {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 16px;
+  gap: 10px;
 }
 .lab .ticket-tabs button,
 .lab .ticket-actions button {
@@ -232,7 +330,7 @@
   list-style-type: disclosure-open;
 }
 .lab .pick-row + .pick-row {
-  margin-top: 12px;
+  margin-top: 8px;
 }
 .lab .slip-line,
 .lab .pick-row {
@@ -244,7 +342,7 @@
 }
 .lab .pick-row {
   border-top: 1px solid #293953;
-  padding-top: 12px;
+  padding-top: 8px;
 }
 .lab .pick-row > div {
   flex: 1;
@@ -254,9 +352,9 @@
 }
 .lab .ticket-summary {
   display: grid;
-  gap: 8px;
+  gap: 6px;
   border-top: 1px solid #293953;
-  padding-top: 12px;
+  padding-top: 8px;
   color: #ffe4a6;
   font-size: 13px;
 }
@@ -282,7 +380,7 @@
   color: #ff988e;
 }
 .lab .intro {
-  padding-top: 12vh;
+  padding-top: clamp(24px, 7vh, 76px);
   align-items: center;
   gap: 8%;
 }
@@ -291,12 +389,12 @@
   background: #0d1627;
   border: 1px solid #22314a;
   border-radius: 17px;
-  padding: 22px;
-  margin-bottom: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
 }
 .lab .panel {
   display: grid;
-  gap: 15px;
+  gap: 10px;
 }
 .lab label {
   display: block;
@@ -309,7 +407,7 @@
 .lab button {
   border: 1px solid #293953;
   border-radius: 9px;
-  padding: 10px 13px;
+  padding: 8px 11px;
   color: white;
   background: #142039;
   font-size: 14px;
@@ -318,7 +416,7 @@
 .lab label select {
   display: block;
   width: 100%;
-  margin-top: 6px;
+  margin-top: 4px;
   background: #080f1c;
 }
 .lab button {
@@ -339,18 +437,18 @@
   background: #52e5ba;
   color: #052721;
   border: 0;
-  padding: 13px;
+  padding: 10px 13px;
 }
 .lab .fixture-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin-block: 12px;
+  gap: 10px;
+  margin-block: 8px;
 }
 .lab .composer .fixture {
   min-width: 0;
   overflow-wrap: anywhere;
-  padding: 10px 12px;
+  padding: 8px 11px;
   margin: 0;
   border-radius: 12px;
 }
@@ -363,7 +461,7 @@
   flex-wrap: wrap-reverse;
 }
 .lab .fixture-heading h3 {
-  margin: 0;
+  margin: 0 auto 0 0;
   font-size: 15px;
 }
 .lab .fixture-heading small {
@@ -371,7 +469,7 @@
   color: #aabed2;
 }
 .lab .market-tabs {
-  margin: 5px 0 7px;
+  margin: 4px 0 5px;
   border-bottom: 1px solid #233452;
   display: flex;
   overflow-x: auto;
@@ -446,6 +544,36 @@
     justify-content: center;
     padding: 8px 3px;
   }
+}
+.lab .columns .panel {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 10px 12px;
+  margin: 0;
+  align-items: end;
+}
+.lab .columns .panel > :not(label),
+.lab .columns .panel > label:has([name=strategy_id],[name=walk_forward],[name=name]) {
+  grid-column: 1 / -1;
+}
+.lab .backtest-form .bar, .lab .backtest-report .bar {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  margin: 0;
+}
+
+.lab .training > .bar h2, .lab .columns h2 { margin: 0; }
+.lab .training > .bar { margin: 8px 0; }
+.lab .training > p[aria-live] { margin: 6px 0; }
+.lab .columns label { min-width: 0; }
+@media (min-width: 761px) {
+  .lab .composer:not([hidden]):has(> .switches + .training-mode) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 18px;
+  }
+  .lab .composer > :not(.switches) { grid-column: 1 / -1; min-width: 0; }
+  .lab .composer > .switches + .training-mode { margin: 0; }
+  .lab .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
   .lab .fixture-grid {

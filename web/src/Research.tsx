@@ -48,7 +48,7 @@ export function Research({ data, busy, act }: Props) {
     <>
       <div className="columns">
         <form
-          className="panel"
+          className="panel backtest-form"
           onSubmit={(e) => {
             const values = fields(e);
             void act(async () => {
@@ -130,7 +130,7 @@ export function Research({ data, busy, act }: Props) {
           </button>
         </form>
         <form
-          className="panel"
+          className="panel strategy-form"
           onSubmit={(e) => {
             const { home = "", weekday, logic, ...values } = fields(e);
             const conditions = [];
@@ -249,7 +249,7 @@ export function Research({ data, busy, act }: Props) {
         </form>
       </div>
       {uuid && (
-        <article>
+        <article className="backtest-report">
           <h2>Rapport · {run.data?.parameters.rules.name}</h2>
           <select
             value={uuid}

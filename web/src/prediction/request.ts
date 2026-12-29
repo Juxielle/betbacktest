@@ -1,3 +1,5 @@
+import type { AutomaticGoal } from "./options";
+
 type Price = { uuid: string; odds: string };
 export interface Game {
   id: string;
@@ -11,4 +13,6 @@ export type Pool = {
   matches: Game[];
 };
 export type EngineRequest = Pool & { model: string; size: number; count: number; stake: number; risk?: number };
-export type EngineReply = { tickets: string[][] } | { error: string };
+export type EngineReply = { tickets: string[][] } | { plan: AutomaticPlan } | { error: string };
+export type AutomaticRequest = { matches: Game[]; budget: number; goal?: AutomaticGoal };
+export type AutomaticPlan = { model: string; tickets: string[][]; stakes: string[] };

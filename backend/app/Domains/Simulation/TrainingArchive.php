@@ -123,6 +123,37 @@ final class TrainingArchive
         return $groups;
     }
 
+    /**
+     * @param  list<list<string>>  $tickets
+     * @param  list<string>  $stakes
+     * @return list<array{legs:list<array<string,mixed>>,total_odds:string,payout:string,status:string}>
+     */
+    public function testTickets(array $tickets, array $stakes): array
+    {
+        $this->load(array_merge(...$tickets));
+        $results = [];
+        foreach ($tickets as $index => $ids) {
+            $stake = $stakes[$index];
+            $legs = $this->resolve($ids);
+            $odds = '1';
+            foreach ($legs as $leg) {
+                abort_unless(in_array($leg['selection'], ['1', 'X', '2', '1X', 'X2', '12'], true), 422, 'Marché incompatible');
+                $odds = bcmul($odds, $leg['locked_odds'], 4 * count($legs));
+            }
+            $odds = DecimalMath::normalize($odds, 4);
+            $payout = in_array('lost', array_column($legs, 'verdict'), true) ? '0.00' : DecimalMath::mul($stake, $odds);
+            abort_if(DecimalMath::comp($odds, '999999.9999') > 0 || DecimalMath::comp($payout, '9999999999999.99') > 0, 422, 'Gain potentiel trop élevé');
+            $results[] = [
+                'legs' => $legs, 'total_odds' => $odds, 'payout' => $payout,
+                'status' => match (DecimalMath::comp($payout, $stake)) {
+                    1 => 'won', -1 => 'lost', default => 'refunded',
+                },
+            ];
+        }
+
+        return $results;
+    }
+
     /** @param list<string> $ids */
     public function load(array $ids): void
     {

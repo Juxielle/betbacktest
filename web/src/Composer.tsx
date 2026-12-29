@@ -26,6 +26,7 @@ export function Composer({
   displayed,
   modelMatches,
   closeModel,
+  onCount,
 }: {
   data: Lab;
   wallet: Lab["portfolios"][number] | undefined;
@@ -36,12 +37,16 @@ export function Composer({
   displayed: Displayed;
   modelMatches: Lab["matches"] | null;
   closeModel: () => void;
+  onCount: (count: number) => void;
 }) {
   const cache = useQueryClient();
   const [drafts, setDrafts] = useState<Draft[]>([]);
   const [pending, setPending] = useState<Draft["picks"]>({});
   const [nextStake, setNextStake] = useState("10");
   const count = Object.keys(pending).length;
+  useLayoutEffect(() => {
+    onCount(count || drafts.length);
+  }, [count, drafts.length, onCount]);
 
   const [view, setView] = useState<"selected" | "open" | "results">("selected");
   const [active, select] = useState(0);
@@ -486,6 +491,9 @@ function MatchCard({
     market?.codes.flatMap((code) =>
       m.odds.filter((q) => q.selection === code),
     ) ?? [];
+  const providers = [...new Set(quotes.map(q => q.provider))];
+  const inlineSource = m.day && providers.length === 1 && providers[0] !== "Estimation BETLAB" &&
+    market?.title !== "Total de buts" ? providers[0] : undefined;
 
   return (
     <article className="fixture">
@@ -510,6 +518,7 @@ function MatchCard({
             : m.data_origin === "synthetic_dev"
               ? "Démo"
               : m.data_origin}
+          {inlineSource && " · " + inlineSource}
         </small>
         <h3>
           {m.home} – {m.away}
@@ -535,7 +544,13 @@ function MatchCard({
               aria-controls={m.uuid + "-panel"}
               aria-selected={market === group}
               tabIndex={market === group ? 0 : -1}
-              onClick={() => setMarketTitle(group.title)}
+              onClick={event => {
+                setMarketTitle(group.title);
+                const tab = event.currentTarget;
+                const strip = tab.parentElement;
+                if (strip && strip.scrollWidth > strip.clientWidth)
+                  tab.scrollIntoView({ block: "nearest", inline: "center" });
+              }}
               onKeyDown={(event) => {
                 const next = {
                   ArrowRight: (index + 1) % groups.length,
@@ -569,12 +584,12 @@ function MatchCard({
           </small>
         )}
         {!quotes.length && <span>Cotes indisponibles pour ce marché</span>}
-        {m.day && quotes.length > 0 && (
+        {m.day && quotes.length > 0 && !inlineSource && (
           <div className="price-source">
             {quotes.some((q) => q.provider === "Estimation BETLAB") && (
               <span>≈ Cotes estimées par BETLAB</span>
             )}
-            {[...new Set(quotes.map((q) => q.provider))]
+            {providers
               .filter((p) => p !== "Estimation BETLAB")
               .map((p) => (
                 <span key={p}>

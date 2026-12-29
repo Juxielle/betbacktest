@@ -18,11 +18,13 @@ export { dynamicModels }
 export type DynamicModel=typeof dynamicModels[number]
 export const dynamicLengths=[2,3,4,5,6,7,8,10,12,15,20,30]
 export const ticketLengths=Array.from({length:29},(_,i)=>i+2)
-import { objectives } from '../src/prediction/options'
+import { objectives, type AutomaticGoal } from '../src/prediction/options'
 export { objectives }
 export type DynamicObjective=typeof objectives[number]
 export interface DynamicRequest {
   displayedRound?: boolean
+  automaticTest?: boolean
+  goal?: AutomaticGoal
   minMatches?:number;maxMatches?:number
   day:string;budget:number;minimum:number;maximum:number;preferred?:number;objective:DynamicObjective;risk:number;
   form:boolean;limit:number;fixed?:{model?:DynamicModel;length?:number;count?:number}
@@ -63,6 +65,10 @@ export function validateDynamicRequest(request:DynamicRequest) {
 }
 export function allocateBudget(request:DynamicRequest,count:number,prudent:boolean) {
   const budget=roundMoney(request.budget), min=roundMoney(request.minimum), max=roundMoney(request.maximum)
+  if(request.automaticTest) {
+    if(budget<min*count || budget>max*count) return
+    return {stake:request.budget/count,total:request.budget,remaining:0}
+  }
   const target=roundMoney(request.preferred ?? request.budget/4)
   const available=prudent?Math.max(min*count,Math.floor(budget*.65)):budget
   const stake=Math.min(max,Math.max(min,target),Math.floor(Math.min(available,budget)/count))
@@ -75,7 +81,12 @@ export function weightedStakes(request:DynamicRequest,total:number,tickets:Ticke
   const floor=roundMoney(request.minimum), cap=roundMoney(request.maximum)
   const amounts=tickets.map(()=>floor)
   let left=roundMoney(total)-floor*tickets.length
-  let active=tickets.map((ticket,i)=>({i,weight:ticketStats(ticket).chance}))
+  let active=tickets.map((ticket,i)=>{
+    const {chance,odds}=ticketStats(ticket)
+    const weight=request.goal==='coverage'?1:request.goal==='protect'?chance**2:
+      request.goal==='gain'?chance*Math.max(0,odds-1):chance
+    return {i,weight}
+  })
     .sort((a,b)=>b.weight-a.weight)
   while(left>0 && active.length) {
     const sum=active.reduce((s,t)=>s+t.weight,0)
@@ -101,18 +112,20 @@ export function lengthLabel(tickets:Ticket[]) {
 }
 
 // Keep a longer ticket and try shorter variants of the strongest combinations.
-export function mixedTickets(tickets:Ticket[],config:Config,lengths=dynamicLengths) {
-  const shorter=lengths.filter(n=>n<config.fixed).at(-1)
-  if(!shorter || tickets.length<2) return
+export function mixedTickets(tickets:Ticket[],config:Config,lengths=dynamicLengths,graduated=false) {
+  const options=lengths.filter(n=>n<config.fixed)
+  if(!options.length || tickets.length<2) return
   const mixed=tickets.slice()
   const order=tickets.map((t,i)=>({i,chance:ticketStats(t).chance})).sort((a,b)=>b.chance-a.chance)
   let changed=0
+  const target=graduated?tickets.length-1:Math.floor(tickets.length/2)
   for(const {i} of order) {
     const t=tickets[i]
+    const shorter=graduated?options[Math.floor(changed*options.length/target)]:options[options.length-1]
     const picks=t.picks.slice().sort((a,b)=>b.probability-a.probability).slice(0,shorter)
     if(validateTicket(picks,{...config,fixed:shorter,method:t.method},mixed.filter((_,j)=>j!==i))) continue
     mixed[i]={...t,picks}
-    if(++changed>=Math.floor(tickets.length/2)) break
+    if(++changed>=target) break
   }
   return changed?mixed:undefined
 }
@@ -188,6 +201,12 @@ function scorePortfolio(metrics:PortfolioForecast,history:ReturnType<typeof mode
   const weakComparison=!request.fixed?.model && model!=='Current' && history.days<2?.012:0
   const quality=(1-historicalWeight)*modeled+historicalWeight*observed-.13*metrics.concentration-.025*metrics.similarity
     -.04*metrics.critical-weakComparison
+  switch(request.goal) {
+    case 'coverage': return .65*metrics.perfect+.2*metrics.diversity+.15*metrics.coverage
+    case 'gain': return metrics.upside
+    case 'protect': return .7*metrics.recoveryProbability+.3*metrics.strongestChance
+    case 'profit': return metrics.profitProbability
+  }
   return .7*metrics.profitProbability+.3*quality
 }
 
@@ -200,10 +219,14 @@ export function optimizeDynamicPortfolio(input:Match[],request:DynamicRequest,ev
   const maxCount=Math.min(20,Math.floor(roundMoney(request.budget)/roundMoney(request.minimum)))
   const counts=request.fixed?.count!==undefined?[request.fixed.count]:[...new Set([1,2,3,4,5,6,8,10,12,15,20,maxCount])].filter(c=>c<=maxCount)
   const automatic=request.minMatches===undefined && request.maxMatches===undefined && request.fixed?.length===undefined
-  const lengths=(automatic?dynamicLengths:ticketLengths).filter(n=>n<=pool.length &&
+  const lengths=(automatic || request.automaticTest?dynamicLengths:ticketLengths).filter(n=>n<=pool.length &&
     n>=(request.minMatches ?? 2) && n<=(request.maxMatches ?? 30) &&
     (request.fixed?.length===undefined || n===request.fixed.length))
   if(!lengths.length) throw new Error(`Seulement ${pool.length} matchs admissibles pour cette journée. Réduisez le nombre de matchs demandé.`)
+  // Automatic tests can also combine singles and intermediate sizes in one batch.
+  const allowed=request.automaticTest && request.fixed?.length===undefined
+    ? [1,...ticketLengths].filter(n=>n>=(request.minMatches ?? 1) && n<=lengths[lengths.length-1])
+    : lengths
   const pairs=counts.flatMap((_,i)=>lengths.map((length,j)=>({length,count:counts[(i+j)%counts.length]}))).filter(p=>p.count<=maxCount)
   if(!pairs.length) throw new Error('La configuration dépasse le pool ou le budget disponible.')
   const forecastCache=new Map<string,PortfolioForecast>()
@@ -212,7 +235,7 @@ export function optimizeDynamicPortfolio(input:Match[],request:DynamicRequest,ev
   const deadline=performance.now()+Math.max(4500,request.limit*200)
   function candidate(tickets:Ticket[],model:DynamicModel,length:number,count:number,iterations:number):DynamicCandidate {
     const config=dynamicSettings(length,count)
-    if(tickets.length!==count || tickets.some((t,i)=>!lengths.includes(t.picks.length) ||
+    if(tickets.length!==count || tickets.some((t,i)=>!allowed.includes(t.picks.length) ||
       validateTicket(t.picks,{...config,fixed:t.picks.length,method:t.method},tickets.filter((_,j)=>j!==i)))) throw new Error('Portefeuille incomplet ou inadmissible.')
     const mixed=tickets.some(t=>t.picks.length!==length)
     const history=modelPerformance(mixed?[]:evidence,request.day,model,length,count)
@@ -220,7 +243,9 @@ export function optimizeDynamicPortfolio(input:Match[],request:DynamicRequest,ev
     const money=allocateBudget(request,count,confidenceLevel==='Faible')
     if(!money) throw new Error('Mise minimum indisponible.')
     tickets=weightedStakes(request,money.total,tickets)
-    if(tickets.some(t=>!Number.isFinite(ticketStats(t).gross))) throw new Error('Gain théorique hors plage.')
+    if(tickets.some(t=>!Number.isFinite(ticketStats(t).gross) ||
+      (request.automaticTest && (ticketStats(t).gross>9999999999999 || t.picks.reduce((p,q)=>p*q.odds,1)>999999.9999))))
+      throw new Error('Gain théorique hors plage.')
     const key=JSON.stringify(tickets.map(t=>t.picks.map(p=>[p.match.id,p.market])))+'|'+tickets.map(t=>t.stake).join(',')+'|'+iterations
     let forecast=forecastCache.get(key)
     if(!forecast){forecast=portfolioForecast(tickets,config,iterations);forecastCache.set(key,forecast)}
@@ -245,7 +270,7 @@ export function optimizeDynamicPortfolio(input:Match[],request:DynamicRequest,ev
     progress(.33*(index+1)/pairs.length)
     return {length,count,score}
   }).sort((a,b)=>b.score-a.score || a.count-b.count || a.length-b.length)
-  const perPair=models.length===1?1:3
+  const perPair=request.automaticTest?models.length:models.length===1?1:3
   const finalists=Math.max(2,Math.floor(request.limit/perPair))
   const best=shortcuts[0]
   const varied=shortcuts.find(p=>p.length!==best.length && p.count!==best.count && p.count>1 && p.length>2 && isFinite(p.score))
@@ -253,27 +278,33 @@ export function optimizeDynamicPortfolio(input:Match[],request:DynamicRequest,ev
     ...shortcuts.slice(0,Math.ceil(finalists*.5)),
     ...lengths.flatMap(length=>shortcuts.find(c=>c.length===length) ?? []),...shortcuts])].slice(0,finalists)
   const queue=shortlist.map(pair=>{
+    if(request.automaticTest) return {pair,chosen:[...models]}
     const ranked=models.filter(m=>m!=='Current').map(model=>({model,h:modelPerformance(evidence,request.day,model,pair.length,pair.count)}))
       .sort((a,b)=>b.h.days-a.h.days || b.h.perfect-a.h.perfect || b.h.high-a.h.high || a.h.brier-b.h.brier)
     const chosen=request.fixed?.model?[request.fixed.model]:
       ['Current',...(ranked.some(m=>m.h.days>=2)?ranked.slice(0,2).map(m=>m.model):['V13','Max Hit'])] as DynamicModel[]
     return {pair,chosen:[...new Set(chosen)]}
-  }).flatMap(({pair,chosen})=>chosen.map((model,priority)=>({...pair,model,priority}))).sort((a,b)=>a.priority-b.priority).slice(0,request.limit)
+  }).flatMap(({pair,chosen},i)=>chosen.map((model,priority)=>({...pair,model,priority:request.automaticTest?i:priority}))).sort((a,b)=>a.priority-b.priority).slice(0,request.limit)
   const candidates:DynamicCandidate[]=[]
   const built=new Map<string,Ticket[]>()
   const seen=new Set<string>()
   for(const {model,length,count} of queue) {
-    if(searched && (candidates.length || searched>=3) && performance.now()>=deadline) break
+    if(searched >= (request.automaticTest ? models.length : 1) && (candidates.length || searched>=3) && performance.now()>=deadline) break
     searched++
     try {
       const key=(model==='Recovery'?recoveryModel(evidence,request.day,length,count):model)+':'+length+':'+count
       let tickets=built.get(key)
       if(!tickets){tickets=buildDynamicTickets(pool,dynamicSettings(length,count),model,evidence,request.day);built.set(key,tickets)}
-      const mixed=mixedTickets(tickets,dynamicSettings(length,count),lengths)
-      for(const variant of mixed?[tickets,mixed]:[tickets]) {
-        const entry=candidate(variant,model,length,count,1536)
-        const fingerprint=JSON.stringify(entry.tickets.map(t=>t.picks.map(p=>p.match.id+':'+p.market).sort()).sort())
-        if(!seen.has(fingerprint)){seen.add(fingerprint);candidates.push(entry)}
+      const config=dynamicSettings(length,count)
+      const variants=[tickets,mixedTickets(tickets,config,lengths)]
+      if(request.automaticTest) variants.push(mixedTickets(tickets,config,allowed,true))
+      for(const variant of variants) {
+        if(!variant) continue
+        try {
+          const entry=candidate(variant,model,length,count,1536)
+          const fingerprint=JSON.stringify(entry.tickets.map(t=>t.picks.map(p=>p.match.id+':'+p.market).sort()).sort())
+          if(!seen.has(fingerprint)){seen.add(fingerprint);candidates.push(entry)}
+        } catch {failures++}
       }
     } catch {failures++}
     progress(.33+.65*searched/queue.length)

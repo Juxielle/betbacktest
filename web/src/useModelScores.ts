@@ -1,0 +1,31 @@
+import { createContext, useContext } from "react";
+
+type Score = { count: number; won: number; staked: number; returned: number; picks: number; correct: number };
+export type Scores = Record<string, Score>;
+type Session = {
+  scores: Scores;
+  add: (model: string, result: Score) => void;
+};
+export const ModelScores = createContext<Session | null>(null);
+
+export function useModelScores() {
+  const session = useContext(ModelScores);
+  if (!session) throw Error("Session de tests indisponible.");
+  return session;
+}
+
+function roi(score: Score) {
+  return (score.returned - score.staked) / score.staked;
+}
+
+function accuracy(score: Score) {
+  return score.correct / score.picks;
+}
+
+const percent = new Intl.NumberFormat("fr-FR", {
+  style: "percent", maximumFractionDigits: 1, signDisplay: "exceptZero",
+});
+export function performanceText(score: Score) {
+  return "ROI " + percent.format(roi(score)) + " · " + score.won + "/" + score.count + " tickets gagnés · " +
+    Math.round(accuracy(score) * 100) + " % de paris justes";
+}

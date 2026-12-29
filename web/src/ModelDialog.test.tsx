@@ -77,9 +77,14 @@ it("submits the model selection and displays the settled ticket", async () => {
   fireEvent.click(await screen.findByLabelText("Jouer avec un modèle"));
   const summary = screen.getByText("1 match sélectionné").parentElement!;
   expect(summary).toHaveTextContent("Ligue · 2025 · J2 · 02/04/2025 · Beta");
-  const dialog = screen.getByRole("dialog");
-  expect(dialog.querySelector("ul")).toBeNull();
-  expect(dialog).not.toHaveTextContent("1X2 ");
+  const list = screen.getByLabelText("Matchs sélectionnés");
+  expect(list).not.toBeVisible();
+  fireEvent.click(summary);
+  expect(list).toBeVisible();
+  expect(list).toHaveTextContent("A – B");
+  expect(list).toHaveTextContent("1X2 · 3 / 4 / 2");
+  fireEvent.click(summary);
+  expect(list).not.toBeVisible();
   expect(screen.getByLabelText("Nombre de matchs par ticket")).toHaveAttribute("max", "1");
   expect(screen.getByLabelText("Nombre de tickets à générer")).toHaveValue(1);
   fireEvent.change(screen.getByLabelText(/Modèle de prédiction/), { target: { value: "hybrid" } });

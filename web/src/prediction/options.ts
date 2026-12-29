@@ -11,4 +11,12 @@ export const selectionModes=['Désactivé','Top-N','Pivot','Progressive','Set Op
 export const lastMileModes=['Désactivé','Last Mile · protéger et réallouer','Couverture · ordre portefeuille','V12.1 complet','Ordre · probabilité individuelle'] as const
 export const dynamicModels=['Current','Pivot','Max Hit','Progressive','V12','V12.1','V13','V14','Recovery'] as const
 export const objectives=['Équilibre','Précision','Couverture','Personnalisé'] as const
+export const automaticGoals = {
+  auto: ["Auto", "Équilibre la probabilité de bénéfice et la diversité des tickets."],
+  coverage: ["Couverture de tickets", "Diversifie les scénarios pour favoriser au moins un ticket gagnant."],
+  gain: ["Maximisation du gain", "Privilégie les gains potentiels élevés en tenant compte des chances de réussite."],
+  protect: ["Protection de la mise", "Mise davantage sur les tickets les plus probables, sans garantie de remboursement."],
+  profit: ["Probabilité de bénéfice", "Favorise les scénarios où les gains cumulés dépassent la mise totale."],
+} as const
+export type AutomaticGoal = keyof typeof automaticGoals
 export const gapModes=['Precision','Top2','DC','Hybrid'] as const

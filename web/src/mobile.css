@@ -1,0 +1,313 @@
+@media (max-width: 760px), (max-height: 500px) and (pointer: coarse) {
+  html {
+    scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom));
+    color-scheme: dark;
+  }
+  body:has(.lab dialog[open]) { overflow: hidden; }
+  .lab {
+    --gutter: clamp(9px, 2.8vw, 16px);
+    padding: env(safe-area-inset-top) max(var(--gutter), env(safe-area-inset-right))
+      calc(80px + env(safe-area-inset-bottom)) max(var(--gutter), env(safe-area-inset-left));
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+  .lab:has(.intro) { padding-bottom: 16px; }
+  .lab :is(button, summary, select) { touch-action: manipulation; }
+  .lab :is(input, select, form, section, details, article, .bar > *) {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .lab :is(input:not([type=checkbox]), select) {
+    font-size: 16px;
+    padding: 6px 9px;
+    min-height: 39px;
+    text-overflow: ellipsis;
+    line-height: 1.25;
+  }
+  .lab input[type=checkbox] { width: 18px; height: 18px; vertical-align: middle; }
+  .lab :is(input, select):focus-visible { outline: 2px solid #52e5ba; outline-offset: 1px; }
+  .lab label { font-size: 13px; line-height: 1.3; }
+  .lab button { min-height: 40px; padding: 7px 10px; gap: 6px; line-height: 1.25; }
+  .lab button.primary { padding: 9px 12px; }
+  .lab h2 { font-size: 18px; margin: 0 0 8px; line-height: 1.25; }
+  .lab h3 { font-size: 15px; margin: 4px 0 8px; }
+  .lab p { font-size: 13px; line-height: 1.45; margin: 6px 0; }
+  .lab p[role] { padding: 10px; }
+  .lab .bar { margin: 7px 0; gap: 4px 8px; }
+  .lab :is(.panel, article) {
+    border-radius: 13px;
+    padding: 10px;
+    margin-bottom: 8px;
+  }
+  .lab .panel { grid-template-columns: minmax(0,1fr); gap: 8px; }
+  .lab .panel h2 { margin: 0; }
+  .lab header {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    padding: 6px 0;
+    gap: 2px 7px;
+  }
+  .lab header strong { font-size: 17px; gap: 5px; letter-spacing: .04em; }
+  .lab header strong svg { width: 21px; }
+  .lab header small {
+    grid-column: 1 / -1;
+    order: 3;
+    font-size: 10px;
+    letter-spacing: .055em;
+    color: #92afc6;
+  }
+  .lab .mobile-balance {
+    font-size: 13px;
+    font-weight: 650;
+    text-align: right;
+    line-height: 1.2;
+    color: #83f5d6;
+  }
+  .lab header > button, .lab .wallet-actions { grid-column: 3; }
+  .lab .wallet-actions { gap: 4px; }
+  .lab .wallet-actions button { width: 39px; padding: 0; }
+  .lab main { padding-top: 8px; }
+  .lab .intro { padding-top: clamp(10px, 2.5vh, 24px); gap: 10px; }
+  .lab .intro h1 {
+    margin: 9px 0;
+    font-size: clamp(29px, 8.5vw, 40px);
+    line-height: 1.08;
+  }
+  .lab .intro p { margin-bottom: 0; }
+  .lab .intro .panel { padding: 12px; }
+  .lab .intro button { min-height: 44px; }
+
+  .lab .mobile-nav {
+    position: fixed;
+    z-index: 10;
+    inset: auto 0 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0,1fr));
+    gap: 2px;
+    background: #0d1627;
+    border-top: 1px solid #263751;
+    box-shadow: 0 -5px 20px #060b1666;
+    margin: 0;
+    padding: 5px max(5px, env(safe-area-inset-right))
+      calc(5px + env(safe-area-inset-bottom)) max(5px, env(safe-area-inset-left));
+  }
+  .lab .mobile-nav button {
+    position: relative;
+    min-height: 52px;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 1px;
+    color: #aabed2;
+    border: 0;
+    background: transparent;
+  }
+  .lab .mobile-nav button[aria-pressed=true] { background: #113a38; color: #52e5ba; }
+  .lab .mobile-nav b {
+    position: absolute;
+    left: 54%;
+    top: 0;
+    padding: 2px 5px;
+    border-radius: 20px;
+    background: #52e5ba;
+    color: #052721;
+    line-height: 1.2;
+  }
+  .lab .top-up { max-height: 92dvh; overscroll-behavior: contain; }
+  .lab .top-up.mobile-menu {
+    width: 100%;
+    max-width: 100%;
+    margin: auto 0 0;
+    border-radius: 18px 18px 0 0;
+  }
+  .lab .mobile-menu .panel {
+    gap: 8px;
+    padding: 10px var(--gutter) calc(14px + env(safe-area-inset-bottom));
+    border-radius: inherit;
+  }
+  .lab .mobile-menu .bar { margin: 0; }
+  .lab .mobile-menu .panel > button { justify-content: flex-start; gap: 12px; min-height: 44px; }
+  .lab .mobile-menu .switches { padding-top: 8px; border-top: 1px solid #293953; }
+  .lab .mobile-menu .switches button { flex: 1 1 auto; }
+
+  .lab .training-mode, .lab .composer > .switches, .lab .ticket-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0 0 6px;
+    gap: 5px;
+  }
+  .lab .training-mode button, .lab .ticket-tabs button { padding: 6px 3px; font-size: 12px; }
+  .lab .training > .bar { margin: 7px 0 5px; gap: 2px 8px; }
+  .lab .training .bar h2 { font-size: 16px; margin: 0; }
+  .lab .training .bar small { letter-spacing: normal; }
+  .lab .training .filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 5px 8px;
+    margin: 0 0 6px;
+  }
+  .lab .training .filters select { padding: 4px 6px; }
+  .lab .training > p[aria-live] { margin: 6px 0; font-size: 12px; }
+  .lab .fixture-grid { gap: 7px; margin-block: 6px; }
+  .lab .composer .fixture { padding: 7px 9px; }
+  .lab .fixture-heading { flex-flow: column-reverse nowrap; align-items: flex-start; gap: 2px; }
+  .lab .fixture-heading h3 { line-height: 1.3; }
+  .lab .market-tabs {
+    flex-wrap: nowrap;
+    margin: 3px 0 4px;
+    scrollbar-width: none;
+    overscroll-behavior-inline: contain;
+  }
+  .lab .market-tabs button { padding: 6px 9px; min-height: 36px; }
+  .lab .market-tabs button[aria-selected=true] { border-radius: 6px 6px 0 0; }
+  .lab .odds, .lab .odds > div { gap: 5px; }
+  .lab .odds .price-source { font-size: 11px; }
+  .lab .odds button { gap: 2px; font-size: 12px; padding: 5px 2px; min-height: 44px; }
+  .lab .odds .two button { flex-direction: row; gap: 5px; flex-wrap: wrap; }
+  .lab .odds b { font-size: 15px; }
+
+  .lab .model-dialog .panel { padding: 9px 10px; gap: 7px; }
+  .lab .test-output { scroll-margin-top: 10px; }
+  .lab .model-dialog .model-fields {
+    gap: 7px;
+    grid-template-columns: minmax(0,.7fr) minmax(0,1fr) minmax(0,1.3fr);
+  }
+  .lab .model-chooser { grid-column: 1 / -1; min-width: 0; }
+  .lab .model-chooser > span {
+    display: block;
+    font-size: 12px;
+    color: #83f5d6;
+    margin-top: 4px;
+  }
+  .lab .model-chooser .chosen-model {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    text-align: left;
+    gap: 2px 8px;
+    font-size: 15px;
+    padding: 7px 10px;
+    background: #080f1c;
+  }
+  .lab .chosen-model span:first-child { font-size: 12px; font-weight: 400; color: #b9c9de; }
+  .lab .chosen-model svg { grid-area: 1 / 2 / 3; color: #52e5ba; }
+  .lab .model-picker .panel {
+    height: min(80dvh, 680px);
+    grid-template-rows: auto auto minmax(0,1fr);
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+  }
+  .lab .model-picker .model-options { overflow-y: auto; overscroll-behavior: contain; }
+  .lab .model-options h3 {
+    background: #0d1627;
+    position: sticky;
+    top: 0;
+    font-size: 12px;
+    padding: 9px 0;
+    color: #83f5d6;
+    margin: 0;
+  }
+  .lab .model-options button {
+    width: 100%;
+    text-align: left;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    min-height: 44px;
+    margin-bottom: 3px;
+    font-size: 14px;
+  }
+  .lab .model-options small { display: block; margin-top: 4px; letter-spacing: 0; }
+  .lab .model-options svg { flex-shrink: 0; }
+  .lab .model-fields label { font-size: 12px; }
+  .lab .model-dialog .model-fields :is(input,select) { padding-inline: 7px; }
+  .lab .model-dialog .model-fields select { text-overflow: ellipsis; }
+  .lab .model-dialog .switches strong { font-size: 13px; }
+  .lab .model-dialog .switches button { min-height: 40px; }
+  .lab .model-matches { margin: 0; }
+  .lab .model-matches summary { padding-block: 4px; }
+  .lab .model-matches ul { max-height: 20dvh; }
+  .lab .model-dialog .auto-budget { gap: 8px; grid-template-columns: minmax(0, 1fr) auto; }
+  .lab .model-dialog .auto-budget label:first-child { grid-column: 1 / -1; }
+  .lab .model-dialog .auto-budget select { min-height: 39px; }
+  .lab .model-dialog .auto-budget button { min-height: 39px; }
+  .lab .ticket-workspace { gap: 7px; }
+  .lab .ticket-tabs { margin-bottom: 0; }
+  .lab .ticket-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px,1fr)); }
+  .lab .ticket-actions button { padding: 8px 4px; }
+  .lab .pick-row button { min-width: 40px; }
+  .lab .builder .switches {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 3px;
+  }
+  .lab .builder .switches button { flex: 0 0 auto; }
+  .lab .ticket-workspace > span { color: #aabed2; font-size: 13px; }
+  .lab .ticket-history > .switches { display: grid; grid-template-columns: repeat(3,1fr); }
+  .lab .ticket-history > .switches button { padding: 6px 2px; font-size: 12px; }
+  .lab .history-filter { gap: 4px; }
+  .lab .history-filter p { margin: 0; }
+  .lab .result-grid { grid-template-columns: minmax(0,1fr); gap: 8px; }
+  .lab .simulation-results > .bar { margin: 6px 0 10px; }
+  .lab .simulation-results .bar h2 { font-size: 16px; margin: 0; }
+  .lab .simulation-results .bar button { font-size: 12px; padding: 7px 9px; }
+  .lab .result-heading strong { max-width: 49%; }
+  .lab .result-ticket .model-badge { margin: 2px 0 0 4px; }
+  .lab .result-ticket .ticket-matches summary { padding: 10px 12px; }
+  .lab .result-overview dl { gap: 6px 12px; }
+  .lab .result-ticket .result-teams { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); }
+  .lab .result-pick > div { flex: 1 1 130px; }
+  .lab .result-meta { font-size: 11px; }
+  .lab .bankroll > .bar {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    gap: 2px 10px;
+    padding: 7px 0;
+    border-bottom: 1px solid #22314a;
+    margin: 0;
+  }
+  .lab .bankroll > .bar span:last-child { grid-column: 1 / -1; color: #aabed2; font-size: 12px; }
+  .lab .bankroll article .bar, .lab .backtest-report .bar { margin-bottom: 0; }
+  .lab .columns { gap: 8px; padding-top: 0; }
+  .lab .columns .panel { gap: 7px 8px; }
+  .lab .backtest-form input[type=date] { appearance: none; padding-inline: 4px; }
+  .lab .strategy-form summary { padding: 8px 0; color: #52e5ba; }
+  .lab .strategy-form details label { display: block; margin-bottom: 6px; }
+  .lab .backtest-report { margin-top: 10px; }
+  .lab .backtest-report select { width: 100%; }
+}
+@media (max-height: 500px) and (pointer: coarse) {
+  .lab .mobile-nav button { min-height: 40px; flex-direction: row; }
+  .lab .mobile-nav b { left: auto; right: 0; }
+  .lab .mobile-menu .panel { padding: 6px var(--gutter) max(8px, env(safe-area-inset-bottom)); }
+  .lab .model-picker .panel { height: 92dvh; }
+  .lab header { padding-block: 5px; }
+}
+@media (min-width: 620px) and (max-width: 760px),
+       (min-width: 620px) and (max-height: 500px) and (pointer: coarse) {
+  .lab header { grid-template-columns: auto 1fr auto auto; }
+  .lab header small { grid-area: 1 / 2; }
+  .lab header > button, .lab .wallet-actions { grid-column: 4; }
+  .lab .composer:not([hidden]):has(> .switches + .training-mode) {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    column-gap: 14px;
+  }
+  .lab .composer > :not(.switches) { grid-column: 1 / -1; min-width: 0; }
+  .lab .training > .bar { margin-top: 2px; }
+  .lab .training > p[aria-live] { margin-bottom: 4px; }
+  .lab .training .filters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .lab .intro { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+  .lab .fixture-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lab .columns { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .lab .backtest-form .bar { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 370px) {
+  .lab .wallet-actions button { width: 36px; }
+  .lab header strong { font-size: 15px; }
+  .lab .mobile-balance { font-size: 12px; }
+  .lab .mobile-nav button { font-size: 10px; }
+  .lab .training-mode button, .lab .ticket-tabs button { font-size: 11px; }
+  .lab .top-up.model-dialog .switches strong { width: 100%; }
+  .lab .top-up .switches button { flex: 1; }
+  .lab .backtest-form .bar { grid-template-columns: minmax(0,1fr); }
+}

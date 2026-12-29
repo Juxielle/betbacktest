@@ -11,10 +11,14 @@ import { modelLabel } from "./prediction/catalog";
 import { oddsText, selectionLabel } from "./markets";
 import "./ticket-results.css";
 
-type TicketData = Lab["tickets"][number];
+type SavedTicket = Lab["tickets"][number];
+type TicketData = SavedTicket | (Omit<SavedTicket, "uuid" | "created_at" | "portfolio_id"> & {
+  uuid?: never;
+  created_at?: never;
+});
 export type Result = { ticket?: TicketData; message?: string };
 type Score = { home_score: number; away_score: number };
-type Leg = {
+export type Leg = {
   prediction_model?: string;
   match_id: string;
   label: string;
@@ -115,6 +119,28 @@ function money(amount: string | number, currency: string) {
   );
 }
 
+// Match the API's half-up rounding per ticket before adding missed payouts.
+function missedCents(ticket: TicketData) {
+  if (ticket.status !== "lost" || !ticket.total_odds) return 0n;
+  const stake = BigInt(Math.round(Number(ticket.stake) * 100));
+  const odds = BigInt(Math.round(Number(ticket.total_odds) * 10000));
+  return (stake * odds + 5000n) / 10000n;
+}
+
+function MissedGain({ cents, currency, total = false }: {
+  cents: bigint;
+  currency: string;
+  total?: boolean;
+}) {
+  if (!cents) return null;
+  return (
+    <div className="missed-gain" title="Mise × cote totale des tickets perdus, mise incluse">
+      <dt>{total ? "Gains manqués" : "Gain manqué"}</dt>
+      <dd>{(cents / 100n).toLocaleString("fr-FR")},{String(cents % 100n).padStart(2, "0")} {currency}</dd>
+    </div>
+  );
+}
+
 export function TicketCard({
   ticket,
   currency,
@@ -139,8 +165,9 @@ export function TicketCard({
             {number ? "Ticket " + number : ticket.portfolio_name}
           </h3>
           <small>
-            {legs.length > 1 ? "Combiné" : "Simple"} · N°{" "}
-            {ticket.uuid.slice(0, 8)}
+            {legs.length > 1 ? "Combiné" : "Simple"}
+            {number && legs.length > 1 && " · " + legs.length + " matchs"}
+            {ticket.uuid && " · N° " + ticket.uuid.slice(0, 8)}
             {legs[0]?.prediction_model && (
               <b className="model-badge">Modèle · {modelLabel(legs[0].prediction_model)}</b>
             )}
@@ -171,6 +198,7 @@ export function TicketCard({
             {ticket.payout != null ? money(ticket.payout, currency) : "—"}
           </dd>
         </div>
+        <MissedGain cents={missedCents(ticket)} currency={currency} />
       </dl>
       <div className="result-meta">
         <span>
@@ -181,12 +209,12 @@ export function TicketCard({
               : "Matchs à venir"}
           {number && " · " + ticket.portfolio_name}
         </span>
-        <time>
+        {ticket.created_at && <time>
           {new Date(ticket.created_at.replace(" ", "T") + "Z").toLocaleString(
             "fr-FR",
             { dateStyle: "short", timeStyle: "short" },
           )}
-        </time>
+        </time>}
       </div>
       {children}
     </article>
@@ -213,16 +241,17 @@ export function SimulationResults({
     0,
   );
   const net = returned - stake;
+  const missed = settled.reduce((sum, ticket) => sum + missedCents(ticket), 0n);
   const won = settled.filter((t) => t.status === "won").length;
   const lost = settled.filter((t) => t.status === "lost").length;
   return (
     <section aria-live="polite" className="simulation-results">
       <div className="bar">
-        <h2>Résultats de la simulation</h2>
+        <h2>{settled[0] && !settled[0].uuid ? "Résultats du test" : "Résultats de la simulation"}</h2>
         <button className="primary" onClick={onReset}>
           {results.some((r) => !r.ticket)
             ? "Corriger les tickets refusés"
-            : "Nouvelle simulation"}
+            : settled[0] && !settled[0].uuid ? "Fermer les résultats" : "Nouvelle simulation"}
         </button>
       </div>
       {settled.length > 0 && (
@@ -246,6 +275,7 @@ export function SimulationResults({
               <dt>Retour total</dt>
               <dd>{money(returned / 100, currency)}</dd>
             </div>
+            <MissedGain cents={missed} currency={currency} total />
           </dl>
           <div className="result-counts">
             <span data-verdict="won">
@@ -266,7 +296,7 @@ export function SimulationResults({
         {results.map(({ ticket, message }, i) =>
           ticket ? (
             <TicketCard
-              key={ticket.uuid}
+              key={ticket.uuid ?? i}
               number={i + 1}
               ticket={ticket}
               currency={ticket.currency}

@@ -34,6 +34,7 @@ Route::prefix('v1')->group(function (): void {
     Route::middleware('auth:sanctum')->group(function (): void {
         Route::get('training', [LabController::class, 'training']);
         Route::get('training/model-history', [LabController::class, 'modelHistory']);
+        Route::post('training/model-test', [LabController::class, 'modelTest'])->middleware('throttle:30,1');
         Route::get('training/dates', [LabController::class, 'trainingDates']);
         Route::get('training/competitions', [LabController::class, 'competitions']);
         Route::post('email/verification-notification', [LabController::class, 'send'])->middleware('throttle:3,1');

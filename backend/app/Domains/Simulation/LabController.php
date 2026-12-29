@@ -126,6 +126,25 @@ final class LabController
         return Api::success(array_keys($archive->calendar()));
     }
 
+    public function modelTest(Request $request, TrainingArchive $archive): JsonResponse
+    {
+        $amount = ['string', 'regex:/^[0-9]{1,9}(\.[0-9]{1,2})?$/D', 'numeric', 'gt:0'];
+        $data = $request->validate([
+            'stake' => ['required_without:stakes', 'prohibits:stakes', ...$amount],
+            'stakes' => 'required_without:stake|array|list|min:1|max:50',
+            'stakes.*' => ['required', ...$amount],
+            'tickets' => 'required|array|list|min:1|max:50',
+            'tickets.*' => 'required|array|list|min:1|max:'.config('betlab.max_selections_per_ticket', 20),
+            'tickets.*.*' => 'required|uuid',
+        ]);
+
+        $stakes = $data['stakes'] ?? array_fill(0, count($data['tickets']), $data['stake']);
+        abort_unless(count($stakes) === count($data['tickets']), 422, 'Une mise par ticket est requise.');
+
+        return Api::success($archive->testTickets($data['tickets'], $stakes))
+            ->header('Cache-Control', 'private, no-store');
+    }
+
     public function modelHistory(Request $request, TrainingArchive $archive): JsonResponse
     {
         $filters = $request->validate(['before' => 'required|date_format:Y-m-d']);

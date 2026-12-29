@@ -5,6 +5,8 @@ import { useQuery } from "@tanstack/react-query";
 
 type Competition = { id: string; name: string; seasons: string[] };
 type RenderMatch = (match: Lab["matches"][number]) => ReactNode;
+type Display = { render: RenderMatch; renderPool?: never } |
+  { render?: never; renderPool: (matches: Lab["matches"], filter: string) => ReactNode };
 
 async function readArchive<T>(file: string): Promise<T> {
   const response = await fetch("/history/" + file + ".json", {
@@ -14,7 +16,7 @@ async function readArchive<T>(file: string): Promise<T> {
   return response.json();
 }
 
-export function TrainingMatches({ render }: { render: RenderMatch }) {
+export function TrainingMatches(display: Display) {
   const [byDate, setByDate] = useState(false);
   return (
     <>
@@ -26,12 +28,12 @@ export function TrainingMatches({ render }: { render: RenderMatch }) {
           Matches par date
         </button>
       </div>
-      {byDate ? <DateMatches render={render} /> : <CompetitionPicker render={render} />}
+      {byDate ? <DateMatches {...display} /> : <CompetitionPicker {...display} />}
     </>
   );
 }
 
-function CompetitionPicker({ render }: { render: RenderMatch }) {
+function CompetitionPicker(display: Display) {
   const [id, setId] = useState("");
   const catalog = useQuery({
     queryKey: ["history", "competitions"],
@@ -53,7 +55,7 @@ function CompetitionPicker({ render }: { render: RenderMatch }) {
       competition={competition}
       catalog={catalog.data}
       select={setId}
-      render={render}
+      {...display}
     />
   );
 }
@@ -63,8 +65,8 @@ function CompetitionMatches({
   catalog,
   select,
   render,
-}: {
-  render: RenderMatch;
+  renderPool,
+}: Display & {
   competition: Competition;
   catalog: Competition[];
   select: (id: string) => void;
@@ -188,13 +190,17 @@ function CompetitionMatches({
         </p>
       ) : games.isPending ? (
         <p>Chargement des cotes…</p>
+      ) : renderPool ? (
+        renderPool(visible.map(m => ({
+          ...m, competitionName: competition.name, season, odds: prices(m),
+        })), JSON.stringify([competition.id, season, day, provider]))
       ) : (
         <>
           <p aria-live="polite">
             {visible.length} match{visible.length === 1 ? "" : "s"} ·{" "}
             {cup
               ? "Scores à 90 minutes, hors prolongations et tirs au but."
-              : "Cotes historiques sans horaire vérifié."}
+              : "Cotes historiques."}
           </p>
           <div className="fixture-grid">
             {visible.slice(0, limit).map((m) => render({
@@ -280,7 +286,7 @@ function groupPrices(id: string, visible: Lab["matches"], source: string) {
 
 type MatchGroup = { id: string; name: string; matches: Lab["matches"] };
 
-function DateMatches({ render }: { render: RenderMatch }) {
+function DateMatches(display: Display) {
   const calendar = useQuery({
     queryKey: ["training", "dates"],
     queryFn: async () => (await api.get("/training/dates")).data.data as string[],
@@ -294,10 +300,10 @@ function DateMatches({ render }: { render: RenderMatch }) {
     </p>
   );
   if (!calendar.data.length) return <p>Aucun match disponible.</p>;
-  return <CalendarMatches dates={calendar.data} render={render} />;
+  return <CalendarMatches dates={calendar.data} {...display} />;
 }
 
-function CalendarMatches({ dates, render }: { dates: string[]; render: RenderMatch }) {
+function CalendarMatches({ dates, render, renderPool }: Display & { dates: string[] }) {
   const [chosen, setChosen] = useState("");
   const [source, setSource] = useState("");
   const date = dates.includes(chosen) ? chosen : dates.at(-1)!;
@@ -362,6 +368,11 @@ function CalendarMatches({ dates, render }: { dates: string[]; render: RenderMat
         </p>
       ) : games.isPending ? (
         <p>Chargement des cotes…</p>
+      ) : renderPool ? (
+        renderPool(groups.flatMap(group => {
+          const odds = groupPrices(group.id, group.matches, provider);
+          return group.matches.map(m => ({ ...m, competitionName: group.name, odds: odds.prices(m) }));
+        }), JSON.stringify([date, provider]))
       ) : (
         <>
           <p aria-live="polite">

@@ -1,4 +1,6 @@
 import { History } from "./History";
+import { ModelTests } from "./ModelTests";
+import { ModelScoresProvider } from "./ModelScores";
 import { fields, message } from "./shared/api/forms";
 import { lazy, Suspense, useEffect, useRef, useState, type FormEvent } from "react";
 import {
@@ -21,7 +23,10 @@ import { isAxiosError } from "axios";
 import { httpClient as api } from "./shared/api/httpClient";
 import { appConfig } from "./shared/config/appConfig";
 import { Composer } from "./Composer";
+import { MobileNav } from "./MobileNav";
+import { useMobile } from "./useMobile";
 import "./lab.css";
+import "./mobile.css";
 const Research = lazy(async () => ({
   default: (await import("./Research")).Research,
 }));
@@ -76,6 +81,8 @@ const client = new QueryClient({
 function Workspace() {
   const { t, i18n } = useTranslation();
   const cache = useQueryClient();
+  const mobile = useMobile();
+  const [ticketCount, setTicketCount] = useState(0);
   const [register, setRegister] = useState(false);
   const [tab, changeTab] = useState(() =>
     window.location.hash === "#historique" ? "history" : "matches",
@@ -91,6 +98,7 @@ function Workspace() {
   }, []);
   function setTab(value: string) {
     changeTab(value);
+    if (mobile) window.scrollTo(0, 0);
     window.history.replaceState(
       null,
       "",
@@ -125,6 +133,7 @@ function Workspace() {
     },
   });
   const current = data?.portfolios[0];
+  const testing = tab === "modelTests" || tab === "automaticTests";
   const performance = useQuery({
     queryKey: ["metrics", current?.uuid],
     enabled: tab === "bankroll" && !!current,
@@ -177,20 +186,19 @@ function Workspace() {
         );
     });
   }
-  return (
-    <div className="lab">
-      <header>
-        <strong>
-          <Activity />
-          {appConfig.appName}
-        </strong>
-        <small>{t("brand.virtualBadge")}</small>
-        <button
+  function navigate(key: string) {
+    setCreditKey("");
+    setNote("");
+    setTab(key);
+  }
+  const accountActions = (
+    <>
+        <button aria-label={mobile && data ? "Langue" : undefined}
           onClick={() =>
             void i18n.changeLanguage(i18n.language === "fr" ? "en" : "fr")
           }
         >
-          {i18n.language.toUpperCase()}
+          {mobile && data && (i18n.language === "fr" ? "Langue · " : "Language · ")}{i18n.language.toUpperCase()}
         </button>
         {data && (
           <button
@@ -205,9 +213,51 @@ function Workspace() {
               })
             }
           >
-            <LogOut size={18} />
+            <LogOut size={18} />{mobile && (i18n.language === "fr" ? "Déconnexion" : "Sign out")}
           </button>
         )}
+    </>
+  );
+  const walletActions = (
+    <div className="wallet-actions">
+      <button aria-label="Actualiser" onClick={() => void cache.invalidateQueries()}>
+        <RefreshCw size={17} />
+      </button>
+      <button
+        aria-label="Modifier le solde fictif"
+        title="Modifier le solde fictif"
+        aria-haspopup="dialog"
+        disabled={busy}
+        onClick={() => {
+          setNote("");
+          setCreditKey(crypto.randomUUID());
+        }}
+      >
+        <Wallet size={18} />
+      </button>
+      {!testing && (!mobile || tab === "matches") && <button aria-label="Jouer avec un modèle" title="Jouer avec un modèle"
+        aria-haspopup="dialog" disabled={busy} onClick={() => {
+          setNote("");
+          setModelMatches(tab === "matches" ? [...displayed.current.values()] : []);
+        }}>
+        <Bot size={19} />
+      </button>}
+    </div>
+  );
+  return (
+    <div className="lab">
+      <header>
+        <strong>
+          <Activity />
+          {appConfig.appName}
+        </strong>
+        <small>{t("brand.virtualBadge")}</small>
+        {mobile && data ? (
+          <>
+            {current && <span className="mobile-balance">{Number(current.available_balance).toLocaleString("fr-FR", { maximumFractionDigits: 2 })} {current.currency}</span>}
+            {walletActions}
+          </>
+        ) : accountActions}
       </header>
       {note && !creditKey && <p role="status">{note}</p>}
       {error ? (
@@ -266,46 +316,24 @@ function Workspace() {
           </form>
         </main>
       ) : (
+        <ModelScoresProvider>
         <main>
+          {mobile ? (
+            <MobileNav tab={tab} navigate={navigate} count={ticketCount}>{accountActions}</MobileNav>
+          ) : (
           <nav>
-            {["matches", "tickets", "history", "bankroll", "backtesting"].map((k) => (
+            {["matches", "modelTests", "automaticTests", "tickets", "history", "bankroll", "backtesting"].map((k) => (
               <button
                 key={k}
                 aria-pressed={tab === k}
-                onClick={() => {
-                  setCreditKey("");
-                  setTab(k);
-                  setNote("");
-                }}
+                onClick={() => navigate(k)}
               >
                 {t("nav." + k)}
               </button>
             ))}
-            <div className="wallet-actions">
-              <button aria-label="Actualiser" onClick={() => void cache.invalidateQueries()}>
-                <RefreshCw size={17} />
-              </button>
-              <button
-                aria-label="Modifier le solde fictif"
-                title="Modifier le solde fictif"
-                aria-haspopup="dialog"
-                disabled={busy}
-                onClick={() => {
-                  setNote("");
-                  setCreditKey(crypto.randomUUID());
-                }}
-              >
-                <Wallet size={18} />
-              </button>
-              <button aria-label="Jouer avec un modèle" title="Jouer avec un modèle"
-                aria-haspopup="dialog" disabled={busy} onClick={() => {
-                  setNote("");
-                  setModelMatches(tab === "matches" ? [...displayed.current.values()] : []);
-                }}>
-                <Bot size={19} />
-              </button>
-            </div>
+            {walletActions}
           </nav>
+          )}
           {creditKey && (
             <dialog
               ref={creditDialog}
@@ -358,11 +386,12 @@ function Workspace() {
               </form>
             </dialog>
           )}
-          {!current && !creditKey && tab !== "history" && (
+          {testing && <ModelTests automatic={tab === "automaticTests"} currency={current?.currency ?? "EUR"} />}
+          {!current && !creditKey && tab !== "history" && !testing && (
             <p>Cliquez sur l’icône du portefeuille pour définir votre solde fictif et commencer à jouer.</p>
           )}
           {tab === "history" && <History busy={busy} act={act} />}
-          {tab !== "history" && !data.verified && (
+          {tab !== "history" && !testing && !data.verified && (
             <p>
               <ShieldCheck size={18} /> Confirmez votre adresse avant de valider
               un ticket.{" "}
@@ -380,7 +409,7 @@ function Workspace() {
             </p>
           )}
           {tab === "bankroll" && current && (
-              <section>
+              <section className="bankroll">
                 <h2>Solde · {current.available_balance} {current.currency}</h2>
                 {performance.error && message(performance.error)}
                 {performance.data && (
@@ -421,6 +450,7 @@ function Workspace() {
               busy={busy}
               act={act}
               navigate={setTab}
+              onCount={setTicketCount}
               displayed={displayed}
               modelMatches={modelMatches}
               closeModel={() => setModelMatches(null)}
@@ -432,6 +462,7 @@ function Workspace() {
             </Suspense>
           )}
         </main>
+        </ModelScoresProvider>
       )}
     </div>
   );

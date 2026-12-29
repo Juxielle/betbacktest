@@ -44,7 +44,7 @@ export function simulate(portfolios:Ticket[][],config:SimulationConfig,progress?
   const outcomes=new Uint8Array(matches.length)
   const batch=Math.max(1,Math.min(4096,config.batchSize || 256))
   const payouts=portfolios.map(ts=>ts.map(t=>t.stake*t.picks.reduce((s,p)=>s*p.odds,1)))
-  const totals=portfolios.map(ts=>({cost:Math.round(ts.reduce((s,t)=>s+t.stake,0)*100),profitable:0,high:0,near:0,wins:ts.map(()=>0),uniqueWins:ts.map(()=>0),distribution:Array<number>(ts.length+1).fill(0),correct:0,gross:0,perTicket:ts.map(t=>new Uint32Array(t.picks.length+1)),hits:Array<number>(Math.max(...ts.map(t=>t.picks.length))+1).fill(0),maximum:Array<number>(Math.max(...ts.map(t=>t.picks.length))+1).fill(0)}))
+  const totals=portfolios.map(ts=>({cost:Math.round(ts.reduce((s,t)=>s+t.stake,0)*100),profitable:0,recovered:0,cappedGross:0,high:0,near:0,wins:ts.map(()=>0),uniqueWins:ts.map(()=>0),distribution:Array<number>(ts.length+1).fill(0),correct:0,gross:0,perTicket:ts.map(t=>new Uint32Array(t.picks.length+1)),hits:Array<number>(Math.max(...ts.map(t=>t.picks.length))+1).fill(0),maximum:Array<number>(Math.max(...ts.map(t=>t.picks.length))+1).fill(0)}))
   for(let i=0;i<config.iterations;i++) {
     const drawn=draw()
     for(let j=0;j<drawn.length;j++) outcomes[j]=masks[drawn[j]]
@@ -67,7 +67,10 @@ export function simulate(portfolios:Ticket[][],config:SimulationConfig,progress?
         }
       })
       total.gross+=gross
-      if(Math.round(gross*100)>total.cost) total.profitable++
+      const cents=Math.round(gross*100)
+      total.cappedGross+=Math.min(total.cost,gross*100)
+      if(cents>=total.cost) total.recovered++
+      if(cents>total.cost) total.profitable++
       if(bestRate>=.9) total.high++
       if(bestRate>=.8) total.near++
       if(won===1) total.uniqueWins[winner]++
@@ -90,7 +93,8 @@ export function simulate(portfolios:Ticket[][],config:SimulationConfig,progress?
       const win=histogram.slice(hits).reduce((sum,n)=>sum+n,0)
       return {hits,rate:win/n,interval:wilson(win,n)}
     }))
-    return {profitProbability:total.profitable/n,high:total.high/n,near:total.near/n,thresholds,tickets:total.wins.map(w=>w/n),ticketIntervals:total.wins.map(w=>wilson(w,n)),anyInterval:wilson(n-total.distribution[0],n),iterations:n,
+    return {profitProbability:total.profitable/n,recoveryProbability:total.recovered/n,
+      cappedReturn:total.cost?total.cappedGross/(n*total.cost):0,high:total.high/n,near:total.near/n,thresholds,tickets:total.wins.map(w=>w/n),ticketIntervals:total.wins.map(w=>wilson(w,n)),anyInterval:wilson(n-total.distribution[0],n),iterations:n,
       uniqueWins:total.uniqueWins.map(w=>w/n),maximumDistribution:total.maximum.map(w=>w/n),correctDistribution:total.hits.map(w=>w/(n*tickets.length)),distribution:total.distribution.map(w=>w/n),none:total.distribution[0]/n,
       any:1-total.distribution[0]/n,multiple:1-(total.distribution[0]+total.distribution[1])/n,
       meanCorrect:total.correct/(n*tickets.length),returnRate:cost ? total.gross/(n*cost)-1 : null,coverage:coverageRows}

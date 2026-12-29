@@ -88,7 +88,7 @@ export function History({
     staleTime: 0,
   });
   return (
-    <section>
+    <section className="ticket-history">
       <h2>Historique de mes tickets</h2>
       <div className="switches" role="group" aria-label="Période">
         {periods.map((p) => (

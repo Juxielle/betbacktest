@@ -73,6 +73,36 @@ final class LabTest extends TestCase
             ->assertOk()->assertJsonPath('data.data.0.uuid', $ticket['uuid']);
     }
 
+    public function test_model_test_returns_archive_results_without_creating_tickets_or_debiting_balance(): void
+    {
+        if (! is_file(storage_path('app/private/training/Premier_League_2024-2025.json'))) {
+            $this->markTestSkipped('Archive absente');
+        }
+        $quotes = collect($this->getJson('/api/v1/training?competition=Premier_League&season=2024-2025&day=1')
+            ->assertOk()->json('data.matches.0.odds'));
+        $home = $quotes->firstWhere('selection', '1');
+        $draw = $quotes->firstWhere('selection', 'X');
+        $url = '/api/v1/training/model-test';
+        $this->postJson($url, ['stake' => '200.00', 'tickets' => [[$home['uuid']], [$draw['uuid']]]])
+            ->assertOk()->assertJsonCount(2, 'data')
+            ->assertJsonPath('data.0.legs.0.actual_score.home_score', 1)
+            ->assertJsonPath('data.0.status', 'won')
+            ->assertJsonPath('data.0.payout', number_format(200 * (float) $home['odds'], 2, '.', ''))
+            ->assertJsonPath('data.1.status', 'lost')->assertJsonPath('data.1.payout', '0.00');
+        $this->postJson($url, ['stake' => '10', 'tickets' => [[$home['uuid'], $draw['uuid']]]])->assertUnprocessable();
+        $this->postJson($url, ['stake' => '0', 'tickets' => []])->assertUnprocessable();
+        $tickets = [[$draw['uuid']], [$home['uuid']]];
+        $this->postJson($url, ['tickets' => $tickets, 'stakes' => ['8.21']])->assertUnprocessable();
+        $this->postJson($url, ['tickets' => $tickets, 'stakes' => ['8.21', '0']])->assertUnprocessable();
+        $this->postJson($url, ['tickets' => $tickets, 'stakes' => ['8.21', '10.00']])
+            ->assertOk()->assertJsonPath('data.0.payout', '0.00')
+            ->assertJsonPath('data.1.payout', number_format(10 * (float) $home['odds'], 2, '.', ''));
+        $this->assertDatabaseCount('tickets', 0);
+        $this->assertDatabaseCount('ticket_settlements', 0);
+        $this->assertDatabaseCount('portfolio_transactions', 1);
+        $this->assertDatabaseHas('portfolios', ['uuid' => $this->portfolio, 'available_balance' => '100.00']);
+    }
+
     public function test_model_uses_only_prior_results_and_preserves_model_in_history(): void
     {
         if (! is_file(storage_path('app/private/training/Premier_League_2024-2025.json'))) {

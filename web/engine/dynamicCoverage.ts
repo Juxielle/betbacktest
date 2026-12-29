@@ -1,4 +1,4 @@
-import { analyze } from './calculations'
+import { analyze, ticketStats } from './calculations'
 import { gapCoverage } from './perfectGap'
 import { marketPortfolio } from './multiMarket'
 import { similarity } from './portfolio'
@@ -30,10 +30,18 @@ export function portfolioForecast(tickets:Ticket[],config:Config,iterations:numb
   const averageLength=mean(tickets.map(t=>t.picks.length))
   const pair=mean(tickets.flatMap((t,i)=>tickets.slice(i+1).map(other=>similarity(t.picks,other.picks).selectionJaccard)))
   const {high,near,profitProbability}=result
+  const cost=tickets.reduce((sum,t)=>sum+t.stake,0)
+  const stats=tickets.map(ticketStats)
+  const strongestChance=Math.max(...stats.map(t=>t.chance))
+  // E[(payout - cost)+] = E[payout] - E[min(payout, cost)].
+  // Simulate only the bounded term so a rare large payout cannot skew the ranking.
+  const expectedReturn=cost?stats.reduce((sum,t)=>sum+t.gross*t.chance,0)/cost:0
+  const upside=Math.max(0,expectedReturn-result.cappedReturn)
   const individual=mean(result.tickets)
   const effective=result.any===0 || individual===0?0:individual===1?1:result.any<1?
     Math.min(tickets.length,Math.log1p(-result.any)/Math.log1p(-individual)):tickets.length
-  return {averageLength,profitProbability,perfect:result.any,high,near,individual,best:result.maximumDistribution.reduce((s,p,i)=>s+p*i,0),
+  return {averageLength,profitProbability,upside,strongestChance,recoveryProbability:result.recoveryProbability,
+    perfect:result.any,high,near,individual,best:result.maximumDistribution.reduce((s,p,i)=>s+p*i,0),
     expected:market.expected,concentration:market.failureConcentration,coverage:market.marketCoverage,
     critical:coverageDetails.critical,top2:coverageDetails.top2,dc:coverageDetails.dc,similarity:pair,diversity:tickets.length>1?1-pair:0,effective,
     intervals:[result.anyInterval,wilson(Math.round(high*iterations),iterations),wilson(Math.round(near*iterations),iterations)],iterations}
