@@ -78,11 +78,16 @@ export function allocateBudget(request:DynamicRequest,count:number,prudent:boole
 // Distribute the amount above the minimum by estimated ticket probability.
 // Recompute shares whenever a ticket reaches its ceiling, in integer cents.
 export function weightedStakes(request:DynamicRequest,total:number,tickets:Ticket[]) {
+  const stakes=allocateStakes(request,total,tickets.map(ticketStats))
+  return tickets.map((t,i)=>({...t,stake:stakes[i]}))
+}
+
+export function allocateStakes(request:Pick<DynamicRequest,'minimum'|'maximum'|'goal'>,total:number,
+  tickets:{chance:number;odds:number}[]) {
   const floor=roundMoney(request.minimum), cap=roundMoney(request.maximum)
   const amounts=tickets.map(()=>floor)
   let left=roundMoney(total)-floor*tickets.length
-  let active=tickets.map((ticket,i)=>{
-    const {chance,odds}=ticketStats(ticket)
+  let active=tickets.map(({chance,odds},i)=>{
     const weight=request.goal==='coverage'?1:request.goal==='protect'?chance**2:
       request.goal==='gain'?chance*Math.max(0,odds-1):chance
     return {i,weight}
@@ -102,7 +107,7 @@ export function weightedStakes(request:DynamicRequest,total:number,tickets:Ticke
     for(const {i} of shares.slice(0,left)) amounts[i]++
     break
   }
-  return tickets.map((t,i)=>({...t,stake:amounts[i]/100}))
+  return amounts.map(amount=>amount/100)
 }
 
 export function lengthLabel(tickets:Ticket[]) {
@@ -211,7 +216,8 @@ function scorePortfolio(metrics:PortfolioForecast,history:ReturnType<typeof mode
 }
 
 export function optimizeDynamicPortfolio(input:Match[],request:DynamicRequest,evidence:DynamicEvidence[],records:HistoricalMatch[],
-  progress:(fraction:number)=>void=()=>{},cutoff?:number):DynamicRecommendation {
+  progress:(fraction:number)=>void=()=>{},cutoff?:number,
+  assessMarkets?:(tickets:Ticket[],iterations:number)=>number):DynamicRecommendation {
   const started=performance.now()
   validateDynamicRequest(request)
   const {pool,rows}=analyzeDynamicDay(input,request.day,request.form,records,cutoff,request.displayedRound)
@@ -243,19 +249,19 @@ export function optimizeDynamicPortfolio(input:Match[],request:DynamicRequest,ev
     const money=allocateBudget(request,count,confidenceLevel==='Faible')
     if(!money) throw new Error('Mise minimum indisponible.')
     tickets=weightedStakes(request,money.total,tickets)
-    if(tickets.some(t=>!Number.isFinite(ticketStats(t).gross) ||
+    if(!assessMarkets && tickets.some(t=>!Number.isFinite(ticketStats(t).gross) ||
       (request.automaticTest && (ticketStats(t).gross>9999999999999 || t.picks.reduce((p,q)=>p*q.odds,1)>999999.9999))))
       throw new Error('Gain théorique hors plage.')
     const key=JSON.stringify(tickets.map(t=>t.picks.map(p=>[p.match.id,p.market])))+'|'+tickets.map(t=>t.stake).join(',')+'|'+iterations
     let forecast=forecastCache.get(key)
     if(!forecast){forecast=portfolioForecast(tickets,config,iterations);forecastCache.set(key,forecast)}
-    if(count>1 && forecast.similarity>.90) throw new Error('Portefeuille trop redondant.')
+    if(!assessMarkets && count>1 && forecast.similarity>.90) throw new Error('Portefeuille trop redondant.')
     const effectiveModel=model==='Recovery'?recoveryModel(evidence,request.day,length,count):model
     return {configuration:{modelId:model,matchSelectionStrategy:effectiveModel==='V13'?'Set Optimizer':'Sélection du moteur retenu',matchCount:length,
       ticketCount:count,stakePerTicket:money.stake,totalStake:money.total,objective:request.objective,
       scenarioAllocation:effectiveModel==='V13'?'Allocation par couverture marginale':effectiveModel==='V14'?'Réallocation V14':'Allocation du moteur retenu',
       confidenceLevel},tickets,forecast,
-      score:scorePortfolio(forecast,history,request,model),history,remaining:money.remaining,effectiveModel}
+      score:assessMarkets?.(tickets,iterations) ?? scorePortfolio(forecast,history,request,model),history,remaining:money.remaining,effectiveModel}
   }
   const shortcuts=pairs.map(({length,count},index)=>{
     let score=-Infinity
@@ -322,9 +328,9 @@ export function optimizeDynamicPortfolio(input:Match[],request:DynamicRequest,ev
   if(mixedFinalist && !ranked.includes(mixedFinalist)) ranked.push(mixedFinalist)
   for(const entry of ranked) {
     entry.forecast=portfolioForecast(entry.tickets,dynamicSettings(entry.configuration.matchCount,entry.configuration.ticketCount),8192)
-    entry.score=scorePortfolio(entry.forecast,entry.history,request,entry.configuration.modelId)
+    entry.score=assessMarkets?.(entry.tickets,8192) ?? scorePortfolio(entry.forecast,entry.history,request,entry.configuration.modelId)
   }
-  const viable=ranked.filter(entry=>entry.forecast.near>0 || entry.history.days>=2 && entry.history.near>0)
+  const viable=ranked.filter(entry=>assessMarkets ? Number.isFinite(entry.score) : entry.forecast.near>0 || entry.history.days>=2 && entry.history.near>0)
   if(!viable.length) throw new Error('Les simulations et l’historique sont insuffisants pour recommander cette configuration.')
   viable.sort((a,b)=>b.score-a.score)
   progress(1)

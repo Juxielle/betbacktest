@@ -21,7 +21,10 @@ afterEach(() => {
 });
 
 it.each(predictionModes)("generates distinct tickets with %s using market odds when history is missing", mode => {
-  const batch = generate(pool, mode, 50, 20);
+  // Keep a 20-leg accumulator below the API's maximum combined odds.
+  const batch = generate({ ...pool, matches: matches.map(m => ({
+    ...m, prices: { ...m.prices, "2": { ...m.prices[2], odds: "1.95" } },
+  })) }, mode, 50, 20);
   expect(new Set(batch.map(ticket => [...ticket].sort().join())).size).toBe(50);
   for (const ticket of batch) {
     expect(new Set(ticket).size).toBe(20);

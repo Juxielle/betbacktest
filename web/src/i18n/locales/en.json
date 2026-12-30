@@ -20,7 +20,8 @@
     "statistics": "Statistics",
     "challenges": "Challenges",
     "subscription": "Subscription",
-    "settings": "Settings"
+    "settings": "Settings",
+    "admin": "Administration"
   },
   "bootstrap": {
     "title": "Quantitative Sports Backtesting & Virtual Simulation Platform",

@@ -2,8 +2,8 @@
 
 > **Plateforme** : BETLAB (`BETLAB_APP_NAME=BETLAB`) — SaaS de backtesting quantitatif et de simulation virtuelle de paris sportifs (**zéro argent réel**, aucun dépôt, retrait ni gain monétaire réel).  
 > **Statut Phase 1 (Conception & Spécification)** : **Validée** — Socle documentaire complet (54 fichiers, 49 diagrammes Mermaid).  
-> **Statut Phase 2 (Initialisation)** : **Terminée** — `backend/` (PHP 8.3.16, Laravel 13.47, Sanctum 4.5, Predis, L5-Swagger, Larastan 3, Pint, MySQL 8.4 + Redis), `web/` (React 19, TypeScript strict, Vite 8, Tailwind v4, TanStack Query, Zustand, Recharts, RHF/Zod, Vitest), `mobile/` (Flutter 3.32.2, Riverpod, Dio, Drift/SQLite, Secure Storage, Workmanager), `infrastructure/docker/`.  
-> **Statut Phase 3 (Backend)** : **En cours** — Modules 1 à 3 (Identity, RBAC, Subscriptions & Quotas).
+> **Statut Phase 2 (Initialisation)** : **Terminée** — `backend/`, `web/`, `mobile/`, `infrastructure/docker/`.  
+> **Statut Phases 3 à 7 (Backend, Web, Mobile, Validation & Production)** : **Implémentées et vérifiées** — Backend Laravel 13 (`/api/v1/*` + OpenAPI 3.1 + Comparateur + Gamification/Challenges/Notifications + Admin + Audit), Frontend Web React/TS/Recharts, Mobile Flutter Offline-First/Drift, scripts de sauvegarde/restauration PITR (`infrastructure/scripts/`).
 
 ---
 

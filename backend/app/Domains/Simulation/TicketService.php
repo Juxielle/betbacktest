@@ -158,12 +158,7 @@ final class TicketService
                 if ($result === 'pending') {
                     $pending = true;
                 }
-                $factor = match ($result) {
-                    'won' => $leg['locked_odds'],
-                    'half_won' => bcdiv(bcadd($leg['locked_odds'], '1', 4), '2', 5),
-                    'half_lost' => '0.5',
-                    default => '1',
-                };
+                $factor = $this->football->payoutFactor($result, $leg['locked_odds']);
                 $total = bcmul($total, $factor, 5 * count($legs));
             }
             if (! $lost && $pending) {

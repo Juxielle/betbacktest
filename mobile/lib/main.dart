@@ -13,6 +13,7 @@ import 'markets.dart';
 import 'training.dart';
 import 'results.dart';
 import 'l10n/app_localizations.dart';
+import 'features/profile/presentation/secondary_hub_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -773,6 +774,17 @@ class _LabHomeState extends State<LabHome> with WidgetsBindingObserver {
                         }),
                   child: const Text('Confirmer mon e-mail'),
                 ),
+              OutlinedButton.icon(
+                onPressed: () {
+                  Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => SecondaryHubScreen(api: store.api),
+                    ),
+                  );
+                },
+                icon: const Icon(Icons.emoji_events_outlined),
+                label: const Text('Challenges, Notifications & Offre'),
+              ),
               OutlinedButton(
                 onPressed: busy ? null : () => refresh(store.logout),
                 child: const Text('Déconnexion'),

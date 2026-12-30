@@ -13,6 +13,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             RbacCoreSeeder::class,
             PlansCoreSeeder::class,
+            GamificationAndAdminCoreSeeder::class,
         ]);
 
         if (! app()->isProduction()) {

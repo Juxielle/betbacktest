@@ -1,9 +1,10 @@
-import { fireEvent, render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, expect, it, vi } from "vitest";
 import "./i18n";
 import { App } from "./App";
 import { httpClient } from "./shared/api/httpClient";
 import * as engine from "./prediction/runEngine";
+import type { ModelTestRequest } from "./prediction/request";
 
 afterEach(() => {
   vi.restoreAllMocks();
@@ -11,6 +12,13 @@ afterEach(() => {
 });
 
 it("tests archived matches without a wallet, shows performance and never submits to sync", async () => {
+  const plan = vi.fn((request: ModelTestRequest) => Array.from({ length: request.count ?? 1 }, (_, i) =>
+    request.matches.slice(0, request.rows?.[i]?.size ?? request.size ?? 1).map(m => m.prices[1]!.uuid)));
+  vi.stubGlobal("Worker", class {
+    onmessage!: (event: unknown) => void;
+    postMessage(request: ModelTestRequest) { this.onmessage({ data: { tickets: plan(request) } }); }
+    terminate() {}
+  });
   vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ ok: true, json: async () => [
     { id: "Ligue", name: "Ligue", seasons: ["2025"] },
   ] }));
@@ -43,8 +51,20 @@ it("tests archived matches without a wallet, shows performance and never submits
   fireEvent.change(page.getByLabelText("Source des cotes"), { target: { value: "Beta" } });
   expect(page.queryByText("Home 1")).toBeNull();
   expect(page.getByRole("option", { name: "Marché" })).toBeInTheDocument();
+  expect(page.getByLabelText("Nombre de tickets à générer")).toHaveValue(null);
+  expect(page.getByLabelText("Nombre de matchs par ticket")).toHaveValue(null);
+  const amount = page.getByLabelText(/Montant de la mise par ticket/);
+  expect(amount).toBeRequired();
+  fireEvent.change(amount, { target: { value: "" } });
+  expect(page.getByText("Générer")).toBeDisabled();
+  fireEvent.change(amount, { target: { value: "10" } });
+  fireEvent.change(page.getByRole("combobox", { name: "Objectif" }), { target: { value: "coverage" } });
   fireEvent.click(page.getByText("Générer"));
   await page.findByText("Résultats du test");
+  expect(plan).toHaveBeenCalledWith(expect.objectContaining({
+    count: undefined, size: undefined, goal: "coverage", model: "market", stake: 10,
+  }));
+  expect(page.getByText(/Marché · 1 ticket · 1 match par ticket · Couverture de tickets/)).toBeVisible();
   expect(post).toHaveBeenNthCalledWith(1, "/training/model-test", { stake: "10.00", tickets: [["Beta11"]] }, expect.anything());
   expect(page.getByText("Score réel")).toBeVisible();
   expect(page.getByRole("option", { name: /Marché · ROI -100.*0\/1/ })).toBeInTheDocument();
@@ -74,10 +94,10 @@ it("tests archived matches without a wallet, shows performance and never submits
   expect(page.getByText(/Mise totale · 14.68/)).toBeVisible();
   post.mockResolvedValueOnce({ data: { data: Array(3).fill(response(false).data.data[0]) } });
   fireEvent.click(page.getByText("Générer"));
-  expect(post).toHaveBeenLastCalledWith("/training/model-test", {
+  await waitFor(() => expect(post).toHaveBeenLastCalledWith("/training/model-test", {
     tickets: [[expect.any(String)], [expect.any(String), expect.any(String)], [expect.any(String)]],
     stakes: ["10.00", "3.45", "1.23"],
-  }, expect.anything());
+  }, expect.anything()));
   const run = vi.spyOn(engine, "runEngine").mockResolvedValue({
     model: "dynamic-6", tickets: [["Alpha01", "Alpha11"], ["Alpha0X", "Alpha11"]], stakes: ["6.24", "3.77"],
   });

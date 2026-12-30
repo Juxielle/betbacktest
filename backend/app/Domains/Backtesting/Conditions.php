@@ -68,6 +68,6 @@ final class Conditions
             $groups[] = $group['logic'] === 'AND' ? ! in_array(false, $matches, true) : in_array(true, $matches, true);
         }
 
-        return ($rules['logic'] ?? 'AND') === 'AND' ? ! in_array(false,$groups,true) : in_array(true,$groups,true);
+        return ($rules['logic'] ?? 'AND') === 'AND' ? ! in_array(false, $groups, true) : in_array(true, $groups, true);
     }
 }

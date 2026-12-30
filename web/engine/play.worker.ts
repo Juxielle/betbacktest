@@ -1,10 +1,13 @@
 import { automaticPlan, play } from "./play";
-import type { AutomaticRequest, EngineRequest, EngineReply } from "../src/prediction/request";
+import type { AutomaticRequest, EngineRequest, EngineReply, ModelTestRequest } from "../src/prediction/request";
+import { modelTestPlan } from "./modelTestPlan";
 
-self.onmessage = (event: MessageEvent<EngineRequest | AutomaticRequest>) => {
+self.onmessage = (event: MessageEvent<EngineRequest | ModelTestRequest | AutomaticRequest>) => {
   let reply: EngineReply;
   try {
-    reply = "budget" in event.data ? { plan: automaticPlan(event.data) } : { tickets: play(event.data) };
+    const request = event.data;
+    reply = "budget" in request ? { plan: automaticPlan(request) }
+      : { tickets: "goal" in request ? modelTestPlan(request) : play(request) };
   } catch (error) {
     reply = { error: error instanceof Error ? error.message : "Génération impossible." };
   }

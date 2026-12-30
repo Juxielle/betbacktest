@@ -26,6 +26,6 @@ const percent = new Intl.NumberFormat("fr-FR", {
   style: "percent", maximumFractionDigits: 1, signDisplay: "exceptZero",
 });
 export function performanceText(score: Score) {
-  return "ROI " + percent.format(roi(score)) + " · " + score.won + "/" + score.count + " tickets gagnés · " +
-    Math.round(accuracy(score) * 100) + " % de paris justes";
+  return "ROI " + percent.format(roi(score)) + " · " + score.won + "/" + score.count + " tickets gagnés" +
+    (score.picks ? " · " + Math.round(accuracy(score) * 100) + " % de paris justes" : "");
 }

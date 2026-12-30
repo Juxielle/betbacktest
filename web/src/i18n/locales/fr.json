@@ -20,7 +20,8 @@
     "statistics": "Statistiques",
     "challenges": "Challenges",
     "subscription": "Abonnement",
-    "settings": "Paramètres"
+    "settings": "Paramètres",
+    "admin": "Administration"
   },
   "bootstrap": {
     "title": "Plateforme d'entraînement et de backtesting quantitatif",

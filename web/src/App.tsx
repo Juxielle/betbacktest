@@ -30,6 +30,21 @@ import "./mobile.css";
 const Research = lazy(async () => ({
   default: (await import("./Research")).Research,
 }));
+const DashboardPanel = lazy(async () => ({
+  default: (await import("./features/dashboard/DashboardPanel")).DashboardPanel,
+}));
+const ComparatorPanel = lazy(async () => ({
+  default: (await import("./features/comparator/ComparatorPanel")).ComparatorPanel,
+}));
+const ChallengesPanel = lazy(async () => ({
+  default: (await import("./features/challenges/ChallengesPanel")).ChallengesPanel,
+}));
+const SubscriptionPanel = lazy(async () => ({
+  default: (await import("./features/subscription/SubscriptionPanel")).SubscriptionPanel,
+}));
+const AdminPanel = lazy(async () => ({
+  default: (await import("./features/admin/AdminPanel")).AdminPanel,
+}));
 
 type Quote = {
   provider?: string;
@@ -132,6 +147,19 @@ function Workspace() {
       }
     },
   });
+  const me = useQuery({
+    queryKey: ["auth-me"],
+    enabled: !!data,
+    queryFn: async () => {
+      try {
+        const res = await api.get("/auth/me");
+        return (res?.data?.data?.user as { roles?: string[] } | undefined) ?? null;
+      } catch {
+        return null;
+      }
+    },
+  });
+  const isAdmin = Boolean(me.data?.roles?.some((r) => r === "admin" || r === "super_admin"));
   const current = data?.portfolios[0];
   const testing = tab === "modelTests" || tab === "automaticTests";
   const performance = useQuery({
@@ -322,7 +350,20 @@ function Workspace() {
             <MobileNav tab={tab} navigate={navigate} count={ticketCount}>{accountActions}</MobileNav>
           ) : (
           <nav>
-            {["matches", "modelTests", "automaticTests", "tickets", "history", "bankroll", "backtesting"].map((k) => (
+            {[
+              "dashboard",
+              "matches",
+              "modelTests",
+              "automaticTests",
+              "tickets",
+              "history",
+              "bankroll",
+              "backtesting",
+              "comparator",
+              "challenges",
+              "subscription",
+              ...(isAdmin ? ["admin"] : []),
+            ].map((k) => (
               <button
                 key={k}
                 aria-pressed={tab === k}
@@ -459,6 +500,34 @@ function Workspace() {
           {tab === "backtesting" && (
             <Suspense fallback={<p>Chargement…</p>}>
               <Research data={data} busy={busy} act={act} />
+            </Suspense>
+          )}
+          {tab === "dashboard" && (
+            <Suspense fallback={<p>Chargement…</p>}>
+              <DashboardPanel portfolioUuid={current?.uuid} />
+            </Suspense>
+          )}
+          {tab === "comparator" && (
+            <Suspense fallback={<p>Chargement…</p>}>
+              <ComparatorPanel
+                strategies={data.strategies}
+                enabled={Boolean(data.features.strategy_comparison_enabled)}
+              />
+            </Suspense>
+          )}
+          {tab === "challenges" && (
+            <Suspense fallback={<p>Chargement…</p>}>
+              <ChallengesPanel />
+            </Suspense>
+          )}
+          {tab === "subscription" && (
+            <Suspense fallback={<p>Chargement…</p>}>
+              <SubscriptionPanel />
+            </Suspense>
+          )}
+          {tab === "admin" && isAdmin && (
+            <Suspense fallback={<p>Chargement…</p>}>
+              <AdminPanel />
             </Suspense>
           )}
         </main>

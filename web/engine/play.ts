@@ -1,6 +1,6 @@
 // Adapter for the generation engines from bet-tickets/src. Only displayed prices are playable.
 import type { AutomaticRequest, AutomaticPlan, EngineRequest, Game } from "../src/prediction/request";
-import { dynamicModels, gapModes, objectives } from "../src/prediction/options";
+import { dynamicModels, gapModes, objectives, type AutomaticGoal } from "../src/prediction/options";
 import { defaults, markets, type Config, type Match, type Ticket } from "./types";
 import { dynamicEvidence } from "./dynamicEvidence";
 import { buildDynamicTickets, dynamicSettings, optimizeDynamicPortfolio } from "./dynamicPortfolio";
@@ -16,10 +16,17 @@ import { refineAutopsy } from "./autopsyRefinement";
 import { exactHitMetrics, refineExactHits } from "./exactHits";
 import { searchValidationPortfolio, validationArms } from "./exactHitValidation";
 import { simulate } from "./simulation";
+import { resultOdds } from "../src/prediction/scoreMarkets";
+import { automaticMarkets, marketSelector, singleSelection } from "./allMarkets";
+
+function extended(matches: Game[]) {
+  return matches.some(({ prices }) => !prices[1] || !prices.X || !prices[2] ||
+    Object.keys(prices).some(code => !["1", "X", "2", "1X", "X2", "12"].includes(code)));
+}
 
 function fixture(game: Game): Match {
   const { id, home, away, date, prices } = game;
-  const odds: Match["odds"] = { 1: +prices[1].odds, X: +prices.X.odds, 2: +prices[2].odds };
+  const odds: Match["odds"] = resultOdds(game);
   for (const market of markets) {
     const quote = prices[market];
     if (quote && Number(quote.odds) > 1) odds[market] = Number(quote.odds);
@@ -113,45 +120,54 @@ function build(request: EngineRequest, matches: Match[]): Ticket[] {
   return reply.tickets[0];
 }
 
-export function play(request: EngineRequest): string[][] {
-  const tickets = build(request, request.matches.map(fixture));
+export function play(request: EngineRequest, goal?: AutomaticGoal): string[][] {
+  const multi = extended(request.matches) || (!!goal && goal !== "auto");
+  // One fixture may offer far more distinct bets than result-based seeds.
+  const single = multi && request.matches.length === 1 && request.size === 1;
+  const seeds = build(single ? { ...request, count: 1 } : request, request.matches.map(fixture));
+  const tickets = single && seeds.length ? Array<Ticket>(request.count).fill(seeds[0]) : seeds;
   if (tickets.length !== request.count) throw Error("Nombre de tickets insuffisant.");
-  return selections(request.matches, tickets, request.size);
+  if (tickets.some(t => t.picks.length !== request.size || new Set(t.picks.map(p => p.match.id)).size !== request.size))
+    throw Error("Le modèle n’a pas trouvé assez de matchs distincts.");
+  if (multi) {
+    const select = marketSelector(request.matches, goal && goal !== "auto" ? goal :
+      request.model === "v15-2" ? "coverage" : "auto");
+    return select(tickets, request.stake).map(picks => picks.map(p => p.uuid));
+  }
+  return selections(request.matches, tickets);
 }
 
 export function automaticPlan({ matches, budget, goal = "auto" }: AutomaticRequest): AutomaticPlan {
   const cents = Math.round(budget * 100);
   if (!Number.isSafeInteger(cents) || cents < 1 || Math.abs(budget * 100 - cents) > .0001)
     throw Error("Mise totale invalide.");
-  if (!matches.length) throw Error("Aucun match avec les trois cotes 1X2.");
-  if (matches.length === 1) {
-    const prices = matches[0].prices;
-    const ranked = [prices[1], prices.X, prices[2]].sort((a, b) => +a.odds - +b.odds);
-    const selected = goal === "gain" ? ranked[2] : ranked[0];
-    return { model: "market", tickets: [[selected.uuid]], stakes: [budget.toFixed(2)] };
-  }
+  if (!matches.length) throw Error("Aucun match avec des cotes disponibles.");
+  if (matches.length === 1)
+    return { model: "market", tickets: [[singleSelection(matches[0], goal)]], stakes: [budget.toFixed(2)] };
   const pool = matches.map(fixture);
+  const evaluate = extended(matches) ? automaticMarkets(matches, budget, goal) : undefined;
   const result = optimizeDynamicPortfolio(pool, {
     day: pool.map(matchDay).sort()[0], displayedRound: true, automaticTest: true, goal,
     budget, minimum: .01, maximum: budget, maxMatches: 20,
     objective: "Couverture", risk: 100, form: false, limit: 36,
-  }, dynamicEvidence, []);
+  }, dynamicEvidence, [], undefined, undefined, evaluate && ((tickets, iterations) => evaluate(tickets, iterations).score));
   const best = result.candidates[0];
-  const stakes = best.tickets.map(t => t.stake.toFixed(2));
+  const final = evaluate?.(best.tickets, 8192);
+  const stakes = final?.stakes ?? best.tickets.map(t => t.stake.toFixed(2));
   if (stakes.some(s => +s <= 0) || stakes.reduce((sum, s) => sum + Math.round(+s * 100), 0) !== cents)
     throw Error("Répartition de la mise impossible.");
   return {
     model: "dynamic-" + dynamicModels.indexOf(best.configuration.modelId),
-    tickets: selections(matches, best.tickets),
+    tickets: final?.tickets ?? selections(matches, best.tickets),
     stakes,
   };
 }
 
-function selections(matches: Game[], tickets: Ticket[], size?: number): string[][] {
+function selections(matches: Game[], tickets: Ticket[]): string[][] {
   const displayed = new Map(matches.map(m => [m.id, m.prices]));
   const seen = new Set<string>();
   return tickets.map(({ picks }) => {
-    if ((size && picks.length !== size) || !picks.length || new Set(picks.map(p => p.match.id)).size !== picks.length)
+    if (!picks.length || new Set(picks.map(p => p.match.id)).size !== picks.length)
       throw Error("Le modèle n’a pas trouvé assez de matchs distincts.");
     const ids = picks.map(pick => {
       const price = displayed.get(pick.match.id)?.[pick.market];

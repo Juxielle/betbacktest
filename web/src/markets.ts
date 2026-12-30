@@ -14,7 +14,6 @@ export const markets = [
 ];
 
 const labels: Record<string, string> = {
-  SCORE_1_1: "Score exact · 1–1",
   "1": "1 · Domicile",
   X: "X · Nul",
   "2": "2 · Extérieur",
@@ -25,6 +24,8 @@ const labels: Record<string, string> = {
   NO_BTTS: "Non",
 };
 export function selectionLabel(code: string, standalone = false) {
+  const score = /^SCORE_(\d+)_(\d+)$/.exec(code);
+  if (score) return "Score exact · " + score[1] + "–" + score[2];
   if (code === "DNB_HOME" || code === "DNB_AWAY")
     return (standalone ? "Remboursé si nul · " : "") +
       (code === "DNB_HOME" ? "Domicile" : "Extérieur");

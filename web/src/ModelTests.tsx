@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Lab } from "./App";
 import { TrainingMatches } from "./TrainingMatches";
-import { MatchSummary, ModelForm } from "./ModelDialog";
+import { GoalField, MatchSummary, ModelForm } from "./ModelDialog";
 import { displayedGames } from "./prediction/generate";
 import { runEngine } from "./prediction/runEngine";
 import { automaticGoals, type AutomaticGoal } from "./prediction/options";
@@ -41,14 +41,7 @@ function AutomaticForm({ matches, currency, test }: Selection & { test: Evaluate
     <form className="panel" aria-busy={busy} onSubmit={e => { e.preventDefault(); void generate(); }}>
       <MatchSummary matches={matches} eligible={games.length} />
       <div className="auto-budget">
-        <label>Objectif
-          <select value={goal} disabled={busy} aria-describedby="goal-description"
-            onChange={e => { setGoal(e.target.value as AutomaticGoal); setError(""); }}>
-            {Object.entries(automaticGoals).map(([id, [label]]) => (
-              <option key={id} value={id}>{label}</option>
-            ))}
-          </select>
-        </label>
+        <GoalField goal={goal} busy={busy} onChange={value => { setGoal(value); setError(""); }} />
         <label>Mise totale ({currency})
           <input required type="number" min="0.01" max="999999999.99" step="0.01"
             value={budget} disabled={busy} onChange={e => { setBudget(e.target.value); setError(""); }} />
@@ -56,7 +49,7 @@ function AutomaticForm({ matches, currency, test }: Selection & { test: Evaluate
         <button className="primary" disabled={busy || !games.length}>{busy ? "Calcul…" : "Générer"}</button>
       </div>
       <small id="goal-description">{automaticGoals[goal][1]}</small>
-      {!games.length && <p role="alert">Aucun match avec les trois cotes 1X2.</p>}
+      {!games.length && <p role="alert">Aucune cote disponible sur les matchs affichés.</p>}
       {games.length === 1 && <small>Un seul match disponible · ticket simple avec le modèle Marché.</small>}
       {error && <p role="alert">{error}</p>}
     </form>
@@ -86,11 +79,9 @@ function TestRun({ matches, currency, automatic }: Selection & TestProps) {
     if (!active.current) return;
     const outcomes = response.data.data;
     if (outcomes.length !== tickets.length) throw Error("Réponse incomplète. Réessayez.");
-    if (automatic) {
-      const sizes = [...new Set(tickets.map(ticket => ticket.length))].sort((a, b) => a - b);
-      setChoice(modelLabel(mode) + " · " + tickets.length + (tickets.length > 1 ? " tickets" : " ticket") +
-        " · " + sizes.join(", ") + (sizes.at(-1) === 1 ? " match" : " matchs") + " par ticket · " + automaticGoals[goal][0]);
-    }
+    const sizes = [...new Set(tickets.map(ticket => ticket.length))].sort((a, b) => a - b);
+    setChoice(modelLabel(mode) + " · " + tickets.length + (tickets.length > 1 ? " tickets" : " ticket") +
+      " · " + sizes.join(", ") + (sizes.at(-1) === 1 ? " match" : " matchs") + " par ticket · " + automaticGoals[goal][0]);
     setResults(outcomes.map(({ legs, ...outcome }, index) => ({
       ticket: {
         ...outcome, stake: stakes[index]!, currency, portfolio_name: "Test non enregistré",
@@ -100,8 +91,9 @@ function TestRun({ matches, currency, automatic }: Selection & TestProps) {
     add(mode, {
       count: tickets.length,
       won: outcomes.filter(row => row.status === "won").length,
-      picks: outcomes.reduce((sum, row) => sum + row.legs.length, 0),
-      correct: outcomes.reduce((sum, row) => sum + row.legs.filter(leg => leg.verdict === "won").length, 0),
+      picks: outcomes.reduce((sum, row) => sum + row.legs.filter(leg => leg.verdict !== "void").length, 0),
+      correct: outcomes.reduce((sum, row) => sum + row.legs.filter(leg =>
+        leg.verdict === "won" || leg.verdict === "half_won").length, 0),
       staked: stakes.reduce((sum, amount) => sum + Math.round(Number(amount) * 100), 0),
       returned: outcomes.reduce((sum, row) => sum + Math.round(Number(row.payout) * 100), 0),
     });
@@ -115,7 +107,7 @@ function TestRun({ matches, currency, automatic }: Selection & TestProps) {
       </div>
       {results.length > 0 && (
         <div ref={output} className="test-output">
-          {automatic && <div className="model-badge">Modèle retenu · {choice}</div>}
+          <div className="model-badge">{automatic && "Modèle retenu · "}{choice}</div>
           <SimulationResults results={results} onReset={() => setResults([])} />
         </div>
       )}

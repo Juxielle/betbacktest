@@ -4,6 +4,7 @@ import type { Result } from "./TicketResults";
 import { displayedGames, generate, type Pool } from "./prediction/generate";
 import { modelGroups, isForecast, needsHistory } from "./prediction/catalog";
 import { runEngine } from "./prediction/runEngine";
+import { automaticGoals, type AutomaticGoal } from "./prediction/options";
 import { httpClient as api } from "./shared/api/httpClient";
 import { message } from "./shared/api/forms";
 import { useModelScores, performanceText } from "./useModelScores";
@@ -16,13 +17,14 @@ export function MatchSummary({ matches, eligible }: { matches: Lab["matches"]; e
   const competitions = new Set(matches.map(m => m.competitionName).filter(Boolean));
   const rows = matches.map(m => {
     const prices = ["1", "X", "2"].map(code => m.odds.find(q => q.selection === code));
-    const sources = [...new Set(prices.map(q => q?.provider).filter(Boolean))];
+    const sources = [...new Set(m.odds.map(q => q.provider).filter(Boolean))];
     const round = m.round_label?.split(" · Groupe ")[0] ??
       (m.playoff ? "Barrage" : m.day ? "J" + m.day : "");
     return {
       id: m.uuid,
       teams: m.home + " – " + m.away,
-      odds: prices.map(q => q ? oddsText(q.odds) : "—").join(" / "),
+      odds: [prices.every(Boolean) && "1X2 · " + prices.map(q => oddsText(q!.odds)).join(" / "),
+        m.odds.length + (m.odds.length === 1 ? " cote" : " cotes")].filter(Boolean).join(" · "),
       date: m.kickoff_at.slice(0, 10).split("-").reverse().join("/"),
       context: [m.competitionName, m.season, round].filter(Boolean).join(" · "),
       source: sources.join(" / "),
@@ -40,7 +42,7 @@ export function MatchSummary({ matches, eligible }: { matches: Lab["matches"]; e
     <details className="model-matches">
       <summary>
         <b>{matches.length} {matches.length === 1 ? "match sélectionné" : "matchs sélectionnés"}</b>
-        {eligible < matches.length && " · " + eligible + " avec cotes 1X2"}
+        {eligible < matches.length && " · " + eligible + " avec cotes disponibles"}
         {summary && " · " + summary}
       </summary>
       <ul aria-label="Matchs sélectionnés" tabIndex={0}>
@@ -50,7 +52,7 @@ export function MatchSummary({ matches, eligible }: { matches: Lab["matches"]; e
           return (
             <li key={row.id}>
               <span>{row.teams}</span>
-              <span>1X2 · {row.odds}</span>
+              <span>{row.odds}</span>
               {info && <span>{info}</span>}
             </li>
           );
@@ -73,8 +75,21 @@ type TestProps = {
   matches: Lab["matches"];
   currency: string;
   training: true;
-  test: (mode: string, tickets: string[][], stake: string | string[]) => Promise<void>;
+  test: (mode: string, tickets: string[][], stake: string | string[], goal: AutomaticGoal) => Promise<void>;
 };
+
+export function GoalField({ goal, busy, onChange }: {
+  goal: AutomaticGoal; busy: boolean; onChange: (goal: AutomaticGoal) => void;
+}) {
+  return <label className="goal-field">Objectif
+    <select value={goal} disabled={busy} aria-describedby="goal-description"
+      onChange={e => onChange(e.target.value as AutomaticGoal)}>
+      {Object.entries(automaticGoals).map(([id, [label]]) => (
+        <option key={id} value={id}>{label}</option>
+      ))}
+    </select>
+  </label>;
+}
 
 export function ModelDialog(props: PlayProps) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -104,10 +119,11 @@ export function ModelForm(props: PlayProps | TestProps) {
   const [risk, setRisk] = useState(50);
   const v15 = mode.startsWith("v15-");
   const maxCount = isForecast(mode) ? 50 : v15 ? 20 : 30;
-  const [count, setCount] = useState("1");
+  const [goal, setGoal] = useState<AutomaticGoal>("auto");
+  const [count, setCount] = useState(props.test ? "" : "1");
   const games = displayedGames(matches);
   const maxSize = Math.min(games.length, 20);
-  const [size, setSize] = useState(String(Math.min(3, maxSize || 1)));
+  const [size, setSize] = useState(props.test ? "" : String(Math.min(3, maxSize || 1)));
   const [stake, setStake] = useState("10");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -115,27 +131,30 @@ export function ModelForm(props: PlayProps | TestProps) {
   const [custom, setCustom] = useState(false);
   const [changes, setChanges] = useState<Record<number, { size?: string; stake?: string }>>({});
   const quantity = Number(count);
-  const validCount = Number.isInteger(quantity) && quantity > 0 && quantity <= maxCount;
+  const autoCount = !!props.test && count === "";
+  const validCount = autoCount || (Number.isInteger(quantity) && quantity > 0 && quantity <= maxCount);
   const individual = custom && quantity > 1;
   const rows = Array.from({ length: validCount ? quantity : 0 }, (_, index) => ({
     size, stake, ...(individual ? changes[index] : {}),
   }));
   const total = rows.reduce((sum, row) => sum + Math.round(Number(row.stake) * 100), 0);
+  const sizes = individual ? rows.map(row => row.size) : [size];
+  const missingStake = individual ? rows.some(row => !(Number(row.stake) > 0)) : !(Number(stake) > 0);
   function edit(index: number, field: "size" | "stake", value: string) {
     setChanges(previous => ({ ...previous, [index]: { ...previous[index], [field]: value } }));
   }
   const warning = !props.test && !wallet ? "Définissez d’abord votre solde fictif."
     : !props.test && !props.verified ? "Confirmez votre adresse e-mail pour jouer."
     : !matches.length ? "Aucun match disponible pour cette sélection."
-    : !games.length ? "Aucun match affiché ne dispose des trois cotes 1X2."
-    : v15 && rows.some(row => Number(row.size) < 2) ? "V15 requiert au moins deux matchs par ticket."
+    : !games.length ? "Aucune cote disponible sur les matchs affichés."
+    : v15 && (maxSize < 2 || sizes.some(s => s !== "" && Number(s) < 2)) ? "V15 requiert au moins deux matchs par ticket."
     : Number(count) > maxCount ? "Ce modèle accepte jusqu’à " + maxCount + " tickets."
-    : rows.some(row => Number(row.size) > maxSize) ? "Maximum de " + maxSize + " match(s) par ticket."
+    : sizes.some(s => Number(s) > maxSize) ? "Maximum de " + maxSize + " match(s) par ticket."
     : wallet && total > Math.round(Number(wallet.available_balance) * 100) ? "Solde fictif insuffisant."
     : "";
 
   async function play() {
-    if (!validCount || warning || busy) return;
+    if (!validCount || missingStake || warning || busy) return;
     setBusy(true);
     setError("");
     try {
@@ -145,6 +164,16 @@ export function ModelForm(props: PlayProps | TestProps) {
               params: { before: games[0]!.date.slice(0, 10) },
             })).data.data;
         const pool = { matches: games, history };
+        if (props.test) {
+          const planned = await runEngine({ ...pool, model: mode, goal, risk,
+            count: autoCount ? undefined : quantity, size: size ? Number(size) : undefined,
+            stake: Number(stake), rows: individual ? rows.map(row => ({
+              size: row.size ? Number(row.size) : undefined, stake: Number(row.stake),
+            })) : undefined });
+          await props.test(mode, planned, individual ? rows.map(row => Number(row.stake).toFixed(2))
+            : Number(stake).toFixed(2), goal);
+          return;
+        }
         const tickets: string[][] = [];
         const stakes = rows.map(row => Number(row.stake).toFixed(2));
         // Generate equal lengths together so models can diversify their selections.
@@ -161,10 +190,6 @@ export function ModelForm(props: PlayProps | TestProps) {
                 stake: Number(stakes[indices[0]!]), risk });
           if (generated.length !== indices.length) throw Error("Nombre de tickets générés insuffisant.");
           indices.forEach((index, i) => { tickets[index] = generated[i]!; });
-        }
-        if (props.test) {
-          await props.test(mode, tickets, individual ? stakes : stakes[0]!);
-          return;
         }
         if (!wallet) return;
         retry.current = {
@@ -219,18 +244,24 @@ export function ModelForm(props: PlayProps | TestProps) {
               ))}
             </select>
           </label>}
+          {props.test && <GoalField goal={goal} busy={busy} onChange={setGoal} />}
           <label>{mobile ? "Tickets" : "Nombre de tickets à générer"}
-            <input required disabled={busy} type="number" min="1" max={maxCount} value={count} onChange={e => setCount(e.target.value)} />
+            <input required={!props.test} placeholder={props.test ? "Auto" : undefined}
+              disabled={busy} type="number" min="1" max={maxCount} value={count} onChange={e => setCount(e.target.value)} />
           </label>
           {!individual && <>
           <label>{mobile ? "Matchs / ticket" : "Nombre de matchs par ticket"}
-            <input required disabled={busy} type="number" min="1" max={maxSize || 1} value={size} onChange={e => setSize(e.target.value)} />
+            <input required={!props.test} placeholder={props.test ? "Auto" : undefined}
+              disabled={busy} type="number" min={v15 ? 2 : 1} max={maxSize || 1} value={size} onChange={e => setSize(e.target.value)} />
           </label>
           <label>{mobile ? "Mise / ticket" : "Montant de la mise par ticket"} {currency && "("+currency+")"}
             <input required disabled={busy} type="number" min="0.01" max="999999999.99" step="0.01" value={stake} onChange={e => setStake(e.target.value)} />
           </label>
           </>}
         </div>
+        {props.test && <small id="goal-description">{goal === "protect"
+          ? "Privilégie les scénarios qui récupèrent la mise totale, sans modifier les mises saisies."
+          : automaticGoals[goal][1]}</small>}
         {quantity > 1 && <label className="individual-toggle">
           <input type="checkbox" disabled={busy} checked={custom} onChange={e => setCustom(e.target.checked)} />
           Personnaliser par ticket
@@ -241,7 +272,8 @@ export function ModelForm(props: PlayProps | TestProps) {
             {rows.map((row, i) => (
               <div key={i}>
                 <b>#{i + 1}</b>
-                <input aria-label={"Matchs du ticket " + (i + 1)} required disabled={busy} type="number"
+                <input aria-label={"Matchs du ticket " + (i + 1)} required={!props.test} disabled={busy} type="number"
+                  placeholder={props.test ? "Auto" : undefined}
                   min={v15 ? 2 : 1} max={maxSize || 1} value={row.size} onChange={e => edit(i, "size", e.target.value)} />
                 <input aria-label={"Mise du ticket " + (i + 1)} required disabled={busy} type="number"
                   min="0.01" max="999999999.99" step="0.01" value={row.stake} onChange={e => edit(i, "stake", e.target.value)} />
@@ -256,9 +288,10 @@ export function ModelForm(props: PlayProps | TestProps) {
         )}
         {(warning || error) && <p role="alert">{warning || error}</p>}
         <div className="switches">
-          {currency && <strong>Mise totale · {(total / 100).toFixed(2)} {currency}</strong>}
+          {currency && !autoCount && !missingStake && <strong>Mise totale · {(total / 100).toFixed(2)} {currency}</strong>}
+          {autoCount && <span>Mise totale calculée à la génération</span>}
           {!props.test && <button type="button" disabled={busy} onClick={props.close}>Annuler</button>}
-          <button className="primary" disabled={busy || !validCount || !!warning}>{busy ? "Génération…" : "Générer"}</button>
+          <button className="primary" disabled={busy || !validCount || missingStake || !!warning}>{busy ? "Génération…" : "Générer"}</button>
         </div>
       </form>
   );

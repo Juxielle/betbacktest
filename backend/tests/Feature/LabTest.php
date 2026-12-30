@@ -83,6 +83,19 @@ final class LabTest extends TestCase
         $home = $quotes->firstWhere('selection', '1');
         $draw = $quotes->firstWhere('selection', 'X');
         $url = '/api/v1/training/model-test';
+        $halfWin = $quotes->firstWhere('selection', 'AH_HOME_-3');
+        $this->postJson($url, ['stake' => '200.00', 'tickets' => [
+            [$quotes->firstWhere('selection', 'AH_HOME_-4')['uuid']],
+            [$halfWin['uuid']],
+            [$quotes->firstWhere('selection', 'AH_AWAY_3')['uuid']],
+            [$quotes->firstWhere('selection', 'NO_BTTS')['uuid']],
+            [$quotes->firstWhere('selection', 'UNDER_2.5')['uuid']],
+        ]])->assertOk()
+            ->assertJsonPath('data.0.status', 'refunded')->assertJsonPath('data.0.payout', '200.00')
+            ->assertJsonPath('data.1.legs.0.verdict', 'half_won')
+            ->assertJsonPath('data.1.payout', number_format(100 * (1 + (float) $halfWin['odds']), 2, '.', ''))
+            ->assertJsonPath('data.2.legs.0.verdict', 'half_lost')->assertJsonPath('data.2.payout', '100.00')
+            ->assertJsonPath('data.3.status', 'won')->assertJsonPath('data.4.status', 'won');
         $this->postJson($url, ['stake' => '200.00', 'tickets' => [[$home['uuid']], [$draw['uuid']]]])
             ->assertOk()->assertJsonCount(2, 'data')
             ->assertJsonPath('data.0.legs.0.actual_score.home_score', 1)

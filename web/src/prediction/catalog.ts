@@ -13,7 +13,7 @@ function group(title: string, family: string, labels: readonly string[], start =
 }
 
 export const modelGroups = [
-  { title: "Prédiction 1X2", entries: predictionModes.map(id => ({ id, label: predictionLabels[id] })) },
+  { title: "Prédiction tous marchés", entries: predictionModes.map(id => ({ id, label: predictionLabels[id] })) },
   group("Modèles dynamiques", "dynamic", dynamicModels),
   group("V15 · Portefeuille automatique", "v15", objectives),
   group("Méthodes de génération", "method", methods, 1),

@@ -43,6 +43,18 @@ final class Football implements MarketRuleInterface
         };
     }
 
+    public function payoutFactor(string $verdict, string $odds): string
+    {
+        return match ($verdict) {
+            'won' => $odds,
+            'half_won' => bcdiv(bcadd($odds, '1', 4), '2', 5),
+            'half_lost' => '0.5',
+            'lost' => '0',
+            'void', 'pending' => '1',
+            default => throw new \DomainException('Verdict inconnu'),
+        };
+    }
+
     public function verdict(int $h, int $a, string $selection): string
     {
         if ($selection === 'DNB_HOME' || $selection === 'DNB_AWAY') {
@@ -57,15 +69,17 @@ final class Football implements MarketRuleInterface
 
             return $this->quarterVerdict(4 * $difference + (int) $line[2]);
         }
-        if (preg_match('/^(OVER|UNDER)_([0-5])\.(0|25|5|75)$/D', $selection, $line)) {
+        if (preg_match('/^(OVER|UNDER)_(\d+)\.(0|25|5|75)$/D', $selection, $line)) {
             $quarters = 4 * ($h + $a - (int) $line[2]) - match ($line[3]) {
                 '0' => 0, '25' => 1, '5' => 2, '75' => 3,
             };
 
             return $this->quarterVerdict($line[1] === 'OVER' ? $quarters : -$quarters);
         }
+        if (preg_match('/^SCORE_(\d+)_(\d+)$/D', $selection, $score)) {
+            return $h === (int) $score[1] && $a === (int) $score[2] ? 'won' : 'lost';
+        }
         $won = match ($selection) {
-            'SCORE_1_1' => $h === 1 && $a === 1,
             '1' => $h > $a,'X' => $h === $a,'2' => $h < $a,'1X' => $h >= $a,'X2' => $h <= $a,'12' => $h !== $a,
             'BTTS' => $h > 0 && $a > 0,'NO_BTTS' => $h === 0 || $a === 0,
             default => throw new \DomainException('Sélection inconnue'),

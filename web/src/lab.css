@@ -146,12 +146,17 @@
 .lab .model-tests .model-dialog .switches {
   justify-content: flex-end;
 }
+.lab .model-tests .switches > span {
+  flex: 1;
+  color: #b9c9de;
+  font-size: 13px;
+}
 .lab .model-tests .model-fields select {
   text-overflow: ellipsis;
 }
 @media (min-width: 960px) {
   .lab .model-tests .model-fields {
-    grid-template-columns: minmax(0, 2fr) 1fr 1fr 1.2fr;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
   }
 }
 .lab .top-up.model-dialog {
@@ -225,6 +230,9 @@
 }
 .lab .model-dialog .model-fields.individual {
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+.lab .model-tests .model-fields.individual {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr);
 }
 .lab .model-dialog .individual .model-chooser {
   grid-column: auto;
