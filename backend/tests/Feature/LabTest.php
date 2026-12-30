@@ -116,7 +116,9 @@ final class LabTest extends TestCase
         $this->assertDatabaseHas('portfolios', ['uuid' => $this->portfolio, 'available_balance' => '100.00']);
     }
 
-    public function test_model_uses_only_prior_results_and_preserves_model_in_history(): void
+    #[TestWith(['dynamic-7'])]
+    #[TestWith(['meta'])]
+    public function test_model_uses_only_prior_results_and_preserves_model_in_history(string $model): void
     {
         if (! is_file(storage_path('app/private/training/Premier_League_2024-2025.json'))) {
             $this->markTestSkipped('Archive absente');
@@ -127,7 +129,7 @@ final class LabTest extends TestCase
         $matches = $this->getJson('/api/v1/training?competition=Premier_League&season=2024-2025&day=1')->assertOk()->json('data.matches');
         $item = [
             'client_mutation_id' => (string) Str::uuid(), 'portfolio_id' => $this->portfolio,
-            'stake' => '10', 'instant' => true, 'training' => true, 'prediction_model' => 'dynamic-7',
+            'stake' => '10', 'instant' => true, 'training' => true, 'prediction_model' => $model,
             'selections' => [$matches[0]['odds'][0]['uuid'], $matches[1]['odds'][0]['uuid']],
         ];
         $ticket = $this->postJson('/api/v1/sync', ['mutations' => [$item]], ['Idempotency-Key' => (string) Str::uuid()])
@@ -136,7 +138,7 @@ final class LabTest extends TestCase
         $history = $this->getJson('/api/v1/tickets?simulation_id='.$ticket['simulation_id'])->assertOk()->json('data.data.0');
         $this->assertSame($ticket['selections'], $history['selections']);
         foreach (json_decode($history['selections'], true) as $leg) {
-            $this->assertSame('dynamic-7', $leg['prediction_model']);
+            $this->assertSame($model, $leg['prediction_model']);
             $this->assertArrayHasKey('actual_score', $leg);
         }
     }

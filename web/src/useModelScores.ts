@@ -2,6 +2,13 @@ import { createContext, useContext } from "react";
 
 type Score = { count: number; won: number; staked: number; returned: number; picks: number; correct: number };
 export type Scores = Record<string, Score>;
+export function versionScores(scores: Scores,v2=false): Scores {
+  if (!v2) return scores;
+  const result={...scores};
+  delete result.meta;
+  if(scores["meta-v2"]) result.meta=scores["meta-v2"];
+  return result;
+}
 type Session = {
   scores: Scores;
   add: (model: string, result: Score) => void;

@@ -1,6 +1,6 @@
 import { useRef, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
-import { CalendarDays, FlaskConical, Bot, Ticket, Ellipsis, History, Wallet, ChartNoAxesCombined, X } from "lucide-react";
+import { CalendarDays, FlaskConical, Bot, Ticket, Ellipsis, History, Wallet, ChartNoAxesCombined, Trophy, X } from "lucide-react";
 
 const mainItems = [
   ["matches", CalendarDays],
@@ -9,6 +9,7 @@ const mainItems = [
   ["tickets", Ticket],
 ] as const;
 const otherItems = [
+  ["models", Trophy],
   ["history", History],
   ["bankroll", Wallet],
   ["backtesting", ChartNoAxesCombined],

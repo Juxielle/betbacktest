@@ -143,13 +143,16 @@
   padding: 4px 12px;
 }
 .lab #goal-description { color: #b9c9de; line-height: 1.35; }
+.lab .risk-limits, .lab .risk-report, .lab .risk-note {
+  color: #b9c9de; font-size: 13px; line-height: 1.4; margin: 6px 0;
+  border: 1px solid #293953; border-radius: 10px; padding: 6px 10px; background: #0d1627;
+}
+.lab .risk-limits summary, .lab .risk-report summary { cursor: pointer; padding: 4px 0; color: #83f5d6; }
+.lab .risk-report details { border-top: 1px solid #293953; padding: 4px 0; }
+.lab .risk-limits .model-fields { grid-template-columns: repeat(2,minmax(0,1fr)); margin: 6px 0; }
+.lab .risk-limits input { min-width: 0; height: 32px; padding: 4px; width: 100%; }
 .lab .model-tests .model-dialog .switches {
   justify-content: flex-end;
-}
-.lab .model-tests .switches > span {
-  flex: 1;
-  color: #b9c9de;
-  font-size: 13px;
 }
 .lab .model-tests .model-fields select {
   text-overflow: ellipsis;

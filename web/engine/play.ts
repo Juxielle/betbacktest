@@ -16,8 +16,12 @@ import { refineAutopsy } from "./autopsyRefinement";
 import { exactHitMetrics, refineExactHits } from "./exactHits";
 import { searchValidationPortfolio, validationArms } from "./exactHitValidation";
 import { simulate } from "./simulation";
-import { resultOdds } from "../src/prediction/scoreMarkets";
+import { resultOdds, scoreMarkets } from "../src/prediction/scoreMarkets";
+import { gainPlan, marketOpportunities } from "./gainPlan";
 import { automaticMarkets, marketSelector, singleSelection } from "./allMarkets";
+import { combine, initialExperts, metaId, type Ballot } from "../src/prediction/ensemble";
+import { generate } from "../src/prediction/generate";
+import { isForecast, needsHistory } from "../src/prediction/catalog";
 
 function extended(matches: Game[]) {
   return matches.some(({ prices }) => !prices[1] || !prices.X || !prices[2] ||
@@ -121,6 +125,22 @@ function build(request: EngineRequest, matches: Match[]): Ticket[] {
 }
 
 export function play(request: EngineRequest, goal?: AutomaticGoal): string[][] {
+  if (request.model === metaId) {
+    const ballots: Ballot[] = [];
+    for (const expert of request.experts ?? initialExperts) {
+      if (expert.id === metaId) continue;
+      const member = { ...request, model: expert.id, history: needsHistory(expert.id) ? request.history.slice(-120) : [] };
+      try {
+        const tickets = isForecast(expert.id)
+          ? generate(member, expert.id, request.count, request.size)
+          : play(member, goal);
+        ballots.push({ ...expert, tickets });
+      } catch {
+        // Some models cannot generate singles or enough distinct combinations.
+      }
+    }
+    return combine(request.matches, ballots, request.count, request.size);
+  }
   const multi = extended(request.matches) || (!!goal && goal !== "auto");
   // One fixture may offer far more distinct bets than result-based seeds.
   const single = multi && request.matches.length === 1 && request.size === 1;
@@ -145,7 +165,9 @@ export function automaticPlan({ matches, budget, goal = "auto" }: AutomaticReque
   if (matches.length === 1)
     return { model: "market", tickets: [[singleSelection(matches[0], goal)]], stakes: [budget.toFixed(2)] };
   const pool = matches.map(fixture);
-  const evaluate = extended(matches) ? automaticMarkets(matches, budget, goal) : undefined;
+  const evaluate = extended(matches) || goal === "gain" ? automaticMarkets(matches, budget, goal) : undefined;
+  const market = goal === "gain" ? gainPlan(marketOpportunities(matches.map(m => scoreMarkets(m)),budget),
+    Math.min(20,cents),budget) : undefined;
   const result = optimizeDynamicPortfolio(pool, {
     day: pool.map(matchDay).sort()[0], displayedRound: true, automaticTest: true, goal,
     budget, minimum: .01, maximum: budget, maxMatches: 20,
@@ -153,6 +175,8 @@ export function automaticPlan({ matches, budget, goal = "auto" }: AutomaticReque
   }, dynamicEvidence, [], undefined, undefined, evaluate && ((tickets, iterations) => evaluate(tickets, iterations).score));
   const best = result.candidates[0];
   const final = evaluate?.(best.tickets, 8192);
+  if (market && final && market.score > final.score)
+    return { model: "market", tickets: market.tickets, stakes: market.stakes };
   const stakes = final?.stakes ?? best.tickets.map(t => t.stake.toFixed(2));
   if (stakes.some(s => +s <= 0) || stakes.reduce((sum, s) => sum + Math.round(+s * 100), 0) !== cents)
     throw Error("Répartition de la mise impossible.");

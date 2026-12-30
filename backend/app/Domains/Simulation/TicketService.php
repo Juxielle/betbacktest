@@ -88,7 +88,7 @@ final class TicketService
                 }
             }
             if ($scores !== null && isset($input['prediction_model'])) {
-                $models = ['market', 'form', 'hybrid', 'auto'];
+                $models = ['market', 'form', 'hybrid', 'auto', 'meta'];
                 foreach ([
                     'dynamic' => [0, 8], 'v15' => [0, 3], 'method' => [1, 20],
                     'market' => [0, 4], 'adaptive' => [0, 4], 'v11' => [0, 2],

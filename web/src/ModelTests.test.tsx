@@ -79,6 +79,7 @@ it("tests archived matches without a wallet, shows performance and never submits
   expect(page.queryByText("Résultats du test")).toBeNull();
   expect(page.queryByText("Home 1")).toBeNull();
   fireEvent.change(page.getByLabelText(/Modèle de prédiction/), { target: { value: "form" } });
+  fireEvent.change(page.getByRole("combobox", { name: "Objectif" }), { target: { value: "coverage" } });
   fireEvent.change(page.getByLabelText("Nombre de matchs par ticket"), { target: { value: "1" } });
   fireEvent.click(page.getByText("Générer"));
   await page.findByText("Résultats du test");
@@ -109,7 +110,13 @@ it("tests archived matches without a wallet, shows performance and never submits
   expect(auto.getByLabelText("Matchs sélectionnés")).not.toBeVisible();
   const objective = auto.getByRole("combobox", { name: "Objectif" });
   expect(objective).toHaveValue("auto");
-  expect(within(objective).getAllByRole("option")).toHaveLength(5);
+  expect(within(objective).getAllByRole("option")).toHaveLength(10);
+  expect(within(objective).getByRole("option",{name:/Auto intelligent V2/})).toBeInTheDocument();
+  fireEvent.change(auto.getByLabelText(/Seuil de perte/), { target: { value: "0" } });
+  fireEvent.click(auto.getByText("Générer"));
+  expect(await auto.findByText(/Aucune mise · limite de perte/)).toBeVisible();
+  expect(post).toHaveBeenCalledTimes(3);
+  fireEvent.change(auto.getByLabelText(/Seuil de perte/), { target: { value: "" } });
   fireEvent.change(objective, { target: { value: "protect" } });
   expect(auto.getByText(/Mise davantage/)).toBeVisible();
   fireEvent.change(auto.getByLabelText(/Mise totale/), { target: { value: "10.01" } });

@@ -11,6 +11,8 @@ export default defineConfig({
     },
   },
   server: {
+    // Reports are polled by the ranking page. Avoid reloading open simulations on each update.
+    watch: { ignored: ["**/public/model-grid/**"] },
     port: 5173,
     proxy: {
       '/api': {

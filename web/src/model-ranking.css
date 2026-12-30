@@ -1,0 +1,69 @@
+.lab .model-ranking { font-size: 14px; }
+.lab .version-report table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.lab .version-report :is(td,th) { padding: 5px 3px; border-bottom: 1px solid #263954; text-align: right; font-variant-numeric: tabular-nums; }
+.lab .version-report th:first-child { text-align: left; font-weight: 500; }
+.lab .version-report td { white-space: nowrap; }
+.lab .version-report tr > :last-child, .lab .version-report a { color: #83f5d6; }
+.lab .version-controls, .lab .version-controls label { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.lab .version-controls select { width: auto; max-width: 100%; height: 32px; padding: 4px 7px; }
+.lab .version-controls input { width: 16px; height: 16px; }
+@media (max-width: 420px) {
+  .lab .version-report table { font-size: 12px; }
+}
+.lab .grid-options { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)) 2fr; gap: 8px; align-items: end; font-size: 13px; margin-bottom: 10px; }
+.lab .grid-options select { height: 34px; padding: 4px 8px; }
+.lab .grid-status { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; color: #b9c9de; font-size: 12px; }
+.lab .grid-status a { color: #83f5d6; }
+.lab .model-ranking .bar h2 { margin: 0; }
+.lab .model-ranking .bar span, .lab .ranking-method { color: #aabed2; font-size: 13px; }
+.lab .ranking-filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.lab .ranking-filters :is(input, select) { text-overflow: ellipsis; height: 36px; padding: 5px 8px; }
+.lab .model-ranking summary { cursor: pointer; }
+.lab .ranking-method summary { padding: 10px 0; }
+.lab .meta-summary, .lab .ranking-list { border: 1px solid #293953; background: #0d1627; border-radius: 12px; }
+.lab .meta-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 9px;
+  padding: 8px 12px;
+  background: linear-gradient(105deg, #123736, #0d1d30);
+  border-color: #22665d;
+  font-size: 13px;
+}
+.lab .meta-summary svg { color: #52e5ba; flex: none; }
+.lab .meta-summary button, .lab .rank-detail button { margin-left: auto; color: #83f5d6; border-color: #31665e; }
+.lab .ranking-list details + details { border-top: 1px solid #22314a; }
+.lab .ranking-list summary {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr) 185px 110px 110px 16px;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 12px;
+  list-style: none;
+}
+.lab .ranking-list summary::-webkit-details-marker { display: none; }
+.lab .ranking-list details[open] svg { transform: rotate(180deg); }
+.lab .rank-name, .lab .rank-roi { font-weight: 600; }
+.lab .rank-roi, .lab .rank-hits { text-align: right; }
+.lab :is(.rank-wins, .rank-hits, .rank-detail, .rank-number) { color: #b9c9de; font-size: 13px; }
+.lab .rank-detail { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; padding: 0 12px 10px; }
+@media (max-width: 850px) {
+  .lab .grid-options { grid-template-columns: repeat(2,minmax(0,1fr)); font-size: 12px; }
+  .lab .grid-status { grid-column: 1 / -1; }
+  .lab .ranking-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lab .ranking-list summary {
+    grid-template-columns: 22px minmax(0, 1fr) auto 16px;
+    grid-template-areas: "rank name roi icon" "rank wins hits icon";
+    padding: 9px 8px;
+    gap: 3px 5px;
+  }
+  .lab .rank-name { grid-area: name; font-size: 13px; }
+  .lab .rank-number { grid-area: rank; font-size: 12px; }
+  .lab .rank-roi { grid-area: roi; font-size: 12px; }
+  .lab .rank-wins { grid-area: wins; font-size: 11px; }
+  .lab .rank-hits { grid-area: hits; font-size: 11px; }
+  .lab .ranking-list svg { grid-area: icon; }
+  .lab .meta-summary { gap: 6px; padding: 7px; font-size: 12px; }
+  .lab .rank-detail { gap: 6px; font-size: 12px; }
+}

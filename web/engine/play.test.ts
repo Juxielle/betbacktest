@@ -2,6 +2,8 @@
 import { expect, it } from "vitest";
 import { modelGroups, isForecast } from "../src/prediction/catalog";
 import { automaticPlan, play } from "./play";
+import { gainPlan, marketOpportunities } from "./gainPlan";
+import { scoreMarkets } from "../src/prediction/scoreMarkets";
 import { dynamicSettings, mixedTickets, weightedStakes } from "./dynamicPortfolio";
 import { makePick } from "./generator";
 import { factor, marketRule } from "../src/prediction/scoreMarkets";
@@ -97,6 +99,18 @@ it("handles one match and rejects an empty automatic selection", () => {
   expect(automaticPlan({ matches: matches.slice(0, 1), budget: 12.34, goal: "gain" }).tickets)
     .toEqual([["0:2"]]);
   expect(() => automaticPlan({ matches: [], budget: 1 })).toThrow();
+});
+it("can mix singles and combinations when the automatic gain opportunities change", () => {
+  const books = Array.from({length: 6}, (_,i) => scoreMarkets({
+    ...matches[i], id: "m"+i,
+    prices: Object.fromEntries(["1","X","2"].map((code,j) =>
+      [code,{uuid:i+":"+code,odds:String([1.25,5,9][j])}])),
+  }));
+  const pool = marketOpportunities(books,10);
+  const plan = gainPlan(pool,20,10)!;
+  expect(new Set(plan.tickets.map(t => t.length)).size).toBeGreaterThan(1);
+  expect(plan.stakes.reduce((n,s) => n + Math.round(+s*100),0)).toBe(1000);
+  expect(gainPlan(pool,1,.01)?.stakes).toEqual(["0.01"]);
 });
 it("keeps saved model ids unique", () => {
   expect(new Set(ids).size).toBe(ids.length);

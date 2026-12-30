@@ -1,18 +1,20 @@
 import { useRef, useState } from "react";
 import { Check, ChevronDown, X } from "lucide-react";
 import { modelGroups } from "./prediction/catalog";
-import { performanceText, useModelScores } from "./useModelScores";
+import { performanceText, useModelScores, versionScores } from "./useModelScores";
 
 function normalize(value: string) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
 }
 
-export function MobileModelPicker({ mode, disabled, choose }: {
+export function MobileModelPicker({ mode, disabled, choose, v2 }: {
+  v2?: boolean;
   mode: string;
   disabled: boolean;
   choose: (id: string) => void;
 }) {
-  const { scores } = useModelScores();
+  const { scores: sessionScores } = useModelScores();
+  const scores=versionScores(sessionScores,v2);
   const sheet = useRef<HTMLDialogElement>(null);
   const [query, setQuery] = useState("");
   const filter = normalize(query);

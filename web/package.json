@@ -5,6 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "backtest:models": "node scripts/replay.mjs && node scripts/report.mjs",
+    "backtest:grid": "node scripts/grid.mjs",
+    "risk:profile": "node scripts/risk.mjs",
+    "backtest:risk": "node scripts/risk.mjs --test",
+    "backtest:v2": "node scripts/v2.mjs --prepare && node scripts/v2.mjs",
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b",
     "lint": "oxlint",

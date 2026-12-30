@@ -12,9 +12,14 @@ export const lastMileModes=['Désactivé','Last Mile · protéger et réallouer'
 export const dynamicModels=['Current','Pivot','Max Hit','Progressive','V12','V12.1','V13','V14','Recovery'] as const
 export const objectives=['Équilibre','Précision','Couverture','Personnalisé'] as const
 export const automaticGoals = {
-  auto: ["Auto", "Équilibre la probabilité de bénéfice et la diversité des tickets."],
+  auto: ["Auto intelligent", "Adapte la sélection aux cotes et à l’historique. Peut recommander de ne pas miser."],
+  v2: ["Auto intelligent V2 · expérimental", "Compare plusieurs répartitions de mise. Refuse les lots dont la perte totale estimée dépasse 5 %. Ce seuil ne garantit pas le résultat."],
+  safety: ["Sécurité maximale", "Privilégie les tickets courts et limite la probabilité de perte simulée."],
+  capital: ["Protection du capital", "Réduit l’exposition et privilégie la récupération de la mise."],
+  positive: ["Rentabilité durable", "Exige une espérance positive après ajustement pour incertitude, sans garantie de gain."],
+  steady: ["Régularité des résultats", "Privilégie les scénarios de faible volatilité."],
   coverage: ["Couverture de tickets", "Diversifie les scénarios pour favoriser au moins un ticket gagnant."],
-  gain: ["Maximisation du gain", "Privilégie les gains potentiels élevés en tenant compte des chances de réussite."],
+  gain: ["Maximisation du gain", "Compare les gains et les pertes simulés selon les cotes et les scénarios communs aux tickets."],
   protect: ["Protection de la mise", "Mise davantage sur les tickets les plus probables, sans garantie de remboursement."],
   profit: ["Probabilité de bénéfice", "Favorise les scénarios où les gains cumulés dépassent la mise totale."],
 } as const

@@ -37,6 +37,26 @@ it("keeps individual constraints and refuses missing stakes", () => {
   expect(() => modelTestPlan({ ...request, rows: [{ stake: 0 }] })).toThrow(/mise/);
 });
 
+it("adapts both free dimensions to the displayed prices for gain", () => {
+  function selection(odds: number[]) {
+    return Array.from({ length: 6 }, (_,i) => ({
+      ...request.matches[0], id: "m"+i, home: "h"+i, away: "a"+i,
+      prices: Object.fromEntries(["1","X","2"].map((code,j) =>
+        [code,{ uuid: i+":"+code, odds: String(odds[j]) }])),
+    }));
+  }
+  const input = { ...request, goal: "gain" as const, stake: 2, matches: selection([1.6,3.6,5]) };
+  const singles = modelTestPlan(input);
+  const combined = modelTestPlan({ ...input, matches: selection([1.5,4.5,8]) });
+  expect(singles).toHaveLength(1);
+  expect(combined.length).toBeGreaterThan(1);
+  expect(combined.some(ticket => ticket.length > 1)).toBe(true);
+  expect(modelTestPlan({ ...input, count: 4 })).toHaveLength(4);
+  expect(modelTestPlan({ ...input, size: 3 }).every(t => t.length === 3)).toBe(true);
+  expect(modelTestPlan({ ...input, rows: [{size: 1,stake: 1},{size: 3,stake: 2}] })
+    .map(t => t.length)).toEqual([1,3]);
+});
+
 it("changes decisions by goal and keeps V15 constraints", () => {
   const single = { ...request, matches: request.matches.slice(0, 1) };
   expect(modelTestPlan({ ...single, goal: "coverage" }).length).toBeGreaterThan(1);

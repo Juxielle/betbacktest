@@ -27,6 +27,7 @@ import { MobileNav } from "./MobileNav";
 import { useMobile } from "./useMobile";
 import "./lab.css";
 import "./mobile.css";
+const ModelRanking = lazy(() => import("./ModelRanking"));
 const Research = lazy(async () => ({
   default: (await import("./Research")).Research,
 }));
@@ -162,6 +163,7 @@ function Workspace() {
   const isAdmin = Boolean(me.data?.roles?.some((r) => r === "admin" || r === "super_admin"));
   const current = data?.portfolios[0];
   const testing = tab === "modelTests" || tab === "automaticTests";
+  const [selectedModel, selectModel] = useState("market");
   const performance = useQuery({
     queryKey: ["metrics", current?.uuid],
     enabled: tab === "bankroll" && !!current,
@@ -355,6 +357,7 @@ function Workspace() {
               "matches",
               "modelTests",
               "automaticTests",
+              "models",
               "tickets",
               "history",
               "bankroll",
@@ -427,7 +430,12 @@ function Workspace() {
               </form>
             </dialog>
           )}
-          {testing && <ModelTests automatic={tab === "automaticTests"} currency={current?.currency ?? "EUR"} />}
+          {testing && <ModelTests initialModel={selectedModel} automatic={tab === "automaticTests"} currency={current?.currency ?? "EUR"} />}
+          {tab === "models" && (
+            <Suspense fallback={<p>Chargement…</p>}>
+              <ModelRanking onTest={id => { selectModel(id); navigate("modelTests"); }} />
+            </Suspense>
+          )}
           {!current && !creditKey && tab !== "history" && !testing && (
             <p>Cliquez sur l’icône du portefeuille pour définir votre solde fictif et commencer à jouer.</p>
           )}

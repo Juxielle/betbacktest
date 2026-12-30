@@ -89,19 +89,18 @@ export function portfolioEvaluator(goal: AutomaticGoal) {
   function evaluate(tickets: Offer[][], iterations: number, budget: number, fixed?: number[]) {
     const stats = tickets.map(picks => {
       const payouts = new Float64Array(iterations).fill(1);
-      let expectation = 1, odds = 1;
+      let odds = 1;
       for (const pick of picks) {
         const indices = scenarios(pick);
         for (let i = 0; i < iterations; i++) payouts[i] *= pick.factors[indices[i]];
-        expectation *= pick.recovery + pick.upside;
         odds *= pick.odds;
       }
       const chance = payouts.reduce((n, payout) => n + Number(payout > 1), 0) / iterations;
-      return { chance, odds, payouts, expectation };
+      return { chance, odds, payouts };
     });
     const amounts = fixed ?? allocateStakes({ minimum: .01, maximum: budget, goal }, budget, stats);
     const cost = Math.round(budget * 100);
-    let covered = 0, profit = 0, recovered = 0, capped = 0;
+    let covered = 0, profit = 0, recovered = 0, utility = 0, wiped = 0, sum = 0, squares = 0;
     for (let i = 0; i < iterations; i++) {
       let gross = 0, won = false;
       for (let j = 0; j < stats.length; j++) {
@@ -112,15 +111,24 @@ export function portfolioEvaluator(goal: AutomaticGoal) {
       if (won) covered++;
       if (gross > cost) profit++;
       if (gross >= cost) recovered++;
-      capped += Math.min(cost, gross);
+      if (!gross) wiped++;
+      sum += gross / cost;
+      squares += (gross / cost) ** 2;
+      // Compare portfolios per unit staked. Reward net upside with diminishing
+      // returns and account for partial and total losses in the same draw.
+      if (goal === "gain") {
+        const ratio = gross / cost;
+        utility += Math.log1p(ratio) + Math.log(Math.max(1, ratio));
+      }
     }
-    const expected = stats.reduce((sum, s, i) => sum + s.expectation * amounts[i], 0) / budget;
     const score = goal === "coverage" ? covered / iterations
-      : goal === "gain" ? expected - capped / iterations / cost
+      : goal === "gain" ? utility / iterations
       : goal === "protect" ? .7 * recovered / iterations + .3 * Math.max(...stats.map(s => s.chance))
       : goal === "profit" ? profit / iterations
       : (.7 * profit + .3 * covered) / iterations;
-    return { score, tickets: tickets.map(t => t.map(p => p.uuid)), stakes: amounts.map(s => s.toFixed(2)) };
+    const risk = { profit: profit/iterations, recovery: recovered/iterations, totalLoss: wiped/iterations,
+      volatility: Math.sqrt(Math.max(0,squares/iterations-(sum/iterations)**2)) };
+    return { score, risk, tickets: tickets.map(t => t.map(p => p.uuid)), stakes: amounts.map(s => s.toFixed(2)) };
   }
   return evaluate;
 }

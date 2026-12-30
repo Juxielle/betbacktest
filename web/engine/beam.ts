@@ -85,7 +85,12 @@ export function beamPortfolio(matches:Match[],config:Config,budget:SearchBudget,
   const grouping=hierarchical ? partition(pool,config).map(g=>ordered.filter(row=>g.some(m=>m.id===row.match.id))) : [ordered]
   const groupSize=depth>=36 ? 10 : 5
   const slices=(config.adaptiveMode || universal) && hierarchical ? grouping.flatMap(g=>Array.from({length:Math.ceil(g.length/groupSize)},(_,i)=>g.slice(i*groupSize,(i+1)*groupSize))) : grouping
-  const width=config.adaptiveMode || universal ? adaptiveWidth(config,scenarioRows,depth) : config.beamWidth || Math.max(5,Math.floor([15,35,80][config.computeLevel]/Math.max(1,requests.length/5)))
+  const preferredWidth=config.adaptiveMode || universal ? adaptiveWidth(config,scenarioRows,depth) : config.beamWidth || Math.max(5,Math.floor([15,35,80][config.computeLevel]/Math.max(1,requests.length/5)))
+  // Reserve enough expansions for every ticket before exploring extra families.
+  const branchCost=[...rows.values()].reduce((sum,row)=>sum+1+row.options.length,0)
+  const perTicket=Math.floor(budget.limit/Math.max(1,plan.length))
+  const width=plan.length>1 && !config.beamWidth
+    ? Math.min(preferredWidth,Math.max(3,Math.floor(perTicket/Math.max(1,branchCost*2)))) : preferredWidth
   const grade=objective(pool,config,scenarioRows)
   const excludedSignature=excluded && signature(excluded.picks)
   let lastReason=''
@@ -225,6 +230,8 @@ export function beamPortfolio(matches:Match[],config:Config,budget:SearchBudget,
           }
         }
         if(order.length===0 && seed.picks.length>=low) offer(seed)
+        if(plan.length>1 && finalists.some(map=>map.size) &&
+          budget.evaluated+branchCost*width>perTicket*(slot-existing.length+1)) break
         if(finalists.reduce((n,map)=>n+map.size,0)>=config.beamFinals && visitedFamilies>=3 && (config.computeLevel===0 || requests.length>8)) break
       }
       const ranked=finalists.map(map=>[...map].sort(([,a],[,b])=>b.merit-a.merit))

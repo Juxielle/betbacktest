@@ -1,0 +1,12 @@
+import { rolldown } from "rolldown";
+import { createRequire } from "node:module";
+import { mkdirSync } from "node:fs";
+const dir="node_modules/.cache/risk";
+mkdirSync(dir,{recursive:true});
+const prepare=process.argv.includes("--prepare");
+const build=await rolldown({input:prepare?"scripts/v2-history.ts":"scripts/v2-test.ts",platform:"node"});
+await build.write({file:dir+"/v2.cjs",format:"cjs"});
+await build.close();
+const module=createRequire(import.meta.url)("../"+dir+"/v2.cjs");
+if(prepare) module.prepare();
+else module.compare();

@@ -13,6 +13,7 @@ function group(title: string, family: string, labels: readonly string[], start =
 }
 
 export const modelGroups = [
+  { title: "Ensemble", entries: [{ id: "meta", label: "Méta-modèle intelligent" }] },
   { title: "Prédiction tous marchés", entries: predictionModes.map(id => ({ id, label: predictionLabels[id] })) },
   group("Modèles dynamiques", "dynamic", dynamicModels),
   group("V15 · Portefeuille automatique", "v15", objectives),
@@ -50,5 +51,5 @@ export function isForecast(id: string): id is PredictionMode {
 }
 
 export function needsHistory(id: string) {
-  return (isForecast(id) && id !== "market") || id.startsWith("v11-") || id === "v13-6" || id === "gap-6";
+  return id === "meta" || (isForecast(id) && id !== "market") || id.startsWith("v11-") || id === "v13-6" || id === "gap-6";
 }

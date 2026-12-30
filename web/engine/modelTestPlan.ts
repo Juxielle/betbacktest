@@ -3,6 +3,7 @@ import { isForecast } from "../src/prediction/catalog";
 import { scoreMarkets } from "../src/prediction/scoreMarkets";
 import type { ModelTestRequest } from "../src/prediction/request";
 import { portfolioEvaluator } from "./allMarkets";
+import { gainPlan } from "./gainPlan";
 import { play } from "./play";
 
 // Preserve the model's ranking, alternating selections across tickets when
@@ -80,7 +81,7 @@ export function modelTestPlan(request: ModelTestRequest): string[][] {
           const amount = Math.max(...indices.map(i => amounts[i]));
           const key = [k, indices.length, amount].join("/");
           if (!groups.has(key)) {
-            const batch = ranked ? ranked[k] : play({ matches, history, model, risk,
+            const batch = ranked ? ranked[k] : play({ matches, history, model, risk, experts: request.experts,
               count: indices.length, size: k, stake: amount }, goal);
             groups.set(key, batch);
           }
@@ -102,5 +103,17 @@ export function modelTestPlan(request: ModelTestRequest): string[][] {
     b.score - a.score || a.tickets.length - b.tickets.length;
   const best = finalists.sort(compare).slice(0, 6);
   for (const entry of best) entry.score = score(entry.tickets, entry.amounts, 8192);
-  return best.sort(compare)[0].tickets;
+  const winner = best.sort(compare)[0];
+  if (goal === "gain" && !rows && (!count || automaticSize)) {
+    const pool = finalists.flatMap(f => f.tickets).map(t => t.map(id => prices.get(id)!));
+    // Also consider combinations of likely outcomes from the same forecast.
+    // Ranking solely by single-leg upside tends to discard these too early.
+    if (ranked && matches.length > 1) {
+      const likely = rankedTickets(books, Math.min(12,width),maxSize);
+      for (const k of lengths) for (const ticket of likely[k]) pool.push(ticket.map(id => prices.get(id)!));
+    }
+    const alternative = gainPlan(pool,limit,stake,stake,count);
+    if (alternative && alternative.score > winner.score) return alternative.tickets;
+  }
+  return winner.tickets;
 }

@@ -1,4 +1,5 @@
 import type { AutomaticGoal } from "./options";
+import type { Expert } from "./ensemble";
 
 type Price = { uuid: string; odds: string };
 export interface Game {
@@ -9,6 +10,7 @@ export interface Game {
   prices: Record<string, Price>;
 }
 export type Pool = {
+  experts?: Expert[];
   history: (Game & { score: [number, number] })[];
   matches: Game[];
 };
@@ -23,5 +25,5 @@ export type ModelTestRequest = Pool & {
   rows?: { size?: number; stake: number }[];
 };
 export type EngineReply = { tickets: string[][] } | { plan: AutomaticPlan } | { error: string };
-export type AutomaticRequest = { matches: Game[]; budget: number; goal?: AutomaticGoal };
+export type AutomaticRequest = { matches: Game[]; budget: number; goal?: AutomaticGoal; history?: Pool["history"] };
 export type AutomaticPlan = { model: string; tickets: string[][]; stakes: string[] };

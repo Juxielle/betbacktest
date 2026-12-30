@@ -1,5 +1,7 @@
 import type { AutomaticRequest, AutomaticPlan, EngineRequest, EngineReply, ModelTestRequest } from "./request";
+import type { Decision, Guarded } from "./prudence";
 
+export function runEngine(request: Guarded): Promise<Decision>;
 export function runEngine(request: EngineRequest | ModelTestRequest): Promise<string[][]>;
 export function runEngine(request: AutomaticRequest): Promise<AutomaticPlan>;
 export function runEngine(request: EngineRequest | ModelTestRequest | AutomaticRequest): Promise<string[][] | AutomaticPlan> {

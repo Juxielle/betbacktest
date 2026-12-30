@@ -1,0 +1,12 @@
+import { rolldown } from "rolldown";
+import { createRequire } from "node:module";
+import { mkdirSync } from "node:fs";
+const dir = "node_modules/.cache/risk";
+mkdirSync(dir,{recursive:true});
+const test = process.argv.includes("--test");
+const build = await rolldown({input:test?"scripts/risk-test.ts":"scripts/risk-profile.ts",platform:"node"});
+await build.write({file:dir+"/risk.cjs",format:"cjs"});
+await build.close();
+const engine = createRequire(import.meta.url)("../"+dir+"/risk.cjs");
+if (test) engine.benchmark();
+else engine.buildProfiles();
