@@ -1,6 +1,7 @@
 import { displayedGames, generate } from "../src/prediction/generate";
 import { modelGroups, isForecast, needsHistory } from "../src/prediction/catalog";
 import { play } from "../engine/play";
+import { archivePrices } from "../src/prediction/archivePrices";
 
 type Row = {
   fixture: Omit<Parameters<typeof displayedGames>[0][number], "odds"> & {
@@ -12,14 +13,7 @@ type Row = {
 export function prepareSeason(rows: Row[]) {
   const scores = new Map(rows.map(r => [r.fixture.uuid, r.score]));
   // One common book per match. Prefer the market mean, then opening prices.
-  const games = displayedGames(rows.map(({ fixture }) => {
-    const rank = (s: string) => s.endsWith(" · moyenne") ? 0 : s.includes("ouverture") ? 1 : s.includes("clôture") ? 3 : 2;
-    const found = new Set<string>();
-    const odds = fixture.odds.filter(q => q.provider !== "Estimation BETLAB" && +q.odds > 1)
-      .sort((a,b) => rank(a.provider) - rank(b.provider))
-      .filter(q => !found.has(q.selection) && found.add(q.selection));
-    return { ...fixture, odds };
-  }));
+  const games = displayedGames(rows.map(({ fixture }) => ({ ...fixture, odds: archivePrices(fixture.odds) })));
   if (games.length !== rows.length || scores.size !== rows.length) throw Error("Archive incomplète");
   const batches = Math.ceil(games.length / 40);
   return Array.from({ length: batches }, (_, index) => {

@@ -268,6 +268,28 @@ export function Research({ data, busy, act }: Props) {
           </p>
           {report && (
             <>
+              <div className="switches">
+                <a
+                  href={`${api.defaults.baseURL ?? "/api/v1"}/backtests/${uuid}/export?format=csv`}
+                  download={`betlab-backtest-${uuid}.csv`}
+                  aria-disabled={!data.features.export_reports_enabled}
+                  onClick={(e) => {
+                    if (!data.features.export_reports_enabled) e.preventDefault();
+                  }}
+                >
+                  Exporter CSV
+                </a>
+                <a
+                  href={`${api.defaults.baseURL ?? "/api/v1"}/backtests/${uuid}/export?format=json`}
+                  download={`betlab-backtest-${uuid}.json`}
+                  aria-disabled={!data.features.export_reports_enabled}
+                  onClick={(e) => {
+                    if (!data.features.export_reports_enabled) e.preventDefault();
+                  }}
+                >
+                  Exporter JSON
+                </a>
+              </div>
               <div className="bar">
                 {Object.entries({
                   ROI: report.roi_pct,

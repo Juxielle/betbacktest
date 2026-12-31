@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { SportsAdmin } from "../../Sports";
+import { useState, type FormEvent } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { Shield, Users } from "lucide-react";
+import { Settings, Shield, Sliders, Users } from "lucide-react";
 import { httpClient as api } from "@/shared/api/httpClient";
 import { message } from "@/shared/api/forms";
 
@@ -26,6 +27,24 @@ type AdminUser = {
   plan: string;
 };
 
+type AdminPlan = {
+  uuid: string;
+  slug: string;
+  name: string;
+  price_monthly: string;
+  price_yearly: string;
+  currency: string;
+  is_active: boolean;
+  features: { feature_key: string; feature_type: string; value: string }[];
+};
+
+type SystemSetting = {
+  key: string;
+  value: string | null;
+  value_type: string;
+  is_public: boolean;
+};
+
 type AuditLog = {
   uuid: string;
   actor_email: string | null;
@@ -39,6 +58,8 @@ type AuditLog = {
 export function AdminPanel() {
   const qc = useQueryClient();
   const [notice, setNotice] = useState("");
+  const [planDrafts, setPlanDrafts] = useState<Record<string, { price_monthly: string; max_portfolios: string }>>({});
+  const [settingDrafts, setSettingDrafts] = useState<Record<string, string>>({});
 
   const dashboard = useQuery({
     queryKey: ["admin-dashboard"],
@@ -48,6 +69,22 @@ export function AdminPanel() {
   const users = useQuery({
     queryKey: ["admin-users"],
     queryFn: async () => (await api.get("/admin/users")).data.data as AdminUser[],
+  });
+
+  const plans = useQuery({
+    queryKey: ["admin-plans"],
+    queryFn: async () => (await api.get("/admin/plans")).data.data as AdminPlan[],
+  });
+
+  const settings = useQuery({
+    queryKey: ["admin-settings"],
+    queryFn: async () => {
+      try {
+        return (await api.get("/admin/settings")).data.data as SystemSetting[];
+      } catch {
+        return [];
+      }
+    },
   });
 
   const logs = useQuery({
@@ -70,6 +107,41 @@ export function AdminPanel() {
     }
   }
 
+  async function savePlan(plan: AdminPlan) {
+    const currentPortfolios =
+      plan.features.find((f) => f.feature_key === "max_portfolios")?.value ?? "1";
+    const draft = planDrafts[plan.slug] ?? {
+      price_monthly: plan.price_monthly,
+      max_portfolios: currentPortfolios,
+    };
+    try {
+      await api.put(`/admin/plans/${plan.slug}`, {
+        price_monthly: draft.price_monthly,
+        features: { max_portfolios: Number(draft.max_portfolios) },
+      });
+      setNotice(`Offre "${plan.name}" mise à jour et journalisée.`);
+      await qc.invalidateQueries({ queryKey: ["admin-plans"] });
+      await qc.invalidateQueries({ queryKey: ["admin-audit-logs"] });
+      await qc.invalidateQueries({ queryKey: ["plans"] });
+    } catch (e) {
+      setNotice(message(e));
+    }
+  }
+
+  async function saveSettings(e: FormEvent) {
+    e.preventDefault();
+    if (Object.keys(settingDrafts).length === 0) return;
+    try {
+      await api.put("/admin/settings", { settings: settingDrafts });
+      setNotice("Paramètres globaux enregistrés et journalisés.");
+      setSettingDrafts({});
+      await qc.invalidateQueries({ queryKey: ["admin-settings"] });
+      await qc.invalidateQueries({ queryKey: ["admin-audit-logs"] });
+    } catch (err) {
+      setNotice(message(err));
+    }
+  }
+
   if (dashboard.error) {
     return (
       <section className="rounded-xl border border-rose-500/30 bg-rose-500/10 p-6 text-sm text-rose-200">
@@ -86,7 +158,7 @@ export function AdminPanel() {
           Administration SaaS BETLAB
         </h2>
         <p className="text-xs text-slate-400 mt-1">
-          Supervision commerciale, gestion des utilisateurs et journal d’audit immuable.
+          Supervision commerciale, gestion des offres/quotas dynamiques, utilisateurs, paramètres globaux et journal d’audit.
         </p>
       </div>
 
@@ -127,6 +199,58 @@ export function AdminPanel() {
         </div>
       )}
 
+      {plans.data && plans.data.length > 0 && (
+        <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-5 space-y-3">
+          <h3 className="font-semibold flex items-center gap-2">
+            <Sliders className="h-4 w-4 text-emerald-400" /> Offres & Quotas dynamiques
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
+            {plans.data.map((p) => {
+              const defaultPortfolios =
+                p.features.find((f) => f.feature_key === "max_portfolios")?.value ?? "1";
+              const draft = planDrafts[p.slug] ?? {
+                price_monthly: p.price_monthly,
+                max_portfolios: defaultPortfolios,
+              };
+              return (
+                <div key={p.slug} className="rounded-lg border border-slate-800 p-3 space-y-2 text-xs">
+                  <div className="font-bold uppercase">{p.name}</div>
+                  <label className="flex flex-col gap-1">
+                    Prix mensuel ({p.currency})
+                    <input
+                      value={draft.price_monthly}
+                      onChange={(e) =>
+                        setPlanDrafts((prev) => ({
+                          ...prev,
+                          [p.slug]: { ...draft, price_monthly: e.target.value },
+                        }))
+                      }
+                    />
+                  </label>
+                  <label className="flex flex-col gap-1">
+                    Portefeuilles max
+                    <input
+                      type="number"
+                      min="1"
+                      value={draft.max_portfolios}
+                      onChange={(e) =>
+                        setPlanDrafts((prev) => ({
+                          ...prev,
+                          [p.slug]: { ...draft, max_portfolios: e.target.value },
+                        }))
+                      }
+                    />
+                  </label>
+                  <button type="button" className="primary" onClick={() => void savePlan(p)}>
+                    Enregistrer
+                  </button>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
       <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-5 space-y-3">
         <h3 className="font-semibold flex items-center gap-2">
           <Users className="h-4 w-4 text-cyan-400" /> Utilisateurs
@@ -160,6 +284,34 @@ export function AdminPanel() {
           </table>
         </div>
       </div>
+
+      {settings.isSuccess && <SportsAdmin />}
+      {settings.data && settings.data.length > 0 && (
+        <form
+          onSubmit={(e) => void saveSettings(e)}
+          className="rounded-xl border border-slate-800 bg-slate-900/70 p-5 space-y-3"
+        >
+          <h3 className="font-semibold flex items-center gap-2">
+            <Settings className="h-4 w-4 text-amber-400" /> Paramètres globaux (Super Admin)
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+            {settings.data.map((s) => (
+              <label key={s.key} className="flex flex-col gap-1">
+                <span className="font-mono text-slate-400">{s.key}</span>
+                <input
+                  value={settingDrafts[s.key] ?? s.value ?? ""}
+                  onChange={(e) =>
+                    setSettingDrafts((prev) => ({ ...prev, [s.key]: e.target.value }))
+                  }
+                />
+              </label>
+            ))}
+          </div>
+          <button className="primary" disabled={Object.keys(settingDrafts).length === 0}>
+            Mettre à jour les paramètres
+          </button>
+        </form>
+      )}
 
       <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-5 space-y-3">
         <h3 className="font-semibold">Journal d’audit administratif</h3>

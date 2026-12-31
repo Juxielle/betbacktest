@@ -44,7 +44,8 @@ it("tests archived matches without a wallet, shows performance and never submits
   }
   const post = vi.spyOn(httpClient, "post").mockResolvedValueOnce(response(false)).mockResolvedValueOnce(response(true));
   render(<App />);
-  fireEvent.click(await screen.findByRole("button", { name: "Tests Modèles" }));
+  fireEvent.click(await screen.findByRole("button", { name: "Modèles" }));
+  fireEvent.click(screen.getByRole("button", {name:"Tester"}));
   const page = within(screen.getByRole("region", { name: "Tests Modèles" }));
   await page.findByText("Journée 2");
   fireEvent.change(page.getByLabelText("Journée"), { target: { value: "2" } });
@@ -103,7 +104,7 @@ it("tests archived matches without a wallet, shows performance and never submits
     model: "dynamic-6", tickets: [["Alpha01", "Alpha11"], ["Alpha0X", "Alpha11"]], stakes: ["6.24", "3.77"],
   });
   post.mockResolvedValueOnce({ data: { data: [...response(true).data.data, ...response(false).data.data] } });
-  fireEvent.click(screen.getByRole("button", { name: "Tests Automatiques" }));
+  fireEvent.click(screen.getByRole("button", { name: "Automatique" }));
   const auto = within(screen.getByRole("region", { name: "Tests Automatiques" }));
   expect(auto.queryByText("Résultats du test")).toBeNull();
   expect(auto.queryByLabelText(/Modèle de prédiction/)).toBeNull();
@@ -118,6 +119,7 @@ it("tests archived matches without a wallet, shows performance and never submits
   expect(post).toHaveBeenCalledTimes(3);
   fireEvent.change(auto.getByLabelText(/Seuil de perte/), { target: { value: "" } });
   fireEvent.change(objective, { target: { value: "protect" } });
+  expect(auto.queryByText(/Aucune mise/)).toBeNull();
   expect(auto.getByText(/Mise davantage/)).toBeVisible();
   fireEvent.change(auto.getByLabelText(/Mise totale/), { target: { value: "10.01" } });
   fireEvent.click(auto.getByText("Générer"));
@@ -127,6 +129,6 @@ it("tests archived matches without a wallet, shows performance and never submits
     tickets: [["Alpha01", "Alpha11"], ["Alpha0X", "Alpha11"]], stakes: ["6.24", "3.77"],
   }, expect.anything());
   expect(auto.getByText(/Modèle retenu · V13 · 2 tickets · 2 matchs par ticket · Protection de la mise/)).toBeVisible();
-  fireEvent.click(screen.getByRole("button", { name: "Tests Modèles" }));
+  fireEvent.click(screen.getByRole("button", { name: "Avec un modèle" }));
   expect(screen.getByRole("option", { name: /V13 · ROI .*1\/2 tickets gagnés/ })).toBeInTheDocument();
 });

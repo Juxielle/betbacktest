@@ -124,7 +124,7 @@ function build(request: EngineRequest, matches: Match[]): Ticket[] {
   return reply.tickets[0];
 }
 
-export function play(request: EngineRequest, goal?: AutomaticGoal): string[][] {
+export function play(request: EngineRequest, goal?: AutomaticGoal, allowed?: ReadonlySet<string>): string[][] {
   if (request.model === metaId) {
     const ballots: Ballot[] = [];
     for (const expert of request.experts ?? initialExperts) {
@@ -132,8 +132,8 @@ export function play(request: EngineRequest, goal?: AutomaticGoal): string[][] {
       const member = { ...request, model: expert.id, history: needsHistory(expert.id) ? request.history.slice(-120) : [] };
       try {
         const tickets = isForecast(expert.id)
-          ? generate(member, expert.id, request.count, request.size)
-          : play(member, goal);
+          ? generate(member, expert.id, request.count, request.size, allowed)
+          : play(member, goal, allowed);
         ballots.push({ ...expert, tickets });
       } catch {
         // Some models cannot generate singles or enough distinct combinations.
@@ -141,7 +141,7 @@ export function play(request: EngineRequest, goal?: AutomaticGoal): string[][] {
     }
     return combine(request.matches, ballots, request.count, request.size);
   }
-  const multi = extended(request.matches) || (!!goal && goal !== "auto");
+  const multi = !!allowed || extended(request.matches) || (!!goal && goal !== "auto");
   // One fixture may offer far more distinct bets than result-based seeds.
   const single = multi && request.matches.length === 1 && request.size === 1;
   const seeds = build(single ? { ...request, count: 1 } : request, request.matches.map(fixture));
@@ -151,7 +151,7 @@ export function play(request: EngineRequest, goal?: AutomaticGoal): string[][] {
     throw Error("Le modèle n’a pas trouvé assez de matchs distincts.");
   if (multi) {
     const select = marketSelector(request.matches, goal && goal !== "auto" ? goal :
-      request.model === "v15-2" ? "coverage" : "auto");
+      request.model === "v15-2" ? "coverage" : "auto", allowed);
     return select(tickets, request.stake).map(picks => picks.map(p => p.uuid));
   }
   return selections(request.matches, tickets);

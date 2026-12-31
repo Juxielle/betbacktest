@@ -25,7 +25,7 @@ function diversify(pool: string[][], count: number) {
   return ordered;
 }
 
-export function modelTestPlan(request: ModelTestRequest): string[][] {
+export function modelTestPlan(request: ModelTestRequest, allowed?: ReadonlySet<string>): string[][] {
   const { model, goal, rows, matches, stake, risk, history } = request;
   const v15 = model.startsWith("v15-");
   const min = v15 ? 2 : 1;
@@ -82,7 +82,7 @@ export function modelTestPlan(request: ModelTestRequest): string[][] {
           const key = [k, indices.length, amount].join("/");
           if (!groups.has(key)) {
             const batch = ranked ? ranked[k] : play({ matches, history, model, risk, experts: request.experts,
-              count: indices.length, size: k, stake: amount }, goal);
+              count: indices.length, size: k, stake: amount }, goal, allowed);
             groups.set(key, batch);
           }
           const batch = groups.get(key)!;

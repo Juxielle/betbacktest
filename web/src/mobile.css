@@ -82,7 +82,7 @@
     z-index: 10;
     inset: auto 0 0;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0,1fr));
+    grid-template-columns: repeat(4, minmax(0,1fr));
     gap: 2px;
     background: #0d1627;
     border-top: 1px solid #263751;
@@ -137,6 +137,11 @@
     margin: 0 0 6px;
     gap: 5px;
   }
+  .lab .composer > .switches:has(> button:nth-child(3)) {
+    grid-template-columns: 1fr 1.2fr .9fr;
+  }
+  .lab .composer > .switches button { font-size: 12px; padding: 6px 2px; }
+  .lab .composer .fixture button small { overflow-wrap: anywhere; font-size: 10px; }
   .lab .training-mode button, .lab .ticket-tabs button { padding: 6px 3px; font-size: 12px; }
   .lab .training > .bar { margin: 7px 0 5px; gap: 2px 8px; }
   .lab .training .bar h2 { font-size: 16px; margin: 0; }

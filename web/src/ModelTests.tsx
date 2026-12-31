@@ -108,12 +108,13 @@ function TestRun({ matches, currency, automatic, initialModel, limit, record }: 
     }
     const r=plan.assessment;
     const pct=(x:number)=>x<.0001?"< 0,01 %":x.toLocaleString("fr-FR",{style:"percent",maximumFractionDigits:2});
-    const note="Estimations sur 8 192 scénarios · bénéfice "+pct(r.profit)+" · mise récupérée "+pct(r.recovery)
-      +" · perte totale "+pct(r.totalLoss)+" · "+plan.eligible+" matchs admissibles"
+    const note=(plan.exploratory ? "Critères de l’objectif non atteints. Simulation hors classement. " : "")+
+      "Estimations sur 8 192 scénarios · bénéfice "+pct(r.profit)+" · mise récupérée "+pct(r.recovery)
+      +" · perte totale "+pct(r.totalLoss)+(plan.exploratory ? "" : " · "+plan.eligible+" matchs admissibles")
       +(plan.experts ? " · "+plan.experts+" modèles consultés" : "");
-    await test(plan.model,plan.tickets,plan.stakes,request.goal,note);
+    await test(plan.model,plan.tickets,plan.stakes,request.goal,note,plan.exploratory);
   }
-  async function test(mode: string, tickets: string[][], stake: string | string[], goal: AutomaticGoal = "auto", note="") {
+  async function test(mode: string, tickets: string[][], stake: string | string[], goal: AutomaticGoal = "auto", note="", exploratory=false) {
     if (!active.current) return;
     setNotice("");
     setResults([]);
@@ -128,7 +129,7 @@ function TestRun({ matches, currency, automatic, initialModel, limit, record }: 
     record(Math.max(0,cost-outcomes.reduce((n,r)=>n+Math.round(+r.payout*100),0)));
     setNotice(note);
     const sizes = [...new Set(tickets.map(ticket => ticket.length))].sort((a, b) => a - b);
-    setChoice(modelLabel(mode) + " · " + tickets.length + (tickets.length > 1 ? " tickets" : " ticket") +
+    setChoice((exploratory ? "Simulation exploratoire · " : "") + modelLabel(mode) + " · " + tickets.length + (tickets.length > 1 ? " tickets" : " ticket") +
       " · " + sizes.join(", ") + (sizes.at(-1) === 1 ? " match" : " matchs") + " par ticket · " + automaticGoals[goal][0]);
     setResults(outcomes.map(({ legs, ...outcome }, index) => ({
       ticket: {
@@ -136,6 +137,7 @@ function TestRun({ matches, currency, automatic, initialModel, limit, record }: 
         selections: JSON.stringify(legs.map(leg => ({ ...leg, prediction_model: mode }))),
       },
     })));
+    if(exploratory) return;
     add(goal==="v2"?"meta-v2":mode, {
       count: tickets.length,
       won: outcomes.filter(row => row.status === "won").length,
@@ -148,7 +150,12 @@ function TestRun({ matches, currency, automatic, initialModel, limit, record }: 
   }
   return (
     <>
-      <div className="model-dialog">
+      <div className="model-dialog" onChange={e=>{
+        if ((e.target as HTMLElement).closest(".goal-field")) {
+          setNotice("");
+          setResults([]);
+        }
+      }}>
         {automatic
           ? <AutomaticForm matches={matches} currency={currency} test={test} guard={guard} />
           : <ModelForm matches={matches} training currency={currency} test={test} guard={guard} initialModel={initialModel} />}

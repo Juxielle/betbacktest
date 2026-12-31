@@ -12,6 +12,7 @@ use App\Domains\Identity\Http\Controllers\AuthController;
 use App\Domains\Identity\Http\Controllers\DeviceController;
 use App\Domains\Identity\Http\Controllers\ProfileController;
 use App\Domains\Simulation\LabController;
+use App\Domains\Sports\SportsController;
 use App\Domains\Subscription\Http\Controllers\PaymentWebhookController;
 use App\Domains\Subscription\Http\Controllers\PlanController;
 use App\Domains\Subscription\Http\Controllers\SubscriptionController;
@@ -38,6 +39,10 @@ Route::prefix('v1')->group(function (): void {
 
     // Authenticated routes
     Route::middleware('auth:sanctum')->group(function (): void {
+        Route::get('sports/history', [SportsController::class, 'history']);
+        Route::get('sports', [SportsController::class, 'index']);
+        Route::get('admin/sports', [SportsController::class, 'status'])->middleware('permission:admin.settings.manage');
+        Route::post('admin/sports', [SportsController::class, 'configure'])->middleware('permission:admin.settings.manage');
         Route::get('training', [LabController::class, 'training']);
         Route::get('training/model-history', [LabController::class, 'modelHistory']);
         Route::post('training/model-test', [LabController::class, 'modelTest'])->middleware('throttle:30,1');

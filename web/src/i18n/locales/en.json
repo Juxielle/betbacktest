@@ -4,6 +4,18 @@
     "disclaimer": "Entirely fictional virtual capital with no monetary value. Past backtest performance does not guarantee future results."
   },
   "nav": {
+    "summary": "Summary",
+    "drafts": "Drafts",
+    "pending": "Pending",
+    "finished": "Finished",
+    "ranking": "Ranking",
+    "test": "Test",
+    "tools": "Tools",
+    "manual": "With a model",
+    "automatic": "Automatic",
+    "overview": "Overview",
+    "portfolio": "Wallet",
+    "profile": "My account",
     "dashboard": "Dashboard",
     "history": "History",
     "matches": "Matches",

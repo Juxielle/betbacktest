@@ -67,35 +67,41 @@ function range(period: string) {
 }
 
 export function History({
+  pending,
   busy,
   act,
 }: {
+  pending: boolean;
   busy: boolean;
   act: (task: () => Promise<unknown>) => Promise<void>;
 }) {
-  const [period, change] = useState("Aujourd’hui");
+  const periodKey=pending?"betlab.period.pending":"betlab.period.finished";
+  const [period, change] = useState(()=>sessionStorage.getItem(periodKey)??"Tout");
   const [page, setPage] = useState(1);
   const [simulation, setSimulation] = useState("");
   const params = {
+    state: pending ? 'pending' : 'finished',
     ...range(period),
     page,
     simulation_id: simulation || undefined,
   };
   const tickets = useQuery({
     queryKey: ["tickets", params],
+    refetchInterval: 30000,
     queryFn: async () =>
       (await api.get("/tickets", { params })).data.data as Page,
     staleTime: 0,
   });
   return (
     <section className="ticket-history">
-      <h2>Historique de mes tickets</h2>
+      <h2>{pending ? 'Tickets en attente' : 'Historique de mes tickets'}</h2>
       <div className="switches" role="group" aria-label="Période">
         {periods.map((p) => (
           <button
             key={p}
             aria-pressed={period === p}
             onClick={() => {
+              sessionStorage.setItem(periodKey,p);
               change(p);
               setSimulation("");
               setPage(1);

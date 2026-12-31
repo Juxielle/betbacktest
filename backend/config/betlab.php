@@ -70,6 +70,7 @@ return [
         'the_odds_api' => [
             'base_url' => env('THE_ODDS_API_BASE_URL', 'https://api.the-odds-api.com/v4'),
             'api_key' => env('THE_ODDS_API_KEY'),
+            'daily_quota' => (int) env('THE_ODDS_API_DAILY_QUOTA', 16),
             'monthly_quota' => (int) env('THE_ODDS_API_MONTHLY_QUOTA', 500),
             'timeout_seconds' => (int) env('THE_ODDS_API_TIMEOUT', 15),
         ],

@@ -74,6 +74,7 @@ it("submits the model selection and displays the settled ticket", async () => {
     } }] } },
   });
   render(<App />);
+  fireEvent.click(await screen.findByText("Entraînement"));
   await screen.findByText("Journée 2");
   fireEvent.change(screen.getByLabelText("Journée"), { target: { value: "2" } });
   fireEvent.change(screen.getByLabelText("Source des cotes"), { target: { value: "Beta" } });
@@ -99,4 +100,30 @@ it("submits the model selection and displays the settled ticket", async () => {
     portfolio_id: "wallet", stake: "10.00", selections: ["Betaaway1"],
     prediction_model: "hybrid", training: true, instant: true,
   }] });
+});
+
+it("submits upcoming games without generating a simulated score", async () => {
+  vi.stubGlobal("scrollTo", vi.fn());
+  vi.stubGlobal("fetch",vi.fn().mockResolvedValue({ok:true,json:async()=>[]}));
+  Object.assign(HTMLDialogElement.prototype, {
+    showModal(this: HTMLDialogElement) { this.open = true; },
+    close(this: HTMLDialogElement) { this.open = false; },
+  });
+  const game = {uuid:"match",home:"Rouges",away:"Bleus",kickoff_at:"2030-02-01 12:00:00",
+    competitionName:"Ligue des champions",phase:"NS",data_origin:"live_provider",
+    odds:Object.entries(matches[0]!.prices).map(([selection,q])=>({...q,selection}))};
+  const lab = {portfolios:[{uuid:"wallet",currency:"EUR",available_balance:"50"}],
+    verified:true,features:{},matches:[],tickets:[]};
+  vi.spyOn(httpClient,"get").mockImplementation(async url=>({data:{data:
+    url==="/sports"?{leagues:[],matches:[game],configured:true}:url==="/sync/pull"?lab:[]}}));
+  const post=vi.spyOn(httpClient,"post").mockRejectedValue(new Error("test"));
+  render(<App/>);
+  fireEvent.click(await screen.findByText("Actualité"));
+  await screen.findByText("Rouges – Bleus");
+  fireEvent.click(screen.getByLabelText("Jouer avec un modèle"));
+  fireEvent.click(screen.getByText("Générer"));
+  await vi.waitFor(()=>expect(post).toHaveBeenCalled());
+  expect(post.mock.calls[0]?.[1]).toMatchObject({mutations:[{
+    selections:["away0"],instant:false,training:false,prediction_model:"market"
+  }]});
 });

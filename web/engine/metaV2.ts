@@ -2,7 +2,7 @@ import { segment, type Calibration } from "../src/prediction/calibration";
 import type { Assessment,Decision,Guarded } from "../src/prediction/prudence";
 import { scoreMarkets,type Offer } from "../src/prediction/scoreMarkets";
 import { isForecast } from "../src/prediction/catalog";
-import { generate } from "../src/prediction/generate";
+import { generate, rankedTickets } from "../src/prediction/generate";
 import { play } from "./play";
 import { portfolioEvaluator } from "./allMarkets";
 
@@ -62,6 +62,22 @@ function shares(cents:number,weights:number[]) {
 }
 
 export function metaV2(request:Guarded, archived?:Record<string,string[]>):Decision & {raw?:Assessment} {
+  return search(request,archived,false);
+}
+
+// Only the interactive test screens can request a hypothetical lot after
+// abstention. Keep the strict decision and the historical benchmark separate.
+export function simulateV2(request:Guarded):Decision {
+  const votes:Record<string,string[]>={};
+  const strict=search(request,undefined,false,votes);
+  if(strict.tickets.length) return strict;
+  const example=search(request,votes,true);
+  if(!example.tickets.length) return example;
+  return {...example,exploratory:true,reason:strict.reason,eligible:strict.eligible};
+}
+
+function search(request:Guarded, archived:Record<string,string[]>|undefined, exploratory:boolean,
+  captured?:Record<string,string[]>):Decision & {raw?:Assessment} {
   const {context,matches}=request;
   const history=context.calibration;
   const manual="model" in request ? request : undefined;
@@ -80,21 +96,49 @@ export function metaV2(request:Guarded, archived?:Record<string,string[]>):Decis
         generate(pool,id,1,Math.min(2,matches.length))[0] :
         play({...pool,model:id,count:1,size:Math.min(2,matches.length),stake:10})[0];
       if(!ticket?.length) continue;
+      if(captured) captured[id]=ticket;
       total+=weight; experts++;
       for(const uid of ticket) support.set(uid,(support.get(uid)??0)+weight);
     } catch { /* Missing predictions count as abstentions. */ }
   }
-  const picks=matches.flatMap(game=>{
-    const options=scoreMarkets(game).flatMap(q=>{
-      const adj=adjustOffer(q,history);
-      if(!adj || !(adj.edge>0) || adj.offer.probability<.4) return [];
+  let examined=0, supported=0, probable=0;
+  let bestEdge=-Infinity;
+  const books=matches.map(game=>scoreMarkets(game));
+  const picks=books.flatMap(book=>{
+    const options=book.flatMap(q=>{
+      examined++;
+      const calibrated=adjustOffer(q,history);
+      const adj=calibrated ?? (exploratory ? {
+        offer:q,edge:q.upside+q.recovery-1,uncertainty:.15,
+        wipe:q.scores.reduce((p,s,i)=>p+(q.factors[i]===0?s.mass:0),0)
+      } : undefined);
+      if(!adj) return [];
+      supported++;
+      if(!exploratory && adj.offer.probability<.4) return [];
+      probable++;
+      bestEdge=Math.max(bestEdge,adj.edge);
+      if(!exploratory && !(adj.edge>0)) return [];
       const vote=(support.get(q.uuid)??0)/(total||1);
       return [{...adj,rank:adj.edge+.25*adj.offer.recovery+.08*vote}];
     }).sort((a,b)=>b.rank-a.rank);
     return options.slice(0,1);
   });
   eligible=picks.length;
-  if(!eligible) return stop("Aucun pari avec une espérance ajustée positive et assez d’historique.");
+  if(!eligible) {
+    const summary=matches.length+(matches.length===1?" match":" matchs")+" · "+examined+(examined===1?" cote analysée. ":" cotes analysées. ");
+    if(!examined) return stop("Aucune cote exploitable sur les matchs sélectionnés.");
+    if(!supported) return stop(summary+"Historique insuffisant pour chaque cote (minimum de 30 observations pondérées).");
+    const known="Historique suffisant pour "+supported+"/"+examined+". ";
+    if(!probable) return stop(summary+known+"Aucun de ces paris n’atteint 40 % de probabilité de gain estimée.");
+    const edge=bestEdge.toLocaleString("fr-FR",{style:"percent",minimumFractionDigits:2,maximumFractionDigits:2});
+    return stop(summary+known+"Probabilité estimée ≥ 40 % pour "+probable+"/"+supported+". Aucun rendement ajusté positif (meilleure estimation "+edge+").");
+  }
+  if(manual) {
+    const required=manual.rows?.reduce((n,r)=>n+(r.size??1),0) ?? (manual.size??1)*(manual.count??1);
+    if(required>eligible && !exploratory) return stop("Matchs distincts requis "+required+" · admissibles "+eligible+". Chaque match ne peut servir qu’une fois.");
+    const cost=manual.rows?.reduce((n,r)=>n+Math.round(r.stake*100),0) ?? Math.round(manual.stake*100)*(manual.count??1);
+    if(cost>cap) return stop("Mise supérieure à la limite de la session.");
+  }
   const evaluate=portfolioEvaluator("profit");
   type Lot=typeof picks[];
   const seen=new Set<string>();
@@ -117,10 +161,11 @@ export function metaV2(request:Guarded, archived?:Record<string,string[]>):Decis
     const odds=lot.map(t=>t.reduce((v,p)=>v*p.offer.odds,1));
     const wins=lot.map(t=>t.reduce((v,p)=>v*p.offer.probability,1));
     const loss=lot.reduce((v,t)=>v*(1-t.reduce((p,q)=>p*(1-q.wipe),1)),1);
-    if(loss>.05 || Math.min(...wins)<.18 || Math.max(...odds)>999999.9999) return;
+    if(!exploratory && (loss>.05 || Math.min(...wins)<.18)) return;
+    if(Math.max(...odds)>999999.9999) return;
     const flat=lot.flat();
     const confidence=1/(1+6*flat.reduce((n,p)=>n+p.uncertainty,0)/flat.length);
-    const cents=Math.floor(budget*confidence);
+    const cents=exploratory ? Math.max(1,Math.floor(budget*confidence)) : Math.floor(budget*confidence);
     if(!manual && cents<lot.length) return;
     const distributions=manual ? [lot.map((_,i)=>manual.rows?.[i].stake??manual.stake)]
       : [shares(cents,odds.map(()=>1)),shares(cents,wins),shares(cents,odds.map(o=>1/o))];
@@ -131,7 +176,7 @@ export function metaV2(request:Guarded, archived?:Record<string,string[]>):Decis
       if(seen.has(key)) continue;
       seen.add(key);
       const {score,risk}=assess(lot,amounts,512);
-      if(risk.totalLoss<=.08) options.push({lot:lot.slice(),amounts,score});
+      if(exploratory || risk.totalLoss<=.08) options.push({lot:lot.slice(),amounts,score});
     }
   }
   for(const order of [
@@ -151,10 +196,32 @@ export function metaV2(request:Guarded, archived?:Record<string,string[]>):Decis
       }
     }
   }
+  // A manual request can require more legs than available fixtures. Only
+  // reuse a match across distinct example tickets, never within one ticket.
+  if(exploratory && manual && count && !options.length) {
+    const lengths=Array.from({length:count},(_,i)=>manual.rows?.[i]?.size??manual.size??1);
+    if(lengths.some(k=>k>eligible || k>20 || k<1)) return stop("Nombre de matchs par ticket supérieur à la sélection disponible.");
+    const ranked=rankedTickets(books.filter(b=>b.length),count,Math.max(...lengths),"protect");
+    const quotes=new Map(books.flat().map(q=>[q.uuid,q]));
+    const used=new Map<number,number>();
+    const lot:Lot=[];
+    for(const k of lengths) {
+      const index=used.get(k)??0;
+      const ticket=ranked[k][index];
+      if(!ticket) return stop("Pas assez de tickets distincts pour cette sélection.");
+      used.set(k,index+1);
+      lot.push(ticket.map(id=>{
+        const offer=quotes.get(id)!;
+        return {offer,edge:offer.upside+offer.recovery-1,uncertainty:.15,wipe:1-offer.recovery,rank:0};
+      }));
+    }
+    propose(lot);
+  }
   const finals=options.sort((a,b)=>b.score-a.score).slice(0,12)
-    .map(o=>assess(o.lot,o.amounts,8192)).filter(o=>o.risk.totalLoss<=.05 && o.risk.profit>=.55)
+    .map(o=>assess(o.lot,o.amounts,8192)).filter(o=>exploratory || (o.risk.totalLoss<=.05 && o.risk.profit>=.55))
     .sort((a,b)=>b.score-a.score);
-  if(!finals.length) return stop("Aucun lot compatible avec les limites et les seuils estimés de la V2.");
+  if(!finals.length) return stop(exploratory ? "Aucun ticket compatible avec la sélection, les cotes et les limites de mise." :
+    "Matchs admissibles "+eligible+" sur "+matches.length+". Aucun lot compatible avec la mise et les seuils V2 (perte totale ≤ 5 %, bénéfice ≥ 55 %).");
   const {result,risk}=finals[0];
   return {model:"meta",tickets:result.tickets,stakes:result.stakes,assessment:risk,raw:result.risk,eligible,experts};
 }

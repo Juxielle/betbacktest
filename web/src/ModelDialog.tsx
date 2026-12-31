@@ -177,7 +177,8 @@ export function ModelForm(props: PlayProps | TestProps) {
     setError("");
     try {
       if (!retry.current) {
-        const history: Pool["history"] = !needsHistory(mode) || !training ? []
+        const history: Pool["history"] = !needsHistory(mode) ? []
+          : !training ? (await api.get("/sports/history")).data.data
           : (await api.get("/training/model-history", {
               params: { before: games[0]!.date.slice(0, 10) },
             })).data.data;
@@ -221,7 +222,7 @@ export function ModelForm(props: PlayProps | TestProps) {
             client_mutation_id: crypto.randomUUID(),
             portfolio_id: wallet.uuid,
             stake: stakes[index]!,
-            selections, instant: true, training, prediction_model: mode,
+            selections, instant: training || matches.every(m => m.data_origin==="synthetic_dev"), training, prediction_model: mode,
           })),
         };
       }
@@ -245,6 +246,7 @@ export function ModelForm(props: PlayProps | TestProps) {
         onSubmit={e => { e.preventDefault(); void play(); }}>
         <div>
           {!props.test && <h2 id="model-title">Jouer avec un modèle</h2>}
+          {!training && matches.some(m=>m.phase) && <small>Tickets virtuels · Règlement au résultat officiel</small>}
           <MatchSummary matches={matches} eligible={games.length} />
         </div>
         <div className={individual ? "model-fields individual" : "model-fields"}>

@@ -2,6 +2,7 @@ import { httpClient as api } from "./shared/api/httpClient";
 import type { Lab } from "./App";
 import { useState, type ReactNode } from "react";
 import { useQuery } from "@tanstack/react-query";
+import { archivePrices, archiveSource } from "./prediction/archivePrices";
 
 type Competition = { id: string; name: string; seasons: string[] };
 type RenderMatch = (match: Lab["matches"][number]) => ReactNode;
@@ -99,7 +100,7 @@ function CompetitionMatches({
   const day = days.includes(chosenDay) ? chosenDay : firstDay;
   const visible = all.filter((g) => g.day === day);
   const playoffDay = all.find((m) => m.playoff)?.day;
-  const { sources, provider, prices } = groupPrices(competition.id, visible, source);
+  const { sources, provider, prices } = groupPrices(competition.id, visible, source, !!renderPool);
   return (
     <section className="training">
       <div className="bar">
@@ -232,9 +233,10 @@ function availableSources(visible: Lab["matches"]) {
     .sort();
 }
 
-function groupPrices(id: string, visible: Lab["matches"], source: string) {
+function groupPrices(id: string, visible: Lab["matches"], source: string, testing=false) {
   const { international, cup } = competitionType(id);
   const sources = availableSources(visible);
+  if (testing && sources.length) sources.unshift(archiveSource);
   const average = sources.find((name) => name.endsWith(" · moyenne"));
   const preferred = [
     ...(international ? ["bwin", "unibet", "bet-at-home"] : []),
@@ -247,6 +249,7 @@ function groupPrices(id: string, visible: Lab["matches"], source: string) {
     : ((cup ? preferred.find((name) => sources.includes(name)) : average) ??
       visible[0]?.odds[0]?.provider);
   function prices(m: Lab["matches"][number]) {
+    if (provider===archiveSource) return archivePrices(m.odds);
     const selected = new Map<string, (typeof m.odds)[number]>();
     if (cup) {
       const names = [...new Set(m.odds.map((q) => q.provider))];
@@ -322,6 +325,7 @@ function CalendarMatches({ dates, render, renderPool }: Display & { dates: strin
   const groups = games.data ?? [];
   const matches = groups.flatMap((group) => group.matches);
   const sources = availableSources(matches);
+  if (renderPool && sources.length) sources.unshift(archiveSource);
   const provider = sources.includes(source) ? source : "";
 
   return (
@@ -370,7 +374,7 @@ function CalendarMatches({ dates, render, renderPool }: Display & { dates: strin
         <p>Chargement des cotes…</p>
       ) : renderPool ? (
         renderPool(groups.flatMap(group => {
-          const odds = groupPrices(group.id, group.matches, provider);
+          const odds = groupPrices(group.id, group.matches, provider, true);
           return group.matches.map(m => ({ ...m, competitionName: group.name, odds: odds.prices(m) }));
         }), JSON.stringify([date, provider]))
       ) : (

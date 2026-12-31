@@ -19,11 +19,15 @@ export function singleSelection(game: Game, goal: AutomaticGoal) {
 
 // Keep each model's match choices. Prefer markets winning in its predicted
 // scenarios, while considering the whole displayed book for each match.
-export function marketSelector(games: Game[], goal: AutomaticGoal = "auto") {
+export function marketSelector(games: Game[], goal: AutomaticGoal = "auto", allowed?: ReadonlySet<string>) {
   const byId = new Map(games.map(g => [g.id, g]));
   const books = new Map<string, Offer[]>();
   function ranked(id: string, market: Market, used: Map<string, number>) {
-    if (!books.has(id)) books.set(id, scoreMarkets(byId.get(id)!));
+    if (!books.has(id)) {
+      // Keep the full book for probability estimation, then restrict playable outcomes.
+      const book = scoreMarkets(byId.get(id)!);
+      books.set(id, allowed ? book.filter(q => allowed.has(q.uuid)) : book);
+    }
     return books.get(id)!.map(offer => {
       const joint = singles.reduce((sum, key) => sum + (market.includes(key) ? offer.wins[key] : 0), 0);
       const alignment = joint / Math.max(offer.probability, 1e-10);

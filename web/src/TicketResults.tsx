@@ -27,10 +27,12 @@ export type Leg = {
   locked_odds: string;
   verdict?: string;
   training?: boolean;
+  live_score?: Score;
   actual_score?: Score;
   simulated_score?: Score;
 };
 const statuses: Record<string, string> = {
+  pending: "En attente",
   won: "Gagné",
   half_won: "Demi-gain",
   half_lost: "Demi-perte",
@@ -66,14 +68,14 @@ function VerdictIcon({ value }: { value: string }) {
       ? CircleCheck
       : value === "lost"
         ? CircleX
-        : value === "validated"
+        : (value === "validated" || value === "pending")
           ? Clock3
           : CircleMinus;
   return <Icon size={16} aria-hidden="true" />;
 }
 
 function MatchResult({ leg }: { leg: Leg }) {
-  const score = leg.actual_score ?? leg.simulated_score;
+  const score = leg.actual_score ?? leg.live_score ?? leg.simulated_score;
   const [home, away] = leg.label.split(" – ");
   return (
     <div className="result-match">
@@ -81,7 +83,7 @@ function MatchResult({ leg }: { leg: Leg }) {
         <div>{home}</div>
         {score ? (
           <div className="final-score">
-            <small>{leg.actual_score ? "Score réel" : "Score fictif"}</small>
+            <small>{leg.live_score ? "En cours" : leg.actual_score ? "Score réel" : "Score fictif"}</small>
             <b>
               {score.home_score} – {score.away_score}
             </b>
@@ -206,7 +208,7 @@ export function TicketCard({
             ? "Entraînement"
             : legs[0]?.simulated_score
               ? "Simulation fictive"
-              : "Matchs à venir"}
+              : "Résultats officiels"}
           {number && " · " + ticket.portfolio_name}
         </span>
         {ticket.created_at && <time>

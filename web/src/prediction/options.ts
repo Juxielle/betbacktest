@@ -12,12 +12,12 @@ export const lastMileModes=['Désactivé','Last Mile · protéger et réallouer'
 export const dynamicModels=['Current','Pivot','Max Hit','Progressive','V12','V12.1','V13','V14','Recovery'] as const
 export const objectives=['Équilibre','Précision','Couverture','Personnalisé'] as const
 export const automaticGoals = {
-  auto: ["Auto intelligent", "Adapte la sélection aux cotes et à l’historique. Peut recommander de ne pas miser."],
-  v2: ["Auto intelligent V2 · expérimental", "Compare plusieurs répartitions de mise. Refuse les lots dont la perte totale estimée dépasse 5 %. Ce seuil ne garantit pas le résultat."],
-  safety: ["Sécurité maximale", "Privilégie les tickets courts et limite la probabilité de perte simulée."],
-  capital: ["Protection du capital", "Réduit l’exposition et privilégie la récupération de la mise."],
-  positive: ["Rentabilité durable", "Exige une espérance positive après ajustement pour incertitude, sans garantie de gain."],
-  steady: ["Régularité des résultats", "Privilégie les scénarios de faible volatilité."],
+  auto: ["Auto intelligent", "Adapte la sélection aux cotes et à l’historique. Hors critères, les tickets restent hors classement."],
+  v2: ["Auto intelligent V2 · expérimental", "Si aucun lot ne passe les seuils V2, le test affiche des tickets exploratoires hors classement."],
+  safety: ["Sécurité maximale", "Privilégie les tickets courts. Hors critères, les tickets restent hors classement."],
+  capital: ["Protection du capital", "Privilégie la récupération de la mise. Hors critères, les tickets restent hors classement."],
+  positive: ["Rentabilité durable", "Vise un rendement ajusté positif. Hors critères, les tickets restent hors classement."],
+  steady: ["Régularité des résultats", "Recherche une faible volatilité. Hors critères, les tickets restent hors classement."],
   coverage: ["Couverture de tickets", "Diversifie les scénarios pour favoriser au moins un ticket gagnant."],
   gain: ["Maximisation du gain", "Compare les gains et les pertes simulés selon les cotes et les scénarios communs aux tickets."],
   protect: ["Protection de la mise", "Mise davantage sur les tickets les plus probables, sans garantie de remboursement."],

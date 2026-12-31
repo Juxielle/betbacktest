@@ -1,0 +1,87 @@
+.lab.signed-in { max-width: 1440px; padding-inline: clamp(12px, 3vw, 44px); }
+.lab.signed-in > header {
+  position:sticky; top:0; z-index:9; background:#080f1d; padding-block:9px;
+  display:flex; flex-wrap:nowrap; justify-content:space-between; gap:10px;
+}
+.lab.signed-in > header strong { margin:0; flex-wrap:nowrap; }
+.lab.signed-in > header small { margin-right:auto; color:#8ba5bf; font-size:10px; }
+.lab .account-tools,.lab .match-toolbar,.lab .section-tabs,.lab .mode-tabs,.lab .sports-filters {
+  display:flex; align-items:center; gap:6px;
+}
+.lab .account-tools button { min-height:36px; padding:7px; gap:7px; flex-wrap:nowrap; border-color:transparent; background:transparent; }
+.lab .account-tools .balance-button { background:#102f31; border-color:#20514c; color:#83f5d6; padding-inline:11px; font-weight:650; }
+.lab .account-tools .profile-trigger { border-radius:50%; color:#c1d5e9; background:#17263d; }
+.lab .account-tools button:hover { border-color:#52e5ba; }
+.lab .profile-menu .bar { justify-content:space-between; }
+.lab .profile-menu .panel { overflow-wrap:anywhere; }
+.lab .profile-menu .panel > button { justify-content:flex-start; }
+.lab .profile-menu .panel p { margin:2px 0 6px; }
+.lab .desktop.workspace { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:start; gap:clamp(12px,2vw,32px); padding-top:18px; }
+.lab .workspace-page { min-width:0; }
+.lab nav.side-nav {
+  position:sticky; top:82px; display:grid; width:164px; margin:0; padding-right:12px;
+  gap:5px; border-right:1px solid #22314a;
+}
+.lab .side-nav button { position:relative; justify-content:flex-start; gap:11px; font-size:14px; background:transparent; color:#aabed2; border:1px solid transparent; padding:12px 10px; }
+.lab .side-nav .rail-toggle { padding-block:7px; color:#86a3bc; }
+.lab .side-nav button:hover { background:#142339; }
+.lab .side-nav button[aria-pressed=true] { background:#103535; color:#71f0cd; border-color:#18534c; }
+.lab .side-nav b, .lab .section-tabs b { border-radius:18px; font-size:11px; line-height:17px; min-width:17px; text-align:center; color:#83f5d6; background:#1a4547; padding:0 4px; }
+.lab .side-nav.compact { width:58px; }
+.lab .side-nav.compact span { display:none; }
+.lab .side-nav.compact b { position:absolute; top:-3px; right:-3px; }
+.lab .section-tabs { gap:16px; border-bottom:1px solid #24354b; margin-bottom:12px; }
+.lab .section-tabs button { font-size:14px; background:none; border:0; border-radius:0; color:#9db3ca; padding:9px 4px; gap:6px; border-bottom:2px solid transparent; }
+.lab .section-tabs button[aria-pressed=true] { color:#66eac6; border-color:currentColor; }
+.lab .mode-tabs { padding:3px; background:#0d1729; border:1px solid #22314a; border-radius:11px; width:fit-content; gap:2px; }
+.lab .workspace-page > .mode-tabs { margin-bottom:10px; }
+.lab .mode-tabs button { background:none; border:0; padding:7px 13px; color:#9db3ca; font-size:13px; border-radius:8px; }
+.lab .mode-tabs button[aria-pressed=true] { color:#e3eefb; background:#223551; }
+.lab .match-toolbar { justify-content:space-between; margin-bottom:6px; }
+.lab .play-model { color:#62e8c1; background:#113831; border:1px solid #265749; gap:7px; font-size:13px; padding:8px 12px; }
+.lab .sports-views { margin-bottom:8px; }
+.lab .sports-filters { margin-bottom:10px; }
+.lab .sports-filters select,.lab .sports-filters input { width:auto; height:36px; min-width:0; margin:0; padding:5px 10px; font-size:14px; }
+.lab .sports-filters button { padding:8px; }
+.lab .slip-float { position:fixed; z-index:8; bottom:22px; right:4vw; gap:14px; border-radius:24px; background:#52e5ba; color:#052721; font-weight:700; box-shadow:0 5px 22px #0007; padding:12px 16px; flex-wrap:nowrap; }
+.lab .slip-float span { border-left:1px solid #16634d66; padding-left:12px; }
+.lab .composer:has(.slip-float) { padding-bottom:62px; }
+@media(max-width:760px), (max-height:500px) and (pointer:coarse) {
+  .lab.signed-in { padding-inline:var(--gutter); }
+  .lab.signed-in > header { flex-wrap:wrap; gap:2px; padding:calc(4px + env(safe-area-inset-top)) 0 5px; }
+  .lab.signed-in > header small { width:100%; font-size:9px; }
+  .lab .account-tools { gap:2px; }
+  .lab .account-tools button { padding:6px; font-size:12px; }
+  .lab .account-tools .balance-button { padding-inline:6px; gap:4px; }
+  .lab .section-tabs { gap:2px; margin-bottom:8px; }
+  .lab .section-tabs button { flex:1; padding:5px 1px; min-height:36px; gap:3px; font-size:12px; }
+  .lab .mode-tabs button { font-size:12px; padding:6px 8px; min-height:32px; }
+  .lab .workspace-page > .mode-tabs { width:100%; }
+  .lab .workspace-page > .mode-tabs button { flex:1; }
+  .lab .play-model { padding:7px 10px; }
+  .lab .play-model span { display:none; }
+  .lab .sports-filters select { flex:1; }
+  .lab .sports-filters input { flex:0 1 140px; }
+  .lab .slip-float { right:50%; transform:translateX(50%); bottom:calc(73px + env(safe-area-inset-bottom)); width:max-content; max-width:96vw; min-height:42px; padding:8px 12px; gap:9px; }
+  .lab dialog.top-up { width:100%; max-width:100%; margin:auto 0 0; border-radius:18px 18px 0 0; }
+  .lab dialog.top-up > .panel { padding-bottom:calc(14px + env(safe-area-inset-bottom)); }
+}
+@media(max-width:365px) {
+  .lab .balance-button svg,.lab.signed-in > header strong svg { display:none; }
+  .lab .mode-tabs button { padding-inline:5px; }
+}
+
+.lab .match-toolbar .mode-tabs button:not([disabled]) { opacity:1; color:#acc1d7; }
+.lab .match-toolbar .mode-tabs button[aria-pressed=true] { color:#c1fff0; background:#133d3c; }
+.lab .match-toolbar .mode-tabs button[disabled] { opacity:.76; }
+.lab .sports-views button { line-height:1.2; }
+.lab .fixture button[aria-pressed=true] small { color:#073d31; }
+.lab .account-tools .balance-button { white-space:nowrap; }
+@media(max-width:420px) {
+  .lab .composer .fixture button small { font-size:9px; letter-spacing:0; }
+  .lab .match-toolbar .mode-tabs { flex:1; }
+  .lab .match-toolbar .mode-tabs button { flex:auto; padding-inline:4px; }
+  .lab .sports-filters select, .lab .sports-filters input { font-size:12px; padding-inline:6px; }
+  .lab .sports-filters input { flex-basis:122px; }
+  .lab .section-tabs button { font-size:11.5px; }
+}

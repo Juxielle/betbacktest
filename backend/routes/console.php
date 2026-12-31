@@ -3,11 +3,17 @@
 declare(strict_types=1);
 
 use App\Domains\Simulation\TicketService;
+use App\Domains\Sports\SportsSync;
 use App\Shared\Support\DecimalMath;
 use Illuminate\Foundation\Inspiring;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schedule;
+
+Artisan::command('sports:sync {--force}', function (SportsSync $sync): void {
+    $this->info($sync->run((bool) $this->option('force')));
+});
+Schedule::command('sports:sync')->everyMinute()->withoutOverlapping(10)->runInBackground();
 
 Artisan::command('lab:settle', function (TicketService $tickets): void {
     DB::table('tickets')->where('status', 'validated')->select('id')->chunkById(100, function ($rows) use ($tickets): void {

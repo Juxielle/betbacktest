@@ -83,9 +83,11 @@ export function rankedTickets(books: Offer[][], count: number, size: number, goa
   return best.map(rows => rows.map(row => row.picks));
 }
 
-export function generate(pool: Pool, mode: PredictionMode, count: number, size: number) {
+export function generate(pool: Pool, mode: PredictionMode, count: number, size: number, allowed?: ReadonlySet<string>) {
   if (pool.matches.length < size) throw Error("Pas assez de matchs affichés avec des cotes disponibles.");
-  const best = rankedTickets(forecastBooks(pool, mode), count, size);
+  const books = forecastBooks(pool, mode);
+  const eligible = allowed ? books.map(book=>book.filter(q=>allowed.has(q.uuid))).filter(book=>book.length) : books;
+  const best = rankedTickets(eligible, count, size);
   if (best[size]!.length < count)
     throw Error("Seulement " + best[size]!.length + " tickets distincts possibles avec ces matchs.");
   return best[size]!;

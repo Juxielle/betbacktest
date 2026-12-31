@@ -4,6 +4,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ComparatorPanel } from "./comparator/ComparatorPanel";
 import { ChallengesPanel } from "./challenges/ChallengesPanel";
 import { SubscriptionPanel } from "./subscription/SubscriptionPanel";
+import { AdminPanel } from "./admin/AdminPanel";
 import { httpClient } from "@/shared/api/httpClient";
 
 function wrap(ui: React.ReactElement) {
@@ -105,5 +106,63 @@ describe("SaaS Web Feature Panels", () => {
     expect(await screen.findByText("Pro")).toBeInTheDocument();
     expect(await screen.findByText(/9\.99 EUR/i)).toBeInTheDocument();
     expect(await screen.findByText("Bienvenue")).toBeInTheDocument();
+  });
+
+  it("renders admin commercial KPIs, dynamic plans editor, and global settings", async () => {
+    vi.spyOn(httpClient, "get").mockImplementation(async (url: string) => {
+      if (url === "/admin/dashboard") {
+        return {
+          data: {
+            data: {
+              users_registered: 42,
+              users_active_30d: 18,
+              paid_subscribers: 9,
+              mrr_eur: "119.91",
+              arr_eur: "1438.92",
+              conversion_rate_pct: "21.43",
+              churn_rate_pct: "3.10",
+              backtests_total: 120,
+              backtests_this_month: 34,
+              estimated_provider_monthly_cost_eur: "49.00",
+            },
+          },
+        };
+      }
+      if (url === "/admin/plans") {
+        return {
+          data: {
+            data: [
+              {
+                uuid: "p-starter",
+                slug: "starter",
+                name: "Starter",
+                price_monthly: "4.99",
+                price_yearly: "49.90",
+                currency: "EUR",
+                is_active: true,
+                features: [{ feature_key: "max_portfolios", feature_type: "integer", value: "3" }],
+              },
+            ],
+          },
+        };
+      }
+      if (url === "/admin/sports") {
+        return {data:{data:{leagues:[{id:2,name:"Ligue des champions",enabled:true}],pending:2,missing:1,review:[]}}};
+      }
+      if (url === "/admin/settings") {
+        return {
+          data: {
+            data: [{ key: "app.brand_name", value: "BETLAB", value_type: "string", is_public: true }],
+          },
+        };
+      }
+      return { data: { data: [] } };
+    });
+
+    wrap(<AdminPanel />);
+    expect(await screen.findByText(/119\.91 €/)).toBeInTheDocument();
+    expect(await screen.findByText(/Offres & Quotas dynamiques/i)).toBeInTheDocument();
+    expect(await screen.findByText("Ligue des champions")).toBeInTheDocument();
+    expect(await screen.findByText("app.brand_name")).toBeInTheDocument();
   });
 });

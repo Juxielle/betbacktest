@@ -33,6 +33,7 @@ it("opens secondary pages and searches models without losing mobile selections",
     data: { data: url === "/training" ? [fixture] : url === "/tickets" ? { data: [], simulations: [] } : lab },
   }));
   render(<App />);
+  fireEvent.click(await screen.findByText("Entraînement"));
   fireEvent.click(await screen.findByRole("button", { name: /1 · Domicile/ }));
   const nav = within(screen.getByRole("navigation"));
   expect(nav.getByRole("button", { name: "Tickets" })).toHaveTextContent("1");
@@ -43,8 +44,9 @@ it("opens secondary pages and searches models without losing mobile selections",
   fireEvent.click(picker.getByRole("button", { name: "V13" }));
   expect(screen.getByRole("button", { name: /Modèle de prédiction/ })).toHaveTextContent("V13");
   fireEvent.click(screen.getByText("Annuler"));
-  fireEvent.click(nav.getByRole("button", { name: "Plus" }));
-  fireEvent.click(screen.getByRole("button", { name: "Historique" }));
+  expect(nav.getAllByRole("button")).toHaveLength(4);
+  fireEvent.click(nav.getByRole("button", {name:"Tickets"}));
+  fireEvent.click(screen.getByRole("button", { name: "Terminés" }));
   expect(screen.getByText("Historique de mes tickets")).toBeVisible();
   fireEvent.click(nav.getByRole("button", { name: "Tickets" }));
   expect(screen.getByText("Sélection en cours · 1")).toBeVisible();

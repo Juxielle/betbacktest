@@ -1,12 +1,20 @@
+import { Sports, SportsLabel } from "./Sports";
 import { TrainingMatches } from "./TrainingMatches";
 import { ModelDialog } from "./ModelDialog";
 import { useQueryClient } from "@tanstack/react-query";
 import { markets, selectionLabel, oddsText } from "./markets";
-import { X } from "lucide-react";
-import { useLayoutEffect, useState, type RefObject } from "react";
+import { Bot, Ticket, ChevronRight, X } from "lucide-react";
+import { Activity, useLayoutEffect, useState, type RefObject } from "react";
 import { SimulationResults, TicketMatches, type Result } from "./TicketResults";
 import type { Lab } from "./App";
 import { httpClient as api } from "./shared/api/httpClient";
+
+function quoteAge(minutes: number) {
+  if (minutes < 1) return "à l’instant";
+  if (minutes < 60) return "il y a " + minutes + " min";
+  const hours = Math.floor(minutes / 60);
+  return hours < 24 ? "il y a " + hours + " h " + String(minutes % 60).padStart(2, "0") : "il y a " + Math.floor(hours / 24) + " j";
+}
 
 type Pick = Lab["matches"][number]["odds"][number] & { label: string };
 type Displayed = RefObject<Map<string, Lab["matches"][number]>>;
@@ -26,17 +34,18 @@ export function Composer({
   displayed,
   modelMatches,
   closeModel,
-  onCount,
+  onCount, openModel,
 }: {
   data: Lab;
   wallet: Lab["portfolios"][number] | undefined;
   tab: string;
   busy: boolean;
   act: (task: () => Promise<unknown>, success?: string) => Promise<void>;
-  navigate: (tab: "matches" | "history" | "tickets") => void;
+  navigate: (tab: "matches" | "pending" | "tickets") => void;
   displayed: Displayed;
   modelMatches: Lab["matches"] | null;
   closeModel: () => void;
+  openModel: () => void;
   onCount: (count: number) => void;
 }) {
   const cache = useQueryClient();
@@ -50,8 +59,11 @@ export function Composer({
 
   const [view, setView] = useState<"selected" | "open" | "results">("selected");
   const [active, select] = useState(0);
-  const [training, setTraining] = useState(true);
-  const [instant, setInstant] = useState(true);
+  const [training, setTraining] = useState(false);
+  const [visitedTraining, visitTraining] = useState(false);
+  const [demo, setDemo] = useState(false);
+  const [simulate, setInstant] = useState(true);
+  const instant = demo && simulate;
   const [results, setResults] = useState<Result[]>([]);
   const draft = drafts[active];
   const oddsDisabled = busy || !wallet || drafts.length >= 50;
@@ -164,7 +176,7 @@ export function Composer({
       setResults(batch);
       setView("results");
       window.scrollTo(0, 0);
-    } else navigate("history");
+    } else navigate("pending");
   }
   return (
     <>
@@ -174,7 +186,7 @@ export function Composer({
             setResults(batch);
             setView("results");
             closeModel();
-            navigate("tickets");
+            navigate(!training && !demo && batch.every(r=>r.ticket) ? "pending" : "tickets");
             window.scrollTo(0, 0);
             void cache.invalidateQueries();
           }} />
@@ -341,7 +353,7 @@ export function Composer({
                       Le serveur vérifie vos choix avec les résultats réels après
                       validation.
                     </span>
-                  ) : (
+                  ) : !demo ? <span>Règlement automatique au résultat officiel.</span> : (
                     <>
                       <label>
                         Mode de règlement
@@ -384,7 +396,7 @@ export function Composer({
                     }
                     onClick={() => void act(run)}
                   >
-                    Simuler les tickets
+                    {training || instant ? "Simuler les tickets" : "Valider les tickets"}
                   </button>
                 </div>
               </footer>
@@ -393,25 +405,17 @@ export function Composer({
         </section>
       )}
       <section className="composer" hidden={tab !== "matches"}>
-        {data.matches.length > 0 && (
-          <div className="switches">
-            <button
-              aria-pressed={training}
-              disabled={busy || drafts.length > 0 || count > 0}
-              onClick={() => setTraining(true)}
-            >
-              Entraînement
-            </button>
-            <button
-              aria-pressed={!training}
-              disabled={busy || drafts.length > 0 || count > 0}
-              onClick={() => setTraining(false)}
-            >
-              Matchs à venir
-            </button>
+        <div className="match-toolbar">
+          <div className="mode-tabs" role="group" aria-label="Type de matchs">
+            <button aria-pressed={!training && !demo} disabled={busy || drafts.length>0 || count>0} onClick={()=>{setDemo(false);setTraining(false)}}>Actualité</button>
+            <button aria-pressed={training} disabled={busy || drafts.length>0 || count>0} onClick={()=>{visitTraining(true);setDemo(false);setTraining(true)}}>Entraînement</button>
+            {data.matches.some(m=>m.data_origin==="synthetic_dev") && <button aria-pressed={demo} disabled={busy || drafts.length>0 || count>0} onClick={()=>{setTraining(false);setDemo(true)}}>Démo</button>}
           </div>
-        )}
-        {training ? (
+          <button className="play-model" aria-label="Jouer avec un modèle" title="Jouer avec un modèle" aria-haspopup="dialog" disabled={busy} onClick={openModel}>
+            <Bot size={18}/><span>Jouer avec un modèle</span>
+          </button>
+        </div>
+        {visitedTraining && <Activity mode={training?"visible":"hidden"}>
           <TrainingMatches
             render={(m) => (
               <MatchCard
@@ -424,9 +428,13 @@ export function Composer({
               />
             )}
           />
-        ) : (
+        </Activity>}
+        <Activity mode={!training && !demo?"visible":"hidden"}>
+          <Sports userKey={wallet?.uuid} render={m=><MatchCard key={m.uuid} displayed={displayed} m={m} pick={pending[m.uuid]} busy={oddsDisabled} toggle={toggle}/>}/>
+        </Activity>
+        {demo && (
           <div className="fixture-grid">
-            {data.matches.map((m) => (
+            {data.matches.filter(m=>m.data_origin==="synthetic_dev").map((m) => (
               <MatchCard
                 key={m.uuid}
                 displayed={displayed}
@@ -438,6 +446,11 @@ export function Composer({
             ))}
           </div>
         )}
+        {count>0 && tab==="matches" && <button className="slip-float" onClick={()=>{setView("selected");navigate("tickets")}}>
+          <Ticket size={19}/> {count} match{count>1?"s":""}
+          <span>Cote × {oddsText(Object.values(pending).reduce((v,q)=>v*Number(q.odds),1).toFixed(4))}</span>
+          <ChevronRight size={17}/>
+        </button>}
       </section>
     </>
   );
@@ -517,13 +530,17 @@ function MatchCard({
               m.season
             : m.data_origin === "synthetic_dev"
               ? "Démo"
-              : m.data_origin}
+              : m.phase ? <SportsLabel m={m}/> : m.data_origin}
           {inlineSource && " · " + inlineSource}
         </small>
         <h3>
           {m.home} – {m.away}
         </h3>
       </div>{" "}
+      {m.phase && (m.phase!=="NS" || !m.odds.length) && <small>
+        {m.home_score!=null ? "90 min · "+m.home_score+" – "+m.away_score : m.live_home!=null ? m.live_home+" – "+m.live_away : ""}
+        {m.checked_at && " · Relevé "+m.checked_at.slice(11,16)+" UTC"}
+      </small>}
       {market && (
         <div
           role="tablist"
@@ -583,7 +600,7 @@ function MatchCard({
             {oddsText(pick.odds)}
           </small>
         )}
-        {!quotes.length && <span>Cotes indisponibles pour ce marché</span>}
+        {!quotes.length && (!m.phase || m.phase==="NS") && <span>Cotes indisponibles pour ce marché</span>}
         {m.day && quotes.length > 0 && !inlineSource && (
           <div className="price-source">
             {quotes.some((q) => q.provider === "Estimation BETLAB") && (
@@ -603,6 +620,7 @@ function MatchCard({
           {quotes.map((q) => (
             <button
               key={q.uuid}
+              title={q.source_at ? q.provider+" · "+q.source_at+" UTC" : q.provider}
               disabled={busy}
               aria-pressed={pick?.uuid === q.uuid}
               onClick={() =>
@@ -621,6 +639,7 @@ function MatchCard({
                 {q.provider === "Estimation BETLAB" && "≈ "}
                 {oddsText(q.odds)}
               </b>
+              {q.source_at && <small style={{display:"block"}}>{q.provider?.split(" · ").at(-1)} · {q.age_minutes == null ? q.source_at.slice(11,16)+" UTC" : quoteAge(q.age_minutes)}</small>}
             </button>
           ))}
         </div>

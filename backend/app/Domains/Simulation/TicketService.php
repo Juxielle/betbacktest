@@ -74,10 +74,16 @@ final class TicketService
                 foreach ($quotes as $quote) {
                     $m = DB::table('matches')->where('id', $quote->match_id)->lockForUpdate()->firstOrFail();
                     abort_if($m->result_at || $m->kickoff_at <= now()->toDateTimeString(), 409, 'expired');
+                    if ($m->data_origin === 'live_provider') {
+                        abort_if($scores !== null, 422, 'Résultat officiel requis');
+                        if ($m->league_id) {
+                            abort_if($m->phase !== 'NS' || ! DB::table('sports_leagues')->where('id', $m->league_id)->where('enabled', true)->exists(), 409, 'expired');
+                        }
+                    }
                     abort_if(app()->isProduction() && $m->data_origin === 'synthetic_dev', 422);
                     $latest = DB::table('odds_snapshots')->where('match_id', $m->id)->where('selection', $quote->selection)->where('captured_at', '<=', now())->orderByDesc('captured_at')->lockForUpdate()->first();
-                    abort_if(($m->data_origin === 'live_provider' && $quote->captured_at < now()->subMinutes((int) config('betlab.odds_staleness_max_minutes', 15))->toDateTimeString()) || $latest?->id !== $quote->id, 409, 'odds_changed');
-                    $locked[] = ['match_id' => $m->uuid, 'label' => $m->home.' – '.$m->away, 'selection' => $quote->selection, 'odds_snapshot_id' => $quote->uuid, 'locked_odds' => D::normalize((string) $quote->odds, 4), 'kickoff_at' => $m->kickoff_at];
+                    abort_if(! Fixtures::usable($m, $quote) || $latest?->id !== $quote->id, 409, 'odds_changed');
+                    $locked[] = ['match_id' => $m->uuid, 'label' => $m->home.' – '.$m->away, 'selection' => $quote->selection, 'odds_snapshot_id' => $quote->uuid, 'provider' => $quote->provider, 'source_at' => $quote->source_at, 'locked_odds' => D::normalize((string) $quote->odds, 4), 'kickoff_at' => $m->kickoff_at];
                 }
                 if ($scores !== null) {
                     foreach ($locked as $index => $leg) {
@@ -87,7 +93,7 @@ final class TicketService
                     }
                 }
             }
-            if ($scores !== null && isset($input['prediction_model'])) {
+            if (isset($input['prediction_model'])) {
                 $models = ['market', 'form', 'hybrid', 'auto', 'meta'];
                 foreach ([
                     'dynamic' => [0, 8], 'v15' => [0, 3], 'method' => [1, 20],
@@ -146,7 +152,7 @@ final class TicketService
             foreach ($legs as $leg) {
                 $m = isset($leg['training']) ? null : DB::table('matches')->where('uuid', $leg['match_id'])->lockForUpdate()->firstOrFail();
                 if ($cancelBy) {
-                    abort_if(! $m || $m->result_at || $m->kickoff_at <= now()->toDateTimeString(), 409);
+                    abort_if(! $m || ($m->league_id && $m->phase !== 'NS') || $m->result_at || $m->kickoff_at <= now()->toDateTimeString(), 409);
 
                     continue;
                 }

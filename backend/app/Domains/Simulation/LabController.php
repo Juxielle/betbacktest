@@ -190,9 +190,15 @@ final class LabController
             'from' => 'sometimes|date_format:Y-m-d H:i:s',
             'until' => 'sometimes|date_format:Y-m-d H:i:s',
             'page' => 'sometimes|integer|min:1',
+            'state' => 'sometimes|in:pending,finished',
             'simulation_id' => $r->input('simulation_id') === 'unassigned' ? 'in:unassigned' : 'sometimes|uuid',
         ]);
         $tickets = $this->tickets->list($r->user());
+        if (($range['state'] ?? null) === 'pending') {
+            $tickets->where('tickets.status', 'validated');
+        } elseif (($range['state'] ?? null) === 'finished') {
+            $tickets->whereIn('tickets.status', ['won', 'lost', 'cancelled', 'refunded']);
+        }
         if (isset($range['from'])) {
             $tickets->where('tickets.created_at', '>=', $range['from']);
         }
@@ -214,12 +220,52 @@ final class LabController
             $tickets->where('tickets.simulation_id', $range['simulation_id']);
         }
 
-        return Api::success($tickets->paginate(25)->toArray() + ['simulations' => $simulations]);
+        $page = $tickets->paginate(25);
+        $this->decorate($page->items());
+
+        return Api::success($page->toArray() + ['simulations' => $simulations]);
     }
 
     public function show(Request $r, string $uuid): JsonResponse
     {
-        return Api::success($this->tickets->detail($r->user(), $uuid));
+        $ticket = $this->tickets->detail($r->user(), $uuid);
+        $this->decorate([$ticket]);
+
+        return Api::success($ticket);
+    }
+
+    private function decorate(array $tickets): void
+    {
+        $legs = [];
+        $ids = [];
+        foreach ($tickets as $i => $ticket) {
+            $legs[$i] = json_decode($ticket->selections, true);
+            foreach ($legs[$i] as $leg) {
+                if (isset($leg['match_id']) && ! isset($leg['verdict'])) {
+                    $ids[] = $leg['match_id'];
+                }
+            }
+        }
+        if (! $ids) {
+            return;
+        }
+        $matches = DB::table('matches')->whereIn('uuid', $ids)->where('data_origin', 'live_provider')->get()->keyBy('uuid');
+        $football = new Football;
+        foreach ($tickets as $i => $ticket) {
+            foreach ($legs[$i] as $j => $leg) {
+                $m = $matches->get($leg['match_id'] ?? '');
+                if (! $m || isset($leg['verdict'])) {
+                    continue;
+                }
+                $legs[$i][$j]['verdict'] = $football->evaluate($m, $leg['selection']);
+                if (! $m->void && isset($m->home_score,$m->away_score) && $m->result_at) {
+                    $legs[$i][$j]['actual_score'] = ['home_score' => $m->home_score, 'away_score' => $m->away_score];
+                } elseif (! $m->result_at && isset($m->live_home,$m->live_away)) {
+                    $legs[$i][$j]['live_score'] = ['home_score' => $m->live_home, 'away_score' => $m->live_away];
+                }
+            }
+            $ticket->selections = json_encode($legs[$i]);
+        }
     }
 
     public function draft(Request $r): JsonResponse
@@ -244,7 +290,12 @@ final class LabController
     {
         $u = $r->user();
 
-        return Api::success(['portfolios' => $this->portfolios($u), 'tickets' => $this->tickets->list($u)->limit(50)->get(), 'matches' => $this->fixtures->upcoming(), 'verified' => (bool) $u->email_verified_at, 'features' => $this->plans->getFeatureMap($u), 'strategies' => Account::owned($u, 'strategies')->get(['uuid', 'name', 'rules']), 'backtests' => Account::owned($u, 'backtests')->latest('id')->limit(20)->get(['uuid', 'status', 'created_at'])]);
+        $totals = Account::owned($u, 'tickets')->whereNotNull('validated_at')
+            ->selectRaw("COUNT(CASE WHEN status = 'validated' THEN 1 END) AS pending, COUNT(CASE WHEN status IN ('won','lost','refunded') THEN 1 END) AS finished")->first();
+        $latest = $this->tickets->list($u)->limit(50)->get();
+        $this->decorate($latest->all());
+
+        return Api::success(['portfolios' => $this->portfolios($u), 'ticket_totals' => $totals, 'tickets' => $latest, 'matches' => $this->fixtures->upcoming(), 'verified' => (bool) $u->email_verified_at, 'features' => $this->plans->getFeatureMap($u), 'strategies' => Account::owned($u, 'strategies')->get(['uuid', 'name', 'rules']), 'backtests' => Account::owned($u, 'backtests')->latest('id')->limit(20)->get(['uuid', 'status', 'created_at'])]);
     }
 
     public function sync(Request $r): JsonResponse

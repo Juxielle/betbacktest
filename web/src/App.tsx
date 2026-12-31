@@ -13,7 +13,6 @@ import {
   Activity,
   RefreshCw,
   Wallet,
-  Bot,
   LogOut,
   ArrowRight,
   ShieldCheck,
@@ -23,10 +22,11 @@ import { isAxiosError } from "axios";
 import { httpClient as api } from "./shared/api/httpClient";
 import { appConfig } from "./shared/config/appConfig";
 import { Composer } from "./Composer";
-import { MobileNav } from "./MobileNav";
+import { MainNav, SectionNav, ProfileMenu } from "./MobileNav";
 import { useMobile } from "./useMobile";
 import "./lab.css";
 import "./mobile.css";
+import "./navigation.css";
 const ModelRanking = lazy(() => import("./ModelRanking"));
 const Research = lazy(async () => ({
   default: (await import("./Research")).Research,
@@ -48,12 +48,17 @@ const AdminPanel = lazy(async () => ({
 }));
 
 type Quote = {
+  source_at?: string;
+  age_minutes?: number | null;
   provider?: string;
   uuid: string;
   selection: string;
   odds: string;
 };
 type Fixture = {
+  phase?: string;
+  live_home?: number; live_away?: number;
+  home_score?: number; away_score?: number; checked_at?: string;
   uuid: string;
   home: string;
   away: string;
@@ -74,6 +79,7 @@ export type Lab = {
     available_balance: string;
   }[];
   matches: Fixture[];
+  ticket_totals?: {pending:number;finished:number};
   tickets: {
     uuid: string;
     portfolio_id: string;
@@ -114,7 +120,7 @@ function Workspace() {
   }, []);
   function setTab(value: string) {
     changeTab(value);
-    if (mobile) window.scrollTo(0, 0);
+    if (mobile || window.scrollY) window.scrollTo(0, 0);
     window.history.replaceState(
       null,
       "",
@@ -139,6 +145,7 @@ function Workspace() {
   const [busy, setBusy] = useState(false);
   const { data, error, refetch, isPending } = useQuery({
     queryKey: ["lab"],
+    refetchInterval: query=>query.state.data ? 60000 : false,
     queryFn: async () => {
       try {
         return (await api.get("/sync/pull")).data.data as Lab;
@@ -154,7 +161,7 @@ function Workspace() {
     queryFn: async () => {
       try {
         const res = await api.get("/auth/me");
-        return (res?.data?.data?.user as { roles?: string[] } | undefined) ?? null;
+        return (res?.data?.data?.user as { roles?: string[]; name?:string; email?:string; uuid?:string } | undefined) ?? null;
       } catch {
         return null;
       }
@@ -162,6 +169,16 @@ function Workspace() {
   });
   const isAdmin = Boolean(me.data?.roles?.some((r) => r === "admin" || r === "super_admin"));
   const current = data?.portfolios[0];
+  const pending = data?.ticket_totals?.pending ?? data?.tickets.filter(ticket=>ticket.status==="validated").length ?? 0;
+  const finished = data?.ticket_totals?.finished;
+  const seenKey = current ? "betlab.finished."+current.uuid : "";
+  const previous = seenKey ? localStorage.getItem(seenKey) : null;
+  const fresh = tab!=="history" && previous!==null && finished!=null ? Math.max(0,finished-Number(previous)) : 0;
+  useEffect(()=>{
+    if (seenKey && finished!=null && (tab==="history" || previous===null || Number(previous)>finished)) {
+      localStorage.setItem(seenKey,String(finished));
+    }
+  },[seenKey,finished,tab,previous]);
   const testing = tab === "modelTests" || tab === "automaticTests";
   const [selectedModel, selectModel] = useState("market");
   const performance = useQuery({
@@ -223,12 +240,12 @@ function Workspace() {
   }
   const accountActions = (
     <>
-        <button aria-label={mobile && data ? "Langue" : undefined}
+        <button aria-label={data ? "Langue" : undefined}
           onClick={() =>
             void i18n.changeLanguage(i18n.language === "fr" ? "en" : "fr")
           }
         >
-          {mobile && data && (i18n.language === "fr" ? "Langue · " : "Language · ")}{i18n.language.toUpperCase()}
+          {data && (i18n.language === "fr" ? "Langue · " : "Language · ")}{i18n.language.toUpperCase()}
         </button>
         {data && (
           <button
@@ -243,51 +260,28 @@ function Workspace() {
               })
             }
           >
-            <LogOut size={18} />{mobile && (i18n.language === "fr" ? "Déconnexion" : "Sign out")}
+            <LogOut size={18} />{(i18n.language === "fr" ? "Déconnexion" : "Sign out")}
           </button>
         )}
     </>
   );
-  const walletActions = (
-    <div className="wallet-actions">
-      <button aria-label="Actualiser" onClick={() => void cache.invalidateQueries()}>
-        <RefreshCw size={17} />
-      </button>
-      <button
-        aria-label="Modifier le solde fictif"
-        title="Modifier le solde fictif"
-        aria-haspopup="dialog"
-        disabled={busy}
-        onClick={() => {
-          setNote("");
-          setCreditKey(crypto.randomUUID());
-        }}
-      >
-        <Wallet size={18} />
-      </button>
-      {!testing && (!mobile || tab === "matches") && <button aria-label="Jouer avec un modèle" title="Jouer avec un modèle"
-        aria-haspopup="dialog" disabled={busy} onClick={() => {
-          setNote("");
-          setModelMatches(tab === "matches" ? [...displayed.current.values()] : []);
-        }}>
-        <Bot size={19} />
-      </button>}
-    </div>
-  );
+  const navProps={tab,navigate,count:ticketCount,pending,fresh};
   return (
-    <div className="lab">
+    <div className={data?"lab signed-in":"lab"}>
       <header>
         <strong>
           <Activity />
           {appConfig.appName}
         </strong>
         <small>{t("brand.virtualBadge")}</small>
-        {mobile && data ? (
-          <>
-            {current && <span className="mobile-balance">{Number(current.available_balance).toLocaleString("fr-FR", { maximumFractionDigits: 2 })} {current.currency}</span>}
-            {walletActions}
-          </>
-        ) : accountActions}
+        {data ? <div className="account-tools">
+          <button aria-label="Actualiser" title="Actualiser" onClick={()=>void cache.invalidateQueries()}><RefreshCw size={16}/></button>
+          <button className="balance-button" aria-label="Modifier le solde fictif" title="Modifier le solde fictif" aria-haspopup="dialog"
+            disabled={busy} onClick={()=>{setNote("");setCreditKey(crypto.randomUUID());}}>
+            <Wallet size={17}/>{current ? Number(current.available_balance).toLocaleString("fr-FR",{maximumFractionDigits:2})+" "+current.currency : "Solde"}
+          </button>
+          <ProfileMenu navigate={navigate} user={me.data} isAdmin={isAdmin}>{accountActions}</ProfileMenu>
+        </div> : accountActions}
       </header>
       {note && !creditKey && <p role="status">{note}</p>}
       {error ? (
@@ -347,37 +341,10 @@ function Workspace() {
         </main>
       ) : (
         <ModelScoresProvider>
-        <main>
-          {mobile ? (
-            <MobileNav tab={tab} navigate={navigate} count={ticketCount}>{accountActions}</MobileNav>
-          ) : (
-          <nav>
-            {[
-              "dashboard",
-              "matches",
-              "modelTests",
-              "automaticTests",
-              "models",
-              "tickets",
-              "history",
-              "bankroll",
-              "backtesting",
-              "comparator",
-              "challenges",
-              "subscription",
-              ...(isAdmin ? ["admin"] : []),
-            ].map((k) => (
-              <button
-                key={k}
-                aria-pressed={tab === k}
-                onClick={() => navigate(k)}
-              >
-                {t("nav." + k)}
-              </button>
-            ))}
-            {walletActions}
-          </nav>
-          )}
+        <main className={mobile?"workspace mobile":"workspace desktop"}>
+          <MainNav {...navProps} mobile={mobile}/>
+          <div className="workspace-page">
+          <SectionNav {...navProps}/>
           {creditKey && (
             <dialog
               ref={creditDialog}
@@ -439,7 +406,7 @@ function Workspace() {
           {!current && !creditKey && tab !== "history" && !testing && (
             <p>Cliquez sur l’icône du portefeuille pour définir votre solde fictif et commencer à jouer.</p>
           )}
-          {tab === "history" && <History busy={busy} act={act} />}
+          {(tab === "history" || tab==="pending") && <History key={tab} pending={tab==="pending"} busy={busy} act={act} />}
           {tab !== "history" && !testing && !data.verified && (
             <p>
               <ShieldCheck size={18} /> Confirmez votre adresse avant de valider
@@ -500,6 +467,7 @@ function Workspace() {
               act={act}
               navigate={setTab}
               onCount={setTicketCount}
+              openModel={()=>{setNote("");setModelMatches([...displayed.current.values()]);}}
               displayed={displayed}
               modelMatches={modelMatches}
               closeModel={() => setModelMatches(null)}
@@ -538,6 +506,7 @@ function Workspace() {
               <AdminPanel />
             </Suspense>
           )}
+          </div>
         </main>
         </ModelScoresProvider>
       )}

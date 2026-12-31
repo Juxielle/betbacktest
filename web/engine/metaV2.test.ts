@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { expect,it } from "vitest";
-import { adjustOffer,correctRisk,metaV2 } from "./metaV2";
+import { adjustOffer,correctRisk,metaV2,simulateV2 } from "./metaV2";
 import { calibrate,segment,type Calibration,type LossRecord } from "../src/prediction/calibration";
 import { scoreMarkets } from "../src/prediction/scoreMarkets";
 
@@ -12,6 +12,35 @@ const key=segment("1X",1.45);
 const calibration:Calibration={bins:{[key]:[500,0,0,0,600,850]},losses:[],labels:["A"]};
 const context={calibration,experts:[],markets:{},limit:5};
 const request={matches,context,budget:10,goal:"v2" as const};
+it("simulates rejected nine-match selections without changing strict V2 or session limits",()=>{
+  const games=Array.from({length:9},(_,i)=>({...matches[0],id:"fixture"+i,
+    prices:Object.fromEntries(["1","X","2"].map((code,j)=>[code,{uuid:i+":"+code,odds:String([1.4,4,9][j])}]))}));
+  const input={...request,matches:games,context:{...context,calibration:{...calibration,bins:{}}}};
+  expect(metaV2(input).tickets).toEqual([]);
+  const example=simulateV2(input);
+  expect(example.exploratory).toBe(true);
+  expect(example.tickets.length).toBeGreaterThan(0);
+  expect(example.stakes.reduce((s,a)=>s+Math.round(+a*100),0)).toBeLessThanOrEqual(500);
+  expect(simulateV2({...input,context:{...input.context,limit:0}}).tickets).toEqual([]);
+  const manual={model:"meta",history:[],risk:50,goal:"v2" as const,matches:games,context:input.context,
+    stake:2,count:2,size:5};
+  const plan=simulateV2(manual);
+  expect(plan.stakes).toEqual(["2.00","2.00"]);
+  expect(plan.tickets.map(t=>new Set(t.map(id=>id.split(":")[0])).size)).toEqual([5,5]);
+  expect(simulateV2({...manual,stake:3}).tickets).toEqual([]);
+  expect(simulateV2(request)).toEqual(metaV2(request));
+});
+it("explains the first filter that leaves no eligible bets",()=>{
+  function diagnose(code:string,odds:number){
+    const bins=code ? {[segment(code,odds)]:[500,0,0,0,500,500] as [number,number,number,number,number,number]} : {};
+    const plan=metaV2({...request,context:{...context,calibration:{...calibration,bins}}});
+    expect(plan.tickets).toEqual([]);
+    return plan.reason;
+  }
+  expect(diagnose("",0)).toContain("Historique insuffisant");
+  expect(diagnose("X",4)).toContain("n’atteint 40 %");
+  expect(diagnose("1",1.4)).toContain("Aucun rendement ajusté positif");
+});
 const missed:LossRecord={end:"2024-12-31",label:"A",count:2,length:1,share:.5,predicted:.01,actual:1,profit:.7,won:0,roi:-1};
 
 it("does not train on concurrent or future groups",()=>{

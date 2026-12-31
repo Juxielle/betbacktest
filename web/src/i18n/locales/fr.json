@@ -4,6 +4,18 @@
     "disclaimer": "Capital entièrement fictif sans valeur monétaire. Les performances passées de backtesting ne garantissent pas les résultats futurs."
   },
   "nav": {
+    "summary": "Bilan",
+    "drafts": "Brouillons",
+    "pending": "En attente",
+    "finished": "Terminés",
+    "ranking": "Classement",
+    "test": "Tester",
+    "tools": "Outils",
+    "manual": "Avec un modèle",
+    "automatic": "Automatique",
+    "overview": "Vue globale",
+    "portfolio": "Portefeuille",
+    "profile": "Mon compte",
     "dashboard": "Tableau de bord",
     "history": "Historique",
     "matches": "Matchs",

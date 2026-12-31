@@ -5,7 +5,7 @@ import type { AutomaticRequest, ModelTestRequest, AutomaticPlan } from "./reques
 
 export type Guarded = (AutomaticRequest | ModelTestRequest) & { context: RiskContext };
 export type Assessment = { profit:number; recovery:number; totalLoss:number; volatility:number };
-export type Decision = AutomaticPlan & { assessment?: Assessment; reason?: string; eligible:number; experts:number };
+export type Decision = AutomaticPlan & { assessment?: Assessment; reason?: string; exploratory?: boolean; eligible:number; experts:number };
 
 export function prudent(goal?: AutomaticGoal) {
   return goal === "auto" || goal === "v2" || goal === "safety" || goal === "capital" || goal === "positive" || goal === "steady";
