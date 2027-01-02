@@ -4,14 +4,16 @@ declare(strict_types=1);
 
 use App\Domains\Simulation\TicketService;
 use App\Domains\Sports\SportsSync;
+use App\Domains\Sports\VirtualOdds;
 use App\Shared\Support\DecimalMath;
 use Illuminate\Foundation\Inspiring;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schedule;
 
-Artisan::command('sports:sync {--force}', function (SportsSync $sync): void {
+Artisan::command('sports:sync {--force}', function (SportsSync $sync, VirtualOdds $odds): void {
     $this->info($sync->run((bool) $this->option('force')));
+    $this->info($odds->fill().' rencontres complétées avec des estimations.');
 });
 Schedule::command('sports:sync')->everyMinute()->withoutOverlapping(10)->runInBackground();
 

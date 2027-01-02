@@ -66,3 +66,9 @@ it("changes decisions by goal and keeps V15 constraints", () => {
   const batch = modelTestPlan({ ...request, model: "dynamic-6", count: 2, goal: "profit" });
   expect(batch).toHaveLength(2);
 }, 15000);
+
+it("limits automatic ticket counts to the affordable stake", () => {
+  for (const goal of ["coverage", "gain"] as const) {
+    expect(modelTestPlan({ ...request, goal, maxTickets: 1 })).toHaveLength(1);
+  }
+});

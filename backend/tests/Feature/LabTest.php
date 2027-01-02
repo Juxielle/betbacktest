@@ -367,6 +367,27 @@ final class LabTest extends TestCase
         $this->artisan('lab:reconcile')->assertSuccessful();
     }
 
+    public function test_ledger_filters_before_pagination_and_excludes_end_of_period(): void
+    {
+        $url = "/api/v1/portfolios/{$this->portfolio}/transactions";
+        $start = now()->startOfDay();
+        $this->travelTo($start->copy()->addDay());
+        $portfolioId = DB::table('portfolios')->where('uuid', $this->portfolio)->value('id');
+        DB::transaction(function () use ($portfolioId) {
+            $ledger = app(\App\Domains\Simulation\Ledger::class);
+            for ($i = 0; $i < 51; $i++) {
+                $ledger->post($portfolioId, 'admin_adjustment', '-1.00');
+            }
+        });
+        $this->getJson($url.'?'.http_build_query([
+            'from' => $start->toDateTimeString(), 'until' => now()->toDateTimeString(),
+        ]))->assertOk()->assertJsonPath('data.total', 1)->assertJsonPath('data.data.0.type', 'initial_capital');
+        $this->getJson($url.'?'.http_build_query(['from' => now()->toDateTimeString()]))
+            ->assertOk()->assertJsonPath('data.total', 51)->assertJsonPath('data.last_page', 2)
+            ->assertJsonPath('data.data.0.type', 'admin_adjustment');
+        $this->getJson($url.'?page=0')->assertUnprocessable();
+    }
+
     public function test_ownership_quota_and_cancellation(): void
     {
         $id = $this->postJson('/api/v1/tickets', $this->input(2))->json('data.uuid');
@@ -375,6 +396,10 @@ final class LabTest extends TestCase
         $this->postJson("/api/v1/tickets/$id/validate", [], ['Idempotency-Key' => Str::uuid()->toString()])->assertOk();
         $this->postJson("/api/v1/tickets/$id/cancel")->assertOk();
         $this->postJson("/api/v1/tickets/$id/cancel")->assertConflict();
+        $this->getJson('/api/v1/tickets?state=cancelled')->assertOk()
+            ->assertJsonPath('data.total', 1)->assertJsonPath('data.data.0.uuid', $id);
+        $this->getJson('/api/v1/tickets?state=finished')->assertOk()
+            ->assertJsonPath('data.total', 0)->assertJsonCount(0, 'data.simulations');
         $this->assertDatabaseHas('portfolios', ['available_balance' => 100]);
         $this->actingAs(User::factory()->create(), 'sanctum')->getJson("/api/v1/tickets/$id")->assertNotFound();
     }

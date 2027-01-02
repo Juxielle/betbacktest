@@ -1,3 +1,12 @@
+.lab .history-filter .potential-total {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.lab .potential-total strong,
+.lab .draft-gain,
+.lab .ticket-figures dd:is([data-verdict="validated"], [data-verdict="won"]) {
+  color: #4ade80;
+}
 .lab .history-filter label {
   width: min(100%, 390px);
 }
@@ -154,7 +163,7 @@
 .lab .model-tests .model-dialog .switches {
   justify-content: flex-end;
 }
-.lab .model-tests .model-fields select {
+.lab .model-dialog .model-fields select {
   text-overflow: ellipsis;
 }
 @media (min-width: 960px) {
@@ -232,9 +241,6 @@
   box-sizing: border-box;
 }
 .lab .model-dialog .model-fields.individual {
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-}
-.lab .model-tests .model-fields.individual {
   grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr);
 }
 .lab .model-dialog .individual .model-chooser {
@@ -324,11 +330,55 @@
 }
 .lab .ticket-workspace .panel {
   margin-bottom: 0;
+  padding: 8px 10px;
+  gap: 5px;
+  grid-template-columns: minmax(0, 1fr);
 }
-.lab .builder {
-  padding: 16px;
-  color: white;
+.lab .ticket-workspace .pick-row {
+  padding-block: 4px;
+  margin: 0;
+  font-size: 13px;
 }
+.lab .ticket-workspace .panel button {
+  padding: 5px 9px;
+  min-height: 34px;
+  font-size: 13px;
+}
+.lab .builder .ticket-matches summary {
+  padding: 5px 0;
+  font-size: 14px;
+}
+.lab .draft-figures {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.4fr);
+  align-items: start;
+  gap: 8px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.lab .draft-figures, .lab .draft-figures label {
+  font-size: 12px;
+  color: #acbfd5;
+}
+.lab .draft-figures > :last-child { text-align: right; }
+.lab .draft-figures b {
+  display: block;
+  font-size: 14px;
+  margin-top: 6px;
+}
+.lab .draft-figures input[type="number"] {
+  padding: 4px 6px;
+  min-height: 32px;
+  margin-top: 2px;
+}
+.lab .draft-actions {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px dashed #30405a;
+  padding-top: 6px;
+  gap: 8px;
+}
+.lab .ticket-workspace .draft-actions button:last-child { color: #ffaaa2; }
 .lab .ticket-matches summary {
   cursor: pointer;
   display: list-item;

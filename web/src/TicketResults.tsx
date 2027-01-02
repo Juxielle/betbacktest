@@ -1,3 +1,4 @@
+import { automaticGoals, type AutomaticGoal } from "./prediction/options";
 import type { ReactNode } from "react";
 import {
   CircleCheck,
@@ -20,7 +21,9 @@ export type Result = { ticket?: TicketData; message?: string };
 type Score = { home_score: number; away_score: number };
 export type Leg = {
   prediction_model?: string;
+  automatic_goal?: AutomaticGoal;
   match_id: string;
+  kickoff_at?: string;
   label: string;
   provider?: string;
   selection: string;
@@ -38,16 +41,40 @@ const statuses: Record<string, string> = {
   half_lost: "Demi-perte",
   void: "Remboursé",
   lost: "Perdu",
-  validated: "En attente du résultat",
+  validated: "En attente",
   cancelled: "Annulé",
   refunded: "Remboursé",
   draft: "Brouillon",
 };
 
+function ResultTime({ at }: { at: string }) {
+  const date = new Date(at);
+  const otherDay = date.toDateString() !== new Date().toDateString();
+  const time = date.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+  const day = date.toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit" });
+  const label = "Résultat estimé le " + day + " à " + time;
+  return (
+    <time className="result-eta" dateTime={at} title={label} aria-label={label}>
+      {otherDay ? "≈ " + day : "Résultat ≈"} {time}
+    </time>
+  );
+}
+
+function Kickoff({ at }: { at: string }) {
+  const utc = at.replace(" ", "T") + "Z";
+  return <time dateTime={utc}>Coup d’envoi · {new Date(utc).toLocaleString("fr-FR", {
+    day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit",
+  })}</time>;
+}
+
 export function TicketMatches({
+  kickoff,
+  kind,
   count,
   children,
 }: {
+  kickoff?: string;
+  kind?: string;
   count: number;
   children: ReactNode;
 }) {
@@ -55,7 +82,8 @@ export function TicketMatches({
   return (
     <details className="ticket-matches">
       <summary>
-        {count} match{count > 1 && "s"}
+        {kind && kind + " · "}{count} match{count > 1 && "s"}
+        {kickoff && <small> · <Kickoff at={kickoff} /></small>}
       </summary>
       {children}
     </details>
@@ -74,11 +102,12 @@ function VerdictIcon({ value }: { value: string }) {
   return <Icon size={16} aria-hidden="true" />;
 }
 
-function MatchResult({ leg }: { leg: Leg }) {
+function MatchResult({ leg, showKickoff }: { leg: Leg; showKickoff: boolean }) {
   const score = leg.actual_score ?? leg.live_score ?? leg.simulated_score;
   const [home, away] = leg.label.split(" – ");
   return (
     <div className="result-match">
+      {showKickoff && leg.kickoff_at && <small className="leg-kickoff"><Kickoff at={leg.kickoff_at} /></small>}
       <div className="result-teams">
         <div>{home}</div>
         {score ? (
@@ -121,12 +150,20 @@ function money(amount: string | number, currency: string) {
   );
 }
 
-// Match the API's half-up rounding per ticket before adding missed payouts.
-function missedCents(ticket: TicketData) {
-  if (ticket.status !== "lost" || !ticket.total_odds) return 0n;
+// Match the API's half-up rounding per ticket.
+function potentialCents(ticket: TicketData) {
+  if (!ticket.total_odds) return 0n;
   const stake = BigInt(Math.round(Number(ticket.stake) * 100));
   const odds = BigInt(Math.round(Number(ticket.total_odds) * 10000));
   return (stake * odds + 5000n) / 10000n;
+}
+
+function missedCents(ticket: TicketData) {
+  return ticket.status === "lost" ? potentialCents(ticket) : 0n;
+}
+
+export function formatCents(cents: bigint, currency: string) {
+  return (cents / 100n).toLocaleString("fr-FR") + "," + String(cents % 100n).padStart(2, "0") + " " + currency;
 }
 
 function MissedGain({ cents, currency, total = false }: {
@@ -138,7 +175,7 @@ function MissedGain({ cents, currency, total = false }: {
   return (
     <div className="missed-gain" title="Mise × cote totale des tickets perdus, mise incluse">
       <dt>{total ? "Gains manqués" : "Gain manqué"}</dt>
-      <dd>{(cents / 100n).toLocaleString("fr-FR")},{String(cents % 100n).padStart(2, "0")} {currency}</dd>
+      <dd>{formatCents(cents, currency)}</dd>
     </div>
   );
 }
@@ -155,8 +192,9 @@ export function TicketCard({
   children?: ReactNode;
 }) {
   const legs: Leg[] = ticket.total_odds ? JSON.parse(ticket.selections) : [];
+  const pending = ticket.status === "validated";
   const matches = legs.map((leg) => (
-    <MatchResult key={leg.match_id} leg={leg} />
+    <MatchResult key={leg.match_id} leg={leg} showKickoff={pending && (!!number || legs.length > 1)} />
   ));
   return (
     <article className="result-ticket">
@@ -171,7 +209,7 @@ export function TicketCard({
             {number && legs.length > 1 && " · " + legs.length + " matchs"}
             {ticket.uuid && " · N° " + ticket.uuid.slice(0, 8)}
             {legs[0]?.prediction_model && (
-              <b className="model-badge">Modèle · {modelLabel(legs[0].prediction_model)}</b>
+              <b className="model-badge">{legs[0].automatic_goal && "Auto · "+automaticGoals[legs[0].automatic_goal][0]+" · "}Modèle · {modelLabel(legs[0].prediction_model)}</b>
             )}
           </small>
         </div>
@@ -183,7 +221,7 @@ export function TicketCard({
       {number ? (
         matches
       ) : (
-        <TicketMatches count={legs.length}>{matches}</TicketMatches>
+        <TicketMatches count={legs.length} kickoff={pending && legs.length === 1 ? legs[0]?.kickoff_at : undefined}>{matches}</TicketMatches>
       )}
       <dl className="ticket-figures">
         <div>
@@ -195,30 +233,34 @@ export function TicketCard({
           <dd>{ticket.total_odds ? oddsText(ticket.total_odds) : "—"}</dd>
         </div>
         <div>
-          <dt>Retour</dt>
+          <dt>{ticket.status === "validated" ? "Gain potentiel" : "Retour"}</dt>
           <dd data-verdict={ticket.status}>
-            {ticket.payout != null ? money(ticket.payout, currency) : "—"}
+            {ticket.status === "validated" && ticket.total_odds
+              ? formatCents(potentialCents(ticket), currency)
+              : ticket.payout != null ? money(ticket.payout, currency) : "—"}
           </dd>
         </div>
         <MissedGain cents={missedCents(ticket)} currency={currency} />
       </dl>
-      <div className="result-meta">
-        <span>
-          {legs[0]?.training
-            ? "Entraînement"
-            : legs[0]?.simulated_score
-              ? "Simulation fictive"
-              : "Résultats officiels"}
-          {number && " · " + ticket.portfolio_name}
-        </span>
-        {ticket.created_at && <time>
-          {new Date(ticket.created_at.replace(" ", "T") + "Z").toLocaleString(
-            "fr-FR",
-            { dateStyle: "short", timeStyle: "short" },
-          )}
-        </time>}
+      <div className={children ? "ticket-footer" : undefined}>
+        <div className="result-meta">
+          {pending && ticket.estimated_result_at ? <ResultTime at={ticket.estimated_result_at} /> : <span>
+            {legs[0]?.training
+              ? "Entraînement"
+              : legs[0]?.simulated_score
+                ? "Simulation fictive"
+                : "Résultats officiels"}
+            {number && " · " + ticket.portfolio_name}
+          </span>}
+          {ticket.created_at && <time>Créé le{" "}
+            {new Date(ticket.created_at.replace(" ", "T") + "Z").toLocaleString(
+              "fr-FR",
+              { dateStyle: "short", timeStyle: "short" },
+            )}
+          </time>}
+        </div>
+        {children}
       </div>
-      {children}
     </article>
   );
 }

@@ -163,7 +163,7 @@ function search(request:Guarded, archivedVotes:Record<string,string[]>|undefined
   } else {
     for (const order of [best.sort((a,b)=>b.rank-a.rank),[...best].sort((a,b)=>b.edge-a.edge)]) {
       const count=manual?.rows?.length ?? manual?.count;
-      for(let size=1;size<=Math.min(eligible,20);size++) {
+      for(let size=1;size<=Math.min(eligible,"singlesOnly" in request && request.singlesOnly ? 1 : 20);size++) {
         if(manual?.size && !manual.rows && size!==manual.size) continue;
         const lot:Pick[][]=[];
         for(let start=0;start<eligible && lot.length<(count ?? (manual ? 50 : 20));) {

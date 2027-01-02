@@ -1,3 +1,4 @@
+import { Ledger } from "./Ledger";
 import { History } from "./History";
 import { ModelTests } from "./ModelTests";
 import { ModelScoresProvider } from "./ModelScores";
@@ -91,6 +92,7 @@ export type Lab = {
     total_odds: string;
     selections: string;
     payout: string | null;
+    estimated_result_at?: string;
   }[];
   strategies: { uuid: string; name: string; rules: string }[];
   backtests: { uuid: string; status: string; created_at: string }[];
@@ -179,6 +181,7 @@ function Workspace() {
       localStorage.setItem(seenKey,String(finished));
     }
   },[seenKey,finished,tab,previous]);
+  const ticketState = tab === "history" ? "finished" : tab === "pending" || tab === "cancelled" ? tab : null;
   const testing = tab === "modelTests" || tab === "automaticTests";
   const [selectedModel, selectModel] = useState("market");
   const performance = useQuery({
@@ -191,18 +194,6 @@ function Workspace() {
         max_drawdown_pct: string;
         decided_bets: number;
       },
-  });
-  const movements = useQuery({
-    queryKey: ["ledger", current?.uuid],
-    enabled: tab === "bankroll" && !!current,
-    queryFn: async () =>
-      (await api.get("/portfolios/" + current?.uuid + "/transactions")).data
-        .data.data as {
-        uuid: string;
-        type: string;
-        amount: string;
-        balance_after: string;
-      }[],
   });
   async function act(task: () => Promise<unknown>, success = "") {
     setBusy(true);
@@ -403,11 +394,11 @@ function Workspace() {
               <ModelRanking onTest={id => { selectModel(id); navigate("modelTests"); }} />
             </Suspense>
           )}
-          {!current && !creditKey && tab !== "history" && !testing && (
+          {!current && !creditKey && !ticketState && !testing && (
             <p>Cliquez sur l’icône du portefeuille pour définir votre solde fictif et commencer à jouer.</p>
           )}
-          {(tab === "history" || tab==="pending") && <History key={tab} pending={tab==="pending"} busy={busy} act={act} />}
-          {tab !== "history" && !testing && !data.verified && (
+          {ticketState && <History key={tab} state={ticketState} busy={busy} act={act} />}
+          {!ticketState && !testing && !data.verified && (
             <p>
               <ShieldCheck size={18} /> Confirmez votre adresse avant de valider
               un ticket.{" "}
@@ -445,16 +436,7 @@ function Workspace() {
                     </div>
                   </article>
                 )}
-                <h2>Grand livre</h2>
-                {movements.error && message(movements.error)}
-                {movements.data?.map((m) => (
-                  <div className="bar" key={m.uuid}>
-                    <span>{m.type === "admin_adjustment" ? "Modification du solde" :
-                      m.type === "initial_capital" ? "Apport fictif" : m.type}</span>
-                    <b>{m.amount}</b>
-                    <span>Solde {m.balance_after}</span>
-                  </div>
-                ))}
+                <Ledger key={current.uuid} wallet={current} />
               </section>
           )}
           {data && (

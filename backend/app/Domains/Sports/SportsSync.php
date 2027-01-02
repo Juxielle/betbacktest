@@ -6,6 +6,8 @@ namespace App\Domains\Sports;
 
 use App\Domains\Simulation\Fixtures;
 use Carbon\CarbonImmutable;
+use Illuminate\Database\Query\Builder;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
@@ -13,6 +15,8 @@ use Illuminate\Support\Str;
 
 final class SportsSync
 {
+    private const int SCORE_DELAY_MINUTES = 105;
+
     private int $pendingScoreCredits = 0;
 
     public function __construct(private FeedStore $store) {}
@@ -144,6 +148,42 @@ final class SportsSync
         }
     }
 
+    private static function pendingEvents(): Builder
+    {
+        return DB::table('matches')->whereNotNull('odds_event_id')->whereNull('fixture_id')
+            ->whereNull('result_at')->where('phase', '!=', 'CHECK');
+    }
+
+    private static function scoreDay(object $match): string
+    {
+        return CarbonImmutable::parse($match->kickoff_at, 'UTC')->setTimezone('Africa/Libreville')->toDateString();
+    }
+
+    /** @return array<string, string> Estimated UTC score times by match UUID. */
+    public static function scoreTimes(Collection $matches): array
+    {
+        $open = $matches->filter(fn ($m) => ! $m->result_at && $m->phase !== 'CHECK' && $m->kickoff_at);
+        $events = $open->filter(fn ($m) => $m->odds_event_id && ! $m->fixture_id);
+        $last = [];
+        if ($events->isNotEmpty()) {
+            $days = $events->map(fn ($m) => self::scoreDay($m));
+            $fixtures = self::pendingEvents()->whereIn('league_id', $events->pluck('league_id')->unique())
+                ->where('kickoff_at', '>=', CarbonImmutable::parse($days->min(), 'Africa/Libreville')->utc())
+                ->where('kickoff_at', '<', CarbonImmutable::parse($days->max(), 'Africa/Libreville')->addDay()->utc())
+                ->orderBy('kickoff_at')->get(['league_id', 'kickoff_at']);
+            foreach ($fixtures as $fixture) {
+                $last[$fixture->league_id][self::scoreDay($fixture)] = $fixture->kickoff_at;
+            }
+        }
+        $times = [];
+        foreach ($open as $m) {
+            $kickoff = $m->fixture_id ? $m->kickoff_at : ($last[$m->league_id][self::scoreDay($m)] ?? $m->kickoff_at);
+            $times[$m->uuid] = CarbonImmutable::parse($kickoff, 'UTC')->addMinutes(self::SCORE_DELAY_MINUTES)->toIso8601String();
+        }
+
+        return $times;
+    }
+
     private function eventScores(): void
     {
         if (! config('betlab.providers.the_odds_api.api_key')) {
@@ -152,8 +192,7 @@ final class SportsSync
         $now = now();
         $start = now('Africa/Libreville')->startOfDay()->utc();
         $cutoff = $now->copy()->subDays(3);
-        $pending = DB::table('matches')->whereNotNull('odds_event_id')->whereNull('fixture_id')
-            ->whereNull('result_at')->where('phase', '!=', 'CHECK');
+        $pending = self::pendingEvents();
         (clone $pending)->where('kickoff_at', '<', $cutoff)->update(['review' => true, 'phase' => 'CHECK']);
         $games = $pending->whereBetween('kickoff_at', [$cutoff, $start->copy()->addDay()->subSecond()])
             ->orderBy('kickoff_at')->get(['uuid', 'league_id', 'kickoff_at']);
@@ -162,7 +201,7 @@ final class SportsSync
         }
 
         // Avoid scanning tickets when no result is due and the usual six credits cover every league.
-        if ($games->first()->kickoff_at > $now->copy()->subMinutes(105)->toDateTimeString()
+        if ($games->first()->kickoff_at > $now->copy()->subMinutes(self::SCORE_DELAY_MINUTES)->toDateTimeString()
             && 2 * $games->pluck('league_id')->unique()->count() <= ceil(config('betlab.providers.the_odds_api.daily_quota') * .35)) {
             return;
         }
@@ -182,13 +221,13 @@ final class SportsSync
             if (! isset($leagues[$id])) {
                 continue;
             }
-            $days = $fixtures->groupBy(fn ($m) => CarbonImmutable::parse($m->kickoff_at, 'UTC')->setTimezone('Africa/Libreville')->toDateString());
+            $days = $fixtures->groupBy(fn ($m) => self::scoreDay($m));
             $priority = 0;
             $first = null;
             foreach ($days as $matches) {
                 $count = $matches->sum(fn ($m) => $tickets[$m->uuid] ?? 0);
-                if ($matches->last()->kickoff_at > $now->copy()->subMinutes(105)->toDateTimeString()) {
-                    if ($count && $matches->last()->kickoff_at < $start->copy()->addDay()->subMinutes(105)->toDateTimeString()) {
+                if ($matches->last()->kickoff_at > $now->copy()->subMinutes(self::SCORE_DELAY_MINUTES)->toDateTimeString()) {
+                    if ($count && $matches->last()->kickoff_at < $start->copy()->addDay()->subMinutes(self::SCORE_DELAY_MINUTES)->toDateTimeString()) {
                         $later[$id] = true;
                     }
 

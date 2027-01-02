@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Domains\Simulation;
 
 use App\Domains\Backtesting\Metrics;
+use App\Domains\Sports\SportsSync;
 use App\Domains\Subscription\Exceptions\EntitlementException;
 use App\Domains\Subscription\Services\EntitlementService;
 use App\Models\User;
@@ -113,7 +114,24 @@ final class LabController
     {
         $p = Account::owned($r->user(), 'portfolios')->where('uuid', $uuid)->firstOrFail();
 
-        return Api::success(DB::table('portfolio_transactions')->where('portfolio_id', $p->id)->orderByDesc('id')->simplePaginate(50, ['uuid', 'type', 'amount', 'balance_after', 'created_at']));
+        $range = $r->validate([
+            'from' => 'sometimes|date_format:Y-m-d H:i:s',
+            'until' => 'sometimes|date_format:Y-m-d H:i:s',
+            'page' => 'sometimes|integer|min:1',
+        ]);
+        $entries = DB::table('portfolio_transactions as entry')
+            ->leftJoin('tickets as ticket', 'ticket.id', '=', 'entry.ticket_id')
+            ->where('entry.portfolio_id', $p->id);
+        if (isset($range['from'])) {
+            $entries->where('entry.created_at', '>=', $range['from']);
+        }
+        if (isset($range['until'])) {
+            $entries->where('entry.created_at', '<', $range['until']);
+        }
+
+        return Api::success($entries->orderByDesc('entry.id')->paginate(50, [
+            'entry.uuid', 'entry.type', 'entry.amount', 'entry.balance_after', 'entry.created_at', 'ticket.uuid as ticket_uuid',
+        ]));
     }
 
     public function competitions(TrainingArchive $archive): JsonResponse
@@ -190,14 +208,16 @@ final class LabController
             'from' => 'sometimes|date_format:Y-m-d H:i:s',
             'until' => 'sometimes|date_format:Y-m-d H:i:s',
             'page' => 'sometimes|integer|min:1',
-            'state' => 'sometimes|in:pending,finished',
+            'state' => 'sometimes|in:pending,finished,cancelled',
             'simulation_id' => $r->input('simulation_id') === 'unassigned' ? 'in:unassigned' : 'sometimes|uuid',
         ]);
         $tickets = $this->tickets->list($r->user());
         if (($range['state'] ?? null) === 'pending') {
             $tickets->where('tickets.status', 'validated');
         } elseif (($range['state'] ?? null) === 'finished') {
-            $tickets->whereIn('tickets.status', ['won', 'lost', 'cancelled', 'refunded']);
+            $tickets->whereIn('tickets.status', ['won', 'lost', 'refunded']);
+        } elseif (($range['state'] ?? null) === 'cancelled') {
+            $tickets->where('tickets.status', 'cancelled');
         }
         if (isset($range['from'])) {
             $tickets->where('tickets.created_at', '>=', $range['from']);
@@ -220,10 +240,18 @@ final class LabController
             $tickets->where('tickets.simulation_id', $range['simulation_id']);
         }
 
+        $potential = [];
+        if (($range['state'] ?? null) === 'pending') {
+            // Round each ticket to cents before summing across all filtered pages.
+            $potential = (clone $tickets)->reorder()->select('p.currency')
+                ->selectRaw('CAST(SUM(ROUND(tickets.stake * tickets.total_odds * 100, 0)) AS CHAR) AS cents')
+                ->groupBy('p.currency')->orderBy('p.currency')->get();
+        }
+
         $page = $tickets->paginate(25);
         $this->decorate($page->items());
 
-        return Api::success($page->toArray() + ['simulations' => $simulations]);
+        return Api::success($page->toArray() + ['simulations' => $simulations, 'potential_totals' => $potential]);
     }
 
     public function show(Request $r, string $uuid): JsonResponse
@@ -250,19 +278,33 @@ final class LabController
             return;
         }
         $matches = DB::table('matches')->whereIn('uuid', $ids)->where('data_origin', 'live_provider')->get()->keyBy('uuid');
+        $times = SportsSync::scoreTimes($matches);
         $football = new Football;
         foreach ($tickets as $i => $ticket) {
+            $estimated = null;
+            $unknown = false;
             foreach ($legs[$i] as $j => $leg) {
                 $m = $matches->get($leg['match_id'] ?? '');
                 if (! $m || isset($leg['verdict'])) {
                     continue;
                 }
+                if ($ticket->status === 'validated' && ! $m->result_at) {
+                    if (isset($times[$m->uuid])) {
+                        $estimated = max($estimated, $times[$m->uuid]);
+                    } else {
+                        $unknown = true;
+                    }
+                }
+                $legs[$i][$j]['kickoff_at'] = $m->kickoff_at;
                 $legs[$i][$j]['verdict'] = $football->evaluate($m, $leg['selection']);
                 if (! $m->void && isset($m->home_score,$m->away_score) && $m->result_at) {
                     $legs[$i][$j]['actual_score'] = ['home_score' => $m->home_score, 'away_score' => $m->away_score];
                 } elseif (! $m->result_at && isset($m->live_home,$m->live_away)) {
                     $legs[$i][$j]['live_score'] = ['home_score' => $m->live_home, 'away_score' => $m->live_away];
                 }
+            }
+            if ($estimated && ! $unknown) {
+                $ticket->estimated_result_at = $estimated;
             }
             $ticket->selections = json_encode($legs[$i]);
         }
@@ -303,6 +345,24 @@ final class LabController
         Account::key($r);
         $items = $r->validate(['mutations' => 'required|array|list|min:1|max:50', 'mutations.*.client_mutation_id' => 'required|uuid|distinct'])['mutations'];
 
+        if ($r->has('automatic')) {
+            $plan = $r->validate([
+                'automatic' => 'required|array:goal,budget',
+                'automatic.goal' => 'required|in:auto,v2,safety,capital,positive,steady,coverage,gain,protect,profit',
+                'automatic.budget' => ['required', 'string', 'regex:/^[0-9]{1,9}\.[0-9]{2}$/D', 'numeric', 'gt:0'],
+                'mutations.*.stake' => ['required', 'string', 'regex:/^[0-9]{1,9}\.[0-9]{2}$/D', 'numeric', 'gt:0'],
+                'mutations.*.portfolio_id' => 'required|uuid',
+                'mutations.*.prediction_model' => 'required|string',
+                'mutations.*.training' => 'required|declined',
+                'mutations.*.instant' => 'required|declined',
+            ]);
+            $total = '0.00';
+            foreach ($plan['mutations'] as $row) {
+                abort_if($row['portfolio_id'] !== $plan['mutations'][0]['portfolio_id'], 422, 'Portefeuille incohérent.');
+                $total = DecimalMath::add($total, $row['stake']);
+            }
+            abort_if(DecimalMath::comp($total, $plan['automatic']['budget']) > 0, 422, 'Budget total dépassé.');
+        }
         $this->tickets->prepareArchive($r->input('mutations'));
 
         return Account::locked($r->user(), function () use ($r, $items): JsonResponse {
@@ -314,6 +374,7 @@ final class LabController
                 $key = $item['client_mutation_id'];
                 try {
                     $input = $r->input("mutations.$i");
+                    $input['automatic_goal'] = $r->input('automatic.goal');
                     if (($input['instant'] ?? false) === true) {
                         $ticket = $this->tickets->validate($r->user(), null, $key, $input, $scores, $simulationId);
                         if ($ticket->status === 'validated' && isset(json_decode($ticket->selections, true)[0]['verdict'])) {
@@ -324,6 +385,10 @@ final class LabController
                     }
                     $out[] = ['client_mutation_id' => $key, 'status' => 'accepted', 'ticket' => $ticket];
                 } catch (ValidationException|EntitlementException|HttpException|RecordNotFoundException $e) {
+                    // Keep automatic batches atomic if a quote expires or a plan limit is reached.
+                    if ($r->has('automatic')) {
+                        throw $e;
+                    }
                     $out[] = ['client_mutation_id' => $key, 'status' => $e->getMessage() === 'expired' ? 'expired' : 'rejected', 'message' => $e instanceof RecordNotFoundException ? 'Portefeuille introuvable' : $e->getMessage()];
                 }
             }

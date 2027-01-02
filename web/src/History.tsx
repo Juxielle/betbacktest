@@ -1,17 +1,10 @@
+import { periods, range } from "./periods";
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import type { Lab } from "./App";
-import { TicketCard } from "./TicketResults";
+import { formatCents, TicketCard } from "./TicketResults";
 import { httpClient as api } from "./shared/api/httpClient";
 
-const periods = [
-  "Aujourd’hui",
-  "Hier",
-  "7 derniers jours",
-  "1 mois",
-  "3 mois",
-  "Tout",
-];
 type Simulation = {
   simulation_id: string | null;
   started_at: string;
@@ -20,6 +13,7 @@ type Simulation = {
 type Page = {
   data: Lab["tickets"];
   total: number;
+  potential_totals?: { currency: string; cents: string }[];
   last_page: number;
   simulations: Simulation[];
 };
@@ -42,45 +36,22 @@ function simulationLabel({
   );
 }
 
-function range(period: string) {
-  if (period === "Tout") return {};
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const start = new Date(today);
-  const end = new Date(today);
-  if (period !== "Hier") end.setDate(end.getDate() + 1);
-  if (period === "Hier") start.setDate(start.getDate() - 1);
-  if (period === "7 derniers jours") start.setDate(start.getDate() - 6);
-  if (period === "1 mois" || period === "3 mois") {
-    const day = start.getDate();
-    start.setDate(1);
-    start.setMonth(start.getMonth() - (period === "1 mois" ? 1 : 3));
-    const last = new Date(
-      start.getFullYear(),
-      start.getMonth() + 1,
-      0,
-    ).getDate();
-    start.setDate(Math.min(day, last));
-  }
-  const utc = (date: Date) => date.toISOString().slice(0, 19).replace("T", " ");
-  return { from: utc(start), until: utc(end) };
-}
-
 export function History({
-  pending,
+  state,
   busy,
   act,
 }: {
-  pending: boolean;
+  state: "pending" | "finished" | "cancelled";
   busy: boolean;
   act: (task: () => Promise<unknown>) => Promise<void>;
 }) {
-  const periodKey=pending?"betlab.period.pending":"betlab.period.finished";
+  const pending = state === "pending";
+  const periodKey = "betlab.period." + state;
   const [period, change] = useState(()=>sessionStorage.getItem(periodKey)??"Tout");
   const [page, setPage] = useState(1);
   const [simulation, setSimulation] = useState("");
   const params = {
-    state: pending ? 'pending' : 'finished',
+    state,
     ...range(period),
     page,
     simulation_id: simulation || undefined,
@@ -94,7 +65,7 @@ export function History({
   });
   return (
     <section className="ticket-history">
-      <h2>{pending ? 'Tickets en attente' : 'Historique de mes tickets'}</h2>
+      <h2>{pending ? "Tickets en attente" : state === "cancelled" ? "Tickets annulés" : "Historique de mes tickets"}</h2>
       <div className="switches" role="group" aria-label="Période">
         {periods.map((p) => (
           <button
@@ -150,6 +121,11 @@ export function History({
                   " ticket" +
                   (tickets.data.total === 1 ? "" : "s")
                 : "Aucun ticket sur cette période."}
+              {pending && tickets.data.potential_totals?.map(({ currency, cents }) => (
+                <span key={currency} className="potential-total" title="Somme des gains possibles de tous les tickets filtrés, mises incluses">
+                  Gain total potentiel · <strong>{formatCents(BigInt(cents), currency)}</strong>
+                </span>
+              ))}
             </p>
           </div>
           <div className="result-grid history-grid">

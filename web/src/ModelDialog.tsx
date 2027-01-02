@@ -2,11 +2,12 @@ import { useEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import type { Lab } from "./App";
 import type { Result } from "./TicketResults";
-import { displayedGames, generate, type Pool } from "./prediction/generate";
+import { displayedGames, type Pool } from "./prediction/generate";
 import { modelGroups, modelLabel, isForecast, needsHistory } from "./prediction/catalog";
 import { initialExperts, metaId, selectExperts } from "./prediction/ensemble";
 import { loadReport } from "./prediction/report";
 import { runEngine } from "./prediction/runEngine";
+import { protectedTest } from "./prediction/protectedTest";
 import { prudent } from "./prediction/prudence";
 import type { ModelTestRequest } from "./prediction/request";
 import { automaticGoals, type AutomaticGoal } from "./prediction/options";
@@ -68,6 +69,7 @@ export function MatchSummary({ matches, eligible }: { matches: Lab["matches"]; e
 }
 
 type PlayProps = {
+  singlesOnly?: boolean;
   matches: Lab["matches"];
   training: boolean;
   wallet?: Lab["portfolios"][number];
@@ -85,14 +87,14 @@ type TestProps = {
   test: (mode: string, tickets: string[][], stake: string | string[], goal: AutomaticGoal) => Promise<void>;
 };
 
-export function GoalField({ goal, busy, onChange, allowV2=false }: {
-  allowV2?: boolean;
+export function GoalField({ goal, busy, onChange, hasDescription=true }: {
+  hasDescription?: boolean;
   goal: AutomaticGoal; busy: boolean; onChange: (goal: AutomaticGoal) => void;
 }) {
   return <label className="goal-field">Objectif
-    <select value={goal} disabled={busy} aria-describedby={automaticGoals[goal][1] ? "goal-description" : undefined}
+    <select value={goal} disabled={busy} aria-describedby={hasDescription && automaticGoals[goal][1] ? "goal-description" : undefined}
       onChange={e => onChange(e.target.value as AutomaticGoal)}>
-      {Object.entries(automaticGoals).filter(([id])=>allowV2 || id!=="v2").map(([id, [label]]) => (
+      {Object.entries(automaticGoals).map(([id, [label]]) => (
         <option key={id} value={id}>{label}</option>
       ))}
     </select>
@@ -127,35 +129,38 @@ export function ModelForm(props: PlayProps | TestProps) {
   const [risk, setRisk] = useState(50);
   const v15 = mode.startsWith("v15-");
   const maxCount = isForecast(mode) ? 50 : v15 ? 20 : 30;
-  const [goal, setGoal] = useState<AutomaticGoal>("auto");
+  const [goal, setGoal] = useState<AutomaticGoal>(props.test ? "auto" : "coverage");
   const scores=versionScores(sessionScores,goal==="v2");
   function chooseModel(id:string) {
     if (id!==metaId && goal==="v2") setGoal("auto");
     setMode(id);
   }
-  const [count, setCount] = useState(props.test ? "" : "1");
+  const [count, setCount] = useState("");
   const games = displayedGames(matches);
   const report = useQuery({ queryKey: ["model-report"], queryFn: loadReport,
     enabled: mode === metaId, staleTime: Infinity });
   const experts = mode === metaId && report.data && games[0] ? selectExperts(report.data, games[0].date,
     [...new Set(matches.map(m => m.competitionName ?? ""))]) : undefined;
   const loadingExperts = mode === metaId && !experts;
-  const maxSize = Math.min(games.length, 20);
-  const [size, setSize] = useState(props.test ? "" : String(Math.min(3, maxSize || 1)));
+  const instant = training || matches.every(m => m.data_origin === "synthetic_dev");
+  const singlesOnly = !props.test && !instant && props.singlesOnly;
+  const maxSize = Math.min(games.length, singlesOnly ? 1 : 20);
+  const [size, setSize] = useState("");
   const [stake, setStake] = useState("10");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-  const retry = useRef<{ key: string; mutations: unknown[] } | null>(null);
+  const [pending, setPending] = useState<{ key: string; mutations: unknown[]; cost: number }>();
   const [custom, setCustom] = useState(false);
   const [changes, setChanges] = useState<Record<number, { size?: string; stake?: string }>>({});
   const quantity = Number(count);
-  const autoCount = !!props.test && count === "";
+  const autoCount = count === "";
   const validCount = autoCount || (Number.isInteger(quantity) && quantity > 0 && quantity <= maxCount);
   const individual = custom && quantity > 1;
   const rows = Array.from({ length: validCount ? quantity : 0 }, (_, index) => ({
     size, stake, ...(individual ? changes[index] : {}),
   }));
-  const total = rows.reduce((sum, row) => sum + Math.round(Number(row.stake) * 100), 0);
+  const balance = Math.round(Number(wallet?.available_balance) * 100);
+  const total = autoCount ? Math.round(Number(stake) * 100) : rows.reduce((sum, row) => sum + Math.round(Number(row.stake) * 100), 0);
   const sizes = individual ? rows.map(row => row.size) : [size];
   const missingStake = individual ? rows.some(row => !(Number(row.stake) > 0)) : !(Number(stake) > 0);
   function edit(index: number, field: "size" | "stake", value: string) {
@@ -168,7 +173,7 @@ export function ModelForm(props: PlayProps | TestProps) {
     : v15 && (maxSize < 2 || sizes.some(s => s !== "" && Number(s) < 2)) ? "V15 requiert au moins deux matchs par ticket."
     : Number(count) > maxCount ? "Ce modèle accepte jusqu’à " + maxCount + " tickets."
     : sizes.some(s => Number(s) > maxSize) ? "Maximum de " + maxSize + " match(s) par ticket."
-    : wallet && total > Math.round(Number(wallet.available_balance) * 100) ? "Solde fictif insuffisant."
+    : wallet && (pending?.cost ?? total) > balance ? "Solde fictif insuffisant."
     : "";
 
   async function play() {
@@ -176,58 +181,63 @@ export function ModelForm(props: PlayProps | TestProps) {
     setBusy(true);
     setError("");
     try {
-      if (!retry.current) {
+      let batch = pending;
+      if (!batch) {
         const history: Pool["history"] = !needsHistory(mode) ? []
           : !training ? (await api.get("/sports/history")).data.data
           : (await api.get("/training/model-history", {
               params: { before: games[0]!.date.slice(0, 10) },
             })).data.data;
-        const pool = { matches: games, history, experts };
+        const ticketSize = (value: string) => value ? Number(value) : singlesOnly ? 1 : undefined;
+        const request: ModelTestRequest = {
+          matches: games, history, experts, model: mode, goal, risk,
+          count: autoCount ? undefined : quantity, size: ticketSize(size),
+          stake: Number(stake), rows: individual ? rows.map(row => ({
+            size: ticketSize(row.size), stake: Number(row.stake),
+          })) : undefined,
+        };
         if (props.test) {
-          const request = { ...pool, model: mode, goal, risk,
-            count: autoCount ? undefined : quantity, size: size ? Number(size) : undefined,
-            stake: Number(stake), rows: individual ? rows.map(row => ({
-              size: row.size ? Number(row.size) : undefined, stake: Number(row.stake),
-            })) : undefined };
-          if (prudent(goal)) {
-            await props.guard(request);
-            return;
-          }
+          if (prudent(goal)) return await props.guard(request);
           const planned = await runEngine(request);
           await props.test(mode, planned, individual ? rows.map(row => Number(row.stake).toFixed(2))
             : Number(stake).toFixed(2), goal);
           return;
         }
-        const tickets: string[][] = [];
-        const stakes = rows.map(row => Number(row.stake).toFixed(2));
-        // Generate equal lengths together so models can diversify their selections.
-        const groups = new Map<number, number[]>();
-        rows.forEach((row, index) => {
-          const length = Number(row.size);
-          if (!groups.has(length)) groups.set(length, []);
-          groups.get(length)!.push(index);
-        });
-        for (const [length, indices] of groups) {
-          const generated = isForecast(mode)
-            ? generate(pool, mode, indices.length, length)
-            : await runEngine({ ...pool, model: mode, count: indices.length, size: length,
-                stake: Number(stakes[indices[0]!]), risk });
-          if (generated.length !== indices.length) throw Error("Nombre de tickets générés insuffisant.");
-          indices.forEach((index, i) => { tickets[index] = generated[i]!; });
-        }
         if (!wallet) return;
-        retry.current = {
-          key: crypto.randomUUID(),
+        request.live = true;
+        if (autoCount) request.maxTickets = Math.min(maxCount, Math.floor(balance / total));
+        let tickets: string[][];
+        if (prudent(goal)) {
+          const labels = [...new Set(matches.map(m => m.competitionName ?? ""))];
+          const decision = await protectedTest(request, labels, balance / 100);
+          if (decision.exploratory || !decision.tickets.length)
+            throw Error("Aucune mise · " + (decision.reason ?? "Critères de l’objectif non atteints."));
+          tickets = decision.tickets;
+        } else {
+          tickets = await runEngine(request);
+        }
+        if (!tickets.length || tickets.length > maxCount || (!autoCount && tickets.length !== quantity)
+          || tickets.some((ticket, i) => {
+            const expected = individual ? request.rows![i]!.size : request.size;
+            return !ticket.length || ticket.length > maxSize || (expected && ticket.length !== expected);
+          })) throw Error("Le lot proposé ne respecte pas les paramètres saisis.");
+        const stakes = tickets.map((_, i) => (request.rows?.[i]?.stake ?? request.stake).toFixed(2));
+        const cost = autoCount ? total * tickets.length : total;
+        if (cost > balance) throw Error("Solde fictif insuffisant.");
+        batch = {
+          key: crypto.randomUUID(), cost,
           mutations: tickets.map((selections, index) => ({
             client_mutation_id: crypto.randomUUID(),
             portfolio_id: wallet.uuid,
             stake: stakes[index]!,
-            selections, instant: training || matches.every(m => m.data_origin==="synthetic_dev"), training, prediction_model: mode,
+            selections, instant, training, prediction_model: mode,
           })),
         };
+        setPending(batch);
+        if (autoCount) return;
       }
       if (props.test) return;
-      const { key, mutations } = retry.current;
+      const { key, mutations } = batch;
       const response = await api.post("/sync", { mutations }, {
         headers: { "Idempotency-Key": key },
       });
@@ -242,17 +252,16 @@ export function ModelForm(props: PlayProps | TestProps) {
   }
 
   return (
-      <form className="panel" aria-busy={busy} onChange={() => { retry.current = null; setError(""); }}
+      <form className="panel" aria-busy={busy} onChange={() => { setPending(undefined); setError(""); }}
         onSubmit={e => { e.preventDefault(); void play(); }}>
         <div>
           {!props.test && <h2 id="model-title">Jouer avec un modèle</h2>}
-          {!training && matches.some(m=>m.phase) && <small>Tickets virtuels · Règlement au résultat officiel</small>}
           <MatchSummary matches={matches} eligible={games.length} />
         </div>
         <div className={individual ? "model-fields individual" : "model-fields"}>
           {mobile ? (
             <MobileModelPicker mode={mode} v2={goal==="v2"} disabled={busy} choose={id => {
-              retry.current = null;
+              setPending(undefined);
               setError("");
               chooseModel(id);
             }} />
@@ -269,14 +278,17 @@ export function ModelForm(props: PlayProps | TestProps) {
               ))}
             </select>
           </label>}
-          {props.test && <GoalField allowV2={mode===metaId} goal={goal} busy={busy} onChange={setGoal} />}
+          <GoalField hasDescription={!!props.test} goal={goal} busy={busy} onChange={value => {
+            if (value === "v2") setMode(metaId);
+            setGoal(value);
+          }} />
           <label>{mobile ? "Tickets" : "Nombre de tickets à générer"}
-            <input required={!props.test} placeholder={props.test ? "Auto" : undefined}
+            <input placeholder="Auto"
               disabled={busy} type="number" min="1" max={maxCount} value={count} onChange={e => setCount(e.target.value)} />
           </label>
           {!individual && <>
           <label>{mobile ? "Matchs / ticket" : "Nombre de matchs par ticket"}
-            <input required={!props.test} placeholder={props.test ? "Auto" : undefined}
+            <input placeholder="Auto"
               disabled={busy} type="number" min={v15 ? 2 : 1} max={maxSize || 1} value={size} onChange={e => setSize(e.target.value)} />
           </label>
           <label>{mobile ? "Mise / ticket" : "Montant de la mise par ticket"} {currency && "("+currency+")"}
@@ -284,7 +296,7 @@ export function ModelForm(props: PlayProps | TestProps) {
           </label>
           </>}
         </div>
-        {experts && !(props.test && prudent(goal)) && <details className="model-matches">
+        {experts && !prudent(goal) && <details className="model-matches">
           <summary>{experts.length} modèles consultés · {experts === initialExperts ? "poids égaux" : "pondération historique"}</summary>
           <ul>{experts.map(expert => (
             <li key={expert.id}>
@@ -309,8 +321,8 @@ export function ModelForm(props: PlayProps | TestProps) {
             {rows.map((row, i) => (
               <div key={i}>
                 <b>#{i + 1}</b>
-                <input aria-label={"Matchs du ticket " + (i + 1)} required={!props.test} disabled={busy} type="number"
-                  placeholder={props.test ? "Auto" : undefined}
+                <input aria-label={"Matchs du ticket " + (i + 1)} disabled={busy} type="number"
+                  placeholder="Auto"
                   min={v15 ? 2 : 1} max={maxSize || 1} value={row.size} onChange={e => edit(i, "size", e.target.value)} />
                 <input aria-label={"Mise du ticket " + (i + 1)} required disabled={busy} type="number"
                   min="0.01" max="999999999.99" step="0.01" value={row.stake} onChange={e => edit(i, "stake", e.target.value)} />
@@ -325,9 +337,10 @@ export function ModelForm(props: PlayProps | TestProps) {
         )}
         {(warning || error) && <p role="alert">{warning || error}</p>}
         <div className="switches">
+          {autoCount && pending && <strong>{pending.mutations.length} ticket{pending.mutations.length > 1 ? "s" : ""} · Mise totale · {(pending.cost / 100).toFixed(2)} {currency}</strong>}
           {currency && !autoCount && !missingStake && <strong>Mise totale · {(total / 100).toFixed(2)} {currency}</strong>}
           {!props.test && <button type="button" disabled={busy} onClick={props.close}>Annuler</button>}
-          <button className="primary" disabled={busy || loadingExperts || !validCount || missingStake || !!warning}>{busy ? "Génération…" : "Générer"}</button>
+          <button className="primary" disabled={busy || loadingExperts || !validCount || missingStake || !!warning}>{busy ? (pending ? "Validation…" : "Génération…") : pending && autoCount ? "Valider" : "Générer"}</button>
         </div>
       </form>
   );

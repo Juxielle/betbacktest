@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace Tests\Feature;
 
+use App\Domains\Simulation\Football;
 use App\Domains\Sports\FeedStore;
 use App\Domains\Sports\SportsSync;
+use App\Domains\Sports\VirtualOdds;
 use App\Models\User;
 use Database\Seeders\PlansCoreSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -180,10 +182,13 @@ final class SportsTest extends TestCase
         $m = $this->event(140, 'ticket', 10);
         $this->event(140, 'late', 120);
         $this->event(39, 'other', 5);
+        $this->event(140, 'tomorrow', 1440);
         app(FeedStore::class)->quotes($m, [['name' => 'Test', 'update' => now()->toIso8601String(), 'bets' => [['name' => 'Match Winner', 'values' => [['value' => 'Home', 'odd' => 2]]]]]]);
         $this->submit(DB::table('odds_snapshots')->where('match_id', $m->id)->value('uuid'));
         DB::table('sports_usage')->insert(['period' => SportsSync::oddsToday()['period'], 'used' => 14]);
         $sync = app(SportsSync::class);
+        $this->getJson('/api/v1/tickets?state=pending')->assertOk()
+            ->assertJsonPath('data.data.0.estimated_result_at', now()->addMinutes(225)->toIso8601String());
         $this->travel(130)->minutes();
         $sync->run(true);
         $this->assertSame(14, SportsSync::oddsToday()['used']);
@@ -256,7 +261,9 @@ final class SportsTest extends TestCase
         $quote = DB::table('odds_snapshots')->value('uuid');
         $this->submit($quote);
         $this->getJson('/api/v1/sync/pull')->assertOk()->assertJsonPath('data.ticket_totals.pending', 1);
-        $this->getJson('/api/v1/tickets?state=pending')->assertOk()->assertJsonPath('data.total', 1);
+        $this->getJson('/api/v1/tickets?state=pending')->assertOk()->assertJsonPath('data.total', 1)
+            ->assertJsonPath('data.potential_totals.0.currency', 'EUR')
+            ->assertJsonPath('data.potential_totals.0.cents', '3200');
         $this->getJson('/api/v1/tickets?state=finished')->assertOk()->assertJsonPath('data.total', 0);
         $this->travel(3)->hours();
         $this->row['fixture']['status']['short'] = 'FT';
@@ -265,7 +272,74 @@ final class SportsTest extends TestCase
         $this->artisan('lab:settle')->assertSuccessful();
         $this->getJson('/api/v1/sync/pull')->assertOk()->assertJsonPath('data.ticket_totals.finished', 1);
         $this->getJson('/api/v1/tickets?state=finished')->assertOk()->assertJsonPath('data.total', 1);
-        $this->getJson('/api/v1/tickets?state=pending')->assertOk()->assertJsonPath('data.total', 0);
+        $this->getJson('/api/v1/tickets?state=pending')->assertOk()->assertJsonPath('data.total', 0)->assertJsonCount(0, 'data.potential_totals');
+    }
+
+    public function test_days_use_local_midnight_skip_gaps_and_respect_league(): void
+    {
+        $this->event(39, 'after-midnight', 780);
+        $this->event(39, 'later', 4320);
+        $this->event(39, 'outside', 10080);
+        $today = now('Africa/Libreville')->startOfDay();
+        $tomorrow = $today->copy()->addDay()->toDateString();
+        $this->getJson('/api/v1/sports?view=next&league=39&first_day=1')->assertOk()
+            ->assertJsonPath('data.selected_date', $tomorrow)->assertJsonCount(1, 'data.matches')
+            ->assertJsonCount(2, 'data.days')->assertJsonPath('data.days.0.date', $tomorrow)
+            ->assertJsonPath('data.days.1.date', $today->copy()->addDays(3)->toDateString());
+        $this->getJson('/api/v1/sports?view=next&date='.$tomorrow)->assertOk()
+            ->assertJsonCount(3, 'data.days')->assertJsonCount(1, 'data.matches');
+    }
+
+    public function test_estimates_are_playable_until_replaced_and_settle_on_actual_score(): void
+    {
+        $m = $this->event(39, 'virtual', 120);
+        $store = app(VirtualOdds::class);
+        $this->assertSame(1, $store->fill());
+        $this->assertSame(0, $store->fill());
+        $this->getJson('/api/v1/sports?view=next&league=2')->assertJsonPath('data.matches.0.odds.0.provider', 'API-Football · Book');
+        $this->travel(30)->minutes();
+        $offers = $this->getJson('/api/v1/sports?view=next&league=39')->assertOk()->json('data.matches.0.odds');
+        $this->assertCount(21, $offers);
+        foreach ($offers as $offer) {
+            $this->assertSame('Estimation BETLAB', $offer['provider']);
+            $this->assertGreaterThan(1, (float) $offer['odds']);
+            app(Football::class)->verdict(1, 0, $offer['selection']);
+        }
+        $id = collect($offers)->firstWhere('selection', '1')['uuid'];
+        $this->assertSame('validated', $this->submit($id)['ticket']['status']);
+        app(FeedStore::class)->quotes($m, [['name' => 'Book', 'update' => now()->toIso8601String(), 'bets' => [['name' => 'Match Winner', 'values' => [['value' => 'Home', 'odd' => 1.9]]]]]]);
+        $this->assertSame('odds_changed', $this->submit($id)['message']);
+        $this->getJson('/api/v1/sports?view=next&league=39')->assertJsonCount(1, 'data.matches.0.odds')->assertJsonPath('data.matches.0.odds.0.provider', 'Book');
+        $this->travel(4)->hours();
+        $this->assertSame('expired', $this->submit($id)['status']);
+        app(FeedStore::class)->event(['id' => 'virtual', 'sport_key' => 'soccer_epl', 'home_team' => $m->home, 'away_team' => $m->away,
+            'commence_time' => gmdate('c', strtotime($m->kickoff_at)), 'completed' => true, 'scores' => [['name' => $m->home, 'score' => '1'], ['name' => $m->away, 'score' => '0']]], DB::table('sports_leagues')->find(39));
+        $this->artisan('lab:settle')->assertSuccessful();
+        $this->assertDatabaseHas('tickets', ['status' => 'won']);
+        $this->assertSame('Estimation BETLAB', json_decode(DB::table('tickets')->value('selections'), true)[0]['provider']);
+    }
+
+    public function test_automatic_live_batch_is_atomic_budgeted_and_idempotent(): void
+    {
+        $headers = ['Idempotency-Key' => (string) Str::uuid()];
+        $first = ['portfolio_id' => $this->wallet, 'instant' => false, 'training' => false, 'stake' => '4.00',
+            'client_mutation_id' => (string) Str::uuid(), 'prediction_model' => 'market', 'selections' => [DB::table('odds_snapshots')->value('uuid')]];
+        $second = array_replace($first, ['stake' => '6.00', 'client_mutation_id' => (string) Str::uuid(), 'selections' => [(string) Str::uuid()]]);
+        $body = ['automatic' => ['goal' => 'coverage', 'budget' => '9.99'], 'mutations' => [$first, $second]];
+        $this->postJson('/api/v1/sync', $body, $headers)->assertUnprocessable();
+        $body['automatic']['budget'] = '10.00';
+        $this->postJson('/api/v1/sync', $body, $headers)->assertUnprocessable();
+        $this->assertDatabaseCount('tickets', 0);
+        $this->assertDatabaseHas('portfolios', ['available_balance' => '100.00']);
+        $m = $this->event(39, 'other', 60);
+        app(VirtualOdds::class)->fill();
+        $body['mutations'][1]['selections'] = [DB::table('odds_snapshots')->where('match_id', $m->id)->value('uuid')];
+        foreach ([1, 2] as $attempt) {
+            $this->postJson('/api/v1/sync', $body, $headers)->assertOk()->assertJsonPath('data.results.1.ticket.status', 'validated');
+        }
+        $this->assertDatabaseCount('tickets', 2);
+        $this->assertDatabaseHas('portfolios', ['available_balance' => '90.00']);
+        $this->assertSame('coverage', json_decode(DB::table('tickets')->value('selections'), true)[0]['automatic_goal']);
     }
 
     public function test_quota_and_changed_quotes(): void

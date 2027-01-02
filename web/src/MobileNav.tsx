@@ -4,7 +4,7 @@ import { Bot, CalendarDays, ChartNoAxesCombined, CircleUserRound, CreditCard, Pa
 
 const destinations = [
   ["matches", CalendarDays, ["matches"]],
-  ["tickets", Ticket, ["tickets","pending","history"]],
+  ["tickets", Ticket, ["tickets","pending","history","cancelled"]],
   ["models", Bot, ["models","modelTests","automaticTests","backtesting","comparator"]],
   ["dashboard", ChartNoAxesCombined, ["dashboard","bankroll","challenges"]],
 ] as const;
@@ -40,8 +40,8 @@ export function SectionNav({tab,navigate,count,pending,fresh}:Props) {
       {t("nav."+label)}{number>0 && <b>{number}</b>}
     </button>;
   }
-  if (group==="tickets") return <div className="section-tabs" role="group" aria-label="Mes tickets">
-    {item("tickets","drafts",count)}{item("pending","pending",pending)}{item("history","finished",fresh)}
+  if (group==="tickets") return <div className="section-tabs ticket-sections" role="group" aria-label="Mes tickets">
+    {item("tickets","drafts",count)}{item("pending","pending",pending)}{item("history","finished",fresh)}{item("cancelled")}
   </div>;
   if (group==="models") return <>
     <div className="section-tabs" role="group" aria-label={t("nav.models")}>

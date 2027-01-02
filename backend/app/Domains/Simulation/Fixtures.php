@@ -17,6 +17,8 @@ final class Fixtures
         return $this->prices($rows);
     }
 
+    public const ESTIMATE = 'Estimation BETLAB';
+
     public const DAILY_SOURCE = 'The Odds API · ';
 
     public static function usable(object $m, object $quote): bool
@@ -32,7 +34,7 @@ final class Fixtures
             if ($m->phase !== 'NS' || $m->odds_checked_at !== $quote->captured_at || ! $quote->source_at || $quote->source_at > $stamp) {
                 return false;
             }
-            if (str_starts_with((string) $quote->provider, self::DAILY_SOURCE)) {
+            if ($quote->provider === self::ESTIMATE || str_starts_with((string) $quote->provider, self::DAILY_SOURCE)) {
                 return true;
             }
         }

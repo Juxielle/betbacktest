@@ -30,7 +30,7 @@ export function modelTestPlan(request: ModelTestRequest, allowed?: ReadonlySet<s
   const v15 = model.startsWith("v15-");
   const min = v15 ? 2 : 1;
   const max = Math.min(20, matches.length);
-  const limit = isForecast(model) ? 50 : v15 ? 20 : 30;
+  const limit = Math.min(request.maxTickets ?? Infinity, isForecast(model) ? 50 : v15 ? 20 : 30);
   const count = rows?.length ?? request.count;
   const size = rows ? undefined : request.size;
   const validStake = (amount: number) => Number.isFinite(amount) && amount >= .01 && amount <= 999999999.99;

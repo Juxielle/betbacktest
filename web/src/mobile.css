@@ -180,10 +180,10 @@
   }
   .lab .model-chooser { grid-column: 1 / -1; min-width: 0; }
   .lab .model-fields .goal-field { grid-column: 1 / -1; }
-  .lab .model-tests .model-dialog .model-fields.individual {
+  .lab .model-dialog .model-fields.individual {
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
   }
-  .lab .model-tests .individual .goal-field { grid-column: 1; grid-row: 2; }
+  .lab .model-dialog .individual .goal-field { grid-column: 1; grid-row: 2; }
   .lab .model-tests .model-dialog .individual .model-chooser { grid-column: 1 / -1; }
   .lab .model-chooser > span {
     display: block;
@@ -268,15 +268,6 @@
   .lab .result-ticket .result-teams { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); }
   .lab .result-pick > div { flex: 1 1 130px; }
   .lab .result-meta { font-size: 11px; }
-  .lab .bankroll > .bar {
-    display: grid;
-    grid-template-columns: minmax(0,1fr) auto;
-    gap: 2px 10px;
-    padding: 7px 0;
-    border-bottom: 1px solid #22314a;
-    margin: 0;
-  }
-  .lab .bankroll > .bar span:last-child { grid-column: 1 / -1; color: #aabed2; font-size: 12px; }
   .lab .bankroll article .bar, .lab .backtest-report .bar { margin-bottom: 0; }
   .lab .columns { gap: 8px; padding-top: 0; }
   .lab .columns .panel { gap: 7px 8px; }

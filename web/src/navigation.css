@@ -55,6 +55,8 @@
   .lab .account-tools .balance-button { padding-inline:6px; gap:4px; }
   .lab .section-tabs { gap:2px; margin-bottom:8px; }
   .lab .section-tabs button { flex:1; padding:5px 1px; min-height:36px; gap:3px; font-size:12px; }
+  .lab .ticket-sections { align-items:stretch; }
+  .lab .ticket-sections button { flex:1 1 auto; }
   .lab .mode-tabs button { font-size:12px; padding:6px 8px; min-height:32px; }
   .lab .workspace-page > .mode-tabs { width:100%; }
   .lab .workspace-page > .mode-tabs button { flex:1; }
@@ -84,4 +86,43 @@
   .lab .sports-filters select, .lab .sports-filters input { font-size:12px; padding-inline:6px; }
   .lab .sports-filters input { flex-basis:122px; }
   .lab .section-tabs button { font-size:11.5px; }
+}
+
+.lab .sports-days {
+  display:flex; gap:5px; overflow-x:auto; scrollbar-width:thin;
+  margin-bottom:9px; padding-bottom:2px; scroll-snap-type:x proximity;
+}
+.lab .sports-days button {
+  scroll-snap-align:start; flex:none; flex-wrap:nowrap; white-space:nowrap;
+  font-size:12px; min-height:35px; padding:6px 10px; gap:6px;
+  background:#101c30; border:1px solid #243955; border-radius:10px; color:#b8cde1;
+}
+.lab .sports-days button[aria-pressed=true] { color:#84f4d6; background:#123c38; border-color:#2f9079; }
+.lab .sports-days b { font-size:11px; color:inherit; opacity:.84; }
+.lab .fixture-heading:has(.estimate-indicator) { position:relative; padding-right:22px; }
+.lab .fixture-heading .estimate-indicator {
+  position:absolute; top:-6px; right:-6px; width:30px; min-height:30px;
+  padding:0; justify-content:center; border:0; border-radius:50%; background:transparent;
+}
+.lab .estimate-indicator::before {
+  content:""; width:10px; height:10px; border-radius:50%;
+  background:#ff982f; box-shadow:0 0 0 3px #ff982f1f;
+}
+.lab .estimate-indicator [role="tooltip"] {
+  position:absolute; top:100%; right:0; z-index:3; width:max-content; max-width:min(245px,75vw);
+  padding:7px 10px; border-radius:8px; border:1px solid #80502e; background:#1d2130;
+  color:#ffca92; font-size:12px; line-height:1.4; font-weight:500; box-shadow:0 4px 14px #0006;
+}
+
+.lab .play-actions { display:flex; gap:5px; align-items:center; }
+.lab .live-auto .model-fields { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); gap:8px; }
+.lab .live-auto .model-fields label { min-width:0; }
+.lab .live-auto .model-fields select { text-overflow:ellipsis; }
+.lab .live-auto summary { font-size:13px; padding:7px; cursor:pointer; background:#15233a; border-radius:7px; }
+.lab .live-auto .panel strong { font-size:14px; letter-spacing:0; }
+.lab .live-auto form .switches { justify-content:flex-end; }
+@media(max-width:420px){
+  .lab .play-actions .play-model { gap:3px; padding:6px; font-size:12px; flex-wrap:nowrap; }
+  .lab .match-toolbar:has(.mode-tabs button:nth-child(3)) { gap:4px; flex-wrap:wrap; }
+  .lab .match-toolbar:has(.mode-tabs button:nth-child(3)) .mode-tabs { min-width:190px; }
 }

@@ -184,7 +184,7 @@ function search(request:Guarded, archived:Record<string,string[]>|undefined, exp
     [...picks].sort((a,b)=>b.edge-a.edge),
     [...picks].sort((a,b)=>a.wipe-b.wipe),
   ]) {
-    for(const pattern of [[1],[2],[1,2],[2,1],[3],[1,3],[4]]) {
+    for(const pattern of "singlesOnly" in request && request.singlesOnly ? [[1]] : [[1],[2],[1,2],[2,1],[3],[1,3],[4]]) {
       const lot:Lot=[];
       for(let offset=0;offset<order.length && lot.length<(count??maxCount);) {
         const fixed=manual?.rows ? manual.rows[lot.length]?.size : manual?.size;

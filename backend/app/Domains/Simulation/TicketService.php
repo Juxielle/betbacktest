@@ -74,6 +74,7 @@ final class TicketService
                 foreach ($quotes as $quote) {
                     $m = DB::table('matches')->where('id', $quote->match_id)->lockForUpdate()->firstOrFail();
                     abort_if($m->result_at || $m->kickoff_at <= now()->toDateTimeString(), 409, 'expired');
+                    abort_if(isset($input['automatic_goal']) && ($m->data_origin !== 'live_provider' || ! $m->league_id), 422, 'Rencontre hors actualité.');
                     if ($m->data_origin === 'live_provider') {
                         abort_if($scores !== null, 422, 'Résultat officiel requis');
                         if ($m->league_id) {
@@ -109,6 +110,9 @@ final class TicketService
                 $model = validator($input, ['prediction_model' => ['string', 'in:'.implode(',', $models)]])->validate()['prediction_model'];
                 foreach ($locked as $index => $leg) {
                     $locked[$index]['prediction_model'] = $model;
+                    if (isset($input['automatic_goal'])) {
+                        $locked[$index]['automatic_goal'] = $input['automatic_goal'];
+                    }
                 }
             }
             $total = '1';

@@ -18,7 +18,7 @@ import { searchValidationPortfolio, validationArms } from "./exactHitValidation"
 import { simulate } from "./simulation";
 import { resultOdds, scoreMarkets } from "../src/prediction/scoreMarkets";
 import { gainPlan, marketOpportunities } from "./gainPlan";
-import { automaticMarkets, marketSelector, singleSelection } from "./allMarkets";
+import { automaticMarkets, marketSelector, singleSelection, portfolioEvaluator } from "./allMarkets";
 import { combine, initialExperts, metaId, type Ballot } from "../src/prediction/ensemble";
 import { generate } from "../src/prediction/generate";
 import { isForecast, needsHistory } from "../src/prediction/catalog";
@@ -157,13 +157,27 @@ export function play(request: EngineRequest, goal?: AutomaticGoal, allowed?: Rea
   return selections(request.matches, tickets);
 }
 
-export function automaticPlan({ matches, budget, goal = "auto" }: AutomaticRequest): AutomaticPlan {
+export function automaticPlan({ matches, budget, goal = "auto", singlesOnly }: AutomaticRequest): AutomaticPlan {
   const cents = Math.round(budget * 100);
   if (!Number.isSafeInteger(cents) || cents < 1 || Math.abs(budget * 100 - cents) > .0001)
     throw Error("Mise totale invalide.");
   if (!matches.length) throw Error("Aucun match avec des cotes disponibles.");
   if (matches.length === 1)
     return { model: "market", tickets: [[singleSelection(matches[0], goal)]], stakes: [budget.toFixed(2)] };
+  if (singlesOnly) {
+    const offers = matches.map(game => {
+      const id = singleSelection(game, goal);
+      return scoreMarkets(game).find(q=>q.uuid===id)!;
+    });
+    const rank = (offer:typeof offers[number]) => goal==="gain" ? offer.upside :
+      goal==="protect" ? .6*offer.recovery+.4*offer.probability : offer.probability;
+    offers.sort((a,b)=>rank(b)-rank(a));
+    const evaluate=portfolioEvaluator(goal);
+    const candidates=offers.slice(0,Math.min(20,cents)).map((_,i)=>
+      evaluate(offers.slice(0,i+1).map(q=>[q]),8192,budget));
+    const best=candidates.sort((a,b)=>b.score-a.score)[0];
+    return {model:"market",tickets:best.tickets,stakes:best.stakes};
+  }
   const pool = matches.map(fixture);
   const evaluate = extended(matches) || goal === "gain" ? automaticMarkets(matches, budget, goal) : undefined;
   const market = goal === "gain" ? gainPlan(marketOpportunities(matches.map(m => scoreMarkets(m)),budget),

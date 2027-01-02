@@ -48,6 +48,17 @@ it("opens secondary pages and searches models without losing mobile selections",
   fireEvent.click(nav.getByRole("button", {name:"Tickets"}));
   fireEvent.click(screen.getByRole("button", { name: "Terminés" }));
   expect(screen.getByText("Historique de mes tickets")).toBeVisible();
+  expect(httpClient.get).toHaveBeenCalledWith("/tickets", {params: expect.objectContaining({state:"finished"})});
+  fireEvent.click(screen.getByRole("button", { name: "Annulés" }));
+  expect(screen.getByText("Tickets annulés")).toBeVisible();
+  expect(httpClient.get).toHaveBeenCalledWith("/tickets", {params: expect.objectContaining({state:"cancelled"})});
   fireEvent.click(nav.getByRole("button", { name: "Tickets" }));
   expect(screen.getByText("Sélection en cours · 1")).toBeVisible();
+  fireEvent.click(screen.getByText("Créer le ticket"));
+  fireEvent.change(screen.getByLabelText("Mise virtuelle du ticket 1"), {target: {value: "15"}});
+  expect(screen.getByText("Gain potentiel").parentElement).toHaveTextContent("≈ 30.00 EUR");
+  fireEvent.click(screen.getByLabelText("Dupliquer le ticket 1"));
+  fireEvent.click(screen.getByText("Créer le ticket"));
+  fireEvent.click(screen.getByLabelText("Supprimer le ticket 2"));
+  expect(screen.getByLabelText("Mise virtuelle du ticket 1")).toHaveValue(15);
 });

@@ -6,7 +6,7 @@ import type { Lab } from "./App";
 
 type Game = Lab["matches"][number];
 type League = { id: number; name: string; enabled: boolean; season?: number; synced_at?: string };
-type Feed = { leagues: League[]; matches: Game[]; configured: boolean };
+type Feed = { today?:string; selected_date?:string|null; days?:{date:string; count:number}[]; leagues: League[]; matches: Game[]; configured: boolean };
 type Usage = { used: number; max: number };
 type Status = {
   leagues: League[]; pending: number; missing: number; last?: string; error?: string;
@@ -21,20 +21,32 @@ export function SportsLabel({m}: {m: Game}) {
   return [m.competitionName, m.round_label, m.phase==="NS" && m.odds.length ? "" : phase[m.phase??""]??"En cours"].filter(Boolean).join(" · ");
 }
 
+function dayLabel(date:string,today:string){
+  const offset=(Date.parse(date)-Date.parse(today))/86400000;
+  if(offset===0) return "Aujourd’hui";
+  if(offset===1) return "Demain";
+  if(offset===-1) return "Hier";
+  return new Date(date).toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",timeZone:"UTC"});
+}
+
 export function Sports({ render,userKey }: {userKey?:string;render:(m:Game)=>ReactNode}) {
   const key="betlab.leagues."+(userKey??"visitor");
   const [favorites,setFavorites]=useState<number[]>(()=>{
     try {return JSON.parse(localStorage.getItem(key)??"[]") as number[];}catch{return [];}
   });
   const [league,select]=useState("");
-  const [date,setDate]=useState("");
+  const [date,setDate]=useState<string|null>(null);
   const [view,show]=useState("next");
   const feed=useQuery({
     queryKey:["sports",view,date,league,favorites],
-    queryFn:async()=> (await api.get("/sports",{params:{view,date,league:league==="favorites"?"":league,favorites,only_favorites:league==="favorites"?1:0}})).data.data as Feed,
+    queryFn:async()=> (await api.get("/sports",{params:{view,date:date??"",first_day:date===null?1:0,league:league==="favorites"?"":league,favorites,only_favorites:league==="favorites"?1:0}})).data.data as Feed,
+    placeholderData:(previous,query)=>previous && query?.queryKey[1]===view && query.queryKey[3]===league
+      ? {...previous,matches:[],selected_date:date} : undefined,
     refetchInterval:30000,
   });
   const games=feed.data?.matches??[];
+  const selectedDate=date??feed.data?.selected_date??"";
+  const days=feed.data?.days??[];
   const leagues=[...(feed.data?.leagues??[])].sort((a,b)=>Number(favorites.includes(b.id))-Number(favorites.includes(a.id)));
   const starred=favorites.includes(Number(league));
   function toggleFavorite(){
@@ -45,20 +57,27 @@ export function Sports({ render,userKey }: {userKey?:string;render:(m:Game)=>Rea
   return <>
     <div className="section-tabs sports-views">
       {Object.entries({next:"À venir",current:"En cours / reports",finished:"Terminés"}).map(([key,title])=>
-        <button key={key} aria-pressed={view===key} onClick={()=>show(key)}>{title}</button>)}
+        <button key={key} aria-pressed={view===key} onClick={()=>{if(view!==key){show(key);setDate(null)}}}>{title}</button>)}
     </div>
     <div className="sports-filters">
-      <select aria-label="Compétition" value={league} onChange={e=>select(e.target.value)}>
+      <select aria-label="Compétition" value={league} onChange={e=>{select(e.target.value);setDate(null)}}>
         <option value="">Toutes les compétitions</option>
         {favorites.length>0 && <option value="favorites">★ Mes favoris</option>}
         {leagues.map(l=><option key={l.id} value={l.id}>{favorites.includes(l.id)?"★ ":""}{l.name}</option>)}
       </select>
       {Number(league)>0 && <button aria-label={starred?"Retirer des favoris":"Ajouter aux favoris"} aria-pressed={starred} onClick={toggleFavorite}><Star size={16} fill={starred?"currentColor":"none"}/></button>}
-      <input type="date" aria-label="Date à Libreville" value={date} onChange={e=>setDate(e.target.value)}/>
+      <input type="date" aria-label="Date à Libreville" value={selectedDate} onChange={e=>setDate(e.target.value)}/>
     </div>
+    {days.length>0 && <div className="sports-days" role="group" aria-label="Jours de match">
+      {days.map(day=><button key={day.date} aria-pressed={selectedDate===day.date}
+        onClick={()=>setDate(day.date)}>
+        {dayLabel(day.date,feed.data?.today??day.date)} <b>{day.count}</b>
+      </button>)}
+      <button aria-pressed={!selectedDate} onClick={()=>setDate("")}>Tous</button>
+    </div>}
     {feed.isError && <p role="alert">Calendrier indisponible. <button onClick={()=>void feed.refetch()}>Réessayer</button></p>}
-    {feed.isPending && <p role="status">Chargement des rencontres…</p>}
-    {feed.data && !games.length && <p role="status">{feed.data.configured ? "Aucune rencontre pour cette sélection." : "Le calendrier attend la connexion au fournisseur sportif."}</p>}
+    {(feed.isPending || feed.isPlaceholderData) && <p role="status">Chargement des rencontres…</p>}
+    {feed.data && !feed.isPlaceholderData && !games.length && <p role="status">{feed.data.configured ? "Aucune rencontre pour cette sélection." : "Le calendrier attend la connexion au fournisseur sportif."}</p>}
     {games.length===100 && <small>100 rencontres affichées · Affinez par date ou compétition.</small>}
     <div className="fixture-grid">{games.map(render)}</div>
   </>;

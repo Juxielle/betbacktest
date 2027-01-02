@@ -1,9 +1,10 @@
 import { Sports, SportsLabel } from "./Sports";
 import { TrainingMatches } from "./TrainingMatches";
+import { AutomaticDialog } from "./AutomaticDialog";
 import { ModelDialog } from "./ModelDialog";
 import { useQueryClient } from "@tanstack/react-query";
 import { markets, selectionLabel, oddsText } from "./markets";
-import { Bot, Ticket, ChevronRight, X } from "lucide-react";
+import { Bot, Zap, Ticket, ChevronRight, X } from "lucide-react";
 import { Activity, useLayoutEffect, useState, type RefObject } from "react";
 import { SimulationResults, TicketMatches, type Result } from "./TicketResults";
 import type { Lab } from "./App";
@@ -49,6 +50,7 @@ export function Composer({
   onCount: (count: number) => void;
 }) {
   const cache = useQueryClient();
+  const [autoGames,setAutoGames]=useState<Lab["matches"]|null>(null);
   const [drafts, setDrafts] = useState<Draft[]>([]);
   const [pending, setPending] = useState<Draft["picks"]>({});
   const [nextStake, setNextStake] = useState("10");
@@ -180,8 +182,12 @@ export function Composer({
   }
   return (
     <>
+      {autoGames && <AutomaticDialog matches={autoGames} wallet={wallet} verified={data.verified}
+        singlesOnly={!data.features.combined_tickets_enabled}
+        close={()=>setAutoGames(null)}
+        complete={()=>{setAutoGames(null);navigate("pending");void cache.invalidateQueries();}}/>}
       {modelMatches && (
-        <ModelDialog matches={modelMatches} training={training} wallet={wallet} verified={data.verified} close={closeModel}
+        <ModelDialog singlesOnly={!data.features.combined_tickets_enabled} matches={modelMatches} training={training} wallet={wallet} verified={data.verified} close={closeModel}
           complete={batch => {
             setResults(batch);
             setView("results");
@@ -217,6 +223,7 @@ export function Composer({
                         {q.label}
                         <div className="slip-line">
                           {selectionLabel(q.selection, true)}{" "}
+                          {q.provider==="Estimation BETLAB" && <small>≈ Estimation BETLAB </small>}
                           <b>× {oddsText(q.odds)}</b>
                         </div>
                       </div>
@@ -255,18 +262,6 @@ export function Composer({
             <>
               {draft ? (
                 <>
-                  <div className="switches actions">
-                    <button
-                      disabled={oddsDisabled || count > 0}
-                      onClick={() => {
-                        setPending({ ...draft.picks });
-                        setNextStake(draft.stake);
-                        setView("selected");
-                      }}
-                    >
-                      Dupliquer le ticket {active + 1}
-                    </button>
-                  </div>
                   <section
                     className="panel builder"
                     aria-label={"Ticket " + (active + 1)}
@@ -285,13 +280,7 @@ export function Composer({
                       ))}
                     </div>
                     {draft.error && <p role="alert">{draft.error}</p>}
-                    <div className="slip-line">
-                      <b>{picks.length === 1 ? "Simple" : "Combiné"}</b>
-                      <span>
-                        {picks.length} sélection{picks.length > 1 && "s"}
-                      </span>
-                    </div>
-                    <TicketMatches key={active} count={picks.length}>
+                    <TicketMatches key={active} count={picks.length} kind={picks.length === 1 ? "Simple" : "Combiné"}>
                       {Object.entries(draft.picks).map(([id, q]) => (
                         <div className="pick-row" key={id}>
                           <div>
@@ -312,35 +301,45 @@ export function Composer({
                         </div>
                       ))}
                     </TicketMatches>
-                    {picks.length > 0 && (
-                      <div className="slip-line">
-                        Cote totale <b>{oddsText(combinedOdds.toFixed(4))}</b>
-                      </div>
-                    )}
-                    <label>
-                      Mise virtuelle du ticket {active + 1}
-                      <input
-                        type="number"
-                        min=".01"
-                        step=".01"
-                        value={draft.stake}
-                        disabled={busy}
-                        onChange={(e) => edit({ stake: e.target.value })}
-                      />
-                    </label>
-                    {picks.length > 0 && (
-                      <div className="slip-line" aria-live="polite">
-                        Retour potentiel
-                        <b>
+                    <div className="draft-figures">
+                      <label>
+                        Mise ({wallet?.currency})
+                        <input
+                          aria-label={"Mise virtuelle du ticket " + (active + 1)}
+                          type="number"
+                          min=".01"
+                          step=".01"
+                          value={draft.stake}
+                          disabled={busy}
+                          onChange={(e) => edit({ stake: e.target.value })}
+                        />
+                      </label>
+                      <div>Cote totale <b>{oddsText(combinedOdds.toFixed(4))}</b></div>
+                      <div aria-live="polite">
+                        Gain potentiel
+                        <b className="draft-gain">
                           {Number.isFinite(potential) && potential > 0
                             ? "≈ " + potential.toFixed(2) + " " + wallet?.currency
                             : "—"}
                         </b>
                       </div>
-                    )}
-                    <button disabled={busy} onClick={removeTicket}>
-                      Supprimer le ticket {active + 1}
-                    </button>
+                    </div>
+                    <div className="draft-actions">
+                      <button
+                        aria-label={"Dupliquer le ticket " + (active + 1)}
+                        disabled={oddsDisabled || count > 0}
+                        onClick={() => {
+                          setPending({ ...draft.picks });
+                          setNextStake(draft.stake);
+                          setView("selected");
+                        }}
+                      >
+                        Dupliquer
+                      </button>
+                      <button disabled={busy} aria-label={"Supprimer le ticket " + (active + 1)} onClick={removeTicket}>
+                        Supprimer
+                      </button>
+                    </div>
                   </section>
                 </>
               ) : (
@@ -411,9 +410,15 @@ export function Composer({
             <button aria-pressed={training} disabled={busy || drafts.length>0 || count>0} onClick={()=>{visitTraining(true);setDemo(false);setTraining(true)}}>Entraînement</button>
             {data.matches.some(m=>m.data_origin==="synthetic_dev") && <button aria-pressed={demo} disabled={busy || drafts.length>0 || count>0} onClick={()=>{setTraining(false);setDemo(true)}}>Démo</button>}
           </div>
+          <div className="play-actions">
+          {!training && !demo && <button className="play-model" aria-label="Jouer en automatique" title="Jouer en automatique"
+            aria-haspopup="dialog" disabled={busy} onClick={()=>setAutoGames([...displayed.current.values()])}>
+            <Zap size={16}/>Auto
+          </button>}
           <button className="play-model" aria-label="Jouer avec un modèle" title="Jouer avec un modèle" aria-haspopup="dialog" disabled={busy} onClick={openModel}>
             <Bot size={18}/><span>Jouer avec un modèle</span>
           </button>
+          </div>
         </div>
         {visitedTraining && <Activity mode={training?"visible":"hidden"}>
           <TrainingMatches
@@ -462,6 +467,22 @@ const shortTitles: Record<string, string> = {
   "Handicap asiatique": "Handicap",
   "Autres marchés": "Autres",
 };
+function EstimateIndicator() {
+  const [visible, setVisible] = useState(false);
+  const label = "≈ Cotes virtuelles estimées par BETLAB";
+  return (
+    <button type="button" className="estimate-indicator" aria-label={label}
+      onPointerEnter={e => { if (e.pointerType === "mouse") setVisible(true); }}
+      onPointerLeave={e => { if (e.pointerType === "mouse") setVisible(false); }}
+      onFocus={e => { if (e.currentTarget.matches(":focus-visible")) setVisible(true); }}
+      onClick={e => { e.currentTarget.focus(); setVisible(true); }}
+      onBlur={() => setVisible(false)}
+      onKeyDown={e => { if (e.key === "Escape") setVisible(false); }}>
+      {visible && <span role="tooltip">{label}</span>}
+    </button>
+  );
+}
+
 function MatchCard({
   m,
   displayed,
@@ -511,6 +532,7 @@ function MatchCard({
   return (
     <article className="fixture">
       <div className="fixture-heading">
+        {!m.day && providers.includes("Estimation BETLAB") && <EstimateIndicator />}
         <small>
           {m.kickoff_at.length === 10
             ? m.kickoff_at.split("-").reverse().join("/") + " · Heure inconnue"
@@ -639,7 +661,7 @@ function MatchCard({
                 {q.provider === "Estimation BETLAB" && "≈ "}
                 {oddsText(q.odds)}
               </b>
-              {q.source_at && <small style={{display:"block"}}>{q.provider?.split(" · ").at(-1)} · {q.age_minutes == null ? q.source_at.slice(11,16)+" UTC" : quoteAge(q.age_minutes)}</small>}
+              {q.source_at && q.provider!=="Estimation BETLAB" && <small style={{display:"block"}}>{q.provider?.split(" · ").at(-1)} · {q.age_minutes == null ? q.source_at.slice(11,16)+" UTC" : quoteAge(q.age_minutes)}</small>}
             </button>
           ))}
         </div>

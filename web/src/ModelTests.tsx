@@ -49,7 +49,7 @@ function AutomaticForm({ matches, currency, test, guard }: Selection & { test: E
     <form className="panel" aria-busy={busy} onSubmit={e => { e.preventDefault(); void generate(); }}>
       <MatchSummary matches={matches} eligible={games.length} />
       <div className="auto-budget">
-        <GoalField allowV2 goal={goal} busy={busy} onChange={value => { setGoal(value); setError(""); }} />
+        <GoalField goal={goal} busy={busy} onChange={value => { setGoal(value); setError(""); }} />
         <label>{prudent(goal) ? "Budget maximal" : "Mise totale"} ({currency})
           <input required type="number" min="0.01" max="999999999.99" step="0.01"
             value={budget} disabled={busy} onChange={e => { setBudget(e.target.value); setError(""); }} />

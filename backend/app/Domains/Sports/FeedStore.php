@@ -134,16 +134,26 @@ final class FeedStore
                 }
             }
         }
-        DB::transaction(function () use ($match, $prices) {
+        $this->publish($match, $prices);
+    }
+
+    public function publish(object $match, array $prices, bool $estimated = false): bool
+    {
+        return DB::transaction(function () use ($match, $prices, $estimated): bool {
             $m = DB::table('matches')->where('id', $match->id)->lockForUpdate()->first();
             $stamp = now()->toDateTimeString();
+            if ($m->result_at || $m->review || ($estimated && $m->odds_checked_at !== $match->odds_checked_at)) {
+                return false;
+            }
             if ($m->phase !== 'NS' || $m->kickoff_at <= $stamp || $m->kickoff_at !== $match->kickoff_at || $m->odds_checked_at === $stamp) {
-                return;
+                return false;
             }
             if ($prices) {
                 DB::table('odds_snapshots')->insert(array_values(array_map(fn ($p) => $p + ['captured_at' => $stamp], $prices)));
             }
             DB::table('matches')->where('id', $m->id)->update(['odds_checked_at' => $stamp]);
+
+            return true;
         });
     }
 }

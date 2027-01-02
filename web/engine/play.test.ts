@@ -128,3 +128,10 @@ it.each(ids.filter(id => !isForecast(id)))("generates a ticket with %s using dis
   const [ticket] = play({ model, matches: extended, history: [], count: 1, size: 3, stake: 10 });
   expect(ticket.some(id => id.endsWith(":goals"))).toBe(true);
 }, 15000);
+
+it.each(["coverage","protect","profit","gain"] as const)("allocates the exact live budget on a singles-only plan for %s",goal=>{
+  const plan=automaticPlan({matches,budget:10.03,goal,live:true,singlesOnly:true});
+  expect(plan.stakes.reduce((sum,s)=>sum+Math.round(+s*100),0)).toBe(1003);
+  expect(plan.tickets.every(t=>t.length===1)).toBe(true);
+  expect(new Set(plan.tickets.flat()).size).toBe(plan.tickets.length);
+});
